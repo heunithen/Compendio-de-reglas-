@@ -993,3 +993,13 @@ Fuentes oficiales de la verificación:
 Estado de esta pasada
 ---------------------
 La revisión de los statblocks confirma que las 24 erratas ya registradas siguen pendientes en los datos actuales y añade un problema de capitalización en 49 encabezados. La auditoría semántica de los 503 monstruos no se considera cerrada; quedan pendientes la revisión de acciones, rasgos, daños, condiciones, idiomas, sentidos y traducción.
+
+[CONFIRMADO] R26. Falta la tabla “Tamaño y espacio de las criaturas”
+- El Manual del jugador incluye seis filas que relacionan cada tamaño de criatura con el espacio que ocupa en combate.
+- rules.json contiene la definición general de TAMAÑO y las entradas ESPACIO OCUPADO y ESPACIO SIN OCUPAR, pero no incluye la tabla que indica el espacio concreto de cada tamaño.
+- Esta información es necesaria para resolver movimiento, alcance, ocupación de casillas y combate con criaturas Grandes o mayores.
+
+[AMPLIACIÓN DE R8] Ritmo de viaje
+- El apartado “Ritmo de viaje” incluye una tabla de tres velocidades (lento, normal y rápido) con las distancias por hora y por día.
+- Ninguna de las tres velocidades ni sus distancias aparece en rules.json.
+- Debe incorporarse la tabla junto con las reglas de orden de marcha y viaje ya anotadas.
