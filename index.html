@@ -272,7 +272,7 @@ function buildFilters(list){
  if(category==='general'||category==='combat')values=[...new Set(list.map(x=>x.category).filter(Boolean))].sort();
  values.forEach(v=>add(v,v,filter===v));
 }
-function passesFilter(x){if(filter==='all')return true;if(category==='traits'){const d=x.description||'',sub=d.match(/Subclase:\\s*([^\\n]+)/i)?.[1]?.trim();return getClassAndLevel(x).className===filter||sub===filter;}if(category==='spells')return 'Nivel '+x.level===filter;if(category==='items')return x.type===filter;if(category==='monsters')return x.group===filter;return x.category===filter;}
+function passesFilter(x){if(filter==='all')return true;if(category==='traits'){const d=x.description||'',sub=d.match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();return getClassAndLevel(x).className===filter||sub===filter;}if(category==='spells')return 'Nivel '+x.level===filter;if(category==='items')return x.type===filter;if(category==='monsters')return x.group===filter;return x.category===filter;}
 function metaFor(x){
  const bits=[];if(x.category)bits.push(x.category);if(x.type)bits.push(x.type);if(x.level!==undefined)bits.push('Nivel '+x.level);if(x.school)bits.push(x.school);if(x.classes?.length)bits.push(x.classes.join(', '));if(x.group)bits.push(x.group);if(x.cr)bits.push('Desafío '+x.cr);
  const cl=getClassAndLevel(x),sub=(x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();if(cl.className)bits.push(cl.className);if(sub)bits.push(sub);if(cl.level!==null)bits.push('Nivel '+cl.level);return [...new Set(bits)];
