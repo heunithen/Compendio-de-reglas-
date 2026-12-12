@@ -357,3 +357,27 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
 - Ejemplos de reglas ausentes: CD y daño de ácido y agua bendita; duración y daño del aceite; ventaja contra veneno de la antitoxina; luz y daño de antorcha; bonificador del ariete portátil; CD para forzar cerraduras; capacidad de bolsas, mochilas y recipientes; pruebas para usar cuerda, esposas y garfios; ventaja del disfraz, manta, lupa, mapa y palanqueta; daño y condiciones de fuego de alquimista, red y trampa para cazar; efecto de la poción de curación.
 - La lista incluye Poción de curación, ya registrada por separado en O14 y O15. No se cuenta dos veces como un error independiente.
 - Acción posterior: sustituir las descripciones genéricas por las reglas completas del Manual del jugador, preservando el texto único de cada objeto.
+
+[CONFIRMADO] O19. Veintiún armas — nombres de maestría distintos a los del Manual del jugador
+- Se compararon los 38 perfiles de armas de rules.json con las cuatro tablas de armas del Manual del jugador.
+- En 21 perfiles, el nombre de la maestría no coincide con la denominación oficial de la tabla:
+  “Ágil” debe figurar como “Mellar”: Daga, Hoz, Martillo ligero y Cimitarra.
+  “Lenta” debe figurar como “Ralentizar”: Garrote, Jabalina, Ballesta ligera, Honda, Látigo, Arco largo y Mosquete.
+  “Vexar” debe figurar como “Molestar”: Hacha de mano, Arco corto, Dardo, Espada corta, Estoque, Ballesta de mano, Cerbatana y Pistola.
+  “Cercenar” debe figurar como “Hender”: Alabarda y Hacha a dos manos.
+- La información de maestría debe usar los nombres del Manual del jugador 2024 para mantener coherencia con el reglamento.
+
+[CONFIRMADO] O20. Nueve armas — falta el tipo de munición en la propiedad
+- En rules.json se indica el alcance de la propiedad Munición, pero se omite qué proyectil utiliza.
+- El Manual del jugador especifica el tipo:
+  Arco corto y Arco largo: flechas.
+  Ballesta ligera, Ballesta de mano y Ballesta pesada: virotes.
+  Honda: proyectiles.
+  Cerbatana: dardos.
+  Mosquete y Pistola: balas.
+- Debe añadirse el tipo de munición en los nueve perfiles.
+
+[CONFIRMADO] O21. Cinco armas — propiedad “Gran alcance” abreviada incorrectamente
+- En rules.json aparece “alcance” en lugar de “Gran alcance”.
+- Registros afectados: Alabarda, Guja, Lanza de caballería, Látigo y Pica.
+- El Manual del jugador utiliza “Gran alcance” como nombre de la propiedad. Debe conservarse esa denominación exacta.
