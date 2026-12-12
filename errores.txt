@@ -1019,3 +1019,9 @@ La revisión de los statblocks confirma que las 24 erratas ya registradas siguen
 - El apartado “Ritmo de viaje” incluye una tabla de tres velocidades (lento, normal y rápido) con las distancias por hora y por día.
 - Ninguna de las tres velocidades ni sus distancias aparece en rules.json.
 - Debe incorporarse la tabla junto con las reglas de orden de marcha y viaje ya anotadas.
+
+[REVISADO — SIN ERROR ESTRUCTURAL] R27. Integridad de rules.json
+- 757 registros, sin nombres duplicados ni campos principales vacíos.
+- Categorías: 454 Equipo, 117 General, 15 Estado, 73 Armas, 3 Actitud, 39 Armaduras y escudos, 5 Peligro, 12 Acción, 33 Abreviatura y 6 Área de efecto.
+- Fuentes declaradas: 444 Manual del Jugador 2024 y 313 Guía del Dungeon Master 2024.
+- Los 49 registros con tablas tienen marcador de cierre y al menos una fila. La integridad estructural no descarta las omisiones y discrepancias de contenido anotadas en R1–R26.
