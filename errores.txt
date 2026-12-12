@@ -798,3 +798,8 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - La entrada PRUEBA CON D20 solo indica que existen pruebas de característica, tiradas de ataque y tiradas de salvación.
 - No explica el procedimiento general del manual: tirar el d20, añadir los modificadores pertinentes y comparar el resultado con la CD o la CA aplicable.
 - Debe añadirse el procedimiento completo para que la entrada funcione como regla de consulta y no solo como definición.
+
+[CONFIRMADO] O37. Cubo — falta la ficha correspondiente en rules.json
+- items.json contiene el objeto Cubo (Equipo, 5 pc, 1 kg), procedente del Manual del jugador.
+- No existe una entrada con ese nombre en rules.json, aunque los otros 566 objetos sí tienen correspondencia.
+- Debe añadirse a rules.json para mantener sincronizados ambos catálogos.
