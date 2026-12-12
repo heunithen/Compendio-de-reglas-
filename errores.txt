@@ -486,12 +486,11 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE OBJETOS
 HALLAZGOS ADICIONALES DE OBJETOS
 --------------------------------
 
-[CONFIRMADO] O35. Faltan vehículos acuáticos y aéreos de la tabla del Manual del jugador
-- La tabla “Vehículos acuáticos y aéreos” incluye Barcaza, Galera, Navío, Velero, Dirigible y Aeronave.
-- Ninguno de estos seis vehículos tiene una ficha equivalente en items.json ni en rules.json.
-- El catálogo solo contiene vehículos terrestres básicos y un Bote plegable mágico; no conserva las estadísticas, velocidades, capacidad de carga ni datos de tripulación de los vehículos de la tabla.
-- Deben añadirse como objetos o vehículos con sus datos completos del manual.
-
+[CONFIRMADO] O35. Faltan siete vehículos acuáticos y aéreos de la tabla del Manual del jugador
+- La tabla “Vehículos acuáticos y aéreos” incluye: Aeronave, Barcaza, Bote de remos, Drakkar, Galera, Navío de guerra y Velero.
+- Ninguno de estos siete vehículos tiene una ficha equivalente en items.json ni en rules.json. El Bote plegable mágico no sustituye al Bote de remos.
+- Faltan sus velocidades, tripulación, pasajeros, capacidad de carga, CA, PG, umbral de daño y precio.
+- También faltan las reglas generales de velocidad según viento y corriente, tripulación mínima, pasajeros y reparación de vehículos, relacionadas con la omisión R8.
 [CONFIRMADO] O36. Tabla de monturas incompleta
 - Las ocho monturas de la tabla del Manual del jugador sí tienen ficha en items.json, incluida “Poni”; se descarta la sospecha inicial de que faltara esa montura.
 - Las fichas de Caballo de guerra, Caballo de monta, Caballo de tiro, Camello, Elefante, Mastín, Mula y Poni no conservan la capacidad de carga indicada en la tabla.
