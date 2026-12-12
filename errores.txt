@@ -118,10 +118,8 @@ Se compararon los campos estructurales de los 391 registros con los encabezados 
 - Al revisar la página PDF 333, se encontró el texto completo.
 - Nivel 4, Abjuración, mago, lanzamiento de 10 minutos, alcance 36 m, componentes, duración de 24 horas y descripción coinciden con el manual.
 
-[CONFIRMADO] 9. Orbe cromático — marcador de página incrustado
-- Campo: description.
-- El texto “CAPÍTULO 7” aparece dentro de la descripción entre dos partes del conjuro.
-- Se comprobó que el mismo marcador aparece en ese punto del texto extraído del manual, donde coincide con un salto de página PDF. Es un residuo de extracción y debe retirarse al limpiar la descripción, sin eliminar reglas.
+[MISMO HALLAZGO QUE EL N.º 7] Orbe cromático
+- Esta anotación adicional se refiere al mismo marcador “CAPÍTULO 7” ya registrado en el apartado 7; no se cuenta como un segundo error.
 
 [REVISADO — SIN ERROR DETECTADO] Esfera de llamas
 - La escuela Conjuración del catálogo coincide con la clasificación del Manual del Jugador 2024.
@@ -156,3 +154,16 @@ Resultado provisional de esta pasada:
 - 391 registros presentes, sin nombres duplicados.
 - Los campos principales se cotejaron contra el manual; no se encontraron discrepancias de nivel, escuela, clases, lanzamiento, alcance, componentes o duración, salvo los errores de escalado ya identificados por errata oficial.
 - La revisión semántica de cada efecto y de todas las interacciones de reglas todavía debe completarse antes de cerrar el catálogo.
+
+RESUMEN DE HALLAZGOS CONFIRMADOS DEL CATÁLOGO DE CONJUROS
+---------------------------------------------------------
+Hallazgos únicos confirmados hasta esta etapa: 7
+1. Conjurar elemental — incremento de daño incorrecto por errata.
+2. Conjurar feérico — incremento de daño incorrecto por errata.
+3. Conjurar elementales menores — incremento de daño incorrecto por errata.
+4. Dominar bestia — marcador de página/capítulo incrustado.
+5. Orbe cromático — marcador de página/capítulo incrustado.
+6. Rayo de hechicería — marcador de página/capítulo incrustado.
+7. Zona de la verdad — bloque ajeno de apéndices y glosario añadido a la descripción.
+
+La escuela de Esfera de llamas fue revisada y la sospecha descartada. No se deben contar los falsos positivos ni los hallazgos repetidos como errores adicionales.
