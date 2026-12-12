@@ -629,7 +629,6 @@ HALLAZGOS ADICIONALES DE OBJETOS
   • Poción de vitalidad: contiene el texto de Poción de vuelo. Falta eliminar el cansancio y el estado de envenenado, además de recuperar el máximo de PG de los dados de golpe durante 24 horas.
   • Poción de invisibilidad: su ficha está correctamente asignada; no se marca como error.
 - Otros registros:
-  • Bomba: items.json contiene la sección “Granadas y lanzagranadas”, no la regla de la bomba. La ficha correcta de bomba está en rules.json: explosión en radio de 1,5 m, salvación de Destreza CD 12 y 3d6 de daño de fuego.
   • Amuleto de la esquirla oscura: el texto termina antes de sus beneficios; faltan Canalizador mágico y Conjuro desconocido, con su prueba de Inteligencia (Conocimiento arcano) CD 10 y recuperación tras descanso largo.
   • Anillo de almacenamiento de conjuros: falta el nivel de conjuros que contiene al encontrarlo (1d6 − 1), el procedimiento completo para almacenar conjuros y el uso de los conjuros con la aptitud, CD y bonificador del lanzador original.
   • Espada de la respuesta: la descripción solo conserva el fragmento final de una frase; no hay una ficha mecánica completa en rules.json.
