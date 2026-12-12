@@ -1116,3 +1116,50 @@ Resultado de la primera tanda de O26:
 - Quedan 91 nombres de O26 por clasificar.
 
 No se modificaron items.json ni rules.json.
+
+
+CLASIFICACIÓN INDIVIDUAL DE O26 — SEGUNDA TANDA
+------------------------------------------------
+
+Se cotejaron los siguientes quince nombres con items.json, rules.json y el texto de la Guía del Dungeon Master:
+
+[CONFIRMADO — MISMO HALLAZGO O31/O41] Arco de energía
+- Faltan las tres propiedades adicionales: Escalera de energía, Flecha apresadora y Flecha transportadora. Ya está registrado; no se duplica.
+
+[CONFIRMADO — MISMO HALLAZGO O38] Bastón de fuego; Bastón de los bosques
+- Bastón de fuego: faltan la tabla de conjuros, recuperación de cargas y posible destrucción al gastar la última.
+- Bastón de los bosques: faltan la tabla de conjuros, la propiedad Forma de árbol y la recuperación/destrucción de cargas.
+- Ambos ya están incluidos en O38.
+
+[CONFIRMADO — MISMO HALLAZGO O39] Bastón de impacto; Bastón de la pitón; Bastón de la víbora
+- Bastón de impacto: falta la recuperación de cargas y la posible pérdida de su magia al agotarlas.
+- Bastón de la pitón: faltan la reversión a bastón, el periodo de espera, la destrucción si muere la serpiente y la recuperación de sus PG.
+- Bastón de la víbora: faltan los datos de CA, PG, inmunidades, posibilidad de atacar la cabeza y destrucción al llegar a 0 PG.
+- Los tres ya están registrados en O39.
+
+[CONFIRMADO — MISMO HALLAZGO O40] Bastón de marchitamiento; Bastón del cautivador
+- Bastón de marchitamiento: faltan las 3 cargas iniciales y su recuperación diaria.
+- Bastón del cautivador: falta la recuperación diaria de cargas y la posible destrucción al agotarlas.
+- Ambos ya están registrados en O40.
+
+[CONFIRMADO — MISMO HALLAZGO O39] Bolsa de contención; Bolsa de trucos
+- Bolsa de contención: falta la interacción con otros espacios extradimensionales y la apertura de un portal al Plano Astral.
+- Bolsa de trucos: faltan el comportamiento y control de la criatura, el límite de tres extracciones por día y las tablas de criaturas.
+- Ambos ya están registrados en O39.
+
+[CONFIRMADO] O49. Cinco objetos mágicos — faltan propiedades y procedimientos mecánicos completos
+- Bastón de los magos: items.json conserva las cargas y bonificadores básicos, pero omite Absorción de conjuros, la tabla de 19 conjuros, Golpe vengador y la recuperación de cargas.
+- Bastón de poder: items.json conserva las cargas y bonificadores básicos, pero omite la tabla de nueve conjuros, Golpe vengador y la recuperación/destrucción de cargas.
+- Bastón de truenos y relámpagos: items.json solo anuncia que existen propiedades adicionales. Omite Golpe atronador, Golpe relampagueante, Relámpago, Trueno y Truenos y relámpagos, con sus acciones, salvaciones, daños y limitaciones diarias.
+- Bolsa de judías: items.json conserva la explosión de las judías, pero omite el procedimiento de plantarlas y la tabla completa de 1d100 con sus doce resultados.
+- Bolsa devoradora: items.json solo indica que ponerla del revés cierra el orificio. Omite la criatura extradimensional, la probabilidad de arrastrar criaturas al interior, las pruebas para escapar o rescatar, la capacidad, el traslado diario de objetos a otro plano y la destrucción/traslado del contenido al Plano Astral si se rasga.
+
+[REVISADO — SIN OMISIÓN MECÁNICA ADICIONAL] Bastón de la víbora no se clasifica como ficha completa: su omisión ya está recogida en O39. No se han encontrado en esta tanda objetos sin errores nuevos o previamente registrados.
+
+Resultado acumulado de O26:
+- 30 de los 106 nombres clasificados.
+- 5 objetos con omisiones mecánicas nuevas, agrupados en O49.
+- 10 nombres de esta tanda corresponden a errores ya registrados (O31, O38, O39 y O40).
+- Quedan 76 nombres de O26 por clasificar.
+
+No se modificaron data/items.json ni data/rules.json.
