@@ -829,3 +829,25 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - El Manual del jugador establece: “Como acción, puedes romper automáticamente o destruir de algún modo un objeto no mágico frágil, como un recipiente de cristal o un trozo de papel”.
 - La ficha actual convierte una regla directa en una decisión opcional del DM y cambia la acción indicada.
 - Debe restituirse la formulación del manual. Las tablas de CA y puntos de golpe de objetos sí están presentes y no se marcan como faltantes.
+
+[CONFIRMADO] O38. Dieciocho objetos mágicos — fichas incompletas con propiedades mecánicas omitidas
+- La comparación directa con rules.json confirma que items.json conserva solo una parte del texto. En estos casos, el texto omitido incluye efectos o procedimientos necesarios para utilizar el objeto:
+  • Aceite de afilado: falta el efecto que convierte un arma cuerpo a cuerpo no mágica o veinte unidades de munición en un arma/munición +3 tras 1 minuto de aplicación.
+  • Agujero portátil: faltan el cierre y plegado, la prueba para escapar desde el interior, el aire disponible y la interacción destructiva con bolsas y otros espacios extradimensionales.
+  • Bastón de enjambre de insectos: faltan la tabla de conjuros, la nube de insectos y la recuperación/destrucción de cargas.
+  • Bastón de escarcha: falta la tabla de conjuros y la recuperación/destrucción de cargas.
+  • Bastón de fuego: falta la tabla de conjuros y la recuperación/destrucción de cargas.
+  • Bastón de los bosques: faltan la tabla de conjuros, la forma de árbol y la recuperación/destrucción de cargas.
+  • Bote plegable: faltan la segunda y tercera palabras de activación, el plegado con objetos dentro y la regla de destrucción de la embarcación.
+  • Capa arácnida: faltan resistencia al veneno, el uso de telaraña y la velocidad trepando.
+  • Escarabajo protector: faltan sus 12 cargas, la reacción para superar una salvación contra nigromancia o muertos vivientes, la destrucción al agotar cargas y la ventaja contra conjuros.
+  • Fortaleza instantánea de Daern: faltan dimensiones, distribución interior, control de la puerta, CA, puntos de golpe, inmunidades, resistencias y reparación.
+  • Gema del resplandor: faltan la segunda y tercera palabras de activación, sus efectos y el resultado de agotar las cargas.
+  • Sombrero de hechicería: falta la propiedad para intentar lanzar un truco de mago desconocido con una prueba de Inteligencia (Conocimiento arcano) CD 10.
+  • Túnica de los ojos: falta la ventaja en Percepción basada en la vista y el efecto de ceguera provocado por conjuros de luz.
+  • Túnica del archimago: faltan CA base 15 + Destreza, +2 a CD y ataque de conjuros y ventaja en salvaciones contra magia.
+  • Vara de la absorción: faltan el límite de 50 niveles absorbidos, la conversión de energía almacenada en espacios de conjuro y las reglas para la energía restante.
+  • Varita de dirección: faltan el alcance audible de la música, la recuperación diaria de cargas y la posible destrucción al gastar la última carga.
+  • Varita de telaraña: faltan la recuperación de 1d6 + 1 cargas y la posible destrucción al gastar la última carga.
+  • Vela de invocación: falta la opción de lanzar portal, que destruye la vela, y la tabla que determina el Plano Exterior de destino.
+- Las reglas completas están disponibles en rules.json y deben recuperarse de la Guía del Dungeon Master antes de corregir items.json.
