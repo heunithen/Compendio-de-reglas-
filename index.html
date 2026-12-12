@@ -50,8 +50,6 @@ header{position:relative}
 .home-view{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;overflow:hidden}
 .home-view.hidden{display:none}
 .results-head{display:none}
-#filters{display:none}
-#entries,#empty{display:none!important}
 .bottom{display:none!important}
 @media(max-width:650px){
  .wrap{width:calc(100% - 28px)}
@@ -162,7 +160,7 @@ function buildFilters(list){
  const add=(label,value,selected=false)=>{const b=document.createElement('button');b.className='chip'+(selected?' active':'');b.textContent=label;b.dataset.filter=value;b.addEventListener('click',()=>{filter=value;render();});box.appendChild(b);};
  add('Todos','all',filter==='all');
  let values=[];
- if(category==='traits')values=[...new Set(list.flatMap(x=>{const d=x.description||'',c=getClassAndLevel(x).className,s=d.match(/Subclase:\\s*([^\\n]+)/i)?.[1]?.trim();return [c,s].filter(Boolean)}))].sort((a,b)=>a.localeCompare(b,'es'));
+ if(category==='traits')values=[...new Set(list.flatMap(x=>{const d=x.description||'',c=getClassAndLevel(x).className,s=d.match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();return [c,s].filter(Boolean)}))].sort((a,b)=>a.localeCompare(b,'es'));
  if(category==='spells')values=[...new Set(list.map(x=>'Nivel '+x.level))].sort((a,b)=>Number(a.replace(/\D/g,''))-Number(b.replace(/\D/g,'')));
  if(category==='items')values=[...new Set(list.map(x=>x.type).filter(Boolean))].sort();
  if(category==='monsters')values=[...new Set(list.map(x=>x.group).filter(Boolean))].sort();
@@ -172,7 +170,7 @@ function buildFilters(list){
 function passesFilter(x){if(filter==='all')return true;if(category==='traits'){const d=x.description||'',sub=d.match(/Subclase:\\s*([^\\n]+)/i)?.[1]?.trim();return getClassAndLevel(x).className===filter||sub===filter;}if(category==='spells')return 'Nivel '+x.level===filter;if(category==='items')return x.type===filter;if(category==='monsters')return x.group===filter;return x.category===filter;}
 function metaFor(x){
  const bits=[];if(x.category)bits.push(x.category);if(x.type)bits.push(x.type);if(x.level!==undefined)bits.push('Nivel '+x.level);if(x.school)bits.push(x.school);if(x.classes?.length)bits.push(x.classes.join(', '));if(x.group)bits.push(x.group);if(x.cr)bits.push('Desafío '+x.cr);
- const cl=getClassAndLevel(x),sub=(x.description||'').match(/Subclase:\\s*([^\\n]+)/i)?.[1]?.trim();if(cl.className)bits.push(cl.className);if(sub)bits.push(sub);if(cl.level!==null)bits.push('Nivel '+cl.level);return [...new Set(bits)];
+ const cl=getClassAndLevel(x),sub=(x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();if(cl.className)bits.push(cl.className);if(sub)bits.push(sub);if(cl.level!==null)bits.push('Nivel '+cl.level);return [...new Set(bits)];
 }
 function render(){
  let list=categoryRecords(category);buildFilters(list);
@@ -204,6 +202,7 @@ async function loadCatalogs(){
   const results=await Promise.all(ids.map(async id=>{const response=await fetch(paths[id]);if(!response.ok)throw new Error('No se pudo cargar '+paths[id]);return [id,await response.json()];}));
   for(const [id,data] of results)catalogs[id]=data;
   $('dataStatus').textContent='Catálogos cargados';
+  if($('resultsView').classList.contains('visible'))render();
  }catch(error){$('dataStatus').textContent='Error al cargar datos';$('entries').innerHTML='<div class="data-error">No se pudieron cargar los catálogos. Comprueba la conexión o vuelve a intentarlo.</div>';console.error(error);}
 }
 loadCatalogs();
