@@ -1210,3 +1210,43 @@ Resultado de la tercera tanda de O26:
 - Quedan 61 nombres de O26 por clasificar.
 
 No se modificaron data/items.json ni data/rules.json.
+
+
+CLASIFICACIÓN INDIVIDUAL DE O26 — CUARTA TANDA
+------------------------------------------------
+
+Se cotejaron los siguientes quince nombres con items.json y rules.json, contrastando las diferencias mecánicas con la Guía del Dungeon Master:
+
+[CONFIRMADO — MISMO HALLAZGO O33] Esfera de aniquilación; Espejo atrapavidas; Estatuilla de poder maravilloso; Libro de la oscuridad vil
+- Esfera de aniquilación: faltan las reglas para controlar y mover la esfera, sus efectos sobre criaturas y la tabla de interacciones con portales y espacios extradimensionales.
+- Espejo atrapavidas: faltan las doce celdas extradimensionales, las reglas para atrapar, liberar y comunicarte con criaturas, y la interacción destructiva con espacios extradimensionales.
+- Estatuilla de poder maravilloso: faltan las reglas generales de control, duración y recuperación, además de las descripciones y limitaciones particulares de los distintos tipos de estatuillas.
+- Libro de la oscuridad vil: faltan las condiciones de sintonización y estudio, ajuste de características, conjuros, conocimiento vil, discurso vil, forma infatigable, propiedades aleatorias y métodos de destrucción.
+- Los cuatro objetos ya están incluidos en O33.
+
+[CONFIRMADO — MISMO HALLAZGO O40] Escoba voladora
+- Falta la propiedad que permite ordenarle que viaje por sí misma hasta un lugar conocido situado a 1,5 km o menos y que regrese mediante otra acción de magia y una palabra de activación.
+- Ya está registrada en O40.
+
+[CONFIRMADO] O50. Once objetos mágicos — faltan propiedades, tablas o procedimientos mecánicos
+- Ficha de pluma de Quaal: items.json solo desarrolla la ficha Abanico. Faltan Ancla, Árbol, Bote cisne, Látigo y Pájaro, además de la tabla de determinación aleatoria y sus rarezas.
+- Filo de la fortuna: falta la propiedad Fortuna, que permite repetir una prueba con d20 fallida una vez al día, sin requerir acción y siempre que no se tenga el estado de incapacitado.
+- Fortaleza instantánea de Daern: faltan las dimensiones y distribución de la torre, las reglas de la puerta, las estadísticas defensivas de sus partes y el procedimiento para reparar el daño mediante deseo.
+- Gema del resplandor: faltan la segunda y tercera palabras de activación, sus efectos cegadores, las tiradas de salvación y el gasto de cargas; también falta la conversión en joya no mágica al agotarlas.
+- Hierro de escarcha: faltan el daño de frío adicional al impactar y la resistencia al daño de fuego mientras se empuña.
+- Instrumento de los bardos: falta la tabla con los siete instrumentos, sus rarezas y sus listas de conjuros.
+- Manual de gólems: faltan la combustión del manual al completar la creación, la activación del gólem mediante sus cenizas y la tabla de tipos, tiempos y costes.
+- Maravillosos pigmentos de Nolzur: faltan las reglas que hacen reales las creaciones, los límites de valor por objeto y por bote, y las restricciones de dibujos de energía.
+- Martillo de rayos: falta la propiedad Matagigantes, incluidos Azote de gigantes y Fuerza de gigantes y sus condiciones de sintonización.
+- Morral práctico de Heward: faltan las reglas de destrucción por sobrecarga o daño, el vaciado al volverlo del revés, el aire disponible y la interacción con otros espacios extradimensionales que abre un portal al Plano Astral.
+- Estos once casos no estaban descritos como errores individuales en los hallazgos previos revisados; se agrupan aquí para evitar anotaciones repetidas.
+
+[REVISADO — SIN OMISIÓN MECÁNICA] Escoba voladora no queda clasificada como ficha completa: la propiedad de viaje autónomo sí falta en items.json y se registra bajo O40. No se detectaron diferencias adicionales en esta tanda fuera de las ya detalladas.
+
+Resultado acumulado de O26:
+- 60 de los 106 nombres clasificados.
+- 11 objetos con omisiones mecánicas nuevas, agrupados en O50.
+- 4 objetos corresponden a omisiones ya registradas en O33 y 1 a O40.
+- Quedan 46 nombres de O26 por clasificar.
+
+No se modificaron data/items.json ni data/rules.json.
