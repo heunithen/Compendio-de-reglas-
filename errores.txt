@@ -449,3 +449,11 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
 - La descripción de items.json termina en “o volver a convertir la”, dejando la instrucción incompleta.
 - El texto correcto continúa: “espada larga en un bastón. En cualquier caso, debes estar sujetando el objeto”.
 - rules.json conserva la frase completa.
+
+[CONFIRMADO] O33. Treinta y cinco objetos mágicos — fichas que conservan menos de una cuarta parte de la descripción completa
+- Se compararon las fichas de items.json con las descripciones completas de rules.json.
+- En estos 35 registros, el texto de items.json representa menos del 25 % de la extensión de la descripción completa. La diferencia no es solo narrativa: faltan propiedades, usos, tablas, cargas, condiciones o efectos necesarios para utilizar el objeto.
+- Registros afectados:
+  Amuleto de los planos; Anillo de comandar elementales; Anteojos de vista de águila; Baraja de ilusiones; Baraja de múltiples cosas; Bastón de acróbata; Bastón de los magos; Bastón de poder; Bastón de truenos y relámpagos; Bolsa de judías; Bolsa devoradora; Caldero de renacimiento; Cetro de poder señorial; Cinturón enano; Cuerno del valhalla; Demonomicón de Iggwilv; Esfera de aniquilación; Espejo atrapavidas; Estatuilla de poder maravilloso; Ficha de pluma de Quaal; Garrote grande atronador; Libro de la oscuridad vil; Libro de las obras elevadas; Negrarma; Ojo y mano de Vecna; Oleaje; Piedra Ioun; Rotundo; Sombrero de múltiples conjuros; Túnica de objetos útiles; Vara de la alerta; Vara de la seguridad; Varita de las maravillas; Varita de Orcus; Yelmo de fulgor.
+- Algunos ya aparecen en O3, O7 u O8; esta anotación señala la magnitud de la información que falta, no un error adicional para cada repetición.
+- Acción posterior: recuperar las descripciones completas de rules.json y cotejarlas con el manual antes de reemplazar el contenido de items.json.
