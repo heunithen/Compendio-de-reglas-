@@ -818,3 +818,14 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
   • Encontrar objetos escondidos: cuándo procede una prueba de Sabiduría (Percepción), la necesidad de examinar las proximidades y el límite de lo que puede revelar la prueba.
   • Romper objetos frágiles: pueden romperse automáticamente como acción; los objetos resistentes usan las reglas de CA y puntos de golpe.
 - La regla de transportar objetos se apoya en Capacidad de carga, que sí existe, pero el contexto general del apartado tampoco está recogido.
+
+[CORRECCIÓN DE AUDITORÍA] R24. La definición de “Objeto” sí está presente
+- La entrada OBJETO de rules.json define correctamente qué se considera un objeto.
+- La regla de Capacidad de carga también está presente.
+- Por tanto, no deben contarse como omisiones. R24 se limita a las interacciones gratuitas con objetos y a encontrar objetos escondidos.
+
+[CONFIRMADO] R25. ROMPER OBJETOS — el procedimiento de objetos frágiles está alterado
+- Actual en rules.json: “Si un objeto es extremadamente frágil, tu DM puede permitir que una criatura lo rompa automáticamente con las acciones de atacar o utilizar”.
+- El Manual del jugador establece: “Como acción, puedes romper automáticamente o destruir de algún modo un objeto no mágico frágil, como un recipiente de cristal o un trozo de papel”.
+- La ficha actual convierte una regla directa en una decisión opcional del DM y cambia la acción indicada.
+- Debe restituirse la formulación del manual. Las tablas de CA y puntos de golpe de objetos sí están presentes y no se marcan como faltantes.
