@@ -863,6 +863,11 @@ No se modificó data/traits.json.
   • Sortilegios: Caída de pluma, Conjuración animal, Visión en la oscuridad, Vitalidad, Heroísmo, Matador y Restablecimiento.
 - No son rasgos de clase o subclase, pero sí capacidades que puede recibir un personaje. Debe decidirse si se integran en Rasgos o en una categoría separada.
 
+[PENDIENTE DE ALCANCE] T3. Rasgos de especie y dotes del Manual del jugador no incluidos
+- Los 417 registros actuales corresponden a rasgos de clase y subclase: 179 de clase y 238 de subclase.
+- No aparecen los rasgos de especie ni las dotes del Manual del jugador 2024.
+- Como la creación de personaje está aplazada, no se marca todavía como error. Debe decidirse si estos elementos se incorporarán a Rasgos o quedarán para la futura sección de Creación de personaje.
+
 CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 ============================================================
 
