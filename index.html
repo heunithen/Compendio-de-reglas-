@@ -23,16 +23,69 @@ footer{border-top:1px solid var(--line);padding:18px 0 88px;color:#7d8797;font-s
 .bottom{display:none}
 @media(max-width:650px){.wrap{width:min(100% - 28px,520px)}.hero{padding:26px 0 12px}.hero p{font-size:13px}.categories{gap:10px;padding-right:14px}.category{flex-basis: min(76vw,245px);min-height:218px;padding:16px}.cat-name{font-size:19px}.entries{grid-template-columns:1fr;gap:8px}.entry{padding:14px}.entry h3{font-size:18px}.section-head{margin-top:22px}.bottom{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;z-index:12;bottom:0;left:0;right:0;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:#151a24f5;border-top:1px solid var(--line);backdrop-filter:blur(16px)}.bottom button{border:0;background:none;color:var(--muted);font-size:10px;padding:4px 2px;display:grid;justify-items:center;gap:3px}.bottom button span{font-size:18px;color:var(--gold)}.bottom button.active{color:var(--gold-soft)}footer{padding-bottom:95px}}
 @media(min-width:651px){.hero{padding-top:45px}.entry{min-height:155px}}
+
+html,body{height:100%;overflow:hidden}
+body{height:100dvh;min-height:100dvh;overflow:hidden}
+header{position:relative}
+.app-shell{height:calc(100dvh - 63px);min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.hero{flex:0 0 auto;padding:clamp(14px,3.2vh,30px) 0 0}
+.hero h1{font-size:clamp(27px,5vh,42px);margin:6px 0}
+.hero p{font-size:clamp(11px,1.7vh,14px)}
+.search{margin-top:clamp(10px,2vh,18px)}
+.search input{padding:clamp(10px,1.8vh,15px) 0}
+.section-head{flex:0 0 auto;margin:clamp(14px,3vh,28px) 0 10px}
+.categories{flex:1 1 auto;min-height:0;align-items:stretch;padding:4px 2px 12px}
+.category{flex:0 0 min(72vw,260px);min-height:0;height:100%;max-height:330px}
+.future{flex:0 0 auto;margin:0 0 12px}
+.results-view{display:none;flex:1 1 auto;min-height:0;flex-direction:column;overflow:hidden;padding:14px 0 12px}
+.results-view.visible{display:flex}
+.results-toolbar{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.back-button{flex:0 0 auto;border:1px solid var(--line);border-radius:11px;background:var(--panel);padding:9px 12px;color:var(--gold-soft)}
+.results-toolbar h2{font:700 21px Georgia,serif;margin:0}
+.results-toolbar .count{margin-left:auto}
+.results-view .filters{flex:0 0 auto}
+.results-view .entries{display:block;overflow:auto;min-height:0;padding:0 2px 16px;overscroll-behavior:contain}
+.results-view .entry{margin-bottom:8px}
+.results-view .empty{margin:auto 0}
+.home-view{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;overflow:hidden}
+.home-view.hidden{display:none}
+.results-head{display:none}
+#filters{display:none}
+#entries,#empty{display:none!important}
+.bottom{display:none!important}
+@media(max-width:650px){
+ .wrap{width:calc(100% - 28px)}
+ .app-shell{height:calc(100dvh - 63px)}
+ .hero{padding-top:clamp(12px,2.5vh,23px)}
+ .hero h1{font-size:clamp(26px,5.2vh,36px)}
+ .section-head{margin-top:clamp(13px,2.6vh,22px)}
+ .section-head h2{font-size:20px}
+ .section-head p{font-size:11px}
+ .status{font-size:9px}
+ .category{flex-basis:min(76vw,260px);padding:15px}
+ .cat-icon{font-size:clamp(30px,6vh,40px)}
+ .cat-name{font-size:clamp(17px,3vh,20px)}
+ .cat-hint{font-size:11px}
+ .future{padding:9px 12px;margin-bottom:10px}
+ .future strong{font-size:11px}.future small{font-size:10px}
+ .results-view{padding-top:10px}
+}
+@media(max-height:650px){
+ .hero{padding-top:9px}.hero h1{font-size:26px}.hero p{display:none}
+ .section-head{margin-top:10px}.category{min-height:0}
+ .future{padding:7px 10px}
+}
+
 </style>
 </head>
 <body>
 <header><div class="wrap head"><div class="brand"><div class="mark">✦</div><div>COMPENDIO<small>DUNGEONS & DRAGONS</small></div></div><div class="edition">REGLAS 2024</div></div></header>
-<main class="wrap">
-<section class="hero"><div class="eyebrow">Referencia rápida · Quinta edición revisada</div><h1>Las reglas, a mano.</h1><p>Busca una regla, un rasgo o un conjuro. Consulta el contenido por categorías y vuelve rápidamente a la partida.</p>
-<div class="search"><span class="glass">⌕</span><input id="search" type="search" placeholder="Buscar por nombre o palabra clave…" autocomplete="off" aria-label="Buscar en el compendio"></div></section>
-<div class="section-head"><div><h2>Explorar secciones</h2><p>Desliza las portadas hacia los lados para recorrer el compendio.</p></div><span class="status">● 6 secciones</span></div>
-<section class="categories" id="categories">
-<button class="category active" data-category="all"><span class="cat-icon">⌂</span><span><span class="cat-name">Todo el compendio</span><br><span class="cat-hint">Buscar en todas las secciones</span></span></button>
+<main class="wrap app-shell">
+<div class="home-view" id="homeView">
+<section class="hero"><div class="eyebrow">Referencia rápida · Quinta edición revisada</div><h1>¿Qué regla buscas?</h1><p>Busca directamente o desliza las portadas para explorar las secciones.</p>
+<div class="search"><span class="glass">⌕</span><input id="search" type="search" placeholder="Buscar una regla, rasgo, conjuro…" autocomplete="off" aria-label="Buscar en el compendio"></div></section>
+<div class="section-head"><div><h2>Explorar secciones</h2><p>Desliza hacia los lados para recorrer las portadas.</p></div><span class="status">6 secciones</span></div>
+<section class="categories" id="categories" aria-label="Secciones del compendio">
 <button class="category" data-category="general"><span class="cat-icon">⚖</span><span><span class="cat-name">Reglas generales</span><br><span class="cat-hint">Pruebas, habilidades y exploración</span></span></button>
 <button class="category" data-category="combat"><span class="cat-icon">⚔</span><span><span class="cat-name">Reglas de combate</span><br><span class="cat-hint">Turnos, ataques y condiciones</span></span></button>
 <button class="category" data-category="traits"><span class="cat-icon">✧</span><span><span class="cat-name">Rasgos</span><br><span class="cat-hint">Capacidades y características</span></span></button>
@@ -40,16 +93,23 @@ footer{border-top:1px solid var(--line);padding:18px 0 88px;color:#7d8797;font-s
 <button class="category" data-category="items"><span class="cat-icon">⚒</span><span><span class="cat-name">Objetos</span><br><span class="cat-hint">Armas, armaduras y equipo</span></span></button>
 <button class="category" data-category="monsters"><span class="cat-icon">♜</span><span><span class="cat-name">Monstruos</span><br><span class="cat-hint">Criaturas y estadísticas</span></span></button>
 </section>
-<div class="future"><div><strong>Creación de personaje</strong><small>Se incorporará en una etapa posterior.</small></div><span class="soon">PRÓXIMAMENTE</span></div>
-<div class="results-head"><h2 id="resultTitle">Consulta rápida</h2><span class="count" id="count">8 ejemplos</span></div>
+<div class="future"><div><strong>Creación de personaje</strong><small>Se incorporará más adelante.</small></div><span class="soon">PRÓXIMAMENTE</span></div>
+</div>
+<section class="results-view" id="resultsView">
+<div class="results-toolbar"><button class="back-button" id="backButton" type="button">← Volver</button><h2 id="resultTitle">Reglas generales</h2><span class="count" id="count"></span></div>
+<div class="search"><span class="glass">⌕</span><input id="sectionSearch" type="search" placeholder="Buscar en esta sección…" autocomplete="off" aria-label="Buscar en esta sección"></div>
 <div class="filters" id="filters"><button class="chip active" data-filter="all">Todos</button><button class="chip" data-filter="basic">Básico</button><button class="chip" data-filter="check">Pruebas</button><button class="chip" data-filter="combat">Combate</button><button class="chip" data-filter="condition">Condiciones</button><button class="chip" data-filter="magic">Magia</button></div>
-<section class="entries" id="entries"></section><div class="empty" id="empty">No se encontraron coincidencias. Prueba con otro término o categoría.</div>
+<section class="entries" id="entries"></section><div class="empty" id="empty">No se encontraron coincidencias. Prueba con otro término.</div>
+</section>
 </main>
+<nav class="bottom" id="bottomNav" aria-label="Navegación principal"></nav>
+<footer style="display:none"></footer>
 <nav class="bottom" id="bottomNav" aria-label="Navegación principal">
 <button class="active" data-category="all"><span>⌂</span>Todo</button><button data-category="general"><span>⚖</span>Reglas</button><button data-category="combat"><span>⚔</span>Combate</button><button data-category="traits"><span>✧</span>Rasgos</button>
 </nav>
 <footer><div class="wrap">COMPENDIO D&D 2024 · Prototipo de interfaz · Los registros visibles son ejemplos de diseño, no una base de datos definitiva.</div></footer>
 <script>
+
 const data=[
 {id:'g1',cat:'general',title:'Pruebas de característica',desc:'Cuándo realizar una prueba y cómo determinar el resultado de una tirada.',tags:['Básico','Pruebas'],kind:['basic','check'],source:'Manual del Jugador · ejemplo de ficha'},
 {id:'g2',cat:'general',title:'Competencia',desc:'Cómo se aplica el bonificador por competencia a las tiradas y a la CD.',tags:['Regla general','Personajes'],kind:['basic'],source:'Manual del Jugador · ejemplo de ficha'},
@@ -90,6 +150,37 @@ document.addEventListener('click',e=>{
 });
 document.getElementById('search').addEventListener('input',render);
 render();
+
+let category='all',filter='all';
+function render(){
+ const q=document.getElementById('sectionSearch').value.toLocaleLowerCase('es').trim();
+ const list=data.filter(x=>(category==='all'||x.cat===category)&&(filter==='all'||x.kind.includes(filter))&&(!q||(x.title+' '+x.desc+' '+x.tags.join(' ')+' '+names[x.cat]).toLocaleLowerCase('es').includes(q)));
+ document.getElementById('entries').innerHTML=list.map(x=>'<article class="entry"><div class="entry-top"><span class="tag">'+names[x.cat]+'</span></div><h3>'+x.title+'</h3><p>'+x.desc+'</p><div class="entry-meta">'+x.tags.map(t=>'<span>'+t+'</span>').join('')+'</div><div class="source">'+x.source+'</div></article>').join('');
+ document.getElementById('entries').style.display=list.length?'block':'none';
+ document.getElementById('empty').style.display=list.length?'none':'block';
+ document.getElementById('count').textContent=list.length+' '+(list.length===1?'resultado':'resultados');
+ document.getElementById('resultTitle').textContent=names[category];
+}
+function openCategory(id){
+ category=id;filter='all';
+ document.getElementById('homeView').classList.add('hidden');
+ document.getElementById('resultsView').classList.add('visible');
+ document.getElementById('sectionSearch').value='';
+ document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter==='all'));
+ render();
+}
+function goHome(){
+ document.getElementById('resultsView').classList.remove('visible');
+ document.getElementById('homeView').classList.remove('hidden');
+ document.getElementById('search').value='';
+ document.getElementById('search').focus();
+}
+document.querySelectorAll('.category').forEach(b=>b.addEventListener('click',()=>openCategory(b.dataset.category)));
+document.getElementById('backButton').addEventListener('click',goHome);
+document.getElementById('sectionSearch').addEventListener('input',render);
+document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.value.trim()){openCategory('all');document.getElementById('sectionSearch').value=e.target.value;render();}});
+document.getElementById('search').addEventListener('input',e=>{if(e.target.value.trim()){openCategory('all');document.getElementById('sectionSearch').value=e.target.value;render();}});
+document.addEventListener('click',e=>{const f=e.target.closest('[data-filter]');if(f){filter=f.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b===f));render();}});
 </script>
 </body>
 </html>
