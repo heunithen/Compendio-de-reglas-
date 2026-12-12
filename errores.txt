@@ -291,10 +291,11 @@ COMPROBACIONES ADICIONALES DE OBJETOS
 - Los 566 objetos que tienen correspondencia en ambos archivos presentan los mismos valores.
 - No se detectaron diferencias de precio o peso en esas entradas.
 
-[PENDIENTE DE VERIFICACIÓN] Cubo — falta la entrada correspondiente en rules.json
-- El objeto aparece en items.json como equipo del Manual del jugador, con precio de 5 pc y peso de 1 kg.
-- No se encontró una entrada con ese nombre en rules.json.
-- Se deja como posible falta de cobertura, no como error confirmado de reglas.
+[CONFIRMADO] Cubo (equipo) — falta la entrada correspondiente en rules.json
+- items.json contiene el objeto de equipo “Cubo”, con precio de 5 pc y peso de 1 kg.
+- rules.json contiene una entrada llamada “CUBO”, pero corresponde a la forma de área de efecto, no al recipiente de equipo.
+- Por tanto, no existe una ficha de reglas para el cubo como objeto de equipo. El texto del Manual del jugador indica que tiene capacidad de 15 l.
+- Debe añadirse la entrada de equipo o integrarse su capacidad en la ficha del objeto; no debe confundirse con la regla de área de efecto “Cubo”.
 
 NOTA SOBRE LOS COTEJOS DE TEXTO
 -------------------------------
