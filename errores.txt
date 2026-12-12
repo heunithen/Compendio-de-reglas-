@@ -687,3 +687,31 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - Se compararon 191 registros no relacionados con Equipo, Armas o Armaduras y escudos. 189 coinciden literalmente con el texto del manual después de normalizar saltos de página. Las dos diferencias aparentes (Capacidad de carga y Tipos de daño) corresponden a tablas del glosario y no son errores.
 - Los problemas de armas, equipo y armaduras se registran en los apartados O6, O17–O21 y O26–O34.
 - No se modificó data/rules.json.
+
+[CONFIRMADO] R6. Falta la regla de sacar 1 natural en una tirada de ataque
+- El Manual del jugador, capítulo 1, apartado “Sacar 20 o 1”, establece que un 20 natural acierta automáticamente y es un crítico, mientras que un 1 natural falla automáticamente.
+- rules.json contiene la regla de CRÍTICO para el 20 natural, pero no registra el fallo automático con un 1 natural.
+- Debe añadirse la regla para que la entrada de ataque esté completa.
+
+[CONFIRMADO] R7. El apartado “Daño y curación” está representado solo por definiciones breves
+- Las entradas DAÑO, CURACIÓN, PUNTOS DE GOLPE, TIRADA DE DAÑO, TIRADA DE SALVACIÓN CONTRA MUERTE y PUNTOS DE GOLPE TEMPORALES remiten al capítulo del manual, pero no contienen las reglas completas.
+- Faltan o están incompletos estos procedimientos del Manual del jugador:
+  • Qué ocurre al llegar a 0 puntos de golpe y cuándo se cae inconsciente.
+  • Muerte instantánea y muerte de personajes.
+  • Tiradas de salvación contra muerte: éxitos, fallos, resultados naturales de 1 y 20, y cuándo se reinician.
+  • Estabilización de una criatura.
+  • Puntos de golpe temporales: se pierden primero, no se acumulan y duración.
+  • Daño contra varios objetivos, mitad del daño y orden de aplicación de resistencia, vulnerabilidad e inmunidad.
+- La definición de estados INCONSCIENTE, ESTABLE y MUERTO sí existe, pero no sustituye los procedimientos que el capítulo explica.
+
+[CONFIRMADO] R8. Faltan reglas de viaje y vehículos
+- Fuente: Manual del jugador 2024, capítulo 1, apartados “Viajar”, “Orden de marcha”, “Ritmo de viaje” y “Vehículos”.
+- rules.json no contiene entradas para Orden de marcha, Ritmo de viaje ni Vehículos.
+- La sección de viaje establece cómo organizar la marcha y los ritmos de desplazamiento; la sección de vehículos contiene reglas de movimiento y uso que no se conservan como reglas independientes.
+- Los objetos y vehículos que aparecen en items.json no sustituyen estas reglas de viaje.
+
+[REVISADO — FORMATO PENDIENTE] R9. Cuarenta y nueve registros contienen tablas aplanadas
+- 49 descripciones de rules.json incluyen los marcadores INICIO TABLA, COLUMNAS, FILA y FIN TABLA.
+- Todas tienen marcador de cierre y la cantidad de filas coincide con las tablas del manual.
+- No se detectaron tablas truncadas en rules.json en esta comprobación.
+- El problema es de presentación: si los marcadores se muestran como texto, la tabla no se lee correctamente. Deben renderizarse como tablas reales o almacenarse en una estructura de datos separada.
