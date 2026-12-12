@@ -103,6 +103,14 @@ header.minimal-head{height:42px;border:0;background:var(--bg)}
 .results-view.visible{display:flex}
 @media(min-width:651px){.category{flex-basis:min(42vw,440px);width:min(42vw,440px)}}
 @media(max-height:520px){.minimal-head-inner{height:34px}.app-shell{height:calc(100dvh - 34px)}.category{padding:16px}.category .cat-name{font-size:clamp(25px,6vh,38px)}}
+
+.entry{display:block;width:100%;color:inherit}
+.entry summary{list-style:none;cursor:pointer}
+.entry summary::-webkit-details-marker{display:none}
+.entry summary:after{content:"＋";float:right;color:var(--gold);font-size:18px;margin-left:8px}
+.entry[open] summary:after{content:"−"}
+.entry .full-description{white-space:pre-wrap;color:#d0d5de;font-size:13px;line-height:1.65;margin:14px 0 4px}
+.data-error{padding:18px;border:1px solid #76504a;background:#2a1d1d;border-radius:12px;color:#f0c5bc;font-size:13px}
 </style>
 </head>
 <body>
@@ -121,7 +129,7 @@ header.minimal-head{height:42px;border:0;background:var(--bg)}
 </div>
 
 <section class="results-view" id="resultsView">
-<div class="results-toolbar"><button class="back-button" id="backButton" type="button">← Volver</button><h2 id="resultTitle">Reglas generales</h2><span class="count" id="count"></span></div>
+<div class="results-toolbar"><button class="back-button" id="backButton" type="button">← Volver</button><h2 id="resultTitle">Reglas generales</h2><span class="count" id="count"></span></div><div id="dataStatus" class="status" style="margin:0 0 8px">Cargando catálogos…</div>
 <div class="search"><span class="glass">⌕</span><input id="sectionSearch" type="search" placeholder="Buscar en esta sección…" autocomplete="off" aria-label="Buscar en esta sección"></div>
 <div class="filters" id="filters"><button class="chip active" data-filter="all">Todos</button><button class="chip" data-filter="basic">Básico</button><button class="chip" data-filter="check">Pruebas</button><button class="chip" data-filter="combat">Combate</button><button class="chip" data-filter="condition">Condiciones</button><button class="chip" data-filter="magic">Magia</button></div>
 <section class="entries" id="entries"></section><div class="empty" id="empty">No se encontraron coincidencias. Prueba con otro término.</div>
@@ -134,57 +142,71 @@ header.minimal-head{height:42px;border:0;background:var(--bg)}
 </nav>
 <footer><div class="wrap">COMPENDIO D&D 2024 · Prototipo de interfaz · Los registros visibles son ejemplos de diseño, no una base de datos definitiva.</div></footer>
 <script>
-
-const data=[
-{id:'g1',cat:'general',title:'Pruebas de característica',desc:'Cuándo realizar una prueba y cómo determinar el resultado de una tirada.',tags:['Básico','Pruebas'],kind:['basic','check'],source:'Manual del Jugador · ejemplo de ficha'},
-{id:'g2',cat:'general',title:'Competencia',desc:'Cómo se aplica el bonificador por competencia a las tiradas y a la CD.',tags:['Regla general','Personajes'],kind:['basic'],source:'Manual del Jugador · ejemplo de ficha'},
-{id:'g3',cat:'general',title:'Descansos',desc:'Reglas para los descansos cortos y largos y sus efectos.',tags:['Exploración','Recuperación'],kind:['basic'],source:'Manual del Jugador · ejemplo de ficha'},
-{id:'c1',cat:'combat',title:'Orden de combate',desc:'Iniciativa, turnos y orden en que actúan las criaturas.',tags:['Turnos','Iniciativa'],kind:['combat'],source:'Manual del Jugador · ejemplo de ficha'},
-{id:'c2',cat:'combat',title:'Acciones en combate',desc:'Acciones, acciones adicionales, reacciones y movimiento.',tags:['Acciones','Turnos'],kind:['combat'],source:'Manual del Jugador · ejemplo de ficha'},
-{id:'c3',cat:'combat',title:'Aturdido',desc:'Condición que limita las acciones y capacidades de una criatura.',tags:['Condición','Estado'],kind:['condition','combat'],source:'Manual del Jugador · ejemplo de ficha'},
-{id:'c4',cat:'combat',title:'Agarrado',desc:'Condición que afecta la velocidad de una criatura y su movimiento.',tags:['Condición','Estado'],kind:['condition','combat'],source:'Manual del Jugador · ejemplo de ficha'},
-{id:'t1',cat:'traits',title:'Visión en la oscuridad',desc:'Ejemplo de rasgo con descripción, alcance y funcionamiento.',tags:['Rasgo','Sentidos'],kind:['basic'],source:'Ejemplo de estructura · pendiente de cotejo'},
-{id:'t2',cat:'traits',title:'Ataque furtivo',desc:'Ejemplo de rasgo con requisitos y efecto.',tags:['Rasgo','Clase'],kind:['combat'],source:'Ejemplo de estructura · pendiente de cotejo'},
-{id:'s1',cat:'spells',title:'Bola de fuego',desc:'Ficha de conjuro con nivel, escuela, alcance, componentes y duración.',tags:['Nivel 3','Evocación'],kind:['magic'],source:'Ejemplo de estructura · pendiente de cotejo'},
-{id:'s2',cat:'spells',title:'Curar heridas',desc:'Ficha de conjuro con tiempo de lanzamiento, alcance y efecto.',tags:['Nivel 1','Abjuración'],kind:['magic'],source:'Ejemplo de estructura · pendiente de cotejo'},
-{id:'i1',cat:'items',title:'Espada larga',desc:'Arma marcial cuerpo a cuerpo con sus propiedades y perfil de daño.',tags:['Arma marcial','Cuerpo a cuerpo'],kind:['basic','combat'],source:'Ejemplo de estructura · pendiente de cotejo'},
-{id:'i2',cat:'items',title:'Armadura de cuero',desc:'Armadura ligera con clase de armadura, peso y requisitos de uso.',tags:['Armadura ligera','Equipo'],kind:['basic'],source:'Ejemplo de estructura · pendiente de cotejo'},
-{id:'m1',cat:'monsters',title:'Ogro',desc:'Ficha de criatura con categoría, tamaño, defensa, puntos de golpe y acciones.',tags:['Grande','Gigante'],kind:['combat'],source:'Ejemplo de estructura · pendiente de cotejo'},
-{id:'m2',cat:'monsters',title:'Goblin',desc:'Ficha de criatura con estadísticas, sentidos, rasgos y acciones.',tags:['Pequeño','Humanoide'],kind:['combat'],source:'Ejemplo de estructura · pendiente de cotejo'}
-];
 const names={all:'Consulta rápida',general:'Reglas generales',combat:'Reglas de combate',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos'};
-let category='all',filter='all';
+const paths={general:'data/rules.json',combat:'data/rules.json',traits:'data/traits.json',spells:'data/spells.json',items:'data/items.json',monsters:'data/monsters.json'};
+let catalogs={},category='all',filter='all',searchTerm='';
+const combatRuleCategories=new Set(['Estado','Acción','Peligro']);
+const $=id=>document.getElementById(id);
+function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function getClassAndLevel(x){const d=x.description||'';const cm=d.match(/Clase:\s*([^\n]+)/i),lm=d.match(/Nivel:\s*(\d+)/i);return {className:cm?.[1]?.trim()||'',level:lm?Number(lm[1]):null};}
+function categoryRecords(id){
+ if(id==='all')return Object.entries(catalogs).flatMap(([key,arr])=>arr.map(x=>({...x,_section:key})));
+ const arr=catalogs[id]||[];
+ if(id==='general')return arr.filter(x=>!combatRuleCategories.has(x.category));
+ if(id==='combat')return arr.filter(x=>combatRuleCategories.has(x.category));
+ return arr.map(x=>({...x,_section:id}));
+}
+function searchable(x){return [x.name,x.title,x.description,x.category,x.type,x.group,x.school,x.classes?.join(' '),x.source,x.cr,x.level,x.price,x.weight,getClassAndLevel(x).className].join(' ').toLocaleLowerCase('es');}
+function buildFilters(list){
+ const box=$('filters');box.innerHTML='';
+ const add=(label,value,selected=false)=>{const b=document.createElement('button');b.className='chip'+(selected?' active':'');b.textContent=label;b.dataset.filter=value;b.addEventListener('click',()=>{filter=value;render();});box.appendChild(b);};
+ add('Todos','all',filter==='all');
+ let values=[];
+ if(category==='traits')values=[...new Set(list.map(x=>getClassAndLevel(x).className).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));
+ if(category==='spells')values=[...new Set(list.map(x=>'Nivel '+x.level))].sort((a,b)=>Number(a.replace(/\D/g,''))-Number(b.replace(/\D/g,'')));
+ if(category==='items')values=[...new Set(list.map(x=>x.type).filter(Boolean))].sort();
+ if(category==='monsters')values=[...new Set(list.map(x=>x.group).filter(Boolean))].sort();
+ if(category==='general'||category==='combat')values=[...new Set(list.map(x=>x.category).filter(Boolean))].sort();
+ values.forEach(v=>add(v,v,filter===v));
+}
+function passesFilter(x){if(filter==='all')return true;if(category==='traits')return getClassAndLevel(x).className===filter;if(category==='spells')return 'Nivel '+x.level===filter;if(category==='items')return x.type===filter;if(category==='monsters')return x.group===filter;return x.category===filter;}
+function metaFor(x){
+ const bits=[];if(x.category)bits.push(x.category);if(x.type)bits.push(x.type);if(x.level!==undefined)bits.push('Nivel '+x.level);if(x.school)bits.push(x.school);if(x.classes?.length)bits.push(x.classes.join(', '));if(x.group)bits.push(x.group);if(x.cr)bits.push('Desafío '+x.cr);
+ const cl=getClassAndLevel(x);if(cl.className)bits.push(cl.className);if(cl.level!==null)bits.push('Nivel '+cl.level);return [...new Set(bits)];
+}
 function render(){
- const q=document.getElementById('sectionSearch').value.toLocaleLowerCase('es').trim();
- const list=data.filter(x=>(category==='all'||x.cat===category)&&(filter==='all'||x.kind.includes(filter))&&(!q||(x.title+' '+x.desc+' '+x.tags.join(' ')+' '+names[x.cat]).toLocaleLowerCase('es').includes(q)));
- document.getElementById('entries').innerHTML=list.map(x=>'<article class="entry"><div class="entry-top"><span class="tag">'+names[x.cat]+'</span></div><h3>'+x.title+'</h3><p>'+x.desc+'</p><div class="entry-meta">'+x.tags.map(t=>'<span>'+t+'</span>').join('')+'</div><div class="source">'+x.source+'</div></article>').join('');
- document.getElementById('entries').style.display=list.length?'block':'none';
- document.getElementById('empty').style.display=list.length?'none':'block';
- document.getElementById('count').textContent=list.length+' '+(list.length===1?'resultado':'resultados');
- document.getElementById('resultTitle').textContent=names[category];
+ let list=categoryRecords(category);buildFilters(list);
+ list=list.filter(x=>passesFilter(x)&&(!searchTerm||searchable(x).includes(searchTerm)));
+ list.sort((a,b)=>(a.name||'').localeCompare(b.name||'','es'));
+ $('entries').innerHTML=list.map(x=>{
+  const name=x.name||x.title||'Sin nombre',desc=x.description||x.statBlock||'Sin descripción disponible.';
+  const meta=metaFor(x).map(v=>'<span>'+esc(v)+'</span>').join('');
+  const source=[x.source,x.printedPage?'p. '+x.printedPage:null,x.pdfPage?'PDF p. '+x.pdfPage:null].filter(Boolean).join(' · ');
+  const extra=x.statBlock&&x.description?'<div class="full-description"><strong>Estadísticas</strong>\n'+esc(x.statBlock)+'</div>':'';
+  return '<details class="entry"><summary><div class="entry-top"><span class="tag">'+esc(names[x._section||category]||names[category])+'</span></div><h3>'+esc(name)+'</h3><p>'+esc((desc.split('\n')[0]||'').slice(0,180))+'</p><div class="entry-meta">'+meta+'</div><div class="source">'+esc(source)+'</div></summary><div class="full-description">'+esc(desc)+'</div>'+extra+'</details>';
+ }).join('');
+ $('entries').style.display=list.length?'block':'none';$('empty').style.display=list.length?'none':'block';
+ $('count').textContent=list.length+' '+(list.length===1?'resultado':'resultados');$('resultTitle').textContent=names[category];
 }
-function openCategory(id){
- category=id;filter='all';
- document.getElementById('homeView').classList.add('hidden');
- document.getElementById('resultsView').classList.add('visible');
- document.getElementById('sectionSearch').value='';
- document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter==='all'));
- render();
+function openCategory(id){category=id;filter='all';searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';render();}
+function goHome(){$('resultsView').classList.remove('visible');$('homeView').classList.remove('hidden');}
+$('categories').querySelectorAll('.category').forEach(b=>b.addEventListener('click',()=>openCategory(b.dataset.category)));
+$('categories').addEventListener('scroll',()=>{
+ const cards=[...document.querySelectorAll('.category')],box=$('categories').getBoundingClientRect();let best=0,dist=Infinity;
+ cards.forEach((card,i)=>{const r=card.getBoundingClientRect(),d=Math.abs((r.left+r.right)/2-(box.left+box.right)/2);if(d<dist){dist=d;best=i;}});
+ $('cardCounter').textContent=String(best+1).padStart(2,'0')+' / 06';document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===best));
+},{passive:true});
+$('backButton').addEventListener('click',goHome);
+$('sectionSearch').addEventListener('input',e=>{searchTerm=e.target.value.toLocaleLowerCase('es').trim();filter='all';render();});
+async function loadCatalogs(){
+ try{
+  const ids=['general','traits','spells','items','monsters'];
+  const results=await Promise.all(ids.map(async id=>{const response=await fetch(paths[id]);if(!response.ok)throw new Error('No se pudo cargar '+paths[id]);return [id,await response.json()];}));
+  for(const [id,data] of results)catalogs[id]=data;
+  catalogs.combat=catalogs.general;$('dataStatus').textContent='Catálogos cargados';
+ }catch(error){$('dataStatus').textContent='Error al cargar datos';$('entries').innerHTML='<div class="data-error">No se pudieron cargar los catálogos. Comprueba la conexión o vuelve a intentarlo.</div>';console.error(error);}
 }
-function goHome(){
- document.getElementById('resultsView').classList.remove('visible');
- document.getElementById('homeView').classList.remove('hidden');
- document.getElementById('search').value='';
- document.getElementById('search').focus();
-}
-document.querySelectorAll('.category').forEach(b=>b.addEventListener('click',()=>openCategory(b.dataset.category)));
-document.getElementById('categories').addEventListener('scroll',()=>{const cards=[...document.querySelectorAll('.category')];const box=document.getElementById('categories').getBoundingClientRect();let best=0,dist=Infinity;cards.forEach((card,i)=>{const r=card.getBoundingClientRect();const d=Math.abs((r.left+r.right)/2-(box.left+box.right)/2);if(d<dist){dist=d;best=i;}});document.getElementById('cardCounter').textContent=String(best+1).padStart(2,'0')+' / 06';document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===best));},{passive:true});
-
-document.getElementById('backButton').addEventListener('click',goHome);
-document.getElementById('sectionSearch').addEventListener('input',render);
-document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.value.trim()){openCategory('all');document.getElementById('sectionSearch').value=e.target.value;render();}});
-document.getElementById('search').addEventListener('input',e=>{if(e.target.value.trim()){openCategory('all');document.getElementById('sectionSearch').value=e.target.value;render();}});
-document.addEventListener('click',e=>{const f=e.target.closest('[data-filter]');if(f){filter=f.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b===f));render();}});
+loadCatalogs();
 </script>
 </body>
 </html>
