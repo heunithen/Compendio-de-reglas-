@@ -1163,3 +1163,50 @@ Resultado acumulado de O26:
 - Quedan 76 nombres de O26 por clasificar.
 
 No se modificaron data/items.json ni data/rules.json.
+
+
+CLASIFICACIÓN INDIVIDUAL DE O26 — TERCERA TANDA
+------------------------------------------------
+
+Se cotejaron los siguientes quince nombres con items.json, rules.json y las descripciones correspondientes de la Guía del Dungeon Master:
+
+[CONFIRMADO — MISMO HALLAZGO O38] Bote plegable; Capa arácnida; Escarabajo protector
+- Bote plegable: faltan la segunda y tercera palabras de activación, las reglas para plegar la embarcación con objetos dentro y su destrucción al llegar a 0 PG.
+- Capa arácnida: faltan resistencia al veneno, el uso de telaraña y la velocidad trepando.
+- Escarabajo protector: faltan las 12 cargas, la reacción para superar determinadas tiradas de salvación, su destrucción al agotar cargas y la ventaja contra conjuros.
+- Los tres casos ya están registrados en O38.
+
+[CONFIRMADO — MISMO HALLAZGO O40] Botella siemprehumeante; Canica de fuerza; Defensora; Escoba danzante de Baba Yaga
+- Botella siemprehumeante: falta el aumento progresivo de la emanación, su tamaño máximo y las reglas para disipar el humo.
+- Canica de fuerza: falta la acción para mover la esfera y su peso reducido.
+- Defensora: falta el bonificador inicial de +3 a las tiradas de ataque y daño.
+- Escoba danzante de Baba Yaga: faltan su destrucción al llegar a 0 PG y la recuperación de todos sus PG al volver a su forma inanimada.
+- Los cuatro casos ya están registrados en O40.
+
+[CONFIRMADO — MISMO HALLAZGO O33] Caldero de renacimiento; Cinturón enano; Demonomicón de Iggwilv
+- Caldero de renacimiento: faltan las propiedades Alzar a los muertos y Preparar poción, con sus requisitos, costes y límites de uso.
+- Cinturón enano: faltan amistad con enanos y duergars, idioma, crecimiento de barba y beneficios adicionales para no enanos o duergars.
+- Demonomicón de Iggwilv: faltan la descripción del artefacto, Azote de infernales, tabla de conjuros y cargas, conocimiento abisal, Contención, posesión, propiedades aleatorias y destrucción.
+- Los tres casos ya están registrados en O33.
+
+[CONFIRMADO — MISMO HALLAZGO O39] Cubo de fuerza; Cuerda de escalada; Cuerda enredadora
+- Cubo de fuerza: falta la tabla de las seis caras y el coste en cargas de cada conjuro.
+- Cuerda de escalada: faltan los nudos, la reducción de longitud, la ventaja al escalar y las estadísticas de CA, PG, regeneración y destrucción.
+- Cuerda enredadora: faltan la prueba para escapar, la reacción para recuperar la cuerda y sus estadísticas de CA, PG, regeneración y destrucción.
+- Los tres casos ya están registrados en O39.
+
+[CONFIRMADO — MISMO HALLAZGO O41] Cuerno de estallido
+- Faltan el daño a objetos de cristal o vidrio y la probabilidad de que el cuerno explote, dañando a quien lo utiliza.
+- Ya está registrado en O41.
+
+[CONFIRMADO — MISMO HALLAZGO O32] Cayado del veterano
+- La descripción queda truncada en «volver a convertir la»; falta completar la transformación de espada larga a bastón y la condición de estar sujetando el objeto.
+- Ya está registrado en O32.
+
+Resultado de la tercera tanda de O26:
+- 45 de los 106 nombres clasificados.
+- 15 casos con omisiones mecánicas, todos cubiertos por hallazgos anteriores (O32, O33, O38, O39, O40 y O41).
+- No se añade ningún hallazgo nuevo ni se duplican errores.
+- Quedan 61 nombres de O26 por clasificar.
+
+No se modificaron data/items.json ni data/rules.json.
