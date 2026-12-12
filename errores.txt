@@ -809,3 +809,12 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - También explica que el DM puede permitir usar una habilidad con una característica distinta de la habitual, y que la competencia en una herramienta junto con la habilidad pertinente puede otorgar ventaja.
 - La entrada COMPETENCIA de rules.json solo contiene una definición breve; no incluye estos procedimientos.
 - La determinación de competencias iniciales durante la creación del personaje se deja fuera de esta auditoría porque la sección de creación de personaje está aplazada.
+
+[CONFIRMADO] R24. Faltan reglas generales de interacción con objetos
+- El Manual del jugador incluye el apartado “Interactuar con objetos”, pero rules.json solo contiene la acción UTILIZAR y las reglas de capacidad de carga, CA y puntos de golpe de objetos.
+- Faltan estas reglas:
+  • Qué se considera un objeto: elemento específico e inanimado, no un edificio o vehículo compuesto por muchos objetos.
+  • Interacción gratuita: una interacción sin coste por turno durante el movimiento o una acción; las adicionales requieren la acción Utilizar.
+  • Encontrar objetos escondidos: cuándo procede una prueba de Sabiduría (Percepción), la necesidad de examinar las proximidades y el límite de lo que puede revelar la prueba.
+  • Romper objetos frágiles: pueden romperse automáticamente como acción; los objetos resistentes usan las reglas de CA y puntos de golpe.
+- La regla de transportar objetos se apoya en Capacidad de carga, que sí existe, pero el contexto general del apartado tampoco está recogido.
