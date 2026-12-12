@@ -264,3 +264,38 @@ Pendiente en el catálogo de objetos
 - Revisar nombres, tipos, rarezas, requisitos de sintonización, cargas, CD, duración, alcance, daños, propiedades y condiciones.
 - Cotejar los objetos del Manual del jugador con sus tablas de equipo y los de la Guía del Dungeon Master con las descripciones completas de tesoros.
 - No corregir items.json ni rules.json hasta cerrar el inventario de errores.
+
+COMPROBACIONES ADICIONALES DE OBJETOS
+------------------------------------
+
+[CONFIRMADO] O10. Poción de invisibilidad mejorada — descripción provisional sin reglas
+- La descripción actual es una nota genérica que declara que la variante no aparece desarrollada y no especifica duración ni condiciones.
+- La Guía del Dungeon Master sí incluye la poción en sus tablas de tesoros.
+- D&D Beyond describe la regla: al beberla, obtienes el estado de invisible durante 1 hora, sin que el efecto termine por atacar, lanzar un conjuro o infligir daño.
+- La descripción actual debe reemplazarse por la regla verificada.
+- Fuente oficial: https://www.dndbeyond.com/posts/1835-10-new-magic-items-from-the-2024-dungeon-masters
+
+[REVISADO — SIN ERROR DETECTADO] Cuerno, Flauta de pan y Apuesta de los tres dragones
+- Los nombres no aparecen como encabezados independientes en el texto extraído, pero sí aparecen como variantes dentro de las tablas de instrumentos musicales y juegos del Manual del jugador.
+- Sus fuentes declaradas como Manual del jugador son correctas; no son registros ajenos al manual.
+
+[REVISADO — SIN ERROR DETECTADO] Vendas de poder sin armas
+- La descripción contiene el bonificador según rareza y la opción de causar daño de fuerza o el tipo normal del ataque.
+- Coincide con el texto de la Guía del Dungeon Master.
+
+[REVISADO — SIN ERROR DETECTADO] Elixir de salud
+- La descripción coincide con el efecto y la descripción narrativa de la Guía del Dungeon Master.
+
+[REVISADO — SIN DISCREPANCIA] Precios y pesos
+- Se compararon los precios y pesos de items.json con los valores de las entradas correspondientes en rules.json.
+- Los 566 objetos que tienen correspondencia en ambos archivos presentan los mismos valores.
+- No se detectaron diferencias de precio o peso en esas entradas.
+
+[PENDIENTE DE VERIFICACIÓN] Cubo — falta la entrada correspondiente en rules.json
+- El objeto aparece en items.json como equipo del Manual del jugador, con precio de 5 pc y peso de 1 kg.
+- No se encontró una entrada con ese nombre en rules.json.
+- Se deja como posible falta de cobertura, no como error confirmado de reglas.
+
+NOTA SOBRE LOS COTEJOS DE TEXTO
+-------------------------------
+La comparación automatizada encontró 317 descripciones de objetos mágicos cuyo texto completo aparece literalmente en el archivo del manual. Otras entradas contienen tablas, saltos de página, encabezados o estructuras que impiden una comparación literal simple; no se clasifican automáticamente como errores. Los cortes confirmados se registran individualmente en O7 y O8.
