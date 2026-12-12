@@ -947,3 +947,19 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
   • Lanzabarriles: faltan las acciones para cargar, apuntar y disparar el barril tóxico.
   • Mangana: faltan las acciones para cargar, apuntar y lanzar la piedra.
 - En estos casos, el texto completo está en rules.json y debe recuperarse desde la fuente del manual al corregir items.json.
+
+[CONFIRMADO] O42. Cadena de pociones desplazada y otras fichas truncadas
+- Siete fichas de pociones contienen el texto de la poción siguiente, lo que provoca que el nombre y el efecto no correspondan:
+  • Poción de heroísmo: contiene el texto de Poción de invisibilidad. Falta el efecto correcto: 10 PG temporales y bendición durante 1 hora.
+  • Poción de respirar bajo el agua: contiene el texto de Poción de trepar. Falta poder respirar bajo el agua durante 24 horas.
+  • Poción de trepar: contiene el texto de Poción de velocidad. Falta velocidad trepando igual a la velocidad normal durante 1 hora y ventaja en Atletismo para trepar.
+  • Poción de velocidad: contiene el texto de Poción de veneno. Falta el efecto de acelerar durante 1 minuto, sin concentración ni somnolencia posterior.
+  • Poción de veneno: contiene el texto de Poción de vitalidad. Falta el daño de veneno de 4d6 y la salvación de Constitución CD 13 para evitar el estado de envenenado durante 1 hora.
+  • Poción de vitalidad: contiene el texto de Poción de vuelo. Falta eliminar el cansancio y el estado de envenenado, además de recuperar el máximo de PG de los dados de golpe durante 24 horas.
+  • Poción de invisibilidad: su ficha está correctamente asignada; no se marca como error.
+- Otros registros:
+  • Bomba: items.json contiene la sección “Granadas y lanzagranadas”, no la regla de la bomba. La ficha correcta de bomba está en rules.json: explosión en radio de 1,5 m, salvación de Destreza CD 12 y 3d6 de daño de fuego.
+  • Amuleto de la esquirla oscura: el texto termina antes de sus beneficios; faltan Canalizador mágico y Conjuro desconocido, con su prueba de Inteligencia (Conocimiento arcano) CD 10 y recuperación tras descanso largo.
+  • Anillo de almacenamiento de conjuros: falta el nivel de conjuros que contiene al encontrarlo (1d6 − 1), el procedimiento completo para almacenar conjuros y el uso de los conjuros con la aptitud, CD y bonificador del lanzador original.
+  • Espada de la respuesta: la descripción solo conserva el fragmento final de una frase; no hay una ficha mecánica completa en rules.json.
+  • Hacha berserker: la descripción termina en mitad de la frase y rules.json solo conserva los datos genéricos de arma; falta recuperar el efecto completo del manual.
