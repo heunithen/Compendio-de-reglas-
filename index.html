@@ -250,29 +250,25 @@ const carousel=$('categories');
 const originalCards=[...carousel.querySelectorAll('.category')];
 const cardCount=originalCards.length;
 const coverPaths={
- general:'plantillas/reglas%20generales.svg',
- combat:'plantillas/reglas%20de%20combate.svg',
- traits:'plantillas/rasgos.svg',
- spells:'magia.svg',
- items:'plantillas/objetos.svg',
- monsters:'plantillas/monstruos.svg'
+ general:'plantillas/reglas-generales.webp',
+ combat:'plantillas/reglas-combate.webp',
+ traits:'plantillas/rasgos.webp',
+ spells:'plantillas/magia.webp',
+ items:'plantillas/objetos.webp',
+ monsters:'plantillas/monstruos.webp'
 };
-function updateCardCovers(){
- const cards=[...carousel.querySelectorAll('.category')],box=carousel.getBoundingClientRect();
- let best=0,dist=Infinity;
- cards.forEach((card,i)=>{const r=card.getBoundingClientRect(),d=Math.abs((r.left+r.right)/2-(box.left+box.right)/2);if(d<dist){dist=d;best=i;}});
- cards.forEach((card,i)=>{
-  const path=coverPaths[card.dataset.category];
-  if(!path)return;
-  if(Math.abs(i-best)<=1){
-   if(card.dataset.coverLoaded!=='yes'){
-    card.style.backgroundImage='linear-gradient(180deg,#17120d22 20%,#17120de8 100%),url("'+path+'?v=2")';
+function loadCardCovers(){
+ Object.entries(coverPaths).forEach(([id,path])=>{
+  const image=new Image();
+  image.decoding='async';
+  image.onload=()=>{
+   document.querySelectorAll('.category[data-category="'+id+'"]').forEach(card=>{
+    if(card.dataset.coverLoaded==='yes')return;
+    card.style.backgroundImage='linear-gradient(180deg,#17120d22 20%,#17120de8 100%),url("'+path+'")';
     card.dataset.coverLoaded='yes';
-   }
-  }else{
-   card.style.backgroundImage='';
-   card.dataset.coverLoaded='';
-  }
+   });
+  };
+  image.src=path;
  });
 }
 const leftClones=originalCards.map(card=>{const clone=card.cloneNode(true);clone.setAttribute('aria-hidden','true');return clone;});
@@ -286,7 +282,6 @@ function updateCarousel(){
  cards.forEach((card,i)=>{const r=card.getBoundingClientRect(),d=Math.abs((r.left+r.right)/2-(box.left+box.right)/2);if(d<dist){dist=d;best=i;}});
  const logicalIndex=(best-cardCount+cardCount*10)%cardCount;
  $('cardCounter').textContent=String(logicalIndex+1).padStart(2,'0')+' / '+String(cardCount).padStart(2,'0');
- updateCardCovers();
  document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===logicalIndex));
  if(best<cardCount){
   const shift=centerCard(originalCards[0])-centerCard(leftClones[cardCount-1]);
@@ -300,14 +295,12 @@ carousel.addEventListener('click',e=>{const card=e.target.closest('.category');i
 let carouselTimer;
 carousel.addEventListener('scroll',()=>{
  clearTimeout(carouselTimer);
- const cards=[...carousel.querySelectorAll('.category')],box=carousel.getBoundingClientRect();let best=0,dist=Infinity;
- cards.forEach((card,i)=>{const r=card.getBoundingClientRect(),d=Math.abs((r.left+r.right)/2-(box.left+box.right)/2);if(d<dist){dist=d;best=i;}});
- const logicalIndex=(best-cardCount+cardCount*10)%cardCount;
- $('cardCounter').textContent=String(logicalIndex+1).padStart(2,'0')+' / '+String(cardCount).padStart(2,'0');
- document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===logicalIndex));
- carouselTimer=setTimeout(updateCarousel,140);
+ carouselTimer=setTimeout(updateCarousel,120);
 },{passive:true});
-requestAnimationFrame(()=>{carousel.scrollLeft+=centerCard(originalCards[0]);updateCardCovers();});
+requestAnimationFrame(()=>{
+ carousel.scrollLeft+=centerCard(originalCards[0]);
+ loadCardCovers();
+});
 $('backButton').addEventListener('click',goHome);
 $('sectionSearch').addEventListener('input',e=>{searchTerm=e.target.value.toLocaleLowerCase('es').trim();filter='all';render();});
 async function loadCatalogs(){
