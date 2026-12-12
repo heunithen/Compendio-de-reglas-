@@ -764,3 +764,9 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - El capítulo “Cómo jugar” incluye Notación de los dados y Dados percentiles.
 - rules.json no contiene entradas equivalentes; “Dados” aparece únicamente como objeto de equipo.
 - Se debe decidir si se incorporan estas explicaciones básicas sobre notación (por ejemplo, 2d6 + 3) y tiradas percentiles.
+
+[CONFIRMADO] R19. Tres acciones remiten a tablas que no están en rules.json
+- BUSCAR [ACCIÓN] remite a la tabla “Búsqueda”, con las habilidades apropiadas para detectar dolencias o causas de muerte, criaturas u objetos ocultos, estados mentales, huellas y alimentos. La tabla no está incluida.
+- ESTUDIAR [ACCIÓN] remite a la tabla “Áreas de conocimiento”, con cinco ámbitos y sus habilidades correspondientes. La tabla no está incluida.
+- INFLUIR [ACCIÓN] remite a la tabla “Pruebas de influencia”, que relaciona las formas de interacción con las pruebas de característica adecuadas. La tabla no está incluida.
+- Las descripciones de las tres acciones están presentes, pero quedan incompletas al faltar las tablas que indican cómo aplicarlas.
