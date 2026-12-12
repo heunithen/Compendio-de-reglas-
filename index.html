@@ -119,6 +119,60 @@ header.minimal-head{height:42px;border:0;background:var(--bg)}
 .category[data-category="monsters"]{background-image:linear-gradient(180deg,#10121818 25%,#101218e8 100%),url("plantillas/monstruos.svg");}
 .category[data-category]{background-size:cover;background-position:center;background-repeat:no-repeat;}
 .category[data-category]::before,.category[data-category]::after{content:none;}
+
+/* Paleta editorial inspirada en las páginas del Manual del Jugador de D&D */
+:root{
+ color-scheme:light;
+ --bg:#e8ddc5;
+ --panel:#f3ead8;
+ --panel2:#e6d8bd;
+ --line:#b9a889;
+ --text:#29231d;
+ --muted:#716454;
+ --gold:#9a3028;
+ --gold-soft:#7d2924;
+ --green:#536b4d;
+ --r:12px;
+}
+body{background:var(--bg);color:var(--text)}
+header{background:#e9dfcbed;border-color:var(--line)}
+header.minimal-head{background:var(--bg)}
+.minimal-head-inner{color:#766956}
+.mark{border-color:#9b8060;color:var(--gold)}
+.edition{border-color:#a88b65;color:var(--gold-soft)}
+.eyebrow,.search .glass,.cat-icon,.entry summary:after{color:var(--gold)}
+.hero p,.section-head p,.count,.entry p{color:var(--muted)}
+.search{background:var(--panel);border-color:var(--line);box-shadow:0 5px 16px #4a382018}
+.search input{color:var(--text)}
+.search input::placeholder{color:#92836d}
+.category{border-color:#b9a889;box-shadow:0 8px 20px #4a382022}
+.category:hover,.category.active{border-color:#9a3028}
+.category.active{box-shadow:inset 0 0 0 1px #9a302855,0 8px 20px #4a382022}
+.card-number{color:#f0dfc0;text-shadow:0 1px 4px #21180f}
+.category .cat-name{color:#fff8e9;text-shadow:0 2px 8px #21180f}
+.carousel-dots i{background:#b9a889}
+.carousel-dots i.selected{background:var(--gold)}
+.chip{background:var(--panel);border-color:var(--line);color:#554a3c}
+.chip.active{border-color:var(--gold);color:var(--gold-soft);background:#e8d9c0}
+.entry{background:var(--panel);border-color:var(--line);color:var(--text)}
+.entry:active{background:var(--panel2)}
+.tag{color:var(--gold)}
+.entry-meta span{color:#5f5140;background:#e6dbc6}
+.source{color:#877761}
+.entry .full-description{color:#40372d}
+.empty{border-color:var(--line);color:var(--muted)}
+.back-button{border-color:var(--line);background:var(--panel);color:var(--gold-soft)}
+.data-error{border-color:#a85b4f;background:#f0d9d0;color:#782c24}
+.future{border-color:#b9a889;color:var(--muted)}
+.future strong{color:#4c4032}
+.future .soon{border-color:#b9a889}
+.bottom{background:#e9dfcbed;border-color:var(--line)}
+.bottom button{color:var(--muted)}
+.bottom button span,.bottom button.active{color:var(--gold)}
+footer{border-color:var(--line);color:#877761}
+.results-toolbar h2,.section-head h2,.results-head h2,.hero h1,.entry h3{color:#30271f}
+@media(max-width:650px){.bottom{background:#e9dfcbed}}
+
 </style>
 </head>
 <body>
