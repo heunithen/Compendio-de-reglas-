@@ -439,3 +439,13 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
   Nubes: Fuerza 27, muy rara.
   Tormentas: Fuerza 29, legendaria.
 - rules.json conserva la tabla completa.
+
+[CONFIRMADO] O31. Arco de energía — faltan tres propiedades mágicas
+- La descripción de items.json termina justo después de anunciar que el arma tiene propiedades adicionales.
+- Faltan las reglas completas de Escalera de energía, Flecha apresadora y Flecha transportadora.
+- rules.json conserva las tres propiedades completas. Deben incorporarse a la ficha del objeto.
+
+[CONFIRMADO] O32. Cayado del veterano — frase truncada
+- La descripción de items.json termina en “o volver a convertir la”, dejando la instrucción incompleta.
+- El texto correcto continúa: “espada larga en un bastón. En cualquier caso, debes estar sujetando el objeto”.
+- rules.json conserva la frase completa.
