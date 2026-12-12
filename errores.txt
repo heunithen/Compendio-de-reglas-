@@ -299,3 +299,18 @@ COMPROBACIONES ADICIONALES DE OBJETOS
 NOTA SOBRE LOS COTEJOS DE TEXTO
 -------------------------------
 La comparación automatizada encontró 317 descripciones de objetos mágicos cuyo texto completo aparece literalmente en el archivo del manual. Otras entradas contienen tablas, saltos de página, encabezados o estructuras que impiden una comparación literal simple; no se clasifican automáticamente como errores. Los cortes confirmados se registran individualmente en O7 y O8.
+
+[CONFIRMADO] O11. Anillo de almacenamiento de conjuros — descripción abreviada que omite reglas
+- La ficha de items.json resume que el anillo guarda hasta cinco niveles de conjuros y permite lanzarlos más tarde.
+- Omite reglas del texto completo: cómo se almacena un conjuro al lanzarlo sobre el anillo, el espacio que ocupa, qué ocurre si no hay espacio y que el conjuro utiliza también el nivel del espacio, la CD, el bonificador de ataque y la aptitud mágica del lanzador original.
+- rules.json sí conserva la descripción completa. La ficha de items.json debe incorporar el texto íntegro o remitir claramente a la regla completa.
+
+[CONFIRMADO] O12. Botella de Ifrit — descripción sin el procedimiento de apertura
+- La descripción de items.json empieza directamente en la tabla de resultados de la primera apertura.
+- Omite cómo abrirla: gastar una acción de magia para quitar el tapón, la nube de humo y la aparición del ifrit en un espacio sin ocupar a 9 m o menos.
+- rules.json conserva el texto completo. La ficha de items.json debe recuperar ese comienzo.
+
+[CONFIRMADO] O13. Varita del terror — descripción sin cargas ni recuperación
+- La ficha de items.json conserva los conjuros de la tabla, pero omite que la varita tiene 7 cargas.
+- También omite la recuperación diaria de 1d6 + 1 cargas y la posibilidad de destruirse al gastar la última carga (con un 1 en 1d20).
+- rules.json conserva estas reglas; deben incorporarse a la ficha de items.json.
