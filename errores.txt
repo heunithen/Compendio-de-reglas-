@@ -641,3 +641,49 @@ CATÁLOGO DE RASGOS — AUDITORÍA
 - Las diferencias de texto en Arcanum místico, Acción súbita, Indómito, Errante feérico, Embaucador arcano y Golpe astuto se deben a que el catálogo separa progresiones por nivel o representa tablas que el manual distribuye entre páginas; no se marcaron como errores.
 
 No se modificó data/traits.json.
+
+============================================================
+CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
+============================================================
+
+[CONFIRMADO] R1. Falta “Estabilizar a un personaje”
+- Fuente: Manual del jugador 2024, capítulo 1, apartado “Estabilizar a un personaje”.
+- No existe una entrada equivalente en rules.json. La entrada “Estable” solo define el estado y remite al capítulo, pero no incluye el procedimiento para estabilizar.
+- Regla omitida: se usa la acción Ayudar y se supera una prueba de Sabiduría (Medicina) CD 10 para estabilizar a una criatura con 0 puntos de golpe. Una criatura estable no hace tiradas de salvación contra muerte, pero sigue inconsciente; si recibe daño, deja de estar estable. Si no recibe curación, recupera 1 punto de golpe tras 1d4 horas.
+
+[CONFIRMADO] R2. Falta el apartado completo “Persecuciones”
+- Fuente: Guía del Dungeon Master 2024, capítulo 3, páginas impresas 85–87 (PDF 86–88).
+- No existe una entrada de persecuciones en rules.json.
+- El apartado incluye inicio y dirección de una persecución, iniciativa, distancia entre participantes, líder, acciones de correr y cansancio, conjuros y ataques, finalización, separación, inversión de papeles, cartografía y tablas de complicaciones urbanas y naturales.
+- No es una simple referencia narrativa: contiene reglas de movimiento, turnos y pruebas que faltan en el compendio.
+
+[CONFIRMADO] R3. Falta “Combate montado”
+- Fuente: Manual del jugador 2024, capítulo 1, páginas impresas 26–27.
+- No existe una entrada equivalente en rules.json.
+- Faltan los requisitos para usar una montura, montar y desmontar, controlar una montura entrenada, iniciativa y acciones de monturas controladas o independientes, y las tiradas para no caer cuando la montura se mueve contra su voluntad o es derribada.
+
+[CONFIRMADO] R4. Falta “Combate bajo el agua”
+- Fuente: Manual del jugador 2024, capítulo 1, página impresa 27.
+- No existe una entrada equivalente en rules.json.
+- Faltan las reglas de armas inadecuadas bajo el agua: desventaja en ataques cuerpo a cuerpo para criaturas sin velocidad nadando, excepción de armas perforantes, ataques a distancia que fallan fuera del alcance normal y desventaja dentro del alcance normal. También falta la resistencia al daño de fuego de todo lo que esté bajo el agua.
+
+[PENDIENTE DE COBERTURA] R5. Secciones de herramientas del DM ausentes en rules.json
+- La Guía del Dungeon Master 2024, capítulo 3, contiene apartados con reglas y procedimientos que no aparecen como entradas en rules.json:
+  • Efectos ambientales: agua helada, aguas profundas, altitud elevada, calor y frío extremos, hielo delgado o resbaladizo, precipitaciones intensas y viento fuerte.
+  • Maldiciones y enfermedades mágicas: imponer maldiciones, criaturas u objetos malditos, maldiciones narrativas y ambientales, enfermedades mágicas y recuperación.
+  • Peligros: reglas para evaluar peligros y ejemplos como aludes, arenas movedizas, gas venenoso, limo verde, mohos, telarañas y otros.
+  • Puertas: puertas normales, atrancadas, cerradas con llave, secretas y rastrillos.
+  • Trampas: partes de una trampa, ejemplos, creación y reglas para detectar o evitar sus efectos.
+  • Veneno: compra, recolección y ejemplos de venenos.
+- El catálogo sí contiene cinco peligros básicos (asfixia, caídas, deshidratación, desnutrición y fuego), pero no recoge las secciones ampliadas del Dungeon Master.
+- Se deja como pendiente de alcance: confirmar si el compendio debe incluir todas estas herramientas de DM o solo las reglas generales y de combate que afectan directamente a los personajes.
+
+CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
+-----------------------------------------
+- rules.json contiene 757 registros.
+- No hay nombres duplicados ni descripciones vacías.
+- Categorías: 117 General, 15 Estado, 12 Acción, 5 Peligro, 3 Actitud, 6 Área de efecto, 33 Abreviatura, 73 Armas, 39 Armaduras y escudos y 454 Equipo.
+- Fuentes: 444 registros del Manual del jugador 2024 y 313 de la Guía del Dungeon Master 2024.
+- Se compararon 191 registros no relacionados con Equipo, Armas o Armaduras y escudos. 189 coinciden literalmente con el texto del manual después de normalizar saltos de página. Las dos diferencias aparentes (Capacidad de carga y Tipos de daño) corresponden a tablas del glosario y no son errores.
+- Los problemas de armas, equipo y armaduras se registran en los apartados O6, O17–O21 y O26–O34.
+- No se modificó data/rules.json.
