@@ -1,0 +1,58 @@
+name: Generate optimized WebP covers
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'magia.svg'
+      - 'plantillas/*.svg'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install image converter
+        run: npm install --no-save sharp
+      - name: Convert category covers
+        run: |
+          node <<'NODE'
+          const sharp = require('sharp');
+          const fs = require('fs');
+          const path = require('path');
+          const sources = [
+            ['plantillas/reglas generales.svg', 'plantillas/reglas-generales.webp'],
+            ['plantillas/reglas de combate.svg', 'plantillas/reglas-combate.webp'],
+            ['plantillas/rasgos.svg', 'plantillas/rasgos.webp'],
+            ['magia.svg', 'plantillas/magia.webp'],
+            ['plantillas/objetos.svg', 'plantillas/objetos.webp'],
+            ['plantillas/monstruos.svg', 'plantillas/monstruos.webp']
+          ];
+          (async () => {
+            for (const [input, output] of sources) {
+              if (!fs.existsSync(input)) throw new Error('Missing source: ' + input);
+              await sharp(input, { density: 72, limitInputPixels: false })
+                .resize({ width: 900, height: 1200, fit: 'cover', withoutEnlargement: true })
+                .webp({ quality: 78, effort: 5 })
+                .toFile(output);
+              const before = fs.statSync(input).size;
+              const after = fs.statSync(output).size;
+              console.log(input + ': ' + before + ' -> ' + after + ' bytes');
+            }
+          })().catch(error => { console.error(error); process.exit(1); });
+          NODE
+      - name: Commit optimized images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plantillas/*.webp
+          git diff --cached --quiet || git commit -m "Optimize category covers as WebP"
+          git push
