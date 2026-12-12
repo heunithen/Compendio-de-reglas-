@@ -665,6 +665,25 @@ VERIFICACIÓN DE ERRATAS Y FORMATO DE LOS STATBLOCKS
 - La ficha “Exótica” describe una silla adaptada a criaturas poco comunes, pero omite que es necesaria para montar criaturas acuáticas o voladoras.
 - Estas condiciones aparecen en el apartado “Sillas” del Manual del jugador y deben añadirse a las fichas.
 
+[CONFIRMADO] O47. Faltan los catorce venenos de ejemplo del DMG
+- El capítulo 3 de la Guía del Dungeon Master incluye catorce venenos con precio y efecto:
+  • Aceite de Taggit
+  • Aguijón de Lolth
+  • Esencia de éter
+  • Lágrimas de medianoche
+  • Letargo
+  • Malicia
+  • Moco de carroñero reptante
+  • Ponzoña de serpiente
+  • Sangre de asesino
+  • Suero de la verdad
+  • Tintura pálida
+  • Vapores de Othur quemado
+  • Veneno de guiverno
+  • Veneno de gusano púrpura
+- Ninguno aparece como objeto en items.json ni como regla en rules.json. El catálogo solo contiene Veneno básico y Útiles de envenenador, que no sustituyen estos venenos.
+- Deben añadirse con precio, tipo de aplicación, salvación, efecto y duración, según el manual.
+
 CATÁLOGO DE MONSTRUOS — ERRATAS OFICIALES
 ============================================================
 
