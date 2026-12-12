@@ -1050,3 +1050,9 @@ La revisión de los statblocks confirma que las 24 erratas ya registradas siguen
 - Categorías: 454 Equipo, 117 General, 15 Estado, 73 Armas, 3 Actitud, 39 Armaduras y escudos, 5 Peligro, 12 Acción, 33 Abreviatura y 6 Área de efecto.
 - Fuentes declaradas: 444 Manual del Jugador 2024 y 313 Guía del Dungeon Master 2024.
 - 49 registros contienen 56 tablas; las 56 tienen marcador de cierre y al menos una fila. La integridad estructural no descarta las omisiones y discrepancias de contenido anotadas en R1–R26.
+
+[CONFIRMADO] R28. Persecuciones — reglas ausentes y errata oficial aplicable
+- rules.json no contiene la sección “Dirigir una persecución” del capítulo 3 de la Guía del Dungeon Master.
+- La errata oficial modifica el apartado “Correr”: un participante abandona la persecución al alcanzar 5 niveles de Cansancio; los niveles de Cansancio obtenidos durante la persecución se eliminan al terminar un descanso corto o largo.
+- Cuando se incorpore esta regla, debe usarse la versión corregida.
+- Fuente oficial: https://www.dndbeyond.com/changelog (sección “Dungeon Master’s Guide (2024)”, errata del 16 de abril de 2025).
