@@ -803,3 +803,9 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - items.json contiene el objeto Cubo (Equipo, 5 pc, 1 kg), procedente del Manual del jugador.
 - No existe una entrada con ese nombre en rules.json, aunque los otros 566 objetos sí tienen correspondencia.
 - Debe añadirse a rules.json para mantener sincronizados ambos catálogos.
+
+[CONFIRMADO] R23. La entrada COMPETENCIA no conserva las reglas completas de competencia en habilidades, salvaciones y equipo
+- El Manual del jugador explica cómo se suma el bonificador por competencia a pruebas de habilidad, tiradas de salvación, ataques con armas y pruebas con herramientas.
+- También explica que el DM puede permitir usar una habilidad con una característica distinta de la habitual, y que la competencia en una herramienta junto con la habilidad pertinente puede otorgar ventaja.
+- La entrada COMPETENCIA de rules.json solo contiene una definición breve; no incluye estos procedimientos.
+- La determinación de competencias iniciales durante la creación del personaje se deja fuera de esta auditoría porque la sección de creación de personaje está aplazada.
