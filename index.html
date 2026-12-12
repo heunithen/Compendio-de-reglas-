@@ -188,12 +188,41 @@ function render(){
 }
 function openCategory(id){category=id;filter='all';searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';render();}
 function goHome(){$('resultsView').classList.remove('visible');$('homeView').classList.remove('hidden');}
-$('categories').querySelectorAll('.category').forEach(b=>b.addEventListener('click',()=>openCategory(b.dataset.category)));
-$('categories').addEventListener('scroll',()=>{
- const cards=[...document.querySelectorAll('.category')],box=$('categories').getBoundingClientRect();let best=0,dist=Infinity;
+const carousel=$('categories');
+const originalCards=[...carousel.querySelectorAll('.category')];
+const cardCount=originalCards.length;
+const leftClones=originalCards.map(card=>{const clone=card.cloneNode(true);clone.setAttribute('aria-hidden','true');return clone;});
+const rightClones=originalCards.map(card=>{const clone=card.cloneNode(true);clone.setAttribute('aria-hidden','true');return clone;});
+leftClones.reverse().forEach(card=>carousel.prepend(card));
+rightClones.forEach(card=>carousel.append(card));
+function centerCard(card){const box=carousel.getBoundingClientRect(),rect=card.getBoundingClientRect();return rect.left+rect.width/2-(box.left+box.width/2);}
+function updateCarousel(){
+ const cards=[...carousel.querySelectorAll('.category')],box=carousel.getBoundingClientRect();
+ let best=0,dist=Infinity;
  cards.forEach((card,i)=>{const r=card.getBoundingClientRect(),d=Math.abs((r.left+r.right)/2-(box.left+box.right)/2);if(d<dist){dist=d;best=i;}});
- $('cardCounter').textContent=String(best+1).padStart(2,'0')+' / 06';document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===best));
+ const logicalIndex=(best-cardCount+cardCount*10)%cardCount;
+ $('cardCounter').textContent=String(logicalIndex+1).padStart(2,'0')+' / '+String(cardCount).padStart(2,'0');
+ document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===logicalIndex));
+ if(best<cardCount){
+  const shift=centerCard(originalCards[0])-centerCard(leftClones[0]);
+  carousel.scrollLeft-=shift;
+ }else if(best>=cardCount*2){
+  const shift=centerCard(rightClones[0])-centerCard(originalCards[0]);
+  carousel.scrollLeft-=shift;
+ }
+}
+carousel.addEventListener('click',e=>{const card=e.target.closest('.category');if(card)openCategory(card.dataset.category);});
+let carouselTimer;
+carousel.addEventListener('scroll',()=>{
+ clearTimeout(carouselTimer);
+ const cards=[...carousel.querySelectorAll('.category')],box=carousel.getBoundingClientRect();let best=0,dist=Infinity;
+ cards.forEach((card,i)=>{const r=card.getBoundingClientRect(),d=Math.abs((r.left+r.right)/2-(box.left+box.right)/2);if(d<dist){dist=d;best=i;}});
+ const logicalIndex=(best-cardCount+cardCount*10)%cardCount;
+ $('cardCounter').textContent=String(logicalIndex+1).padStart(2,'0')+' / '+String(cardCount).padStart(2,'0');
+ document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===logicalIndex));
+ carouselTimer=setTimeout(updateCarousel,140);
 },{passive:true});
+requestAnimationFrame(()=>{carousel.scrollLeft+=centerCard(originalCards[0]);});
 $('backButton').addEventListener('click',goHome);
 $('sectionSearch').addEventListener('input',e=>{searchTerm=e.target.value.toLocaleLowerCase('es').trim();filter='all';render();});
 async function loadCatalogs(){
