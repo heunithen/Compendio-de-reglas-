@@ -354,15 +354,12 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
 - Dinamita (barra), Granada de fragmentación, Granada de humo, Lanzagranadas, Pólvora (barril) y Pólvora (cuerno) conservan sus efectos en las fichas y coinciden con el texto del manual.
 - No deben confundirse con el error específico de Bomba (O16).
 
-[CONFIRMADO] O18. Cincuenta y un objetos comunes — se omitieron reglas de uso del Manual del jugador
-- En 51 fichas, la descripción de items.json es la misma que la de rules.json, salvo los metadatos de tipo, precio y peso.
-- Al cotejarlas con las entradas desarrolladas del capítulo 6 del Manual del jugador, se comprobó que ambas fichas conservan solo una descripción general y omiten reglas de uso, capacidades, pruebas, CD, ventajas, daños o efectos que sí aparecen en el manual.
-- Registros afectados:
-  Abrojos; Aceite; Ácido; Agua bendita; Aljaba; Antitoxina; Antorcha; Ariete portátil; Barril; Bolas de metal; Bolsa; Botella de cristal; Cadena; Campana; Cantimplora; Cerradura; Cesta; Cordel; Cuerda; Disfraz; Esposas; Estuche para mapas o pergaminos; Estuche para virotes de ballesta; Frasco; Fuego de alquimista; Garfio de escalada; Jarro; Libro; Linterna sorda; Lupa; Manta; Mapa; Mochila; Olla de hierro; Palanqueta; Perfume; Pergamino; Petate; Poción de curación; Puntas de hierro; Red; Saco; Silbato de supervivencia; Trampa para cazar; Útiles de escalada; Útiles de sanador; Vara; Vela; Veneno básico; Vial; Yesquero.
-- Ejemplos de reglas ausentes: CD y daño de ácido y agua bendita; duración y daño del aceite; ventaja contra veneno de la antitoxina; luz y daño de antorcha; bonificador del ariete portátil; CD para forzar cerraduras; capacidad de bolsas, mochilas y recipientes; pruebas para usar cuerda, esposas y garfios; ventaja del disfraz, manta, lupa, mapa y palanqueta; daño y condiciones de fuego de alquimista, red y trampa para cazar; efecto de la poción de curación.
-- La lista incluye Poción de curación, ya registrada por separado en O14 y O15. No se cuenta dos veces como un error independiente.
-- Acción posterior: sustituir las descripciones genéricas por las reglas completas del Manual del jugador, preservando el texto único de cada objeto.
-
+[REVISADO — NO SE CONFIRMA COMO ERROR] O18. Cincuenta y un objetos comunes — descripciones generales
+- Se observó que 51 fichas tienen descripciones breves y generales, compartidas entre items.json y rules.json.
+- La comprobación directa del Manual del jugador 2024 muestra que, para muchos de estos objetos, el manual solo ofrece una descripción breve en la tabla de equipo; no contiene las CD, daños, ventajas y procedimientos específicos que se atribuyeron inicialmente.
+- Por tanto, no se deben añadir esas reglas como si fueran omisiones del material 2024. Incorporar reglas de ediciones anteriores sería una decisión de adaptación, no una corrección de datos.
+- Poción de curación se mantiene como caso independiente porque su efecto mecánico sí está desarrollado en el material de objetos mágicos y ya se registra en O14/O15.
+- Estado: descartado como error confirmado; puede retomarse como enriquecimiento opcional del catálogo si se decide ampliar las descripciones más allá del texto 2024.
 [CONFIRMADO] O19. Veintiún armas — nombres de maestría distintos a los del Manual del jugador
 - Se compararon los 38 perfiles de armas de rules.json con las cuatro tablas de armas del Manual del jugador.
 - En 21 perfiles, el nombre de la maestría no coincide con la denominación oficial de la tabla:
