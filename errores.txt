@@ -580,3 +580,38 @@ CATÁLOGO DE MONSTRUOS — ERRATAS OFICIALES
 Fuentes oficiales:
 - Errata del Monster Manual 2025: https://media.dndbeyond.com/compendium-images/errata/MM-25/MM-2025_v1.pdf
 - Changelog oficial de D&D Beyond: https://www.dndbeyond.com/changelog
+
+REVISIÓN ESTRUCTURAL Y DE EXTRACCIÓN — MONSTRUOS
+
+[CONFIRMADO] M25. Nueve statblocks tienen etiquetas sin espacios
+- Black Pudding: “AC7” debe mostrarse como “AC 7”.
+- Gelatinous Cube: “AC6” debe mostrarse como “AC 6”.
+- Giant Crocodile: “AC14” y “HP85” deben mostrarse como “AC 14” y “HP 85”.
+- Gibbering Mouther: “AC9” debe mostrarse como “AC 9”.
+- Larva: “AC9” debe mostrarse como “AC 9”.
+- Lemure: “AC9” debe mostrarse como “AC 9”.
+- Violet Fungus: “AC5” debe mostrarse como “AC 5”.
+- Centaur Warden: “CR7” debe mostrarse como “CR 7”.
+- Violet Fungus Necrohulk: “CR7” debe mostrarse como “CR 7”.
+- El texto extraído del manual presenta los mismos espacios omitidos; se registra como problema de extracción/formato y conviene contrastarlo visualmente con el PDF antes de corregirlo.
+
+[PENDIENTE DE NORMALIZACIÓN] M26. Nombre duplicado dentro del statblock
+- 405 registros comienzan el campo statBlock repitiendo el nombre de la criatura.
+- 98 registros comienzan directamente por tamaño y tipo de criatura.
+- El nombre ya existe en el campo name. Hay que decidir una estructura uniforme para que la ficha no repita el nombre ni dependa de una línea inicial irregular.
+
+[PENDIENTE DE COBERTURA] M27. Descripciones narrativas y contexto compartido
+- 500 de los 503 registros tienen description vacío; solo dos Aarakocra tienen descripción individual.
+- El archivo del manual contiene bloques de contexto compartido y una descripción compartida para Aarakocra, pero no todas esas secciones están representadas en los registros individuales.
+- No se marca como error mecánico: falta decidir si el texto narrativo se guarda por criatura o como descripción compartida de un grupo.
+
+[REVISADO — SIN DISCREPANCIA GENERAL] M28. Integridad de los 503 registros
+- 503 nombres únicos; no hay duplicados en monsters.json.
+- Los 503 registros tienen nombre, páginas, CR y statBlock.
+- Los 503 statblocks se localizaron en el manual. Tras normalizar las tablas de características y el formato, el contenido coincide con el texto extraído, salvo las correcciones oficiales de M1–M24 y los detalles de extracción/formato anotados.
+- El manual contiene una aparición adicional de Vampire Familiar como ejemplo, además de su entrada real; no es una criatura faltante ni un duplicado en el JSON.
+
+[PENDIENTE DE TRADUCCIÓN] M29. Catálogo de monstruos en inglés
+- Los 503 nombres y statblocks están en inglés.
+- El archivo fuente Manual_de_Monstruos_REGLAS_Y_CRIATURAS.txt también está en inglés.
+- No es una discrepancia con la fuente, pero el catálogo no está localizado al español como el resto del compendio. La traducción debe hacerse después de validar las reglas, conservando nombres, términos y valores oficiales.
