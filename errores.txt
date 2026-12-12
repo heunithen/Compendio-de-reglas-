@@ -826,7 +826,7 @@ CATÁLOGO DE RASGOS — AUDITORÍA
 - 179 registros de Rasgos de clase y 238 de Rasgos de subclase.
 - Las 12 clases están representadas.
 - Los 417 nombres se localizaron en el Manual del jugador.
-- Se compararon las 29 tablas incluidas en los rasgos con las tablas del manual. 28 coinciden en cantidad de filas; la única diferencia es la tabla incompleta de T1.
+- 29 registros contienen 37 tablas en total. 36 tienen cierre y cantidad de filas concordantes con el manual; la única tabla incompleta es la de T1.
 - Las diferencias de texto en Arcanum místico, Acción súbita, Indómito, Errante feérico, Embaucador arcano y Golpe astuto se deben a que el catálogo separa progresiones por nivel o representa tablas que el manual distribuye entre páginas; no se marcaron como errores.
 
 No se modificó data/traits.json.
