@@ -743,3 +743,24 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - El Manual del jugador establece que cuando una regla permite repetir una tirada, debe utilizarse el nuevo resultado.
 - No existe una entrada equivalente en rules.json.
 - La regla es aplicable a rasgos, conjuros, objetos y otros efectos que permiten repetir dados.
+
+[CONFIRMADO] R15. Faltan reglas específicas de ataques cuerpo a cuerpo y a distancia
+- El Manual del jugador tiene apartados separados para Ataques a distancia, Ataques a distancia en combate cuerpo a cuerpo y Ataques cuerpo a cuerpo.
+- rules.json conserva las definiciones breves de Ataque con arma, Ataque de conjuro, Tirada de ataque y Alcance, pero no incluye los procedimientos completos de esos apartados.
+- Faltan, entre otros, el alcance normal y largo de las armas a distancia, cuándo un ataque a distancia tiene desventaja por tener un enemigo cerca, cuándo no puede realizarse por exceder el alcance y las reglas específicas de los ataques cuerpo a cuerpo.
+
+[CONFIRMADO] R16. Faltan partes de “Movimiento y posición”
+- El catálogo incluye Velocidad, Terreno difícil, Arrastrarse, Nadar, Trepar, Saltar, Tamaño y los espacios ocupados o sin ocupar.
+- No incluye las reglas completas de Dividir el movimiento, Tirarse al suelo y Moverse alrededor de otras criaturas.
+- La entrada Derribado explica cómo levantarse, pero no sustituye la regla para dejarse caer voluntariamente.
+- Debe incorporarse el texto que explica el movimiento entre ataques, cuándo puede dividirse el movimiento y por qué espacios puede pasar una criatura.
+
+[CONFIRMADO] R17. Falta la estructura completa de un turno de combate
+- El Manual del jugador explica el combate paso a paso, qué ocurre en tu turno y cómo termina el combate.
+- rules.json contiene las acciones, acciones adicionales y reacciones por separado, pero no una entrada que reúna el orden de iniciativa, el inicio de la ronda, el movimiento, las acciones disponibles en el turno, las interacciones gratuitas con objetos y el paso al siguiente combatiente.
+- La entrada INICIATIVA también remite al capítulo 1 para explicar cómo tirar iniciativa, pero no incluye el procedimiento completo.
+
+[PENDIENTE DE COBERTURA] R18. Faltan reglas introductorias sobre dados
+- El capítulo “Cómo jugar” incluye Notación de los dados y Dados percentiles.
+- rules.json no contiene entradas equivalentes; “Dados” aparece únicamente como objeto de equipo.
+- Se debe decidir si se incorporan estas explicaciones básicas sobre notación (por ejemplo, 2d6 + 3) y tiradas percentiles.
