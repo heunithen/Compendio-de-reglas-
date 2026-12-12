@@ -1,12 +1,16 @@
 AUDITORÍA DE ERRORES — COMPENDIO DE REGLAS
 ===========================================
 
-Estado general
---------------
-Auditoría en curso. No se han modificado los catálogos JSON.
-Los hallazgos se registran para corregirlos después de completar la revisión.
-Catálogo revisado en esta etapa: CONJUROS (data/spells.json).
-Cantidad de registros: 391.
+Estado: auditoría en curso. No se han modificado los catálogos JSON.
+
+Avance de revisión
+- Conjuros: 391 registros revisados; 7 hallazgos únicos confirmados.
+- Objetos: 567 registros revisados; se han registrado descripciones truncadas, propiedades omitidas, datos mal asignados y faltantes.
+- Monstruos: 503 registros revisados; 24 correcciones de erratas oficiales y observaciones estructurales.
+- Rasgos: 417 registros revisados; 1 tabla incompleta confirmada.
+- Reglas: 757 registros revisados; omisiones de reglas y tablas, y problemas de metadatos.
+
+Este archivo distingue errores confirmados, omisiones de cobertura, problemas de extracción y puntos pendientes. Los JSON no se han corregido todavía.
 
 CONJUROS — HALLAZGOS
 
@@ -477,6 +481,176 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE OBJETOS
 - No se ha modificado data/items.json ni data/rules.json.
 
 ============================================================
+
+
+HALLAZGOS ADICIONALES DE OBJETOS
+--------------------------------
+
+[CONFIRMADO] O35. Faltan vehículos acuáticos y aéreos de la tabla del Manual del jugador
+- La tabla “Vehículos acuáticos y aéreos” incluye Barcaza, Galera, Navío, Velero, Dirigible y Aeronave.
+- Ninguno de estos seis vehículos tiene una ficha equivalente en items.json ni en rules.json.
+- El catálogo solo contiene vehículos terrestres básicos y un Bote plegable mágico; no conserva las estadísticas, velocidades, capacidad de carga ni datos de tripulación de los vehículos de la tabla.
+- Deben añadirse como objetos o vehículos con sus datos completos del manual.
+
+[CONFIRMADO] O36. Tabla de monturas incompleta
+- La tabla “Monturas y otros animales” incluye el Pony, pero no existe una ficha del Pony en items.json ni en rules.json. Solo aparece como criatura en monsters.json.
+- Los registros de Caballo de guerra, Caballo de monta, Caballo de tiro, Camello, Elefante, Mastín y Mula sí existen como objetos, pero no conservan la capacidad de carga indicada en la tabla.
+- Falta además la regla de Barda: la armadura para monturas cuesta cuatro veces el precio de la armadura equivalente y pesa el doble.
+- Deben incorporarse la ficha del Pony, las capacidades de carga de las monturas y la regla de Barda.
+
+[CONFIRMADO] O37. Cubo — falta la ficha correspondiente en rules.json
+- items.json contiene el objeto Cubo (Equipo, 5 pc, 1 kg), procedente del Manual del jugador.
+- No existe una entrada con ese nombre en rules.json, aunque los otros 566 objetos sí tienen correspondencia.
+- Debe añadirse a rules.json para mantener sincronizados ambos catálogos.
+
+[CONFIRMADO] O38. Dieciocho objetos mágicos — fichas incompletas con propiedades mecánicas omitidas
+- La comparación directa con rules.json confirma que items.json conserva solo una parte del texto. En estos casos, el texto omitido incluye efectos o procedimientos necesarios para utilizar el objeto:
+  • Aceite de afilado: falta el efecto que convierte un arma cuerpo a cuerpo no mágica o veinte unidades de munición en un arma/munición +3 tras 1 minuto de aplicación.
+  • Agujero portátil: faltan el cierre y plegado, la prueba para escapar desde el interior, el aire disponible y la interacción destructiva con bolsas y otros espacios extradimensionales.
+  • Bastón de enjambre de insectos: faltan la tabla de conjuros, la nube de insectos y la recuperación/destrucción de cargas.
+  • Bastón de escarcha: falta la tabla de conjuros y la recuperación/destrucción de cargas.
+  • Bastón de fuego: falta la tabla de conjuros y la recuperación/destrucción de cargas.
+  • Bastón de los bosques: faltan la tabla de conjuros, la forma de árbol y la recuperación/destrucción de cargas.
+  • Bote plegable: faltan la segunda y tercera palabras de activación, el plegado con objetos dentro y la regla de destrucción de la embarcación.
+  • Capa arácnida: faltan resistencia al veneno, el uso de telaraña y la velocidad trepando.
+  • Escarabajo protector: faltan sus 12 cargas, la reacción para superar una salvación contra nigromancia o muertos vivientes, la destrucción al agotar cargas y la ventaja contra conjuros.
+  • Fortaleza instantánea de Daern: faltan dimensiones, distribución interior, control de la puerta, CA, puntos de golpe, inmunidades, resistencias y reparación.
+  • Gema del resplandor: faltan la segunda y tercera palabras de activación, sus efectos y el resultado de agotar las cargas.
+  • Sombrero de hechicería: falta la propiedad para intentar lanzar un truco de mago desconocido con una prueba de Inteligencia (Conocimiento arcano) CD 10.
+  • Túnica de los ojos: falta la ventaja en Percepción basada en la vista y el efecto de ceguera provocado por conjuros de luz.
+  • Túnica del archimago: faltan CA base 15 + Destreza, +2 a CD y ataque de conjuros y ventaja en salvaciones contra magia.
+  • Vara de la absorción: faltan el límite de 50 niveles absorbidos, la conversión de energía almacenada en espacios de conjuro y las reglas para la energía restante.
+  • Varita de dirección: faltan el alcance audible de la música, la recuperación diaria de cargas y la posible destrucción al gastar la última carga.
+  • Varita de telaraña: faltan la recuperación de 1d6 + 1 cargas y la posible destrucción al gastar la última carga.
+  • Vela de invocación: falta la opción de lanzar portal, que destruye la vela, y la tabla que determina el Plano Exterior de destino.
+- Las reglas completas están disponibles en rules.json y deben recuperarse de la Guía del Dungeon Master antes de corregir items.json.
+
+[CONFIRMADO] O39. Veintitrés objetos mágicos — faltan efectos y reglas de uso en items.json
+- La comparación con las fichas completas de rules.json confirma que items.json corta la descripción antes de terminar. El contenido omitido es mecánico:
+  • Anillo de estrellas fugaces: falta la tabla de daño de esferas de rayos y las propiedades Estrellas fugaces y Fuego feérico.
+  • Anillo de invocar djinns: falta que el djinn no puede volver a invocarse durante 24 horas y que el anillo deja de ser mágico si el djinn muere.
+  • Arco juramentado: faltan ventaja contra el enemigo jurado, ignorar cobertura media y tres cuartos, ignorar desventaja por alcance largo, 3d6 de daño adicional y desventaja contra otros objetivos.
+  • Bandas de hierro de Bilarro: faltan la prueba de Fuerza (Atletismo) CD 20 para romperlas, el bloqueo de intentos fallidos durante 24 horas y la recuperación al siguiente amanecer.
+  • Bastón de impacto: falta la recuperación diaria de 1d6 + 4 cargas y la posibilidad de perder la magia al gastar la última carga.
+  • Bastón de la pitón: faltan la acción adicional para recuperar la forma de bastón, el tiempo de espera, la destrucción si la serpiente muere y la recuperación de todos sus puntos de golpe al revertirse.
+  • Bastón de la víbora: faltan CA 15, 20 PG, inmunidades, la posibilidad de atacar a la cabeza y la destrucción si llega a 0 PG.
+  • Bolsa de contención: falta la interacción con agujero portátil, morral práctico de Heward y otros espacios extradimensionales, que puede abrir un portal al Plano Astral.
+  • Bolsa de trucos: faltan el comportamiento y control de la criatura invocada, el límite de tres extracciones por día y las tres tablas de criaturas.
+  • Cubo de fuerza: falta la tabla de seis caras, con los conjuros que puede lanzar y su coste en cargas.
+  • Cuerda de escalada: faltan el anudado, la reducción de longitud, la ventaja al escalar, CA, PG, regeneración y destrucción.
+  • Cuerda enredadora: faltan la prueba para escapar, la reacción para recuperar la cuerda, CA, PG, regeneración y destrucción.
+  • Filo de la fortuna: falta repetir una prueba con d20 fallida, usar el nuevo resultado y recuperar la propiedad al amanecer.
+  • Martillo de rayos: falta la propiedad Matagigantes, el efecto de Azote de gigantes y el aumento de Fuerza.
+  • Orbe de los dragones: faltan las reglas para controlar el orbe, su tabla de conjuros, la llamada telepática a dragones, las propiedades aleatorias y la forma de destruirlo.
+  • Portal cúbico: faltan Desplazamiento entre planos y Portal, que permiten transportar criaturas o abrir un acceso al plano conectado con una cara.
+  • Sombrero de las alimañas: faltan el comportamiento del animal invocado, su desaparición tras 1 hora o al llegar a 0 PG y la recuperación diaria de cargas.
+  • Talismán de cerrar heridas: falta convertir una tirada de salvación contra muerte fallida de 9 o menos en un 10.
+  • Talismán del mal definitivo: falta el efecto de la grieta que puede destruir al objetivo, el daño si supera la salvación y la destrucción del talismán al gastar la última carga.
+  • Varita de atadura: falta la tabla de conjuros, la recuperación diaria de cargas y la posible destrucción al gastar la última carga.
+  • Varita de pirotecnia: falta la duración de la luz y la recuperación/destrucción de cargas.
+  • Polvo de estornudar y atragantarse: falta la incapacitación, la asfixia, las salvaciones repetidas al final de cada turno y la forma de terminar el efecto.
+  • Polvo de sequedad: falta su uso contra elementales compuestos principalmente de agua y el daño necrótico de 10d6.
+- Las reglas completas están presentes en rules.json; deben recuperarse al corregir items.json.
+
+[CONFIRMADO] O40. Veintitrés fichas de objetos — omisiones mecánicas adicionales
+- La comparación con rules.json y el Manual del Dungeon Master confirma que items.json omite los siguientes efectos:
+  • Alfombra voladora: falta la tabla de tamaños, capacidad de carga y velocidad de vuelo.
+  • Bastón del cautivador: falta la recuperación diaria de 1d8 + 2 cargas y la posible destrucción al gastar la última.
+  • Bastón de marchitamiento: faltan las 3 cargas iniciales y la recuperación diaria de 1d3 cargas.
+  • Botella siemprehumeante: falta cómo aumenta la emanación 3 m por minuto hasta 36 m, cómo queda al cerrar la botella y cómo la disipa el viento.
+  • Canica de fuerza: falta que una criatura encerrada puede mover la esfera a la mitad de su velocidad y que esta pesa solo 0,5 kg.
+  • Escoba danzante de Baba Yaga: faltan la destrucción al llegar a 0 PG y la recuperación de todos sus PG si vuelve a su forma inanimada antes de destruirse.
+  • Escoba voladora: falta ordenarle que viaje por sí sola hasta 1,5 km y la acción para hacerla regresar.
+  • Morral práctico de Heward: faltan sobrecarga y rotura de bolsillos, pérdida o volcado del contenido, aire disponible y la interacción destructiva con otros espacios extradimensionales.
+  • Ojo de bruja: falta la propiedad Sensor del aquelarre, que permite a las sagas creadoras ver a través del ojo.
+  • Pergamino de conjuro: faltan la tabla de nivel/rareza/CD/bonificador de ataque y la regla para copiar un conjuro de mago al libro de conjuros, que destruye el pergamino.
+  • Pergamino de invocar titán: falta la tabla de 1d100 que determina qué titán aparece y la condición especial del Kraken.
+  • Tablero de espiritismo: falta la tabla de conjuros disponibles y el coste en cargas.
+  • Varita de parálisis: falta la recuperación diaria de 1d6 + 1 cargas y la posible destrucción al gastar la última.
+  • Defensora: falta el bonificador inicial de +3 a las tiradas de ataque y daño; solo se conserva la transferencia posterior del bonificador a la CA.
+  • Silla de monta del caballero: falta que las tiradas de ataque contra la montura tienen desventaja.
+  • Tomo de la lengua detenida: falta que solo el usuario puede retirar la lengua de la cubierta, que hacerlo borra permanentemente los conjuros y que Vecna puede escribir mensajes crípticos.
+  • Libro de la oscuridad vil: falta casi toda la descripción del artefacto: sintonización y transformación en larva, estudio de 80 horas, ajuste de características, conjuros, conocimiento y discurso vil, inmunidad al cansancio, condiciones para conservarlo, consecuencias de muerte y reglas para destruirlo.
+  • Maravillosos pigmentos de Nolzur: faltan la conversión de los dibujos en objetos reales, los límites de valor por objeto y por botecito y la desaparición de dibujos de energía.
+  • Cetro de poder señorial: faltan los seis botones y sus transformaciones, además de Aterrorizar, Drenar vida y Paralizar.
+  • Cuerno del valhalla: faltan los tipos de cuerno, número de espíritus, requisitos para invocarlos, duración, inmunidades y recuperación tras siete días.
+  • Gema elemental: falta la tabla que relaciona cada gema con el tipo de elemental invocado.
+  • Manual de rapidez de acción: falta el aumento de Destreza en 2, hasta 30, y la recuperación de su magia después de un siglo.
+  • Poción de entendimiento: falta el efecto de entender idiomas durante 1 hora; la ficha solo conserva el texto narrativo del líquido.
+- Estas omisiones afectan efectos, tablas, cargas o condiciones de uso; no son simples diferencias de redacción.
+
+[CONFIRMADO] O41. Treinta y ocho objetos — faltan efectos, tablas o procedimientos de uso
+- La comparación de items.json con rules.json confirma estas omisiones adicionales:
+  • Abanico del viento: la descripción termina truncada; falta el cierre de la instrucción de activación.
+  • Aceite escurridizo: falta la alternativa de verterlo en el suelo para crear un área de 3 m que reproduce el efecto de grasa durante 8 horas.
+  • Aparato de Kwalish: faltan su perfil de vehículo, CA 20, 200 PG, velocidades, inmunidades, compartimento estanco, aire disponible y reglas de pilotaje.
+  • Arco de energía: faltan Escalera de energía y Flecha apresadora.
+  • Babuchas de trepar cual arácnido: falta la limitación para superficies resbaladizas, como hielo o aceite.
+  • Bastón de las flores: falta la recuperación diaria de cargas y la posible destrucción al gastar la última.
+  • Bastón lanzaconjuro: faltan recuperación/destrucción de cargas y la tabla de nivel, rareza, CD y bonificador de ataque.
+  • Capa de desplazamiento: falta que la distorsión termina al principio del siguiente turno y queda suprimida si la velocidad es 0.
+  • Cuerno de estallido: faltan los 10d8 de daño a objetos de cristal y la probabilidad del 20 % de explotar, causando 10d6 de daño de fuerza.
+  • Decantador de agua interminable: faltan los tres modos de producción, sus cantidades y el géiser que puede derribar y dañar criaturas.
+  • Flauta de las cloacas: faltan el alcance de convocatoria de ratas, los enjambres, las salvaciones y que las criaturas convocadas no quedan bajo control directo.
+  • Frasco de hierro: faltan las condiciones de la criatura atrapada, la liberación, la obediencia durante 1 hora y las restricciones para darle órdenes.
+  • Gema de visión: falta la visión verdadera hasta 36 m y la recuperación diaria de cargas.
+  • Hierro de escarcha: faltan 1d6 de daño de frío adicional y resistencia al daño de fuego.
+  • Incensario de controlar: falta el periodo de espera hasta el siguiente amanecer.
+  • Instrumento de ilusiones: falta que los sonidos producidos son ilusorios y desaparecen al dejar de tocar.
+  • Instrumento de los bardos: falta la tabla de instrumentos, rarezas y conjuros asociados.
+  • Instrumento de transcripción: faltan las siete palabras adicionales para bardos, el brillo del mensaje, su desaparición al disiparlo y el límite de 24 horas.
+  • Ladrona de nueve vidas: faltan las excepciones para autómatas y muertos vivientes, la pérdida de cargas cuando muere el objetivo y la pérdida de la propiedad al agotarlas.
+  • Linterna de revelación: falta la opción de cerrar la tapa para reducir la luz a un radio de 1,5 m.
+  • Manual de gólems: faltan la activación y control del gólem, y la tabla de tipo, tiempo y coste de creación.
+  • Moneda de rivalidad: faltan la carga, la activación, las tiradas y los efectos de cara y cruz.
+  • Muñeca parlante: faltan las seis frases programables, sus condiciones de activación, el límite de distancia y la pérdida de frases al terminar la sintonización.
+  • Piedra de controlar: faltan el orden de iniciativa, la duración de 1 hora, las condiciones de desaparición y el límite de reutilización hasta el siguiente amanecer.
+  • Poción de fuerza de gigante: falta la tabla de variantes, puntuaciones de Fuerza y rarezas.
+  • Poción de leer mentes: falta la duración de 10 minutos del efecto de detectar pensamientos.
+  • Túnica de las estrellas: faltan la recuperación diaria de 1d6 estrellas y el acceso al Plano Astral.
+  • Útil bolsita de especias de Heward: falta la recuperación de cargas al amanecer.
+  • Vara de tentáculos: faltan la duración del apresamiento, el daño psíquico de 3d6 por turno y las salvaciones repetidas para liberarse.
+  • Vasija alquímica: falta la tabla de líquidos y cantidades máximas, además de las reglas de cambio de producción.
+  • Ariete: faltan las acciones para posicionarlo, la acción de embestir y la cobertura de sus operarios.
+  • Balista: faltan las acciones para cargar, apuntar y disparar el virote.
+  • Caldero suspendido: faltan el rellenado, las acciones para volcarlo y el efecto de su contenido.
+  • Cañón: faltan las acciones para cargar, apuntar y disparar la bala.
+  • Cañón de relámpagos: faltan la acción para apuntar y la acción de disparar la bola de relámpagos.
+  • Fundíbulo: faltan las acciones para cargar, apuntar y lanzar la piedra.
+  • Lanzabarriles: faltan las acciones para cargar, apuntar y disparar el barril tóxico.
+  • Mangana: faltan las acciones para cargar, apuntar y lanzar la piedra.
+- En estos casos, el texto completo está en rules.json y debe recuperarse desde la fuente del manual al corregir items.json.
+
+[CONFIRMADO] O42. Cadena de pociones desplazada y otras fichas truncadas
+- Seis fichas de pociones contienen el texto de la poción siguiente, lo que provoca que el nombre y el efecto no correspondan. La séptima ficha revisada, Poción de invisibilidad, sí está correctamente asignada:
+  • Poción de heroísmo: contiene el texto de Poción de invisibilidad. Falta el efecto correcto: 10 PG temporales y bendición durante 1 hora.
+  • Poción de respirar bajo el agua: contiene el texto de Poción de trepar. Falta poder respirar bajo el agua durante 24 horas.
+  • Poción de trepar: contiene el texto de Poción de velocidad. Falta velocidad trepando igual a la velocidad normal durante 1 hora y ventaja en Atletismo para trepar.
+  • Poción de velocidad: contiene el texto de Poción de veneno. Falta el efecto de acelerar durante 1 minuto, sin concentración ni somnolencia posterior.
+  • Poción de veneno: contiene el texto de Poción de vitalidad. Falta el daño de veneno de 4d6 y la salvación de Constitución CD 13 para evitar el estado de envenenado durante 1 hora.
+  • Poción de vitalidad: contiene el texto de Poción de vuelo. Falta eliminar el cansancio y el estado de envenenado, además de recuperar el máximo de PG de los dados de golpe durante 24 horas.
+  • Poción de invisibilidad: su ficha está correctamente asignada; no se marca como error.
+- Otros registros:
+  • Bomba: items.json contiene la sección “Granadas y lanzagranadas”, no la regla de la bomba. La ficha correcta de bomba está en rules.json: explosión en radio de 1,5 m, salvación de Destreza CD 12 y 3d6 de daño de fuego.
+  • Amuleto de la esquirla oscura: el texto termina antes de sus beneficios; faltan Canalizador mágico y Conjuro desconocido, con su prueba de Inteligencia (Conocimiento arcano) CD 10 y recuperación tras descanso largo.
+  • Anillo de almacenamiento de conjuros: falta el nivel de conjuros que contiene al encontrarlo (1d6 − 1), el procedimiento completo para almacenar conjuros y el uso de los conjuros con la aptitud, CD y bonificador del lanzador original.
+  • Espada de la respuesta: la descripción solo conserva el fragmento final de una frase; no hay una ficha mecánica completa en rules.json.
+  • Hacha berserker: la descripción termina en mitad de la frase y rules.json solo conserva los datos genéricos de arma; falta recuperar el efecto completo del manual.
+
+[CONFIRMADO] O43. Arco de energía — faltan dos propiedades mágicas
+- La descripción de items.json solo conserva la propiedad de bonificador al ataque y daño.
+- Faltan Escalera de energía, que crea una escalera mágica de hasta 18 m durante 1 minuto, y Flecha apresadora, que permite apresar a un objetivo en lugar de infligir daño.
+- Ambas propiedades están presentes en la ficha completa de rules.json y deben recuperarse en items.json.
+
+VERIFICACIÓN DE ERRATAS Y FORMATO DE LOS STATBLOCKS
+---------------------------------------------------
+
+[VERIFICADO EN EL JSON ACTUAL] M1–M24. Las 24 criaturas afectadas por erratas oficiales siguen presentes con los valores anteriores a la corrección.
+- Se revisaron directamente los 24 registros de data/monsters.json.
+- Los 24 casos anotados en M1–M24 están efectivamente presentes en los statblocks actuales; ninguno está ya corregido.
+- Goblin Boss: el catálogo conserva el alcance 80/230 ft. La errata oficial y el Changelog de D&D Beyond confirman 80/320 ft. Se confirma M15; la aparente errata tipográfica de la línea entre corchetes del PDF no invalida el valor corregido.
+- No se modificó data/monsters.json.
+
 CATÁLOGO DE MONSTRUOS — ERRATAS OFICIALES
 ============================================================
 
@@ -778,18 +952,6 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - Sin esas definiciones, el nombre que aparece en la ficha de un arma no explica qué efecto produce.
 - Deben incorporarse las ocho reglas con los nombres oficiales del manual. Esta omisión se suma a las discrepancias de traducción de nombres registradas en O19.
 
-[CONFIRMADO] O35. Faltan vehículos acuáticos y aéreos de la tabla del Manual del jugador
-- La tabla “Vehículos acuáticos y aéreos” incluye Barcaza, Galera, Navío, Velero, Dirigible y Aeronave.
-- Ninguno de estos seis vehículos tiene una ficha equivalente en items.json ni en rules.json.
-- El catálogo solo contiene vehículos terrestres básicos y un Bote plegable mágico; no conserva las estadísticas, velocidades, capacidad de carga ni datos de tripulación de los vehículos de la tabla.
-- Deben añadirse como objetos o vehículos con sus datos completos del manual.
-
-[CONFIRMADO] O36. Tabla de monturas incompleta
-- La tabla “Monturas y otros animales” incluye el Pony, pero no existe una ficha del Pony en items.json ni en rules.json. Solo aparece como criatura en monsters.json.
-- Los registros de Caballo de guerra, Caballo de monta, Caballo de tiro, Camello, Elefante, Mastín y Mula sí existen como objetos, pero no conservan la capacidad de carga indicada en la tabla.
-- Falta además la regla de Barda: la armadura para monturas cuesta cuatro veces el precio de la armadura equivalente y pesa el doble.
-- Deben incorporarse la ficha del Pony, las capacidades de carga de las monturas y la regla de Barda.
-
 [CONFIRMADO] R21. Falta la tabla “Ejemplos de pruebas de característica”
 - El Manual del jugador incluye una tabla que muestra ejemplos de uso de las seis características (Fuerza, Destreza, Constitución, Inteligencia, Sabiduría y Carisma).
 - La entrada PRUEBA DE CARACTERÍSTICA de rules.json solo define la prueba y remite al capítulo 1; no incluye esta tabla de ejemplos.
@@ -799,11 +961,6 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - La entrada PRUEBA CON D20 solo indica que existen pruebas de característica, tiradas de ataque y tiradas de salvación.
 - No explica el procedimiento general del manual: tirar el d20, añadir los modificadores pertinentes y comparar el resultado con la CD o la CA aplicable.
 - Debe añadirse el procedimiento completo para que la entrada funcione como regla de consulta y no solo como definición.
-
-[CONFIRMADO] O37. Cubo — falta la ficha correspondiente en rules.json
-- items.json contiene el objeto Cubo (Equipo, 5 pc, 1 kg), procedente del Manual del jugador.
-- No existe una entrada con ese nombre en rules.json, aunque los otros 566 objetos sí tienen correspondencia.
-- Debe añadirse a rules.json para mantener sincronizados ambos catálogos.
 
 [CONFIRMADO] R23. La entrada COMPETENCIA no conserva las reglas completas de competencia en habilidades, salvaciones y equipo
 - El Manual del jugador explica cómo se suma el bonificador por competencia a pruebas de habilidad, tiradas de salvación, ataques con armas y pruebas con herramientas.
@@ -830,154 +987,6 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - El Manual del jugador establece: “Como acción, puedes romper automáticamente o destruir de algún modo un objeto no mágico frágil, como un recipiente de cristal o un trozo de papel”.
 - La ficha actual convierte una regla directa en una decisión opcional del DM y cambia la acción indicada.
 - Debe restituirse la formulación del manual. Las tablas de CA y puntos de golpe de objetos sí están presentes y no se marcan como faltantes.
-
-[CONFIRMADO] O38. Dieciocho objetos mágicos — fichas incompletas con propiedades mecánicas omitidas
-- La comparación directa con rules.json confirma que items.json conserva solo una parte del texto. En estos casos, el texto omitido incluye efectos o procedimientos necesarios para utilizar el objeto:
-  • Aceite de afilado: falta el efecto que convierte un arma cuerpo a cuerpo no mágica o veinte unidades de munición en un arma/munición +3 tras 1 minuto de aplicación.
-  • Agujero portátil: faltan el cierre y plegado, la prueba para escapar desde el interior, el aire disponible y la interacción destructiva con bolsas y otros espacios extradimensionales.
-  • Bastón de enjambre de insectos: faltan la tabla de conjuros, la nube de insectos y la recuperación/destrucción de cargas.
-  • Bastón de escarcha: falta la tabla de conjuros y la recuperación/destrucción de cargas.
-  • Bastón de fuego: falta la tabla de conjuros y la recuperación/destrucción de cargas.
-  • Bastón de los bosques: faltan la tabla de conjuros, la forma de árbol y la recuperación/destrucción de cargas.
-  • Bote plegable: faltan la segunda y tercera palabras de activación, el plegado con objetos dentro y la regla de destrucción de la embarcación.
-  • Capa arácnida: faltan resistencia al veneno, el uso de telaraña y la velocidad trepando.
-  • Escarabajo protector: faltan sus 12 cargas, la reacción para superar una salvación contra nigromancia o muertos vivientes, la destrucción al agotar cargas y la ventaja contra conjuros.
-  • Fortaleza instantánea de Daern: faltan dimensiones, distribución interior, control de la puerta, CA, puntos de golpe, inmunidades, resistencias y reparación.
-  • Gema del resplandor: faltan la segunda y tercera palabras de activación, sus efectos y el resultado de agotar las cargas.
-  • Sombrero de hechicería: falta la propiedad para intentar lanzar un truco de mago desconocido con una prueba de Inteligencia (Conocimiento arcano) CD 10.
-  • Túnica de los ojos: falta la ventaja en Percepción basada en la vista y el efecto de ceguera provocado por conjuros de luz.
-  • Túnica del archimago: faltan CA base 15 + Destreza, +2 a CD y ataque de conjuros y ventaja en salvaciones contra magia.
-  • Vara de la absorción: faltan el límite de 50 niveles absorbidos, la conversión de energía almacenada en espacios de conjuro y las reglas para la energía restante.
-  • Varita de dirección: faltan el alcance audible de la música, la recuperación diaria de cargas y la posible destrucción al gastar la última carga.
-  • Varita de telaraña: faltan la recuperación de 1d6 + 1 cargas y la posible destrucción al gastar la última carga.
-  • Vela de invocación: falta la opción de lanzar portal, que destruye la vela, y la tabla que determina el Plano Exterior de destino.
-- Las reglas completas están disponibles en rules.json y deben recuperarse de la Guía del Dungeon Master antes de corregir items.json.
-
-[CONFIRMADO] O39. Veintitrés objetos mágicos — faltan efectos y reglas de uso en items.json
-- La comparación con las fichas completas de rules.json confirma que items.json corta la descripción antes de terminar. El contenido omitido es mecánico:
-  • Anillo de estrellas fugaces: falta la tabla de daño de esferas de rayos y las propiedades Estrellas fugaces y Fuego feérico.
-  • Anillo de invocar djinns: falta que el djinn no puede volver a invocarse durante 24 horas y que el anillo deja de ser mágico si el djinn muere.
-  • Arco juramentado: faltan ventaja contra el enemigo jurado, ignorar cobertura media y tres cuartos, ignorar desventaja por alcance largo, 3d6 de daño adicional y desventaja contra otros objetivos.
-  • Bandas de hierro de Bilarro: faltan la prueba de Fuerza (Atletismo) CD 20 para romperlas, el bloqueo de intentos fallidos durante 24 horas y la recuperación al siguiente amanecer.
-  • Bastón de impacto: falta la recuperación diaria de 1d6 + 4 cargas y la posibilidad de perder la magia al gastar la última carga.
-  • Bastón de la pitón: faltan la acción adicional para recuperar la forma de bastón, el tiempo de espera, la destrucción si la serpiente muere y la recuperación de todos sus puntos de golpe al revertirse.
-  • Bastón de la víbora: faltan CA 15, 20 PG, inmunidades, la posibilidad de atacar a la cabeza y la destrucción si llega a 0 PG.
-  • Bolsa de contención: falta la interacción con agujero portátil, morral práctico de Heward y otros espacios extradimensionales, que puede abrir un portal al Plano Astral.
-  • Bolsa de trucos: faltan el comportamiento y control de la criatura invocada, el límite de tres extracciones por día y las tres tablas de criaturas.
-  • Cubo de fuerza: falta la tabla de seis caras, con los conjuros que puede lanzar y su coste en cargas.
-  • Cuerda de escalada: faltan el anudado, la reducción de longitud, la ventaja al escalar, CA, PG, regeneración y destrucción.
-  • Cuerda enredadora: faltan la prueba para escapar, la reacción para recuperar la cuerda, CA, PG, regeneración y destrucción.
-  • Filo de la fortuna: falta repetir una prueba con d20 fallida, usar el nuevo resultado y recuperar la propiedad al amanecer.
-  • Martillo de rayos: falta la propiedad Matagigantes, el efecto de Azote de gigantes y el aumento de Fuerza.
-  • Orbe de los dragones: faltan las reglas para controlar el orbe, su tabla de conjuros, la llamada telepática a dragones, las propiedades aleatorias y la forma de destruirlo.
-  • Portal cúbico: faltan Desplazamiento entre planos y Portal, que permiten transportar criaturas o abrir un acceso al plano conectado con una cara.
-  • Sombrero de las alimañas: faltan el comportamiento del animal invocado, su desaparición tras 1 hora o al llegar a 0 PG y la recuperación diaria de cargas.
-  • Talismán de cerrar heridas: falta convertir una tirada de salvación contra muerte fallida de 9 o menos en un 10.
-  • Talismán del mal definitivo: falta el efecto de la grieta que puede destruir al objetivo, el daño si supera la salvación y la destrucción del talismán al gastar la última carga.
-  • Varita de atadura: falta la tabla de conjuros, la recuperación diaria de cargas y la posible destrucción al gastar la última carga.
-  • Varita de pirotecnia: falta la duración de la luz y la recuperación/destrucción de cargas.
-  • Polvo de estornudar y atragantarse: falta la incapacitación, la asfixia, las salvaciones repetidas al final de cada turno y la forma de terminar el efecto.
-  • Polvo de sequedad: falta su uso contra elementales compuestos principalmente de agua y el daño necrótico de 10d6.
-- Las reglas completas están presentes en rules.json; deben recuperarse al corregir items.json.
-
-[CONFIRMADO] O40. Veintitrés fichas de objetos — omisiones mecánicas adicionales
-- La comparación con rules.json y el Manual del Dungeon Master confirma que items.json omite los siguientes efectos:
-  • Alfombra voladora: falta la tabla de tamaños, capacidad de carga y velocidad de vuelo.
-  • Bastón del cautivador: falta la recuperación diaria de 1d8 + 2 cargas y la posible destrucción al gastar la última.
-  • Bastón de marchitamiento: faltan las 3 cargas iniciales y la recuperación diaria de 1d3 cargas.
-  • Botella siemprehumeante: falta cómo aumenta la emanación 3 m por minuto hasta 36 m, cómo queda al cerrar la botella y cómo la disipa el viento.
-  • Canica de fuerza: falta que una criatura encerrada puede mover la esfera a la mitad de su velocidad y que esta pesa solo 0,5 kg.
-  • Escoba danzante de Baba Yaga: faltan la destrucción al llegar a 0 PG y la recuperación de todos sus PG si vuelve a su forma inanimada antes de destruirse.
-  • Escoba voladora: falta ordenarle que viaje por sí sola hasta 1,5 km y la acción para hacerla regresar.
-  • Morral práctico de Heward: faltan sobrecarga y rotura de bolsillos, pérdida o volcado del contenido, aire disponible y la interacción destructiva con otros espacios extradimensionales.
-  • Ojo de bruja: falta la propiedad Sensor del aquelarre, que permite a las sagas creadoras ver a través del ojo.
-  • Pergamino de conjuro: faltan la tabla de nivel/rareza/CD/bonificador de ataque y la regla para copiar un conjuro de mago al libro de conjuros, que destruye el pergamino.
-  • Pergamino de invocar titán: falta la tabla de 1d100 que determina qué titán aparece y la condición especial del Kraken.
-  • Tablero de espiritismo: falta la tabla de conjuros disponibles y el coste en cargas.
-  • Varita de parálisis: falta la recuperación diaria de 1d6 + 1 cargas y la posible destrucción al gastar la última.
-  • Defensora: falta el bonificador inicial de +3 a las tiradas de ataque y daño; solo se conserva la transferencia posterior del bonificador a la CA.
-  • Silla de monta del caballero: falta que las tiradas de ataque contra la montura tienen desventaja.
-  • Tomo de la lengua detenida: falta que solo el usuario puede retirar la lengua de la cubierta, que hacerlo borra permanentemente los conjuros y que Vecna puede escribir mensajes crípticos.
-  • Libro de la oscuridad vil: falta casi toda la descripción del artefacto: sintonización y transformación en larva, estudio de 80 horas, ajuste de características, conjuros, conocimiento y discurso vil, inmunidad al cansancio, condiciones para conservarlo, consecuencias de muerte y reglas para destruirlo.
-  • Maravillosos pigmentos de Nolzur: faltan la conversión de los dibujos en objetos reales, los límites de valor por objeto y por botecito y la desaparición de dibujos de energía.
-  • Cetro de poder señorial: faltan los seis botones y sus transformaciones, además de Aterrorizar, Drenar vida y Paralizar.
-  • Cuerno del valhalla: faltan los tipos de cuerno, número de espíritus, requisitos para invocarlos, duración, inmunidades y recuperación tras siete días.
-  • Gema elemental: falta la tabla que relaciona cada gema con el tipo de elemental invocado.
-  • Manual de rapidez de acción: falta el aumento de Destreza en 2, hasta 30, y la recuperación de su magia después de un siglo.
-  • Poción de entendimiento: falta el efecto de entender idiomas durante 1 hora; la ficha solo conserva el texto narrativo del líquido.
-- Estas omisiones afectan efectos, tablas, cargas o condiciones de uso; no son simples diferencias de redacción.
-
-[CONFIRMADO] O41. Treinta y ocho objetos — faltan efectos, tablas o procedimientos de uso
-- La comparación de items.json con rules.json confirma estas omisiones adicionales:
-  • Abanico del viento: la descripción termina truncada; falta el cierre de la instrucción de activación.
-  • Aceite escurridizo: falta la alternativa de verterlo en el suelo para crear un área de 3 m que reproduce el efecto de grasa durante 8 horas.
-  • Aparato de Kwalish: faltan su perfil de vehículo, CA 20, 200 PG, velocidades, inmunidades, compartimento estanco, aire disponible y reglas de pilotaje.
-  • Arco de energía: faltan Escalera de energía y Flecha apresadora.
-  • Babuchas de trepar cual arácnido: falta la limitación para superficies resbaladizas, como hielo o aceite.
-  • Bastón de las flores: falta la recuperación diaria de cargas y la posible destrucción al gastar la última.
-  • Bastón lanzaconjuro: faltan recuperación/destrucción de cargas y la tabla de nivel, rareza, CD y bonificador de ataque.
-  • Capa de desplazamiento: falta que la distorsión termina al principio del siguiente turno y queda suprimida si la velocidad es 0.
-  • Cuerno de estallido: faltan los 10d8 de daño a objetos de cristal y la probabilidad del 20 % de explotar, causando 10d6 de daño de fuerza.
-  • Decantador de agua interminable: faltan los tres modos de producción, sus cantidades y el géiser que puede derribar y dañar criaturas.
-  • Flauta de las cloacas: faltan el alcance de convocatoria de ratas, los enjambres, las salvaciones y que las criaturas convocadas no quedan bajo control directo.
-  • Frasco de hierro: faltan las condiciones de la criatura atrapada, la liberación, la obediencia durante 1 hora y las restricciones para darle órdenes.
-  • Gema de visión: falta la visión verdadera hasta 36 m y la recuperación diaria de cargas.
-  • Hierro de escarcha: faltan 1d6 de daño de frío adicional y resistencia al daño de fuego.
-  • Incensario de controlar: falta el periodo de espera hasta el siguiente amanecer.
-  • Instrumento de ilusiones: falta que los sonidos producidos son ilusorios y desaparecen al dejar de tocar.
-  • Instrumento de los bardos: falta la tabla de instrumentos, rarezas y conjuros asociados.
-  • Instrumento de transcripción: faltan las siete palabras adicionales para bardos, el brillo del mensaje, su desaparición al disiparlo y el límite de 24 horas.
-  • Ladrona de nueve vidas: faltan las excepciones para autómatas y muertos vivientes, la pérdida de cargas cuando muere el objetivo y la pérdida de la propiedad al agotarlas.
-  • Linterna de revelación: falta la opción de cerrar la tapa para reducir la luz a un radio de 1,5 m.
-  • Manual de gólems: faltan la activación y control del gólem, y la tabla de tipo, tiempo y coste de creación.
-  • Moneda de rivalidad: faltan la carga, la activación, las tiradas y los efectos de cara y cruz.
-  • Muñeca parlante: faltan las seis frases programables, sus condiciones de activación, el límite de distancia y la pérdida de frases al terminar la sintonización.
-  • Piedra de controlar: faltan el orden de iniciativa, la duración de 1 hora, las condiciones de desaparición y el límite de reutilización hasta el siguiente amanecer.
-  • Poción de fuerza de gigante: falta la tabla de variantes, puntuaciones de Fuerza y rarezas.
-  • Poción de leer mentes: falta la duración de 10 minutos del efecto de detectar pensamientos.
-  • Túnica de las estrellas: faltan la recuperación diaria de 1d6 estrellas y el acceso al Plano Astral.
-  • Útil bolsita de especias de Heward: falta la recuperación de cargas al amanecer.
-  • Vara de tentáculos: faltan la duración del apresamiento, el daño psíquico de 3d6 por turno y las salvaciones repetidas para liberarse.
-  • Vasija alquímica: falta la tabla de líquidos y cantidades máximas, además de las reglas de cambio de producción.
-  • Ariete: faltan las acciones para posicionarlo, la acción de embestir y la cobertura de sus operarios.
-  • Balista: faltan las acciones para cargar, apuntar y disparar el virote.
-  • Caldero suspendido: faltan el rellenado, las acciones para volcarlo y el efecto de su contenido.
-  • Cañón: faltan las acciones para cargar, apuntar y disparar la bala.
-  • Cañón de relámpagos: faltan la acción para apuntar y la acción de disparar la bola de relámpagos.
-  • Fundíbulo: faltan las acciones para cargar, apuntar y lanzar la piedra.
-  • Lanzabarriles: faltan las acciones para cargar, apuntar y disparar el barril tóxico.
-  • Mangana: faltan las acciones para cargar, apuntar y lanzar la piedra.
-- En estos casos, el texto completo está en rules.json y debe recuperarse desde la fuente del manual al corregir items.json.
-
-[CONFIRMADO] O42. Cadena de pociones desplazada y otras fichas truncadas
-- Seis fichas de pociones contienen el texto de la poción siguiente, lo que provoca que el nombre y el efecto no correspondan. La séptima ficha revisada, Poción de invisibilidad, sí está correctamente asignada:
-  • Poción de heroísmo: contiene el texto de Poción de invisibilidad. Falta el efecto correcto: 10 PG temporales y bendición durante 1 hora.
-  • Poción de respirar bajo el agua: contiene el texto de Poción de trepar. Falta poder respirar bajo el agua durante 24 horas.
-  • Poción de trepar: contiene el texto de Poción de velocidad. Falta velocidad trepando igual a la velocidad normal durante 1 hora y ventaja en Atletismo para trepar.
-  • Poción de velocidad: contiene el texto de Poción de veneno. Falta el efecto de acelerar durante 1 minuto, sin concentración ni somnolencia posterior.
-  • Poción de veneno: contiene el texto de Poción de vitalidad. Falta el daño de veneno de 4d6 y la salvación de Constitución CD 13 para evitar el estado de envenenado durante 1 hora.
-  • Poción de vitalidad: contiene el texto de Poción de vuelo. Falta eliminar el cansancio y el estado de envenenado, además de recuperar el máximo de PG de los dados de golpe durante 24 horas.
-  • Poción de invisibilidad: su ficha está correctamente asignada; no se marca como error.
-- Otros registros:
-  • Bomba: items.json contiene la sección “Granadas y lanzagranadas”, no la regla de la bomba. La ficha correcta de bomba está en rules.json: explosión en radio de 1,5 m, salvación de Destreza CD 12 y 3d6 de daño de fuego.
-  • Amuleto de la esquirla oscura: el texto termina antes de sus beneficios; faltan Canalizador mágico y Conjuro desconocido, con su prueba de Inteligencia (Conocimiento arcano) CD 10 y recuperación tras descanso largo.
-  • Anillo de almacenamiento de conjuros: falta el nivel de conjuros que contiene al encontrarlo (1d6 − 1), el procedimiento completo para almacenar conjuros y el uso de los conjuros con la aptitud, CD y bonificador del lanzador original.
-  • Espada de la respuesta: la descripción solo conserva el fragmento final de una frase; no hay una ficha mecánica completa en rules.json.
-  • Hacha berserker: la descripción termina en mitad de la frase y rules.json solo conserva los datos genéricos de arma; falta recuperar el efecto completo del manual.
-
-[CONFIRMADO] O43. Arco de energía — faltan dos propiedades mágicas
-- La descripción de items.json solo conserva la propiedad de bonificador al ataque y daño.
-- Faltan Escalera de energía, que crea una escalera mágica de hasta 18 m durante 1 minuto, y Flecha apresadora, que permite apresar a un objetivo en lugar de infligir daño.
-- Ambas propiedades están presentes en la ficha completa de rules.json y deben recuperarse en items.json.
-
-VERIFICACIÓN DE ERRATAS Y FORMATO DE LOS STATBLOCKS
----------------------------------------------------
-
-[VERIFICADO EN EL JSON ACTUAL] M1–M24. Las 24 criaturas afectadas por erratas oficiales siguen presentes con los valores anteriores a la corrección.
-- Se revisaron directamente los 24 registros de data/monsters.json.
-- Los 24 casos anotados en M1–M24 están efectivamente presentes en los statblocks actuales; ninguno está ya corregido.
-- Goblin Boss: el catálogo conserva el alcance 80/230 ft. La errata oficial y el Changelog de D&D Beyond confirman 80/320 ft. Se confirma M15; la aparente errata tipográfica de la línea entre corchetes del PDF no invalida el valor corregido.
-- No se modificó data/monsters.json.
 
 [CONFIRMADO] M31. Cuarenta y nueve encabezados de statblock tienen capitalización irregular
 - El campo statBlock repite el nombre de la criatura como primera línea en varios registros.
