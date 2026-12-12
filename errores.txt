@@ -1080,3 +1080,39 @@ REVISIÓN ADICIONAL DE DESCRIPCIONES CORTAS
 - Esta omisión ya está registrada en O34 y no se cuenta como hallazgo nuevo.
 - La descripción provisional de items.json tampoco contiene el efecto y sigue pendiente de reconstrucción.
 
+
+
+CLASIFICACIÓN INDIVIDUAL DE O26 — PRIMERA TANDA
+------------------------------------------------
+
+Se cotejaron los primeros quince nombres de la lista de 106 con items.json, rules.json y la sección de tesoros de la Guía del Dungeon Master 2024. El resultado distingue omisiones mecánicas nuevas de casos ya registrados:
+
+[REVISADO — SIN OMISIÓN MECÁNICA] Anteojos de vista de águila
+- La descripción de items.json conserva las dos propiedades de la ficha: ventaja en Percepción basada en la vista y capacidad para distinguir detalles a gran distancia. La diferencia de longitud frente a rules.json se debe a formato y saltos de línea.
+
+[CONFIRMADO — MISMO HALLAZGO O38] Aceite de afilado; Agujero portátil; Bastón de enjambre de insectos; Bastón de escarcha
+- Sus propiedades omitidas ya están descritas en O38. No se crean errores duplicados.
+
+[CONFIRMADO — MISMO HALLAZGO O40] Alfombra voladora
+- Falta en items.json la tabla de los cuatro tamaños, capacidades de carga y velocidades de vuelo. Ya está registrado en O40.
+
+[CONFIRMADO — MISMO HALLAZGO O39] Anillo de estrellas fugaces; Anillo de invocar djinns; Arco juramentado; Bandas de hierro de Bilarro
+- Las fichas omiten tablas, propiedades o procedimientos mecánicos descritos en O39. No se crean errores duplicados.
+
+[CONFIRMADO — MISMO HALLAZGO O33] Baraja de ilusiones; Baraja de múltiples cosas; Bastón de acróbata
+- Las descripciones conservan solo el comienzo de sus respectivas fichas. Faltan procedimientos de uso, tablas y/o propiedades mecánicas. Ya están incluidos en O33; no se cuentan de nuevo.
+
+[CONFIRMADO] O48. Aceite escurridizo — falta un uso mecánico alternativo
+- items.json conserva el efecto de libertad de movimiento durante 8 horas al aplicarlo sobre una criatura.
+- La Guía del Dungeon Master añade que el aceite también puede verterse en el suelo como acción de magia, cubriendo un cuadrado de 3 m de lado y duplicando el efecto del conjuro grasa en esa zona durante 8 horas.
+- rules.json conserva este segundo uso, pero items.json lo omite.
+- Debe añadirse el uso alternativo y su duración a la ficha.
+
+Resultado de la primera tanda de O26:
+- 15 de los 106 nombres clasificados.
+- 1 omisión mecánica nueva confirmada (O48).
+- 13 casos corresponden a hallazgos ya registrados (O33, O38, O39 y O40).
+- 1 ficha revisada sin omisión mecánica (Anteojos de vista de águila).
+- Quedan 91 nombres de O26 por clasificar.
+
+No se modificaron items.json ni rules.json.
