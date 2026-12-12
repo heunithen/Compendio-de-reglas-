@@ -314,3 +314,14 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
 - La ficha de items.json conserva los conjuros de la tabla, pero omite que la varita tiene 7 cargas.
 - También omite la recuperación diaria de 1d6 + 1 cargas y la posibilidad de destruirse al gastar la última carga (con un 1 en 1d20).
 - rules.json conserva estas reglas; deben incorporarse a la ficha de items.json.
+
+[CONFIRMADO] O14. Poción de curación — falta el efecto y la cantidad recuperada
+- La ficha de items.json solo dice que restaura puntos de golpe, sin indicar cuánto.
+- La Guía del Dungeon Master incluye la tabla “Pociones de curación”: la poción común recupera 2d4 + 2 puntos de golpe.
+- La ficha debe incluir la cantidad exacta y su rareza.
+
+[CONFIRMADO] O15. Faltan tres variantes de poción de curación
+- La tabla oficial de la Guía del Dungeon Master incluye cuatro versiones: Poción de curación (2d4 + 2, común), Poción de curación mayor (4d4 + 4, infrecuente), Poción de curación superior (8d4 + 8, rara) y Poción de curación suprema (10d4 + 20, muy rara).
+- items.json y rules.json solo contienen la versión básica.
+- Faltan en ambos catálogos las variantes mayor, superior y suprema.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, tabla “Pociones de curación”.
