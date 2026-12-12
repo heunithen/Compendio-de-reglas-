@@ -723,3 +723,23 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
   Anillo de escudo mental; Arma +1, +2 o +3; Arma adamantina; Arma de advertencia; Arma de plata; Arma feroz; Arma lanzaconjuro; Armadura +1, +2 o +3; Armadura adamantina; Armadura de invulnerabilidad; Armadura de marinero; Armadura de mithral; Armadura de placas de etereidad; Armadura de placas enana; Armadura de quita y pon; Armadura de rescoldos; Armadura de resistencia; Armadura de vulnerabilidad; Armadura demoníaca; Armadura lanzaconjuro; Armadura resplandeciente; Broche escudo; Cota de escamas de dragón; Daga de la ponzoña; Escudo +1, +2 o +3; Escudo animado; Escudo atrapaflechas; Escudo centinela; Escudo de atraer proyectiles; Escudo de caballero; Escudo de guarda contra conjuros; Escudo expresivo; Espada danzarina; Espada de hoja afilada; Espada de Kas; Espada de la respuesta; Espada de la venganza; Espada hiriente; Espada ladrona de vida; Espada solar; Espada tocada por la luna; Espada vorpal; Hacha berserker; Hacha de los señores enanos; Hacha de verdugo; Jabalina del relámpago; Maza castigadora; Maza del terror; Maza disruptiva; Munición +1, +2 o +3; Munición asesina; Munición poderosa; Escopeta; Pistola semiautomática; Revólver; Rifle automático; Rifle de caza; Pistola láser; Rifle de antimateria; Rifle láser.
 - La fuente correcta en rules.json debe ser “Guía del Dungeon Master 2024”, igual que en items.json.
 - El problema afecta a metadatos de procedencia, no al texto de las reglas.
+
+[CONFIRMADO] R12. Faltan seis tablas fundamentales del capítulo “Cómo jugar”
+- Las entradas de rules.json contienen definiciones breves, pero no incluyen estas tablas del Manual del jugador:
+  • Modificadores por característica: 16 filas, de puntuación 1 a 30.
+  • Habilidades: 18 habilidades, característica asociada y ejemplos de uso.
+  • Clases de dificultad típicas: 6 niveles, de CD 5 a CD 30.
+  • Características de las tiradas de ataque: modificador que corresponde a cada tipo de ataque.
+  • Tiradas de salvación: las seis características y los tipos de amenazas que suelen resistir.
+  • Bonificador por competencia: 8 rangos de nivel o VD, desde +2 hasta +9.
+- Las entradas Puntuación de característica y modificador, Habilidad, Clase de dificultad, Tirada de ataque, Tirada de salvación y Competencia solo contienen definiciones y referencias al capítulo 1; no incorporan las tablas que permiten aplicar esas reglas.
+
+[CONFIRMADO] R13. Falta la regla “El bonificador no se acumula”
+- El Manual del jugador explica que el bonificador por competencia solo se suma una vez a una tirada o número, aunque la criatura sea competente en más de una habilidad aplicable.
+- También explica que el bonificador solo puede multiplicarse o dividirse una vez.
+- La entrada COMPETENCIA de rules.json no contiene estas reglas. No debe confundirse con la regla de que ventaja y desventaja no se acumulan, que sí está registrada.
+
+[CONFIRMADO] R14. Falta “Cómo tratar las repeticiones de tiradas”
+- El Manual del jugador establece que cuando una regla permite repetir una tirada, debe utilizarse el nuevo resultado.
+- No existe una entrada equivalente en rules.json.
+- La regla es aplicable a rasgos, conjuros, objetos y otros efectos que permiten repetir dados.
