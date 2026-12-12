@@ -76,25 +76,50 @@ header{position:relative}
  .future{padding:7px 10px}
 }
 
+
+/* Pantalla principal: carrusel de cartas a pantalla completa */
+html,body{height:100%;width:100%;overflow:hidden}
+body{height:100dvh;min-height:100dvh;overflow:hidden}
+header.minimal-head{height:42px;border:0;background:var(--bg)}
+.minimal-head-inner{height:42px;display:flex;align-items:center;justify-content:space-between;color:#858995;font-size:10px;letter-spacing:.12em}
+.app-shell{width:100%;height:calc(100dvh - 42px);max-width:none;margin:0;display:flex;flex-direction:column;overflow:hidden;padding:0}
+.home-view{display:flex;flex:1;min-height:0;flex-direction:column;overflow:hidden}
+.categories{display:flex;flex:1;min-height:0;align-items:stretch;gap:12px;overflow-x:auto;overflow-y:hidden;padding:8px 11vw 14px;scroll-snap-type:x mandatory;scroll-padding-inline:11vw;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;touch-action:pan-x;scrollbar-width:none}
+.categories::-webkit-scrollbar{display:none}
+.category{position:relative;flex:0 0 78vw;width:78vw;height:100%;min-height:0;max-height:none;scroll-snap-align:center;border:1px solid #465064;border-radius:22px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;box-shadow:0 16px 38px #0005}
+.category:before{width:220px;height:220px;right:-55px;top:12%;border-color:#d9b36e44}
+.category:after{width:150px;height:150px;right:12px;top:25%;border-color:#d9b36e30}
+.category:nth-child(2){background:linear-gradient(145deg,#654033,#211c1c 90%)}
+.category:nth-child(3){background:linear-gradient(145deg,#344b3c,#171f1b 90%)}
+.category:nth-child(4){background:linear-gradient(145deg,#443653,#1c1924 90%)}
+.category:nth-child(5){background:linear-gradient(145deg,#49402d,#211e18 90%)}
+.category:nth-child(6){background:linear-gradient(145deg,#3d4655,#191d25 90%)}
+.card-number{font-size:13px;letter-spacing:.16em;color:#d9c29d}
+.category .cat-name{font:700 clamp(30px,7vw,48px)/1.05 Georgia,serif;max-width:90%;margin:0;color:#fff}
+.carousel-dots{height:24px;flex:0 0 24px;display:flex;align-items:center;justify-content:center;gap:8px}
+.carousel-dots i{display:block;width:6px;height:6px;border-radius:50%;background:#555963}
+.carousel-dots i.selected{width:19px;border-radius:8px;background:#f1f2f5}
+.results-view{height:100%;width:min(100% - 28px,1080px);margin:0 auto}
+.results-view.visible{display:flex}
+@media(min-width:651px){.category{flex-basis:min(42vw,440px);width:min(42vw,440px)}}
+@media(max-height:520px){.minimal-head-inner{height:34px}.app-shell{height:calc(100dvh - 34px)}.category{padding:16px}.category .cat-name{font-size:clamp(25px,6vh,38px)}}
 </style>
 </head>
 <body>
-<header><div class="wrap head"><div class="brand"><div class="mark">✦</div><div>COMPENDIO<small>DUNGEONS & DRAGONS</small></div></div><div class="edition">REGLAS 2024</div></div></header>
+<header class="minimal-head"><div class="wrap minimal-head-inner"><span>COMPENDIO DE REGLAS</span><span id="cardCounter">01 / 06</span></div></header>
 <main class="wrap app-shell">
 <div class="home-view" id="homeView">
-<section class="hero"><div class="eyebrow">Referencia rápida · Quinta edición revisada</div><h1>¿Qué regla buscas?</h1><p>Busca directamente o desliza las portadas para explorar las secciones.</p>
-<div class="search"><span class="glass">⌕</span><input id="search" type="search" placeholder="Buscar una regla, rasgo, conjuro…" autocomplete="off" aria-label="Buscar en el compendio"></div></section>
-<div class="section-head"><div><h2>Explorar secciones</h2><p>Desliza hacia los lados para recorrer las portadas.</p></div><span class="status">6 secciones</span></div>
 <section class="categories" id="categories" aria-label="Secciones del compendio">
-<button class="category" data-category="general"><span class="cat-icon">⚖</span><span><span class="cat-name">Reglas generales</span><br><span class="cat-hint">Pruebas, habilidades y exploración</span></span></button>
-<button class="category" data-category="combat"><span class="cat-icon">⚔</span><span><span class="cat-name">Reglas de combate</span><br><span class="cat-hint">Turnos, ataques y condiciones</span></span></button>
-<button class="category" data-category="traits"><span class="cat-icon">✧</span><span><span class="cat-name">Rasgos</span><br><span class="cat-hint">Capacidades y características</span></span></button>
-<button class="category" data-category="spells"><span class="cat-icon">✴</span><span><span class="cat-name">Conjuros</span><br><span class="cat-hint">Magia y sus efectos</span></span></button>
-<button class="category" data-category="items"><span class="cat-icon">⚒</span><span><span class="cat-name">Objetos</span><br><span class="cat-hint">Armas, armaduras y equipo</span></span></button>
-<button class="category" data-category="monsters"><span class="cat-icon">♜</span><span><span class="cat-name">Monstruos</span><br><span class="cat-hint">Criaturas y estadísticas</span></span></button>
+<button class="category" data-category="general"><span class="card-number">01</span><span class="cat-name">Reglas generales</span></button>
+<button class="category" data-category="combat"><span class="card-number">02</span><span class="cat-name">Reglas de combate</span></button>
+<button class="category" data-category="traits"><span class="card-number">03</span><span class="cat-name">Rasgos</span></button>
+<button class="category" data-category="spells"><span class="card-number">04</span><span class="cat-name">Conjuros</span></button>
+<button class="category" data-category="items"><span class="card-number">05</span><span class="cat-name">Objetos</span></button>
+<button class="category" data-category="monsters"><span class="card-number">06</span><span class="cat-name">Monstruos</span></button>
 </section>
-<div class="future"><div><strong>Creación de personaje</strong><small>Se incorporará más adelante.</small></div><span class="soon">PRÓXIMAMENTE</span></div>
+<div class="carousel-dots" aria-hidden="true"><i class="selected"></i><i></i><i></i><i></i><i></i><i></i></div>
 </div>
+
 <section class="results-view" id="resultsView">
 <div class="results-toolbar"><button class="back-button" id="backButton" type="button">← Volver</button><h2 id="resultTitle">Reglas generales</h2><span class="count" id="count"></span></div>
 <div class="search"><span class="glass">⌕</span><input id="sectionSearch" type="search" placeholder="Buscar en esta sección…" autocomplete="off" aria-label="Buscar en esta sección"></div>
@@ -130,29 +155,6 @@ const data=[
 const names={all:'Consulta rápida',general:'Reglas generales',combat:'Reglas de combate',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos'};
 let category='all',filter='all';
 function render(){
- const q=document.getElementById('search').value.toLocaleLowerCase('es').trim();
- const list=data.filter(x=>(category==='all'||x.cat===category)&&(filter==='all'||x.kind.includes(filter))&&(!q||(x.title+' '+x.desc+' '+x.tags.join(' ')+' '+names[x.cat]).toLocaleLowerCase('es').includes(q)));
- document.getElementById('entries').innerHTML=list.map(x=>'<article class="entry"><div class="entry-top"><span class="tag">'+names[x.cat]+'</span></div><h3>'+x.title+'</h3><p>'+x.desc+'</p><div class="entry-meta">'+x.tags.map(t=>'<span>'+t+'</span>').join('')+'</div><div class="source">'+x.source+'</div></article>').join('');
- document.getElementById('entries').style.display=list.length?'grid':'none';
- document.getElementById('empty').style.display=list.length?'none':'block';
- document.getElementById('count').textContent=list.length+' '+(list.length===1?'resultado':'resultados');
- document.getElementById('resultTitle').textContent=q?'Resultados de búsqueda':names[category];
-}
-function setCategory(id){
- category=id;
- document.querySelectorAll('[data-category]').forEach(b=>b.classList.toggle('active',b.dataset.category===id));
- document.getElementById('search').value='';
- render();
-}
-document.addEventListener('click',e=>{
- const c=e.target.closest('[data-category]');if(c)setCategory(c.dataset.category);
- const f=e.target.closest('[data-filter]');if(f){filter=f.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b===f));render();}
-});
-document.getElementById('search').addEventListener('input',render);
-render();
-
-let category='all',filter='all';
-function render(){
  const q=document.getElementById('sectionSearch').value.toLocaleLowerCase('es').trim();
  const list=data.filter(x=>(category==='all'||x.cat===category)&&(filter==='all'||x.kind.includes(filter))&&(!q||(x.title+' '+x.desc+' '+x.tags.join(' ')+' '+names[x.cat]).toLocaleLowerCase('es').includes(q)));
  document.getElementById('entries').innerHTML=list.map(x=>'<article class="entry"><div class="entry-top"><span class="tag">'+names[x.cat]+'</span></div><h3>'+x.title+'</h3><p>'+x.desc+'</p><div class="entry-meta">'+x.tags.map(t=>'<span>'+t+'</span>').join('')+'</div><div class="source">'+x.source+'</div></article>').join('');
@@ -176,6 +178,8 @@ function goHome(){
  document.getElementById('search').focus();
 }
 document.querySelectorAll('.category').forEach(b=>b.addEventListener('click',()=>openCategory(b.dataset.category)));
+document.getElementById('categories').addEventListener('scroll',()=>{const cards=[...document.querySelectorAll('.category')];const box=document.getElementById('categories').getBoundingClientRect();let best=0,dist=Infinity;cards.forEach((card,i)=>{const r=card.getBoundingClientRect();const d=Math.abs((r.left+r.right)/2-(box.left+box.right)/2);if(d<dist){dist=d;best=i;}});document.getElementById('cardCounter').textContent=String(best+1).padStart(2,'0')+' / 06';document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===best));},{passive:true});
+
 document.getElementById('backButton').addEventListener('click',goHome);
 document.getElementById('sectionSearch').addEventListener('input',render);
 document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.value.trim()){openCategory('all');document.getElementById('sectionSearch').value=e.target.value;render();}});
