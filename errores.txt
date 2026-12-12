@@ -615,3 +615,8 @@ REVISIÓN ESTRUCTURAL Y DE EXTRACCIÓN — MONSTRUOS
 - Los 503 nombres y statblocks están en inglés.
 - El archivo fuente Manual_de_Monstruos_REGLAS_Y_CRIATURAS.txt también está en inglés.
 - No es una discrepancia con la fuente, pero el catálogo no está localizado al español como el resto del compendio. La traducción debe hacerse después de validar las reglas, conservando nombres, términos y valores oficiales.
+
+[PENDIENTE DE REVISIÓN] M30. Vampire Familiar — referencia principal apunta al ejemplo del manual
+- El statblock aparece dos veces en el manual: como ejemplo en la página impresa 5 (PDF 8) y como entrada real en la página impresa 314 (PDF 317).
+- monsters.json usa 8/5 en los campos pdfPage y printedPage, mientras sourceReferences conserva ambas ubicaciones.
+- El contenido del statblock coincide; no falta la criatura. Se debe decidir si la referencia principal debe apuntar a la entrada real y mantener la página del ejemplo como referencia secundaria.
