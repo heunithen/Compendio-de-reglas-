@@ -167,3 +167,23 @@ Hallazgos únicos confirmados hasta esta etapa: 7
 7. Zona de la verdad — bloque ajeno de apéndices y glosario añadido a la descripción.
 
 La escuela de Esfera de llamas fue revisada y la sospecha descartada. No se deben contar los falsos positivos ni los hallazgos repetidos como errores adicionales.
+
+COMPROBACIÓN FINAL DE CAMPOS ESPECIALES
+---------------------------------------
+Se cotejaron también las etiquetas especiales de los 391 conjuros:
+- Concentración (C) con la duración.
+- Ritual (R) con el tiempo de lanzamiento.
+- Componentes materiales señalados en las tablas (M), considerando materiales con valor indicado o consumidos.
+No se encontraron discrepancias confirmadas. Los aparentes casos distintos se explican por materiales consumidos o abreviaturas de monedas.
+
+CIERRE DE LA AUDITORÍA DEL CATÁLOGO DE CONJUROS
+----------------------------------------------
+Se da por terminada la revisión del catálogo de conjuros en esta etapa:
+- 391 registros revisados.
+- Sin nombres duplicados ni campos estructurales vacíos.
+- Nivel, escuela, clases, tiempo de lanzamiento, alcance, componentes, duración y etiquetas especiales cotejados con el manual.
+- Las descripciones se compararon con el texto del manual: las únicas diferencias relevantes son los tres marcadores de página/capítulo y el bloque ajeno añadido a Zona de la verdad, todos registrados arriba.
+- Se comprobaron las erratas oficiales aplicables a los conjuros revisados.
+
+Errores únicos confirmados pendientes de corrección: 7.
+No se modificó data/spells.json.
