@@ -968,3 +968,27 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - La descripción de items.json solo conserva la propiedad de bonificador al ataque y daño.
 - Faltan Escalera de energía, que crea una escalera mágica de hasta 18 m durante 1 minuto, y Flecha apresadora, que permite apresar a un objetivo en lugar de infligir daño.
 - Ambas propiedades están presentes en la ficha completa de rules.json y deben recuperarse en items.json.
+
+VERIFICACIÓN DE ERRATAS Y FORMATO DE LOS STATBLOCKS
+---------------------------------------------------
+
+[VERIFICADO EN EL JSON ACTUAL] M1–M24. Las 24 criaturas afectadas por erratas oficiales siguen presentes con los valores anteriores a la corrección.
+- Se revisaron directamente los 24 registros de data/monsters.json.
+- Los 24 casos anotados en M1–M24 están efectivamente presentes en los statblocks actuales; ninguno está ya corregido.
+- Goblin Boss: el catálogo conserva el alcance 80/230 ft. La errata oficial y el Changelog de D&D Beyond confirman 80/320 ft. Se confirma M15; la aparente errata tipográfica de la línea entre corchetes del PDF no invalida el valor corregido.
+- No se modificó data/monsters.json.
+
+[CONFIRMADO] M31. Cuarenta y nueve encabezados de statblock tienen capitalización irregular
+- El campo statBlock repite el nombre de la criatura como primera línea en varios registros.
+- En 49 de esos encabezados, la capitalización está alterada de forma inconsistente, en lugar de conservar el nombre o usar mayúsculas uniformes.
+- Ejemplos: “AiR ELEMENTAL”, “ANIMATED FLYING SwoRD”, “BANDIT CriME LorD”, “CycLops SENTRY”, “GoBLIN Boss”, “IcE DEVIL”, “LicH”, “NoTHIC” y “YOUNG CopPER DRAGON”.
+- La irregularidad proviene del texto extraído y no afecta a las reglas del statblock, pero produce títulos visualmente defectuosos.
+- Acción posterior: normalizar esos encabezados usando el valor del campo name, sin cambiar el resto del statblock.
+
+Fuentes oficiales de la verificación:
+- Errata del Monster Manual 2025: https://media.dndbeyond.com/compendium-images/errata/MM-25/MM-2025_v1.pdf
+- Changelog oficial de D&D Beyond: https://www.dndbeyond.com/changelog
+
+Estado de esta pasada
+---------------------
+La revisión de los statblocks confirma que las 24 erratas ya registradas siguen pendientes en los datos actuales y añade un problema de capitalización en 49 encabezados. La auditoría semántica de los 503 monstruos no se considera cerrada; quedan pendientes la revisión de acciones, rasgos, daños, condiciones, idiomas, sentidos y traducción.
