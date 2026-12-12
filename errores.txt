@@ -10,12 +10,10 @@ Cantidad de registros: 391.
 
 CONJUROS — HALLAZGOS
 
-[CONFIRMADO] 1. Esfera de llamas — escuela incorrecta
-- Campo: school.
-- Valor actual: Conjuración.
-- Problema: la escuela del conjuro está clasificada incorrectamente.
-- Valor correcto: Evocación.
-- Referencia: Manual del Jugador 2024, capítulo 7, conjuro Esfera de llamas.
+[DESCARTADO] Esfera de llamas — escuela correcta
+- La anotación inicial que señalaba la escuela como incorrecta era un falso positivo.
+- El valor del catálogo, Conjuración, coincide con el Manual del Jugador 2024 y con la ficha oficial del conjuro.
+- No requiere corrección.
 
 [CONFIRMADO] 2. Conjurar elemental — incremento de daño incorrecto
 - Campo: description.
@@ -105,3 +103,41 @@ NOTA SOBRE EL ALCANCE
 La búsqueda automática de residuos detectó además que las menciones normales a “apéndice” dentro de varios conjuros son referencias legítimas y no errores. No deben eliminarse.
 Zona de la verdad es el único caso detectado hasta ahora con un bloque masivo de contenido ajeno incorporado a la descripción.
 La auditoría completa del catálogo sigue pendiente; estos resultados corresponden a la revisión inicial y a la comprobación de las erratas oficiales identificadas.
+
+REVISIÓN AMPLIADA DEL CATÁLOGO DE CONJUROS
+-----------------------------------------
+Se compararon los campos estructurales de los 391 registros con los encabezados del Manual del Jugador 2024, utilizando las páginas PDF indicadas en cada registro.
+
+[REVISADO — SIN DISCREPANCIA] Campos principales
+- En 388 registros se pudo cotejar nivel, escuela, clases, tiempo de lanzamiento, alcance, componentes y duración sin encontrar diferencias relevantes.
+- Dos diferencias menores de redacción en componentes aparecen tanto en el JSON como en el texto del manual: “un viruta de raíz de regaliz” (Acelerar) y “un cofre de unas dimensiones...” (Cofre oculto de Leomund). Se dejan anotadas como posibles erratas de traducción del propio manual, no como errores exclusivos del catálogo.
+- La búsqueda inicial que marcó diferencias de tiempo de lanzamiento en conjuros con reacciones y acciones adicionales se debió a que esos campos ocupan varias líneas en el manual; no son discrepancias.
+
+[PENDIENTE DE VERIFICACIÓN] Sanctasanctórum privado de Mordenkainen
+- El registro existe en el catálogo con nivel 4, Abjuración, mago, lanzamiento de 10 minutos, alcance 36 m y duración 24 horas.
+- En el archivo de texto del Manual del Jugador aparece en la tabla de conjuros, pero no se localizó su descripción completa en el texto extraído.
+- No se marca como error: falta cotejar el cuerpo de la descripción con una fuente oficial completa.
+
+[CONFIRMADO] 9. Orbe cromático — marcador de página incrustado
+- Campo: description.
+- El texto “CAPÍTULO 7” aparece dentro de la descripción entre dos partes del conjuro.
+- Se comprobó que el mismo marcador aparece en ese punto del texto extraído del manual, donde coincide con un salto de página PDF. Es un residuo de extracción y debe retirarse al limpiar la descripción, sin eliminar reglas.
+
+[REVISADO — SIN ERROR DETECTADO] Esfera de llamas
+- La escuela Conjuración del catálogo coincide con la clasificación del Manual del Jugador 2024.
+- Se descarta expresamente la sospecha inicial de escuela incorrecta.
+
+[REVISADO — SIN ERROR DETECTADO] Conjurar elemental, Conjurar feérico y Conjurar elementales menores
+- Sus incrementos de daño de 2d8, 2d12 y 2d8 respectivamente sí son errores según la errata oficial, y ya están registrados arriba como hallazgos confirmados que deben cambiarse a 1d8, 1d12 y 1d8.
+
+[REVISADO — SIN ERROR DETECTADO] Conjurar seres del bosque
+- El catálogo usa “por cada nivel por encima de 4”, que coincide con la corrección oficial. No requiere cambio.
+
+Fuentes oficiales para las comprobaciones de erratas:
+- Errata oficial del Player’s Handbook 2024: https://media.dndbeyond.com/compendium-images/errata/PHB-24/PHB-2024_v1.pdf
+- Registro oficial de actualizaciones de D&D Beyond: https://www.dndbeyond.com/changelog
+- Ficha oficial de Esfera de llamas: https://www.dndbeyond.com/spells/2618923-flaming-sphere
+
+Estado del catálogo
+-------------------
+La auditoría de conjuros continúa abierta. Los campos estructurales se han cotejado en esta pasada; todavía falta una comparación completa del texto de efecto de cada conjuro, incluyendo alcance de las reglas, tiradas, objetivos, daños, condiciones, duración efectiva y escalado. No se declara terminado el catálogo.
