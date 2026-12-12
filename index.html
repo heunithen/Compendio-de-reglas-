@@ -214,6 +214,20 @@ footer{border-color:var(--line);color:#877761}
 .entry .detail-body .text-field{margin:4px 0;font-size:12px}
 .monster-entry .monster-stats .stat-line{white-space:normal}
 .monster-entry .monster-stats .stat-line strong{font-weight:900}
+
+/* Lectura de statblocks: etiquetas en negrita, datos separados y mejor jerarquía */
+.entry .detail-body strong{color:inherit;font-weight:400}
+.monster-entry .monster-banner{padding:18px 20px 16px}
+.monster-entry .monster-sub{line-height:1.6;margin-top:5px}
+.monster-entry .monster-stats{padding:16px 20px 20px;font-size:13px;line-height:1.75}
+.monster-entry .monster-stats .stat-line{padding:7px 9px;margin:0;border-bottom:1px solid #d9c8aa;line-height:1.65;overflow-wrap:anywhere}
+.monster-entry .monster-stats .stat-line:first-child{background:#eadcc5;border-radius:6px 6px 0 0;font-style:italic;padding:10px}
+.monster-entry .monster-stats .stat-label{font-weight:800;color:#762d24}
+.monster-entry .monster-stats .action-line{padding:10px 9px}
+.monster-entry .monster-stats .action-line strong{font-weight:800;color:#762d24}
+.monster-entry .monster-stats .stat-section{margin:16px 0 5px;padding:7px 10px;background:#e7d5b9;border-left:3px solid #963c2d;color:#762d24;font-size:11px;letter-spacing:.1em}
+@media(min-width:700px){.monster-entry .monster-stats{font-size:14px;padding:18px 24px 22px}.monster-entry .monster-stats .stat-line{padding:8px 11px}}
+
 </style>
 </head>
 <body>
@@ -299,10 +313,7 @@ function normaliseLines(value){
  return blocks;
 }
 function inlineRich(value){
- let out=esc(value);
- out=out.replace(/\b(Éxito crítico|Éxito|Fallo|Fracaso|Ataque|Salvación|Prueba de característica|Tirada de ataque|Daño|Alcance|Duración|Componentes|Lanzamiento)\b/gi,'<strong>$1</strong>');
- out=out.replace(/\b(CD\s*\d+|\d+d\d+(?:\s*[+-]\s*\d+)?)\b/g,'<strong>$1</strong>');
- return out;
+ return esc(value);
 }
 function paragraphs(value){
  const blocks=normaliseLines(value);let html='',listType=null;
@@ -322,22 +333,23 @@ function paragraphs(value){
  closeList();return html;
 }
 function statBlockHTML(value){
- const lines=String(value||'').replace(/\r/g,'').split('\n').map(v=>v.trim()).filter(Boolean);
+ const lines=String(value||'').replace(/\\r/g,'').split('\\n').map(v=>v.trim()).filter(Boolean);
  const sections=new Set(['TRAITS','ACTIONS','BONUS ACTIONS','REACTIONS','LEGENDARY ACTIONS','MYTHIC ACTIONS']);
- const statStart=/^(?:AC |HP |Speed |Initiative |STR |DEX |CON |INT |WIS |CHA |Skills |Senses |Languages |CR |Saving Throws |Damage |Condition )/i;
+ const statStart=/^(?:AC\\b|HP\\b|Speed\\b|Initiative\\b|STR\\b|DEX\\b|CON\\b|INT\\b|WIS\\b|CHA\\b|Skills\\b|Senses\\b|Languages\\b|CR\\b|Saving Throws\\b|Damage\\b|Condition\\b)/i;
  const entries=[];let current='';
  const flush=()=>{if(current){entries.push(current);current='';}};
  for(const line of lines){
   if(sections.has(line.toUpperCase())){flush();entries.push('§'+line);continue;}
-  if(!current||statStart.test(line)||/^[A-Z][A-Za-z' -]{1,45}\.\s/.test(line)){flush();current=line;}
+  if(!current||statStart.test(line)||/^[A-Z][A-Za-z' -]{1,45}\\.\\s/.test(line)){flush();current=line;}
   else current+=' '+line;
  }
  flush();
  return entries.map(line=>{
   if(line.startsWith('§'))return '<div class="stat-section">'+esc(line.slice(1))+'</div>';
-  const m=line.match(/^([^.;:]{2,55}\.)\s*(.*)$/);
-  if(m&&!statStart.test(line))return '<div class="stat-line"><strong>'+esc(m[1])+'</strong> '+inlineRich(m[2])+'</div>';
-  return '<div class="stat-line">'+inlineRich(line)+'</div>';
+  const action=line.match(/^([^.;:]{2,55}\\.)\\s*(.*)$/);
+  if(action&&!statStart.test(line))return '<div class="stat-line action-line"><strong>'+esc(action[1])+'</strong> '+inlineRich(action[2])+'</div>';
+  const labelled=esc(line).replace(/\\b(AC|Initiative|HP|Speed|STR|DEX|CON|INT|WIS|CHA|Save|Skills|Senses|Languages|CR|Saving Throws|Damage|Condition)\\b(?=\\s*[:+0-9])/g,'<strong class="stat-label">$1</strong>');
+  return '<div class="stat-line">'+labelled+'</div>';
  }).join('');
 }
 function render(){
