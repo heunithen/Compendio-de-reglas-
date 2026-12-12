@@ -905,3 +905,45 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
   • Manual de rapidez de acción: falta el aumento de Destreza en 2, hasta 30, y la recuperación de su magia después de un siglo.
   • Poción de entendimiento: falta el efecto de entender idiomas durante 1 hora; la ficha solo conserva el texto narrativo del líquido.
 - Estas omisiones afectan efectos, tablas, cargas o condiciones de uso; no son simples diferencias de redacción.
+
+[CONFIRMADO] O41. Treinta y ocho objetos — faltan efectos, tablas o procedimientos de uso
+- La comparación de items.json con rules.json confirma estas omisiones adicionales:
+  • Abanico del viento: la descripción termina truncada; falta el cierre de la instrucción de activación.
+  • Aceite escurridizo: falta la alternativa de verterlo en el suelo para crear un área de 3 m que reproduce el efecto de grasa durante 8 horas.
+  • Aparato de Kwalish: faltan su perfil de vehículo, CA 20, 200 PG, velocidades, inmunidades, compartimento estanco, aire disponible y reglas de pilotaje.
+  • Arco de energía: faltan Escalera de energía y Flecha apresadora.
+  • Babuchas de trepar cual arácnido: falta la limitación para superficies resbaladizas, como hielo o aceite.
+  • Bastón de las flores: falta la recuperación diaria de cargas y la posible destrucción al gastar la última.
+  • Bastón lanzaconjuro: faltan recuperación/destrucción de cargas y la tabla de nivel, rareza, CD y bonificador de ataque.
+  • Capa de desplazamiento: falta que la distorsión termina al principio del siguiente turno y queda suprimida si la velocidad es 0.
+  • Cuerno de estallido: faltan los 10d8 de daño a objetos de cristal y la probabilidad del 20 % de explotar, causando 10d6 de daño de fuerza.
+  • Decantador de agua interminable: faltan los tres modos de producción, sus cantidades y el géiser que puede derribar y dañar criaturas.
+  • Flauta de las cloacas: faltan el alcance de convocatoria de ratas, los enjambres, las salvaciones y que las criaturas convocadas no quedan bajo control directo.
+  • Frasco de hierro: faltan las condiciones de la criatura atrapada, la liberación, la obediencia durante 1 hora y las restricciones para darle órdenes.
+  • Gema de visión: falta la visión verdadera hasta 36 m y la recuperación diaria de cargas.
+  • Hierro de escarcha: faltan 1d6 de daño de frío adicional y resistencia al daño de fuego.
+  • Incensario de controlar: falta el periodo de espera hasta el siguiente amanecer.
+  • Instrumento de ilusiones: falta que los sonidos producidos son ilusorios y desaparecen al dejar de tocar.
+  • Instrumento de los bardos: falta la tabla de instrumentos, rarezas y conjuros asociados.
+  • Instrumento de transcripción: faltan las siete palabras adicionales para bardos, el brillo del mensaje, su desaparición al disiparlo y el límite de 24 horas.
+  • Ladrona de nueve vidas: faltan las excepciones para autómatas y muertos vivientes, la pérdida de cargas cuando muere el objetivo y la pérdida de la propiedad al agotarlas.
+  • Linterna de revelación: falta la opción de cerrar la tapa para reducir la luz a un radio de 1,5 m.
+  • Manual de gólems: faltan la activación y control del gólem, y la tabla de tipo, tiempo y coste de creación.
+  • Moneda de rivalidad: faltan la carga, la activación, las tiradas y los efectos de cara y cruz.
+  • Muñeca parlante: faltan las seis frases programables, sus condiciones de activación, el límite de distancia y la pérdida de frases al terminar la sintonización.
+  • Piedra de controlar: faltan el orden de iniciativa, la duración de 1 hora, las condiciones de desaparición y el límite de reutilización hasta el siguiente amanecer.
+  • Poción de fuerza de gigante: falta la tabla de variantes, puntuaciones de Fuerza y rarezas.
+  • Poción de leer mentes: falta la duración de 10 minutos del efecto de detectar pensamientos.
+  • Túnica de las estrellas: faltan la recuperación diaria de 1d6 estrellas y el acceso al Plano Astral.
+  • Útil bolsita de especias de Heward: falta la recuperación de cargas al amanecer.
+  • Vara de tentáculos: faltan la duración del apresamiento, el daño psíquico de 3d6 por turno y las salvaciones repetidas para liberarse.
+  • Vasija alquímica: falta la tabla de líquidos y cantidades máximas, además de las reglas de cambio de producción.
+  • Ariete: faltan las acciones para posicionarlo, la acción de embestir y la cobertura de sus operarios.
+  • Balista: faltan las acciones para cargar, apuntar y disparar el virote.
+  • Caldero suspendido: faltan el rellenado, las acciones para volcarlo y el efecto de su contenido.
+  • Cañón: faltan las acciones para cargar, apuntar y disparar la bala.
+  • Cañón de relámpagos: faltan la acción para apuntar y la acción de disparar la bola de relámpagos.
+  • Fundíbulo: faltan las acciones para cargar, apuntar y lanzar la piedra.
+  • Lanzabarriles: faltan las acciones para cargar, apuntar y disparar el barril tóxico.
+  • Mangana: faltan las acciones para cargar, apuntar y lanzar la piedra.
+- En estos casos, el texto completo está en rules.json y debe recuperarse desde la fuente del manual al corregir items.json.
