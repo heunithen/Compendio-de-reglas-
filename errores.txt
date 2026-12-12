@@ -187,3 +187,80 @@ Se da por terminada la revisión del catálogo de conjuros en esta etapa:
 
 Errores únicos confirmados pendientes de corrección: 7.
 No se modificó data/spells.json.
+
+============================================================
+CATÁLOGO DE OBJETOS — AUDITORÍA EN CURSO
+============================================================
+
+Alcance de esta etapa
+---------------------
+Archivo: data/items.json
+Registros: 567
+Fuentes declaradas: 194 del Manual del jugador y 373 de la Guía del Dungeon Master.
+No se han modificado los JSON.
+
+[CONFIRMADO] O1. Poción de veneno — descripción de otro objeto
+- La descripción actual comienza con “POCIÓN DE VITALIDAD” y reproduce el efecto de esa poción.
+- En la Guía del Dungeon Master, Poción de veneno es una poción infrecuente que imita una poción beneficiosa, pero causa 4d6 de daño de veneno y puede imponer el estado de envenenado (TS de Constitución CD 13).
+- La entrada debe reconstruirse con el texto de Poción de veneno, no con el de Poción de vitalidad.
+
+[CONFIRMADO] O2. Hoja lunar — descripción incompleta
+- El texto actual comienza a mitad de la línea de sintonización: “a elección del arma)”.
+- Después solo conserva el párrafo de trasfondo.
+- La Guía del Dungeon Master contiene además las reglas de elección del portador, maldición por rechazo, runas, bonificador inicial y propiedades adicionales.
+- Faltan partes del encabezado y la mayor parte de las propiedades mecánicas.
+
+[CONFIRMADO] O3. Ojo y mano de Vecna — faltan las propiedades del artefacto
+- La descripción actual solo conserva el primer párrafo de trasfondo.
+- La Guía del Dungeon Master continúa con el origen del ojo y la mano, propiedades aleatorias, sintonización, propiedades del ojo y propiedades de la mano, entre otras reglas.
+- La ficha actual no contiene la información mecánica necesaria para utilizar el objeto.
+
+[CONFIRMADO] O4. Espada de la respuesta — descripción reducida a un fragmento
+- La descripción actual solo contiene el final: “que pudiera tener el objetivo a ese tipo de daño”.
+- En la Guía del Dungeon Master, la entrada incluye bonificador +3 a ataque y daño, reacción para contraatacar a una criatura que te inflija daño, ventaja en esa tirada e ignorar inmunidades y resistencias al tipo de daño del ataque.
+- Falta prácticamente toda la descripción mecánica.
+
+[CONFIRMADO] O5. Poción de longevidad — falta el efecto
+- La descripción actual solo conserva el texto narrativo del corazón diminuto suspendido en el líquido.
+- La Guía del Dungeon Master indica que reduce la edad física en 1d6 + 6 años, hasta un mínimo de 13, y establece una probabilidad acumulativa del 10 % de envejecer 1d6 + 6 años en usos posteriores.
+- El efecto mecánico debe incorporarse a la ficha.
+
+[CONFIRMADO] O6. Veintitrés armaduras y escudos mágicos — descripciones genéricas sin propiedades
+- Las fichas de items.json contienen solo una frase genérica sobre la protección; no describen los efectos mágicos.
+- Las entradas correspondientes de rules.json solo contienen tipo, precio y peso, sin las propiedades del objeto.
+- Registros afectados:
+  Armadura +1, +2 o +3; Armadura adamantina; Armadura de invulnerabilidad; Armadura de marinero; Armadura de mithral; Armadura de placas de etereidad; Armadura de placas enana; Armadura de quita y pon; Armadura de rescoldos; Armadura de resistencia; Armadura de vulnerabilidad; Armadura demoníaca; Armadura lanzaconjuro; Armadura resplandeciente; Cota de escamas de dragón; Escudo +1, +2 o +3; Escudo animado; Escudo atrapaflechas; Escudo centinela; Escudo de atraer proyectiles; Escudo de caballero; Escudo de guarda contra conjuros; Escudo expresivo.
+- La lista excluye el escudo normal, cuya regla sí aparece en rules.json.
+- Deben recuperarse las propiedades exactas desde la Guía del Dungeon Master.
+
+[CONFIRMADO] O7. Descripciones truncadas al final — 38 registros detectados
+- La comparación con la Guía del Dungeon Master confirma que el texto de estas fichas se corta antes de terminar la descripción.
+- Registros: Abanico del viento; Amuleto de la esquirla oscura; Amuleto de los planos; Anillo de comandar elementales; Aparato de Kwalish; Arma de advertencia; Babuchas de trepar cual arácnido; Bastón de las flores; Bastón lanzaconjuro; Capa de desplazamiento; Cetro de poder señorial; Cuerno del valhalla; Decantador de agua interminable; Espada hiriente; Flauta de las cloacas; Frasco de hierro; Gema de visión; Gema elemental; Hacha berserker; Incensario de controlar; Instrumento de ilusiones; Instrumento de transcripción; Libro de las obras elevadas; Linterna de revelación; Manual de rapidez de acción; Maza del terror; Moneda de rivalidad; Munición +1, +2 o +3; Muñeca parlante; Piedra de controlar; Túnica de las estrellas; Útil bolsita de especias de Heward; Vara de la alerta; Vara de la seguridad; Vara del pacto; Vara de tentáculos; Varita de Orcus; Vasija alquímica.
+- En varios casos se pierde el final de una frase o párrafo; en otros, faltan reglas completas que continúan en el manual.
+- La lista es un conjunto de fichas con truncamiento confirmado; no debe sumarse como si fueran 38 errores de reglas independientes.
+
+[CONFIRMADO] O8. Encabezados o comienzos incompletos en otras fichas
+- Además de los cortes al final, estas fichas comienzan a mitad de un encabezado o de una frase:
+  Brazales de arquería; Espada vorpal; Garrote grande atronador; Ladrona de nueve vidas; Lengua de fuego; Malla de Ifrit; Vengadora sagrada.
+- También presentan este problema Amuleto de la esquirla oscura, Arma de advertencia, Espada hiriente, Hacha berserker y Munición +1, +2 o +3, ya incluidas en O7.
+- La ficha de Hoja lunar y la de Espada de la respuesta tienen daños más extensos, ya registrados por separado.
+- Se deben recuperar los encabezados completos y el texto que falta, sin inventar información.
+
+[CONFIRMADO] O9. “Militar” — nombre de ficha poco claro
+- En items.json aparece como nombre independiente “Militar”, con una descripción que la identifica como silla de montar.
+- En el Manual del jugador, “Militar” es una variante dentro del apartado de sillas.
+- No parece un objeto independiente llamado “Militar”; conviene normalizar el nombre como “Silla militar” o “Silla de montar militar” para que la ficha se entienda fuera de su tabla de origen.
+- Se registra como problema de denominación, no como error de mecánica.
+
+[REVISADO — SIN DUPLICADOS] Integridad básica
+- Los 567 registros de items.json tienen nombres únicos.
+- Se detectaron 194 registros con fuente Manual del jugador y 373 con fuente Guía del Dungeon Master.
+- El escudo normal no se incluye entre las 23 fichas mágicas genéricas, porque su regla sí está presente en rules.json.
+
+Pendiente en el catálogo de objetos
+-----------------------------------
+- Continuar comparando las descripciones de los 567 registros con sus entradas originales.
+- Verificar los cortes adicionales que no se pueden confirmar solo por la terminación del texto, especialmente las fichas con tablas.
+- Revisar nombres, tipos, rarezas, requisitos de sintonización, cargas, CD, duración, alcance, daños, propiedades y condiciones.
+- Cotejar los objetos del Manual del jugador con sus tablas de equipo y los de la Guía del Dungeon Master con las descripciones completas de tesoros.
+- No corregir items.json ni rules.json hasta cerrar el inventario de errores.
