@@ -409,3 +409,33 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
   Aceite de afilado; Aceite escurridizo; Agujero portátil; Alfombra voladora; Anillo de estrellas fugaces; Anillo de invocar djinns; Anteojos de vista de águila; Arco de energía; Arco juramentado; Bandas de hierro de Bilarro; Baraja de ilusiones; Baraja de múltiples cosas; Bastón de acróbata; Bastón de enjambre de insectos; Bastón de escarcha; Bastón de fuego; Bastón de impacto; Bastón de la pitón; Bastón de la víbora; Bastón de los bosques; Bastón de los magos; Bastón de marchitamiento; Bastón de poder; Bastón de truenos y relámpagos; Bastón del cautivador; Bolsa de contención; Bolsa de judías; Bolsa de trucos; Bolsa devoradora; Bote plegable; Botella siemprehumeante; Caldero de renacimiento; Canica de fuerza; Capa arácnida; Cayado del veterano; Cinturón enano; Cubo de fuerza; Cuerda de escalada; Cuerda enredadora; Cuerno de estallido; Defensora; Demonomicón de Iggwilv; Escarabajo protector; Escoba danzante de Baba Yaga; Escoba voladora; Esfera de aniquilación; Espejo atrapavidas; Estatuilla de poder maravilloso; Ficha de pluma de Quaal; Filo de la fortuna; Fortaleza instantánea de Daern; Gema del resplandor; Hierro de escarcha; Instrumento de los bardos; Libro de la oscuridad vil; Manual de gólems; Maravillosos pigmentos de Nolzur; Martillo de rayos; Morral práctico de Heward; Negrarma; Ojo de bruja; Oleaje; Orbe de los dragones; Pergamino de conjuro; Pergamino de invocar titán; Piedra Ioun; Poción de entendimiento; Poción de fuerza de gigante; Poción de leer mentes; Poción de longevidad; Polvo de estornudar y atragantarse; Polvo de sequedad; Portal cúbico; Rotundo; Silla de monta del caballero; Sombrero de hechicería; Sombrero de las alimañas; Sombrero de múltiples conjuros; Tablero de espiritismo; Talismán de cerrar heridas; Talismán del mal definitivo; Tomo de la lengua detenida; Túnica de los ojos; Túnica de objetos útiles; Túnica del archimago; Vara de la absorción; Varita de atadura; Varita de dirección; Varita de las maravillas; Varita de parálisis; Varita de pirotecnia; Varita de telaraña; Vela de invocación; Yelmo de fulgor; Ariete; Balista; Caldero suspendido; Cañón; Cañón de relámpagos; Fundíbulo; Lanzabarriles; Mangana.
 - Ejemplos de diferencias grandes: Baraja de múltiples cosas, Demonomicón de Iggwilv, Estatuilla de poder maravilloso, Libro de la oscuridad vil, Ojo de bruja y Yelmo de fulgor conservan en items.json solo una pequeña parte de la descripción que sí aparece en rules.json.
 - No se cuentan automáticamente los 106 como errores de reglas individuales. Se deben cotejar con el manual para distinguir resúmenes aceptables de texto mecánico realmente omitido. La intención final es que cada ficha de objeto muestre toda la información necesaria para utilizarlo.
+
+[CONFIRMADO] O27. Seis pociones — descripciones asignadas al objeto equivocado
+- Las fichas de items.json contienen el texto de otra poción, con el encabezado y efecto de una entrada distinta:
+  Poción de heroísmo contiene la descripción de Poción de invisibilidad.
+  Poción de respirar bajo el agua contiene la descripción de Poción de trepar.
+  Poción de trepar contiene la descripción de Poción de velocidad.
+  Poción de velocidad contiene la descripción de Poción de veneno.
+  Poción de veneno contiene la descripción de Poción de vitalidad.
+  Poción de vitalidad contiene la descripción de Poción de vuelo.
+- rules.json conserva las descripciones correctas de estas seis pociones.
+- Deben restituirse las descripciones correspondientes a cada nombre.
+
+[CONFIRMADO] O28. Poción de entendimiento — falta el efecto
+- items.json solo contiene la descripción visual del líquido.
+- La Guía del Dungeon Master indica que, al beberla, obtienes el efecto del conjuro entender idiomas durante 1 hora.
+- rules.json conserva el efecto completo.
+
+[CONFIRMADO] O29. Poción de leer mentes — duración y condición omitidas
+- items.json indica que concede el efecto de detectar pensamientos con CD 13, pero omite que dura 10 minutos y no requiere concentración.
+- rules.json conserva la duración y la condición completas.
+
+[CONFIRMADO] O30. Poción de fuerza de gigante — falta la tabla de puntuaciones y rarezas
+- items.json conserva el texto introductorio, pero no incluye la tabla que determina la Fuerza según el tipo de gigante.
+- La Guía del Dungeon Master establece:
+  Colinas: Fuerza 21, infrecuente.
+  Escarcha o piedra: Fuerza 23, rara.
+  Fuego: Fuerza 25, rara.
+  Nubes: Fuerza 27, muy rara.
+  Tormentas: Fuerza 29, legendaria.
+- rules.json conserva la tabla completa.
