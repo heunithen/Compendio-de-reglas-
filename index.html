@@ -204,8 +204,8 @@ function updateCarousel(){
  $('cardCounter').textContent=String(logicalIndex+1).padStart(2,'0')+' / '+String(cardCount).padStart(2,'0');
  document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===logicalIndex));
  if(best<cardCount){
-  const shift=centerCard(originalCards[0])-centerCard(leftClones[0]);
-  carousel.scrollLeft-=shift;
+  const shift=centerCard(originalCards[0])-centerCard(leftClones[cardCount-1]);
+  carousel.scrollLeft+=shift;
  }else if(best>=cardCount*2){
   const shift=centerCard(rightClones[0])-centerCard(originalCards[0]);
   carousel.scrollLeft-=shift;
