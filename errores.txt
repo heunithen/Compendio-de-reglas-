@@ -963,3 +963,8 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
   • Anillo de almacenamiento de conjuros: falta el nivel de conjuros que contiene al encontrarlo (1d6 − 1), el procedimiento completo para almacenar conjuros y el uso de los conjuros con la aptitud, CD y bonificador del lanzador original.
   • Espada de la respuesta: la descripción solo conserva el fragmento final de una frase; no hay una ficha mecánica completa en rules.json.
   • Hacha berserker: la descripción termina en mitad de la frase y rules.json solo conserva los datos genéricos de arma; falta recuperar el efecto completo del manual.
+
+[CONFIRMADO] O43. Arco de energía — faltan dos propiedades mágicas
+- La descripción de items.json solo conserva la propiedad de bonificador al ataque y daño.
+- Faltan Escalera de energía, que crea una escalera mágica de hasta 18 m durante 1 minuto, y Flecha apresadora, que permite apresar a un objetivo en lugar de infligir daño.
+- Ambas propiedades están presentes en la ficha completa de rules.json y deben recuperarse en items.json.
