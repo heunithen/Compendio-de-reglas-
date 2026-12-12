@@ -830,6 +830,11 @@ REVISIÓN ESTRUCTURAL Y DE EXTRACCIÓN — MONSTRUOS
 - El contenido del statblock coincide; no falta la criatura. Se debe decidir si la referencia principal debe apuntar a la entrada real y mantener la página del ejemplo como referencia secundaria.
 
 ============================================================
+[REVISADO — CONFIRMADO CON FUENTE OFICIAL] M31. Verificación de las 24 erratas del Manual de Monstruos
+- Las 24 discrepancias registradas en M1–M24 coinciden con la lista oficial de correcciones del Monster Manual 2025 publicada por D&D Beyond.
+- La lista confirma expresamente el cambio del alcance de Shortbow del Goblin Boss de 80/230 ft. a 80/320 ft.
+- Fuente oficial: https://www.dndbeyond.com/changelog (sección “Monster Manual (2025)”, errata del 4 de febrero de 2025).
+
 CATÁLOGO DE RASGOS — AUDITORÍA
 ============================================================
 
