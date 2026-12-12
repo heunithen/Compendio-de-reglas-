@@ -651,6 +651,12 @@ VERIFICACIÓN DE ERRATAS Y FORMATO DE LOS STATBLOCKS
 - Goblin Boss: el catálogo conserva el alcance 80/230 ft. La errata oficial y el Changelog de D&D Beyond confirman 80/320 ft. Se confirma M15; la aparente errata tipográfica de la línea entre corchetes del PDF no invalida el valor corregido.
 - No se modificó data/monsters.json.
 
+[REVISADO — SIN ERROR ESTRUCTURAL] O44. Integridad de items.json
+- 567 registros, todos con nombre, tipo, precio, peso, fuente y descripción.
+- No hay nombres duplicados ni campos principales vacíos.
+- Fuentes: 194 registros del Manual del jugador y 373 de la Guía del Dungeon Master.
+- La revisión de integridad no descarta los errores de contenido, truncamientos y omisiones detallados en O1–O43.
+
 CATÁLOGO DE MONSTRUOS — ERRATAS OFICIALES
 ============================================================
 
