@@ -73,3 +73,35 @@ La revisión de los 391 registros todavía no está terminada. Queda por cotejar
 - Integridad de los textos, traducción y posibles fragmentos de otros apartados.
 
 No considerar esta lista como auditoría exhaustiva ni corregir los JSON hasta terminar el cotejo.
+
+COMPROBACIÓN ADICIONAL DE ERRATAS OFICIALES
+------------------------------------------
+Se cotejaron también los conjuros afectados por otras correcciones oficiales de 2024:
+
+[REVISADO — SIN ERROR DETECTADO] Aspectos animales
+- Incluye los puntos de golpe temporales de la primera forma, su desaparición al terminar y la posibilidad de finalizar la transformación como acción adicional.
+
+[REVISADO — SIN ERROR DETECTADO] Conjurar seres del bosque
+- El incremento de daño figura como 1d8 por nivel por encima de 4, conforme a la errata oficial.
+
+[REVISADO — SIN ERROR DETECTADO] Insecto gigante
+- Los puntos de golpe indican 30 + 10 por cada nivel del espacio por encima de 4, conforme a la errata oficial.
+
+[REVISADO — SIN ERROR DETECTADO] Polimorfar
+- Incluye la desaparición de los puntos de golpe temporales restantes cuando termina el conjuro, conforme a la errata oficial.
+
+[REVISADO — SIN ERROR DETECTADO] Cambiar de forma
+- Incluye la desaparición de los puntos de golpe temporales restantes cuando termina el conjuro, conforme a la errata oficial.
+
+[REVISADO — SIN ERROR DETECTADO] Polimorfar verdadero
+- Incluye la desaparición de los puntos de golpe temporales restantes cuando termina el conjuro, conforme a la errata oficial.
+
+Fuentes oficiales consultadas:
+- Errata Player’s Handbook 2024: https://media.dndbeyond.com/compendium-images/errata/PHB-24/PHB-2024_v1.pdf
+- Actualizaciones del Player’s Handbook 2024: https://www.dndbeyond.com/posts/1810-updates-in-the-players-handbook-2024
+
+NOTA SOBRE EL ALCANCE
+---------------------
+La búsqueda automática de residuos detectó además que las menciones normales a “apéndice” dentro de varios conjuros son referencias legítimas y no errores. No deben eliminarse.
+Zona de la verdad es el único caso detectado hasta ahora con un bloque masivo de contenido ajeno incorporado a la descripción.
+La auditoría completa del catálogo sigue pendiente; estos resultados corresponden a la revisión inicial y a la comprobación de las erratas oficiales identificadas.
