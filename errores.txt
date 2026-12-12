@@ -1,0 +1,75 @@
+AUDITORÍA DE ERRORES — COMPENDIO DE REGLAS
+===========================================
+
+Estado general
+--------------
+Auditoría en curso. No se han modificado los catálogos JSON.
+Los hallazgos se registran para corregirlos después de completar la revisión.
+Catálogo revisado en esta etapa: CONJUROS (data/spells.json).
+Cantidad de registros: 391.
+
+CONJUROS — HALLAZGOS
+
+[CONFIRMADO] 1. Esfera de llamas — escuela incorrecta
+- Campo: school.
+- Valor actual: Conjuración.
+- Problema: la escuela del conjuro está clasificada incorrectamente.
+- Valor correcto: Evocación.
+- Referencia: Manual del Jugador 2024, capítulo 7, conjuro Esfera de llamas.
+
+[CONFIRMADO] 2. Conjurar elemental — incremento de daño incorrecto
+- Campo: description.
+- Valor actual: “El daño aumenta en 2d8 por cada nivel por encima de 5”.
+- Valor correcto: “El daño aumenta en 1d8 por cada nivel por encima de 5”.
+- Referencia: Errata oficial del Player’s Handbook 2024, capítulo 7, Conjure Elemental.
+- Fuente: https://media.dndbeyond.com/compendium-images/errata/PHB-24/PHB-2024_v1.pdf
+
+[CONFIRMADO] 3. Conjurar feérico — incremento de daño incorrecto
+- Campo: description.
+- Valor actual: “El daño aumenta en 2d12 por cada nivel por encima de 6”.
+- Valor correcto: “El daño aumenta en 1d12 por cada nivel por encima de 6”.
+- Referencia: Errata oficial del Player’s Handbook 2024, capítulo 7, Conjure Fey.
+- Fuente: https://media.dndbeyond.com/compendium-images/errata/PHB-24/PHB-2024_v1.pdf
+
+[CONFIRMADO] 4. Conjurar elementales menores — incremento de daño incorrecto
+- Campo: description.
+- Valor actual: “El daño aumenta en 2d8 por cada nivel por encima de 4”.
+- Valor correcto: “El daño aumenta en 1d8 por cada nivel por encima de 4”.
+- Referencia: Errata oficial del Player’s Handbook 2024, capítulo 7, Conjure Minor Elementals.
+- Fuente: https://media.dndbeyond.com/compendium-images/errata/PHB-24/PHB-2024_v1.pdf
+
+[CONFIRMADO] 5. Dominar bestia — residuo de extracción
+- Campo: description.
+- Problema: termina con el texto ajeno “CAPÍTULO 7”.
+- Acción posterior: retirar únicamente el marcador, conservando el texto del conjuro.
+- Referencia: Manual del Jugador 2024, capítulo 7.
+
+[CONFIRMADO] 6. Rayo de hechicería — residuo de extracción
+- Campo: description.
+- Problema: termina con el texto ajeno “CAPÍTULO 7”.
+- Acción posterior: retirar únicamente el marcador, conservando el texto del conjuro.
+- Referencia: Manual del Jugador 2024, capítulo 7.
+
+[CONFIRMADO] 7. Orbe cromático — residuo de extracción
+- Campo: description.
+- Problema: aparece “CAPÍTULO 7” incrustado entre el primer párrafo y el resto de la descripción.
+- Acción posterior: retirar únicamente el marcador y conservar la separación correcta de párrafos.
+- Referencia: Manual del Jugador 2024, capítulo 7.
+
+[CONFIRMADO] 8. Zona de la verdad — contenido de otro catálogo mezclado
+- Campo: description.
+- Problema: después de la descripción del conjuro se ha añadido contenido ajeno que comienza con “APÉNDICE B / PERFILES DE CRIATURAS” y contiene perfiles de monstruos y entradas del glosario.
+- Acción posterior: reconstruir la descripción usando exclusivamente el texto del conjuro en el Manual del Jugador.
+- Referencia: Manual del Jugador 2024, conjuro Zone of Truth y apéndices.
+
+REVISIÓN PENDIENTE DEL CATÁLOGO
+-------------------------------
+La revisión de los 391 registros todavía no está terminada. Queda por cotejar individualmente:
+- Nivel, escuela, clases y etiquetas especiales.
+- Tiempo de lanzamiento, alcance, componentes y duración.
+- Texto completo de cada conjuro y sus efectos.
+- Mejoras al usar espacios de nivel superior.
+- Erratas oficiales aplicables a otros conjuros.
+- Integridad de los textos, traducción y posibles fragmentos de otros apartados.
+
+No considerar esta lista como auditoría exhaustiva ni corregir los JSON hasta terminar el cotejo.
