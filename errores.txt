@@ -474,3 +474,109 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE OBJETOS
 - Los perfiles de armas y armaduras básicas fueron contrastados con las tablas del Manual del jugador. Se encontraron discrepancias de maestría, munición y “Gran alcance” ya registradas en O19–O21.
 - El inventario de objetos sigue abierto por las 106 fichas con descripciones más cortas que rules.json y pendientes de clasificación individual (O26), además de los errores confirmados registrados en O1–O34.
 - No se ha modificado data/items.json ni data/rules.json.
+
+============================================================
+CATÁLOGO DE MONSTRUOS — ERRATAS OFICIALES
+============================================================
+
+[CONFIRMADO] M1. Ancient Red Dragon — uso de conjuros
+- Actual: “1/Day”.
+- Correcto: “1/Day Each”.
+- El límite diario se aplica por separado a cada conjuro indicado.
+
+[CONFIRMADO] M2. Ancient White Dragon — Carisma
+- Actual: CHA 14 (+4).
+- Correcto: CHA 18 (+4).
+
+[CONFIRMADO] M3. Arcanaloth — clase de armadura
+- Actual: AC 17.
+- Correcto: AC 18.
+
+[CONFIRMADO] M4. Balor — puntos de golpe
+- Actual: 300 (24d12 + 144).
+- Correcto: 287 (23d12 + 138).
+
+[CONFIRMADO] M5. Carrion Crawler — salvación de tentáculos paralizantes
+- Actual: Dexterity Saving Throw.
+- Correcto: Constitution Saving Throw.
+
+[CONFIRMADO] M6. Cloaker — texto de Attach
+- Actual: “the cloaker can’t make Bite attacks against other targets”.
+- Correcto: “the cloaker can’t make Attach attacks against other targets”.
+
+[CONFIRMADO] M7. Cultist Hierophant — lista de conjuros
+- Actual: incluye “Mage Armor (included in AC)”.
+- Correcto: retirar Mage Armor de la lista de conjuros.
+
+[CONFIRMADO] M8. Cyclops Sentry — nombre del arma
+- Actual: Greatclub en Multiattack y en el nombre de la acción.
+- Correcto: Stone Club en ambos lugares.
+
+[CONFIRMADO] M9. Death Knight — uso de conjuros
+- Actual: “2/Day”.
+- Correcto: “2/Day Each”.
+
+[CONFIRMADO] M10. Death Knight Aspirant — uso de conjuros
+- Actual: “1/Day”.
+- Correcto: “1/Day Each”.
+
+[CONFIRMADO] M11. Fomorian — nombre del arma
+- Actual: Greatclub en Multiattack y en el nombre de la acción.
+- Correcto: Stone Club en ambos lugares.
+
+[CONFIRMADO] M12. Galeb Duhr — iniciativa
+- Actual: Initiative +2 (17).
+- Correcto: Initiative +2 (12).
+
+[CONFIRMADO] M13. Giant Frog — bonificador de ataque de Bite
+- Actual: +4.
+- Correcto: +3.
+
+[CONFIRMADO] M14. Githyanki Warrior — uso de conjuros
+- Actual: “2/Day Each”.
+- Correcto: “2/Day”.
+
+[CONFIRMADO] M15. Goblin Boss — alcance de Shortbow
+- Actual: range 80/230 ft.
+- Correcto: range 80/320 ft.
+- La línea del PDF de erratas contiene una errata tipográfica en el valor anterior entre corchetes; el Changelog oficial de D&D Beyond confirma que el valor vigente es 80/320 ft.
+
+[CONFIRMADO] M16. Green Slaad — uso de conjuros
+- Actual: “1/Day”.
+- Correcto: “1/Day Each”.
+
+[CONFIRMADO] M17. Ice Devil — sentidos
+- Actual: Blindsight 60 ft. (unimpeded by magical Darkness), Darkvision 120 ft.
+- Correcto: Blindsight 120 ft.
+
+[CONFIRMADO] M18. Kraken — tamaño permitido en Fling
+- Actual: “a Large creature”.
+- Correcto: “a Large or smaller creature”.
+
+[CONFIRMADO] M19. Performer Legend — iniciativa
+- Actual: Initiative +10 (20).
+- Correcto: Initiative +9 (19).
+
+[CONFIRMADO] M20. Performer Maestro — iniciativa
+- Actual: Initiative +8 (18).
+- Correcto: Initiative +7 (17).
+
+[CONFIRMADO] M21. Priest — bonificador de ataque de Radiant Flame
+- Actual: +4.
+- Correcto: +5.
+
+[CONFIRMADO] M22. Pseudodragon — efecto de Sting
+- Actual: la inconsciencia solo se aplica con “Failure by 5 or More”.
+- Correcto: mientras el objetivo esté envenenado, también tiene el estado de inconsciente; este termina antes si recibe daño o una criatura a 5 pies emplea una acción para despertarlo.
+
+[CONFIRMADO] M23. Swarm of Lemures — puntuación de Destreza y tamaño de paso
+- Actual: DEX 8 y puede pasar por una abertura para una criatura Pequeña.
+- Correcto: DEX 7 y puede pasar por una abertura para una criatura Mediana.
+
+[CONFIRMADO] M24. Violet Fungus — iniciativa
+- Actual: Initiative −5 (10).
+- Correcto: Initiative −5 (5).
+
+Fuentes oficiales:
+- Errata del Monster Manual 2025: https://media.dndbeyond.com/compendium-images/errata/MM-25/MM-2025_v1.pdf
+- Changelog oficial de D&D Beyond: https://www.dndbeyond.com/changelog
