@@ -325,3 +325,26 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
 - items.json y rules.json solo contienen la versión básica.
 - Faltan en ambos catálogos las variantes mayor, superior y suprema.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, tabla “Pociones de curación”.
+
+[CONFIRMADO] O16. Bomba — descripción de otra sección
+- La descripción actual de items.json contiene el texto de “Granadas y lanzagranadas”, no el efecto propio de una bomba.
+- La Guía del Dungeon Master indica que se enciende y se arroja hasta 18 m; explota en una esfera de 1,5 m de radio y causa 3d6 de daño de fuego (TS de Destreza CD 12 para mitad).
+- rules.json sí contiene la regla correcta. La ficha de items.json debe sustituirse por ese texto.
+
+[CONFIRMADO] O17. Ocho armas de fuego — faltan perfiles de arma
+- items.json contiene descripciones genéricas y rules.json solo muestra tipo, precio y peso; ninguno de los dos catálogos contiene los perfiles de daño y propiedades de la tabla del Manual del Dungeon Master.
+- La tabla oficial de armas modernas y futuristas incluye:
+  Escopeta: 2d8 perforante; a dos manos; cargador de 2; alcance 9/27; munición bala.
+  Pistola semiautomática: 2d6 perforante; cargador de 15; alcance 15/45; munición bala.
+  Revólver: 2d8 perforante; cargador de 6; alcance 12/36; munición bala.
+  Rifle automático: 2d8 perforante; a dos manos; cargador de 30; alcance 24/72; munición bala; ráfaga.
+  Rifle de caza: 2d10 perforante; a dos manos; cargador de 5; alcance 24/72; munición bala.
+  Pistola láser: 3d6 radiante; cargador de 50; alcance 12/36; célula de energía.
+  Rifle de antimateria: 6d8 necrótico; a dos manos; cargador de 2; alcance 36/108; célula de energía.
+  Rifle láser: 3d8 radiante; a dos manos; cargador de 30; alcance 30/90; célula de energía.
+- También falta incorporar la información de las propiedades de cargador y ráfaga en el conjunto de reglas de armas.
+- Referencia: Guía del Dungeon Master 2024, capítulo 3, tabla de armas modernas y futuristas.
+
+[REVISADO — SIN ERROR DETECTADO] Explosivos distintos de Bomba
+- Dinamita (barra), Granada de fragmentación, Granada de humo, Lanzagranadas, Pólvora (barril) y Pólvora (cuerno) conservan sus efectos en las fichas y coinciden con el texto del manual.
+- No deben confundirse con el error específico de Bomba (O16).
