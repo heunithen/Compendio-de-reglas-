@@ -620,3 +620,24 @@ REVISIÓN ESTRUCTURAL Y DE EXTRACCIÓN — MONSTRUOS
 - El statblock aparece dos veces en el manual: como ejemplo en la página impresa 5 (PDF 8) y como entrada real en la página impresa 314 (PDF 317).
 - monsters.json usa 8/5 en los campos pdfPage y printedPage, mientras sourceReferences conserva ambas ubicaciones.
 - El contenido del statblock coincide; no falta la criatura. Se debe decidir si la referencia principal debe apuntar a la entrada real y mantener la página del ejemplo como referencia secundaria.
+
+============================================================
+CATÁLOGO DE RASGOS — AUDITORÍA
+============================================================
+
+[CONFIRMADO] T1. Hechicero — Hechicería de magia salvaje — Sobrecarga domada
+- La descripción de traits.json contiene solo 12 resultados de la tabla “Sobrecarga de magia salvaje”, hasta el rango 45–48.
+- El Manual del jugador contiene 25 filas para una tirada de 1d100.
+- Faltan 13 filas: los rangos 49–52, 53–56, 57–60 y todos los rangos desde 61–64 hasta 97–00.
+- La ficha debe incorporar las 13 filas restantes del manual. La tabla incompleta impide usar correctamente el rasgo.
+
+[REVISADO — SIN ERROR DETECTADO] Integridad de rasgos
+- 417 registros, todos con nombre, categoría, descripción y fuente.
+- No hay nombres duplicados ni descripciones vacías.
+- 179 registros de Rasgos de clase y 238 de Rasgos de subclase.
+- Los 12 personajes/clases están representados.
+- Los 417 nombres se localizaron en el Manual del jugador.
+- Se compararon las 29 tablas incluidas en los rasgos con las tablas del manual. 28 coinciden en cantidad de filas; la única diferencia es la tabla incompleta de T1.
+- Las diferencias de texto en Arcanum místico, Acción súbita, Indómito, Errante feérico, Embaucador arcano y Golpe astuto se deben a que el catálogo separa progresiones por nivel o representa tablas que el manual distribuye entre páginas; no se marcaron como errores.
+
+No se modificó data/traits.json.
