@@ -493,11 +493,10 @@ HALLAZGOS ADICIONALES DE OBJETOS
 - Deben añadirse como objetos o vehículos con sus datos completos del manual.
 
 [CONFIRMADO] O36. Tabla de monturas incompleta
-- La tabla “Monturas y otros animales” incluye el Pony, pero no existe una ficha del Pony en items.json ni en rules.json. Solo aparece como criatura en monsters.json.
-- Los registros de Caballo de guerra, Caballo de monta, Caballo de tiro, Camello, Elefante, Mastín y Mula sí existen como objetos, pero no conservan la capacidad de carga indicada en la tabla.
+- Las ocho monturas de la tabla del Manual del jugador sí tienen ficha en items.json, incluida “Poni”; se descarta la sospecha inicial de que faltara esa montura.
+- Las fichas de Caballo de guerra, Caballo de monta, Caballo de tiro, Camello, Elefante, Mastín, Mula y Poni no conservan la capacidad de carga indicada en la tabla.
 - Falta además la regla de Barda: la armadura para monturas cuesta cuatro veces el precio de la armadura equivalente y pesa el doble.
-- Deben incorporarse la ficha del Pony, las capacidades de carga de las monturas y la regla de Barda.
-
+- Deben incorporarse las capacidades de carga y la regla de Barda.
 [CONFIRMADO] O37. Cubo — falta la ficha correspondiente en rules.json
 - items.json contiene el objeto Cubo (Equipo, 5 pc, 1 kg), procedente del Manual del jugador.
 - No existe una entrada con ese nombre en rules.json, aunque los otros 566 objetos sí tienen correspondencia.
@@ -656,6 +655,11 @@ VERIFICACIÓN DE ERRATAS Y FORMATO DE LOS STATBLOCKS
 - No hay nombres duplicados ni campos principales vacíos.
 - Fuentes: 194 registros del Manual del jugador y 373 de la Guía del Dungeon Master.
 - La revisión de integridad no descarta los errores de contenido, truncamientos y omisiones detallados en O1–O43.
+
+[CONFIRMADO] O45. Cinco registros están clasificados como “Vehículo y transporte” sin ser vehículos
+- “Alimento por día” y “Estabulado por día” son suministros o servicios, no vehículos.
+- “De monta”, “Exótica” y “Militar” son sillas de montar, no vehículos.
+- En items.json los cinco registros usan el tipo “Vehículo y transporte”. Deben reclasificarse en categorías coherentes con su función cuando se normalice la taxonomía.
 
 CATÁLOGO DE MONSTRUOS — ERRATAS OFICIALES
 ============================================================
