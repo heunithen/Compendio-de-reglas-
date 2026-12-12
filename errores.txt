@@ -1250,3 +1250,53 @@ Resultado acumulado de O26:
 - Quedan 46 nombres de O26 por clasificar.
 
 No se modificaron data/items.json ni data/rules.json.
+
+
+
+CLASIFICACIÓN INDIVIDUAL DE O26 — QUINTA TANDA
+------------------------------------------------
+
+Se cotejaron los siguientes quince objetos con items.json y rules.json, contrastando las diferencias mecánicas con la Guía del Dungeon Master:
+
+[CONFIRMADO — MISMO HALLAZGO O33] Negrarma; Oleaje; Piedra Ioun; Rotundo
+- Negrarma: faltan inmunidad a los estados de asustado y hechizado, visión ciega, Acelerar, Devorar alma, consciencia, personalidad y métodos de destrucción.
+- Oleaje: faltan adaptación subacuática, ventaja en iniciativa, globo de invulnerabilidad, Orden acuática, consciencia, personalidad y destrucción.
+- Piedra Ioun: faltan las reglas de protección mientras orbitan, guardarlas, la caída al terminar la sintonización y las propiedades específicas de cada tipo de piedra.
+- Rotundo: faltan Arma arrojadiza, Onda sísmica, Percepción sobrenatural, consciencia, personalidad y destrucción.
+- Los cuatro objetos ya están incluidos en O33.
+
+[CONFIRMADO — MISMO HALLAZGO O40] Ojo de bruja; Pergamino de conjuro; Pergamino de invocar titán; Poción de entendimiento; Silla de monta del caballero
+- Ojo de bruja: falta Sensor del aquelarre, que permite a las sagas creadoras ver a través del ojo.
+- Pergamino de conjuro: faltan la tabla de nivel, rareza, CD y bonificador de ataque, además de la regla para copiar un conjuro de mago a un libro de conjuros.
+- Pergamino de invocar titán: falta la tabla de 1d100 que determina el titán y la condición especial para invocar al Kraken.
+- Poción de entendimiento: falta el efecto de entender idiomas durante 1 hora.
+- Silla de monta del caballero: falta la desventaja en las tiradas de ataque contra la montura.
+- Los cinco casos ya están registrados en O40.
+
+[CONFIRMADO — MISMO HALLAZGO O39] Orbe de los dragones; Portal cúbico
+- Orbe de los dragones: faltan las reglas de control, la tabla de conjuros y cargas, la llamada telepática a dragones, las propiedades aleatorias y la destrucción.
+- Portal cúbico: faltan los conjuros Desplazamiento entre planos y Portal.
+- Ambos casos ya están registrados en O39.
+
+[CONFIRMADO — MISMO HALLAZGO O41] Polvo de estornudar y atragantarse; Polvo de sequedad
+- Polvo de estornudar y atragantarse: faltan incapacitación, asfixia, salvaciones repetidas y las formas de terminar el efecto.
+- Polvo de sequedad: falta el uso contra elementales compuestos principalmente de agua y el daño necrótico de 10d6.
+- Ambos casos ya están registrados en O41.
+
+[CONFIRMADO — MISMO HALLAZGO O5] Poción de longevidad
+- Falta el efecto de reducir la edad física en 1d6 + 6 años, hasta un mínimo de 13, y la probabilidad acumulativa del 10 % de envejecer 1d6 + 6 años al beber pociones posteriores.
+- Ya está registrado en O5.
+
+[CONFIRMADO — MISMOS HALLAZGOS O28, O29 y O30/O41] Poción de entendimiento; Poción de leer mentes; Poción de fuerza de gigante
+- Poción de entendimiento: efecto de entender idiomas durante 1 hora, ya incluido en O28.
+- Poción de leer mentes: faltan duración de 10 minutos y ausencia de concentración, ya incluido en O29.
+- Poción de fuerza de gigante: falta la tabla de puntuaciones de Fuerza y rarezas, ya incluido en O30 y O41.
+- No se duplican estos errores.
+
+Resultado acumulado de O26:
+- 75 de los 106 nombres clasificados.
+- No se añaden hallazgos nuevos en esta tanda.
+- Los quince objetos presentan omisiones ya registradas en O5, O28–O30, O33 y O39–O41.
+- Quedan 31 nombres de O26 por clasificar.
+
+No se modificaron data/items.json ni data/rules.json.
