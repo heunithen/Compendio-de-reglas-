@@ -129,7 +129,7 @@ Se compararon los campos estructurales de los 391 registros con los encabezados 
 - La escuela Conjuración del catálogo coincide con la clasificación del Manual del Jugador 2024.
 - Se descarta expresamente la sospecha inicial de escuela incorrecta.
 
-[REVISADO — SIN ERROR DETECTADO] Conjurar elemental, Conjurar feérico y Conjurar elementales menores
+[REVISADO — ERRATA CONFIRMADA] Conjurar elemental, Conjurar feérico y Conjurar elementales menores
 - Sus incrementos de daño de 2d8, 2d12 y 2d8 respectivamente sí son errores según la errata oficial, y ya están registrados arriba como hallazgos confirmados que deben cambiarse a 1d8, 1d12 y 1d8.
 
 [REVISADO — SIN ERROR DETECTADO] Conjurar seres del bosque
@@ -810,7 +810,7 @@ CATÁLOGO DE RASGOS — AUDITORÍA
 - 417 registros, todos con nombre, categoría, descripción y fuente.
 - No hay nombres duplicados ni descripciones vacías.
 - 179 registros de Rasgos de clase y 238 de Rasgos de subclase.
-- Los 12 personajes/clases están representados.
+- Las 12 clases están representadas.
 - Los 417 nombres se localizaron en el Manual del jugador.
 - Se compararon las 29 tablas incluidas en los rasgos con las tablas del manual. 28 coinciden en cantidad de filas; la única diferencia es la tabla incompleta de T1.
 - Las diferencias de texto en Arcanum místico, Acción súbita, Indómito, Errante feérico, Embaucador arcano y Golpe astuto se deben a que el catálogo separa progresiones por nivel o representa tablas que el manual distribuye entre páginas; no se marcaron como errores.
