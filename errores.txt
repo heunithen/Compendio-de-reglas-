@@ -776,3 +776,15 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - rules.json asigna una maestría a cada arma, pero no contiene las definiciones de ninguna de estas ocho propiedades.
 - Sin esas definiciones, el nombre que aparece en la ficha de un arma no explica qué efecto produce.
 - Deben incorporarse las ocho reglas con los nombres oficiales del manual. Esta omisión se suma a las discrepancias de traducción de nombres registradas en O19.
+
+[CONFIRMADO] O35. Faltan vehículos acuáticos y aéreos de la tabla del Manual del jugador
+- La tabla “Vehículos acuáticos y aéreos” incluye Barcaza, Galera, Navío, Velero, Dirigible y Aeronave.
+- Ninguno de estos seis vehículos tiene una ficha equivalente en items.json ni en rules.json.
+- El catálogo solo contiene vehículos terrestres básicos y un Bote plegable mágico; no conserva las estadísticas, velocidades, capacidad de carga ni datos de tripulación de los vehículos de la tabla.
+- Deben añadirse como objetos o vehículos con sus datos completos del manual.
+
+[CONFIRMADO] O36. Tabla de monturas incompleta
+- La tabla “Monturas y otros animales” incluye el Pony, pero no existe una ficha del Pony en items.json ni en rules.json. Solo aparece como criatura en monsters.json.
+- Los registros de Caballo de guerra, Caballo de monta, Caballo de tiro, Camello, Elefante, Mastín y Mula sí existen como objetos, pero no conservan la capacidad de carga indicada en la tabla.
+- Falta además la regla de Barda: la armadura para monturas cuesta cuatro veces el precio de la armadura equivalente y pesa el doble.
+- Deben incorporarse la ficha del Pony, las capacidades de carga de las monturas y la regla de Barda.
