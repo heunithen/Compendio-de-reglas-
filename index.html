@@ -278,16 +278,16 @@ function metaFor(x){
  const cl=getClassAndLevel(x),sub=(x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();if(cl.className)bits.push(cl.className);if(sub)bits.push(sub);if(cl.level!==null)bits.push('Nivel '+cl.level);return [...new Set(bits)];
 }
 function normaliseLines(value){
- const raw=String(value||'').replace(/\\r/g,'').split('\\n');
+ const raw=String(value||'').replace(/\r/g,'').split('\n');
  const blocks=[];let current='';
- const isList=line=>/^(?:[•●▪◦*-]|\\d+[.)])\\s+/.test(line);
- const isHeading=line=>/^[A-ZÁÉÍÓÚÜÑ0-9][A-ZÁÉÍÓÚÜÑ0-9 \/’'()-]{2,}$/.test(line)&&line.length<70;
- const isField=line=>/^(?:Clase|Subclase|Nivel|Tipo|Precio|Peso|Rareza|Requisito|Lanzamiento|Alcance|Componentes|Duración|Objetivo|Área|Salvación|Daño|Éxito|Fallo|Fracaso|CD|Prueba|Ataque|Defensa)\\s*:/i.test(line);
+ const isList=line=>/^(?:[•●▪◦*-]|\d+[.)])\s+/.test(line);
+ const isHeading=line=>/^[A-ZÁÉÍÓÚÜÑ0-9][A-ZÁÉÍÓÚÜÑ0-9 /’'()-]{2,}$/.test(line)&&line.length<70;
+ const isField=line=>/^(?:Clase|Subclase|Nivel|Tipo|Precio|Peso|Rareza|Requisito|Lanzamiento|Alcance|Componentes|Duración|Objetivo|Área|Salvación|Daño|Éxito|Fallo|Fracaso|CD|Prueba|Ataque|Defensa)\s*:/i.test(line);
  const flush=()=>{if(current.trim())blocks.push({type:'text',text:current.trim()});current='';};
  for(let line of raw){
   line=line.trim();
   if(!line){flush();continue;}
-  if(isList(line)){flush();blocks.push({type:'list',text:line.replace(/^(?:[•●▪◦*-]|\\d+[.)])\\s+/,'').trim(),ordered:/^\\d+[.)]/.test(line)});continue;}
+  if(isList(line)){flush();blocks.push({type:'list',text:line.replace(/^(?:[•●▪◦*-]|\d+[.)])\s+/,'').trim(),ordered:/^\d+[.)]/.test(line)});continue;}
   if(isHeading(line)){flush();blocks.push({type:'heading',text:line});continue;}
   if(isField(line)){flush();blocks.push({type:'field',text:line});continue;}
   if(current){
@@ -300,8 +300,8 @@ function normaliseLines(value){
 }
 function inlineRich(value){
  let out=esc(value);
- out=out.replace(/\\b(Éxito crítico|Éxito|Fallo|Fracaso|Ataque|Salvación|Prueba de característica|Tirada de ataque|Daño|Alcance|Duración|Componentes|Lanzamiento)\\b/gi,'<strong>$1</strong>');
- out=out.replace(/\\b(CD\\s*\\d+|\\d+d\\d+(?:\\s*[+-]\\s*\\d+)?)\\b/g,'<strong>$1</strong>');
+ out=out.replace(/\b(Éxito crítico|Éxito|Fallo|Fracaso|Ataque|Salvación|Prueba de característica|Tirada de ataque|Daño|Alcance|Duración|Componentes|Lanzamiento)\b/gi,'<strong>$1</strong>');
+ out=out.replace(/\b(CD\s*\d+|\d+d\d+(?:\s*[+-]\s*\d+)?)\b/g,'<strong>$1</strong>');
  return out;
 }
 function paragraphs(value){
@@ -315,27 +315,27 @@ function paragraphs(value){
   closeList();
   if(block.type==='heading')html+='<h4>'+esc(block.text)+'</h4>';
   else if(block.type==='field'){
-   const m=block.text.match(/^([^:]{1,35}:)\\s*(.*)$/);
+   const m=block.text.match(/^([^:]{1,35}:)\s*(.*)$/);
    html+='<p class="text-field"><strong>'+esc(m?.[1]||'')+'</strong> '+inlineRich(m?.[2]||block.text)+'</p>';
   }else html+='<p>'+inlineRich(block.text)+'</p>';
  }
  closeList();return html;
 }
 function statBlockHTML(value){
- const lines=String(value||'').replace(/\\r/g,'').split('\\n').map(v=>v.trim()).filter(Boolean);
+ const lines=String(value||'').replace(/\r/g,'').split('\n').map(v=>v.trim()).filter(Boolean);
  const sections=new Set(['TRAITS','ACTIONS','BONUS ACTIONS','REACTIONS','LEGENDARY ACTIONS','MYTHIC ACTIONS']);
  const statStart=/^(?:AC |HP |Speed |Initiative |STR |DEX |CON |INT |WIS |CHA |Skills |Senses |Languages |CR |Saving Throws |Damage |Condition )/i;
  const entries=[];let current='';
  const flush=()=>{if(current){entries.push(current);current='';}};
  for(const line of lines){
   if(sections.has(line.toUpperCase())){flush();entries.push('§'+line);continue;}
-  if(!current||statStart.test(line)||/^[A-Z][A-Za-z' -]{1,45}\\.\\s/.test(line)){flush();current=line;}
+  if(!current||statStart.test(line)||/^[A-Z][A-Za-z' -]{1,45}\.\s/.test(line)){flush();current=line;}
   else current+=' '+line;
  }
  flush();
  return entries.map(line=>{
   if(line.startsWith('§'))return '<div class="stat-section">'+esc(line.slice(1))+'</div>';
-  const m=line.match(/^([^.;:]{2,55}\\.)\\s*(.*)$/);
+  const m=line.match(/^([^.;:]{2,55}\.)\s*(.*)$/);
   if(m&&!statStart.test(line))return '<div class="stat-line"><strong>'+esc(m[1])+'</strong> '+inlineRich(m[2])+'</div>';
   return '<div class="stat-line">'+inlineRich(line)+'</div>';
  }).join('');
