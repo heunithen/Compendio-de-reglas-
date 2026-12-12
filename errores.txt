@@ -851,3 +851,30 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
   • Varita de telaraña: faltan la recuperación de 1d6 + 1 cargas y la posible destrucción al gastar la última carga.
   • Vela de invocación: falta la opción de lanzar portal, que destruye la vela, y la tabla que determina el Plano Exterior de destino.
 - Las reglas completas están disponibles en rules.json y deben recuperarse de la Guía del Dungeon Master antes de corregir items.json.
+
+[CONFIRMADO] O39. Veintitrés objetos mágicos — faltan efectos y reglas de uso en items.json
+- La comparación con las fichas completas de rules.json confirma que items.json corta la descripción antes de terminar. El contenido omitido es mecánico:
+  • Anillo de estrellas fugaces: falta la tabla de daño de esferas de rayos y las propiedades Estrellas fugaces y Fuego feérico.
+  • Anillo de invocar djinns: falta que el djinn no puede volver a invocarse durante 24 horas y que el anillo deja de ser mágico si el djinn muere.
+  • Arco juramentado: faltan ventaja contra el enemigo jurado, ignorar cobertura media y tres cuartos, ignorar desventaja por alcance largo, 3d6 de daño adicional y desventaja contra otros objetivos.
+  • Bandas de hierro de Bilarro: faltan la prueba de Fuerza (Atletismo) CD 20 para romperlas, el bloqueo de intentos fallidos durante 24 horas y la recuperación al siguiente amanecer.
+  • Bastón de impacto: falta la recuperación diaria de 1d6 + 4 cargas y la posibilidad de perder la magia al gastar la última carga.
+  • Bastón de la pitón: faltan la acción adicional para recuperar la forma de bastón, el tiempo de espera, la destrucción si la serpiente muere y la recuperación de todos sus puntos de golpe al revertirse.
+  • Bastón de la víbora: faltan CA 15, 20 PG, inmunidades, la posibilidad de atacar a la cabeza y la destrucción si llega a 0 PG.
+  • Bolsa de contención: falta la interacción con agujero portátil, morral práctico de Heward y otros espacios extradimensionales, que puede abrir un portal al Plano Astral.
+  • Bolsa de trucos: faltan el comportamiento y control de la criatura invocada, el límite de tres extracciones por día y las tres tablas de criaturas.
+  • Cubo de fuerza: falta la tabla de seis caras, con los conjuros que puede lanzar y su coste en cargas.
+  • Cuerda de escalada: faltan el anudado, la reducción de longitud, la ventaja al escalar, CA, PG, regeneración y destrucción.
+  • Cuerda enredadora: faltan la prueba para escapar, la reacción para recuperar la cuerda, CA, PG, regeneración y destrucción.
+  • Filo de la fortuna: falta repetir una prueba con d20 fallida, usar el nuevo resultado y recuperar la propiedad al amanecer.
+  • Martillo de rayos: falta la propiedad Matagigantes, el efecto de Azote de gigantes y el aumento de Fuerza.
+  • Orbe de los dragones: faltan las reglas para controlar el orbe, su tabla de conjuros, la llamada telepática a dragones, las propiedades aleatorias y la forma de destruirlo.
+  • Portal cúbico: faltan Desplazamiento entre planos y Portal, que permiten transportar criaturas o abrir un acceso al plano conectado con una cara.
+  • Sombrero de las alimañas: faltan el comportamiento del animal invocado, su desaparición tras 1 hora o al llegar a 0 PG y la recuperación diaria de cargas.
+  • Talismán de cerrar heridas: falta convertir una tirada de salvación contra muerte fallida de 9 o menos en un 10.
+  • Talismán del mal definitivo: falta el efecto de la grieta que puede destruir al objetivo, el daño si supera la salvación y la destrucción del talismán al gastar la última carga.
+  • Varita de atadura: falta la tabla de conjuros, la recuperación diaria de cargas y la posible destrucción al gastar la última carga.
+  • Varita de pirotecnia: falta la duración de la luz y la recuperación/destrucción de cargas.
+  • Polvo de estornudar y atragantarse: falta la incapacitación, la asfixia, las salvaciones repetidas al final de cada turno y la forma de terminar el efecto.
+  • Polvo de sequedad: falta su uso contra elementales compuestos principalmente de agua y el daño necrótico de 10d6.
+- Las reglas completas están presentes en rules.json; deben recuperarse al corregir items.json.
