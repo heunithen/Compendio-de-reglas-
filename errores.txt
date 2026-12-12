@@ -715,3 +715,11 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - Todas tienen marcador de cierre y la cantidad de filas coincide con las tablas del manual.
 - No se detectaron tablas truncadas en rules.json en esta comprobación.
 - El problema es de presentación: si los marcadores se muestran como texto, la tabla no se lee correctamente. Deben renderizarse como tablas reales o almacenarse en una estructura de datos separada.
+
+[CONFIRMADO] R10. Sesenta objetos tienen la fuente equivocada en rules.json
+- Se comparó el campo source de los 566 objetos que aparecen en items.json y rules.json.
+- 60 objetos están marcados en items.json como procedentes de la Guía del Dungeon Master, pero en rules.json aparecen como procedentes del Manual del jugador 2024.
+- Registros afectados:
+  Anillo de escudo mental; Arma +1, +2 o +3; Arma adamantina; Arma de advertencia; Arma de plata; Arma feroz; Arma lanzaconjuro; Armadura +1, +2 o +3; Armadura adamantina; Armadura de invulnerabilidad; Armadura de marinero; Armadura de mithral; Armadura de placas de etereidad; Armadura de placas enana; Armadura de quita y pon; Armadura de rescoldos; Armadura de resistencia; Armadura de vulnerabilidad; Armadura demoníaca; Armadura lanzaconjuro; Armadura resplandeciente; Broche escudo; Cota de escamas de dragón; Daga de la ponzoña; Escudo +1, +2 o +3; Escudo animado; Escudo atrapaflechas; Escudo centinela; Escudo de atraer proyectiles; Escudo de caballero; Escudo de guarda contra conjuros; Escudo expresivo; Espada danzarina; Espada de hoja afilada; Espada de Kas; Espada de la respuesta; Espada de la venganza; Espada hiriente; Espada ladrona de vida; Espada solar; Espada tocada por la luna; Espada vorpal; Hacha berserker; Hacha de los señores enanos; Hacha de verdugo; Jabalina del relámpago; Maza castigadora; Maza del terror; Maza disruptiva; Munición +1, +2 o +3; Munición asesina; Munición poderosa; Escopeta; Pistola semiautomática; Revólver; Rifle automático; Rifle de caza; Pistola láser; Rifle de antimateria; Rifle láser.
+- La fuente correcta en rules.json debe ser “Guía del Dungeon Master 2024”, igual que en items.json.
+- El problema afecta a metadatos de procedencia, no al texto de las reglas.
