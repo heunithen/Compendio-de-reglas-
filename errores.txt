@@ -913,6 +913,7 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - La fuente correcta en rules.json debe ser “Guía del Dungeon Master 2024”, igual que en items.json.
 - El problema afecta a metadatos de procedencia, no al texto de las reglas.
 
+- Verificación independiente: los 60 nombres aparecen en la Guía del Dungeon Master y no aparecen en el Manual del jugador. Por tanto, el campo source de items.json es correcto y el de rules.json es el que debe corregirse.
 [CONFIRMADO] R12. Faltan seis tablas fundamentales del capítulo “Cómo jugar”
 - Las entradas de rules.json contienen definiciones breves, pero no incluyen estas tablas del Manual del jugador:
   • Modificadores por característica: 16 filas, de puntuación 1 a 30.
