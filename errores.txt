@@ -950,7 +950,7 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
 - En estos casos, el texto completo está en rules.json y debe recuperarse desde la fuente del manual al corregir items.json.
 
 [CONFIRMADO] O42. Cadena de pociones desplazada y otras fichas truncadas
-- Siete fichas de pociones contienen el texto de la poción siguiente, lo que provoca que el nombre y el efecto no correspondan:
+- Seis fichas de pociones contienen el texto de la poción siguiente, lo que provoca que el nombre y el efecto no correspondan. La séptima ficha revisada, Poción de invisibilidad, sí está correctamente asignada:
   • Poción de heroísmo: contiene el texto de Poción de invisibilidad. Falta el efecto correcto: 10 PG temporales y bendición durante 1 hora.
   • Poción de respirar bajo el agua: contiene el texto de Poción de trepar. Falta poder respirar bajo el agua durante 24 horas.
   • Poción de trepar: contiene el texto de Poción de velocidad. Falta velocidad trepando igual a la velocidad normal durante 1 hora y ventaja en Atletismo para trepar.
