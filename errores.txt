@@ -113,10 +113,10 @@ Se compararon los campos estructurales de los 391 registros con los encabezados 
 - Dos diferencias menores de redacción en componentes aparecen tanto en el JSON como en el texto del manual: “un viruta de raíz de regaliz” (Acelerar) y “un cofre de unas dimensiones...” (Cofre oculto de Leomund). Se dejan anotadas como posibles erratas de traducción del propio manual, no como errores exclusivos del catálogo.
 - La búsqueda inicial que marcó diferencias de tiempo de lanzamiento en conjuros con reacciones y acciones adicionales se debió a que esos campos ocupan varias líneas en el manual; no son discrepancias.
 
-[PENDIENTE DE VERIFICACIÓN] Sanctasanctórum privado de Mordenkainen
-- El registro existe en el catálogo con nivel 4, Abjuración, mago, lanzamiento de 10 minutos, alcance 36 m y duración 24 horas.
-- En el archivo de texto del Manual del Jugador aparece en la tabla de conjuros, pero no se localizó su descripción completa en el texto extraído.
-- No se marca como error: falta cotejar el cuerpo de la descripción con una fuente oficial completa.
+[REVISADO — SIN ERROR DETECTADO] Sanctasanctórum privado de Mordenkainen
+- La búsqueda inicial no encontró el encabezado porque el nombre está partido en dos líneas en el manual.
+- Al revisar la página PDF 333, se encontró el texto completo.
+- Nivel 4, Abjuración, mago, lanzamiento de 10 minutos, alcance 36 m, componentes, duración de 24 horas y descripción coinciden con el manual.
 
 [CONFIRMADO] 9. Orbe cromático — marcador de página incrustado
 - Campo: description.
@@ -141,3 +141,18 @@ Fuentes oficiales para las comprobaciones de erratas:
 Estado del catálogo
 -------------------
 La auditoría de conjuros continúa abierta. Los campos estructurales se han cotejado en esta pasada; todavía falta una comparación completa del texto de efecto de cada conjuro, incluyendo alcance de las reglas, tiradas, objetivos, daños, condiciones, duración efectiva y escalado. No se declara terminado el catálogo.
+
+COMPARACIÓN DE DESCRIPCIONES CON EL MANUAL
+------------------------------------------
+Se realizó una comparación automatizada de las descripciones de los 391 conjuros con el texto del manual, respetando las páginas PDF de cada registro y los saltos de página.
+
+- No se detectaron otras descripciones con contenido ajeno, duplicado o ausente aparte de Zona de la verdad.
+- Los únicos marcadores de capítulo incrustados en descripciones son los de Dominar bestia, Orbe cromático y Rayo de hechicería, ya registrados.
+- Las diferencias detectadas inicialmente en Caldero burbujeante de Tasha, Mensaje y Reparar se deben a que el manual introduce marcadores de cambio de página entre frases. El texto del catálogo conserva correctamente esas frases y no requiere cambios.
+- Salto y Sanctasanctórum privado de Mordenkainen también se comprobaron completos; ambos coinciden con el manual.
+- Las referencias legítimas al apéndice B en Animar a los muertos, Corcel fantasma, Dedo de la muerte, Encontrar familiar y Polimorfar no son contaminación y deben conservarse.
+
+Resultado provisional de esta pasada:
+- 391 registros presentes, sin nombres duplicados.
+- Los campos principales se cotejaron contra el manual; no se encontraron discrepancias de nivel, escuela, clases, lanzamiento, alcance, componentes o duración, salvo los errores de escalado ya identificados por errata oficial.
+- La revisión semántica de cada efecto y de todas las interacciones de reglas todavía debe completarse antes de cerrar el catálogo.
