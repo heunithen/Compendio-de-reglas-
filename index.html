@@ -151,7 +151,7 @@ function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function getClassAndLevel(x){const d=x.description||'';const cm=d.match(/Clase:\s*([^\n]+)/i),lm=d.match(/Nivel:\s*(\d+)/i);return {className:cm?.[1]?.trim()||'',level:lm?Number(lm[1]):null};}
 function categoryRecords(id){
  if(id==='all')return Object.entries(catalogs).flatMap(([key,arr])=>arr.map(x=>({...x,_section:key})));
- const arr=catalogs[id]||[];
+ const arr=id==='combat'?(catalogs.general||[]):(catalogs[id]||[]);
  if(id==='general')return arr.filter(x=>!combatRuleCategories.has(x.category));
  if(id==='combat')return arr.filter(x=>combatRuleCategories.has(x.category));
  return arr.map(x=>({...x,_section:id}));
@@ -203,7 +203,7 @@ async function loadCatalogs(){
   const ids=['general','traits','spells','items','monsters'];
   const results=await Promise.all(ids.map(async id=>{const response=await fetch(paths[id]);if(!response.ok)throw new Error('No se pudo cargar '+paths[id]);return [id,await response.json()];}));
   for(const [id,data] of results)catalogs[id]=data;
-  catalogs.combat=catalogs.general;$('dataStatus').textContent='Catálogos cargados';
+  $('dataStatus').textContent='Catálogos cargados';
  }catch(error){$('dataStatus').textContent='Error al cargar datos';$('entries').innerHTML='<div class="data-error">No se pudieron cargar los catálogos. Comprueba la conexión o vuelve a intentarlo.</div>';console.error(error);}
 }
 loadCatalogs();
