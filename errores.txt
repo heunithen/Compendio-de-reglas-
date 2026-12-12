@@ -1300,3 +1300,49 @@ Resultado acumulado de O26:
 - Quedan 31 nombres de O26 por clasificar.
 
 No se modificaron data/items.json ni data/rules.json.
+
+
+
+CLASIFICACIÓN INDIVIDUAL DE O26 — SEXTA TANDA
+------------------------------------------------
+
+Se cotejaron los siguientes quince objetos con items.json y rules.json:
+
+[CONFIRMADO — MISMO HALLAZGO O38] Sombrero de hechicería; Túnica de los ojos; Túnica del archimago; Vara de la absorción; Varita de dirección
+- Sombrero de hechicería: falta la propiedad para intentar lanzar un truco de mago desconocido mediante una prueba de Inteligencia (Conocimiento arcano) CD 10.
+- Túnica de los ojos: faltan la ventaja en Percepción basada en la vista y el efecto de ceguera provocado por los conjuros luz y luz del día.
+- Túnica del archimago: faltan la CA base de 15 + Destreza, el +2 a la CD y al ataque de conjuros, y la ventaja en salvaciones contra magia.
+- Vara de la absorción: faltan las reglas para dejar de absorber al alcanzar 50 niveles, convertir la energía almacenada en espacios de conjuro y determinar qué ocurre al agotarla.
+- Varita de dirección: faltan el alcance audible de 36 m, la recuperación diaria de cargas y la posible destrucción al gastar la última.
+- Los cinco objetos ya están registrados en O38.
+
+[CONFIRMADO — MISMO HALLAZGO O39] Sombrero de las alimañas; Talismán de cerrar heridas; Talismán del mal definitivo; Varita de atadura
+- Sombrero de las alimañas: faltan el comportamiento animal de la criatura, su desaparición tras 1 hora o al llegar a 0 PG y la recuperación diaria de cargas.
+- Talismán de cerrar heridas: falta convertir una tirada de salvación contra muerte fallida de 9 o menos en un 10.
+- Talismán del mal definitivo: faltan la grieta que puede destruir al objetivo, el daño psíquico si supera la salvación y la destrucción del talismán al gastar la última carga.
+- Varita de atadura: faltan la recuperación diaria de 1d6 + 1 cargas y la posible destrucción al gastar la última.
+- Los cuatro objetos ya están registrados en O39.
+
+[CONFIRMADO — MISMO HALLAZGO O40] Tablero de espiritismo; Tomo de la lengua detenida; Varita de parálisis
+- Tablero de espiritismo: falta la tabla de conjuros Augurio y Comunión, con sus costes en cargas.
+- Tomo de la lengua detenida: faltan las reglas para retirar la lengua, borrar permanentemente los conjuros y recibir mensajes crípticos de Vecna.
+- Varita de parálisis: faltan la recuperación diaria de 1d6 + 1 cargas y la posible destrucción al gastar la última.
+- Los tres objetos ya están registrados en O40.
+
+[CONFIRMADO — MISMO HALLAZGO O33] Sombrero de múltiples conjuros; Túnica de objetos útiles; Varita de las maravillas
+- Sombrero de múltiples conjuros: faltan la propiedad para intentar lanzar conjuros desconocidos de nivel 1 o superior, la prueba de Conocimiento arcano y la tabla de efectos aleatorios si falla.
+- Túnica de objetos útiles: faltan los parches iniciales y la tabla de 1d100 que determina los parches adicionales.
+- Varita de las maravillas: falta la tabla completa de efectos de 1d100.
+- Los tres objetos ya están incluidos en O33.
+
+[REVISADO — SIN OMISIÓN MECÁNICA NUEVA] Los quince casos de esta tanda ya estaban contemplados en O33, O38, O39 u O40. No se crean registros duplicados.
+
+Resultado acumulado de O26:
+- 90 de los 106 objetos declarados clasificados.
+- No se añaden hallazgos nuevos en esta tanda.
+- Quedan 16 objetos según el total declarado en O26.
+
+OBSERVACIÓN SOBRE EL INVENTARIO O26
+- La lista de nombres publicada bajo O26 contiene actualmente 102 nombres separados por punto y coma, aunque el encabezado declara 106.
+- Esta tanda utiliza los puestos 76–90 de la lista visible. Antes de cerrar la auditoría habrá que identificar los cuatro nombres que faltan en el inventario o corregir el total declarado.
+- No se modificaron data/items.json ni data/rules.json.
