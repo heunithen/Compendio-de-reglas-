@@ -2,65 +2,88 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#11131a">
 <title>Compendio D&D 2024</title>
 <style>
-:root{color-scheme:dark;--bg:#101218;--panel:#191d27;--panel2:#202633;--line:#303848;--text:#edf0f6;--muted:#9aa5b6;--gold:#d7ad62;--gold2:#f0cf91;--blue:#8eb8df;--radius:16px}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
-button,input{font:inherit}button{cursor:pointer}.shell{max-width:1180px;margin:auto;padding:0 22px}
-header{border-bottom:1px solid var(--line);background:#141720;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
-.top{height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}.sigil{width:36px;height:36px;border:1px solid #8f754d;border-radius:11px;display:grid;place-items:center;color:var(--gold);font-size:20px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;font-weight:700}.edition{font-size:12px;color:var(--gold2);border:1px solid #66543a;padding:6px 10px;border-radius:99px}
-.hero{padding:44px 0 26px}.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero h1{font:700 clamp(30px,5vw,48px)/1.08 Georgia,serif;margin:10px 0}.hero p{color:var(--muted);margin:0;max-width:620px}
-.searchbox{margin-top:26px;display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid #414b5d;border-radius:14px;padding:0 16px;box-shadow:0 12px 32px #0003}.searchbox span{font-size:20px;color:var(--gold)}.searchbox input{width:100%;background:none;border:0;outline:0;color:var(--text);padding:17px 0;font-size:16px}.searchbox input::placeholder{color:#778295}.shortcut{font-size:11px;color:var(--muted);white-space:nowrap}
-.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:26px;padding:16px 0 60px}.side h3{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin:8px 0 12px}.nav{display:grid;gap:5px}.nav button{border:1px solid transparent;background:transparent;color:#bdc6d4;text-align:left;padding:11px 12px;border-radius:10px;display:flex;align-items:center;gap:11px}.nav button:hover,.nav button.active{background:var(--panel2);border-color:#394456;color:var(--text)}.nav button.active{box-shadow:inset 3px 0 var(--gold)}.ico{width:22px;text-align:center;color:var(--gold);font-size:17px}.side-note{margin-top:28px;padding:14px;border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:12px}.side-note strong{display:block;color:var(--gold2);margin-bottom:5px}
-.content-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:5px 0 16px}.content-head h2{font:700 25px Georgia,serif;margin:0}.content-head p{margin:4px 0 0;color:var(--muted);font-size:13px}.count{font-size:12px;color:var(--muted);white-space:nowrap}
-.filters{display:flex;gap:8px;overflow:auto;padding:2px 0 14px}.chip{border:1px solid var(--line);background:var(--panel);color:#b9c3d1;border-radius:99px;padding:7px 12px;font-size:12px;white-space:nowrap}.chip.active,.chip:hover{border-color:#8b7047;color:var(--gold2);background:#28251f}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:17px;min-height:150px;transition:.15s}.card:hover{border-color:#766342;transform:translateY(-2px)}.cardtop{display:flex;justify-content:space-between;gap:10px;align-items:center}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);font-weight:800}.bookmark{border:0;background:none;color:#8792a4;font-size:17px;padding:0}.card h3{font:700 19px Georgia,serif;margin:11px 0 6px}.card p{font-size:13px;color:var(--muted);margin:0}.meta{display:flex;gap:12px;margin-top:14px;color:#9ba7b8;font-size:11px}.meta span:before{content:"•";color:var(--gold);margin-right:6px}
-.empty{display:none;text-align:center;padding:42px 16px;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:20px 0;color:#7f8999;font-size:11px;text-align:center}
-.mobilebar{display:none}
-@media(max-width:720px){.shell{padding:0 15px}.top{height:60px}.edition{font-size:10px}.hero{padding:30px 0 18px}.hero p{font-size:14px}.shortcut{display:none}.layout{display:block;padding-top:8px}.side{display:none}.mobilebar{display:flex;gap:7px;overflow:auto;padding:8px 0 14px;position:sticky;top:60px;background:var(--bg);z-index:3}.mobilebar button{flex:0 0 auto}.cards{grid-template-columns:1fr}.card{min-height:0;padding:15px}.content-head h2{font-size:23px}.content-head{align-items:center}.searchbox input{font-size:15px;padding:15px 0}}
-@media(min-width:721px) and (max-width:900px){.layout{grid-template-columns:190px minmax(0,1fr);gap:18px}}
+:root{color-scheme:dark;--bg:#101218;--panel:#191e28;--panel2:#222a37;--line:#303949;--text:#f1f2f5;--muted:#9da8b8;--gold:#d9b36e;--gold-soft:#f0d7a8;--green:#9bc6a8;--r:16px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input{font:inherit}button{cursor:pointer;color:inherit}.wrap{width:min(100% - 32px,1080px);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#141821ed;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}
+.head{height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:.08em;font-size:13px}.mark{width:34px;height:34px;border:1px solid #806b49;border-radius:11px;display:grid;place-items:center;color:var(--gold);font-size:20px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.17em}.edition{border:1px solid #6c593d;border-radius:99px;padding:5px 9px;color:var(--gold-soft);font-size:10px;letter-spacing:.08em}
+.hero{padding:34px 0 20px}.eyebrow{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.hero h1{font:700 clamp(29px,6vw,43px)/1.08 Georgia,serif;margin:9px 0 8px}.hero p{color:var(--muted);max-width:600px;margin:0;font-size:14px}
+.search{margin-top:20px;display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid #465165;border-radius:14px;padding:0 14px;box-shadow:0 10px 26px #0003}.search .glass{color:var(--gold);font-size:22px}.search input{width:100%;padding:15px 0;border:0;outline:0;background:none;color:var(--text);font-size:15px}.search input::placeholder{color:#788497}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:26px 0 12px}.section-head h2{font:700 22px Georgia,serif;margin:0}.section-head p{font-size:12px;color:var(--muted);margin:4px 0 0}.status{font-size:10px;color:var(--green);white-space:nowrap}
+.categories{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.category{min-height:105px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:13px 12px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:9px;transition:.15s}.category:hover,.category.active{border-color:#92764b;background:#25241f}.category.active{box-shadow:inset 0 2px var(--gold)}.cat-icon{font-size:21px;color:var(--gold)}.cat-name{font-weight:700;font-size:13px}.cat-hint{font-size:10px;color:var(--muted);line-height:1.3}
+.future{margin-top:10px;padding:12px 14px;border:1px dashed #454d5b;border-radius:13px;display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--muted)}.future strong{display:block;color:#c7ced8;font-size:12px}.future small{font-size:11px}.future .soon{font-size:9px;border:1px solid #555e6c;border-radius:99px;padding:4px 8px;white-space:nowrap}
+.results-head{display:flex;align-items:center;justify-content:space-between;margin:27px 0 12px}.results-head h2{font:700 22px Georgia,serif;margin:0}.count{color:var(--muted);font-size:11px}.filters{display:flex;gap:7px;overflow:auto;padding:1px 0 13px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.chip{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:7px 11px;color:#c1c9d5;font-size:11px}.chip.active{border-color:#8e744c;color:var(--gold-soft);background:#28251f}
+.entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-bottom:35px}.entry{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:15px;text-align:left;min-width:0}.entry:active{background:var(--panel2)}.entry-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.tag{font-size:9px;color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.12em}.entry h3{font:700 17px/1.2 Georgia,serif;margin:10px 0 6px}.entry p{font-size:12px;color:var(--muted);margin:0}.entry-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.entry-meta span{font-size:9px;color:#b6c0ce;background:#252c38;border-radius:99px;padding:4px 7px}.source{margin-top:11px;color:#7f8b9e;font-size:10px}
+.empty{display:none;padding:35px 15px;text-align:center;border:1px dashed var(--line);border-radius:var(--r);color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--line);padding:18px 0 88px;color:#7d8797;font-size:10px;text-align:center}
+.bottom{display:none}
+@media(max-width:650px){.wrap{width:min(100% - 28px,520px)}.hero{padding:26px 0 12px}.hero p{font-size:13px}.categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.category{min-height:92px;padding:12px}.cat-name{font-size:13px}.entries{grid-template-columns:1fr;gap:8px}.entry{padding:14px}.entry h3{font-size:18px}.section-head{margin-top:22px}.bottom{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;z-index:12;bottom:0;left:0;right:0;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:#151a24f5;border-top:1px solid var(--line);backdrop-filter:blur(16px)}.bottom button{border:0;background:none;color:var(--muted);font-size:10px;padding:4px 2px;display:grid;justify-items:center;gap:3px}.bottom button span{font-size:18px;color:var(--gold)}.bottom button.active{color:var(--gold-soft)}footer{padding-bottom:95px}}
+@media(min-width:651px){.hero{padding-top:45px}.entry{min-height:155px}}
 </style>
 </head>
 <body>
-<header><div class="shell top"><div class="brand"><div class="sigil">✦</div><div>COMPENDIO<small>DUNGEONS & DRAGONS</small></div></div><div class="edition">EDICIÓN 2024</div></div></header>
-<main class="shell">
-<section class="hero"><div class="eyebrow">Referencia rápida · Quinta edición revisada</div><h1>Todo a mano.<br>En medio de la aventura.</h1><p>Reglas, criaturas, equipo y magia en un solo lugar. Busca un término o explora el compendio por categorías.</p>
-<div class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Buscar reglas, condiciones, conjuros, monstruos..." autocomplete="off"><span class="shortcut">BUSCAR</span></div></section>
-<div class="mobilebar nav" id="mobileNav"></div>
-<div class="layout"><aside class="side"><h3>Explorar</h3><nav class="nav" id="sideNav"></nav><div class="side-note"><strong>Prototipo de interfaz</strong>Los elementos visibles son ejemplos de diseño. La base de datos todavía no está conectada.</div></aside>
-<section><div class="content-head"><div><h2 id="sectionTitle">Explorar el compendio</h2><p id="sectionDesc">Acceso rápido a las secciones principales.</p></div><div class="count" id="count">6 ejemplos</div></div>
-<div class="filters" id="filters"><button class="chip active" data-filter="Todos">Todos</button><button class="chip" data-filter="Básico">Básico</button><button class="chip" data-filter="Combate">Combate</button><button class="chip" data-filter="Consulta rápida">Consulta rápida</button></div>
-<div class="cards" id="cards"></div><div class="empty" id="empty">No se encontraron resultados.<br>Prueba con otra palabra o categoría.</div></section></div>
+<header><div class="wrap head"><div class="brand"><div class="mark">✦</div><div>COMPENDIO<small>DUNGEONS & DRAGONS</small></div></div><div class="edition">REGLAS 2024</div></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">Referencia rápida · Quinta edición revisada</div><h1>Las reglas, a mano.</h1><p>Busca una regla, un rasgo o un conjuro. Consulta el contenido por categorías y vuelve rápidamente a la partida.</p>
+<div class="search"><span class="glass">⌕</span><input id="search" type="search" placeholder="Buscar por nombre o palabra clave…" autocomplete="off" aria-label="Buscar en el compendio"></div></section>
+<div class="section-head"><div><h2>Categorías</h2><p>Selecciona qué tipo de información quieres consultar.</p></div><span class="status">● Vista de demostración</span></div>
+<section class="categories" id="categories">
+<button class="category active" data-category="all"><span class="cat-icon">⌂</span><span><span class="cat-name">Todo el compendio</span><br><span class="cat-hint">Buscar en las cuatro secciones</span></span></button>
+<button class="category" data-category="general"><span class="cat-icon">⚖</span><span><span class="cat-name">Reglas generales</span><br><span class="cat-hint">Pruebas, habilidades y exploración</span></span></button>
+<button class="category" data-category="combat"><span class="cat-icon">⚔</span><span><span class="cat-name">Reglas de combate</span><br><span class="cat-hint">Turnos, ataques y condiciones</span></span></button>
+<button class="category" data-category="traits"><span class="cat-icon">✧</span><span><span class="cat-name">Rasgos</span><br><span class="cat-hint">Capacidades y características</span></span></button>
+<button class="category" data-category="spells"><span class="cat-icon">✴</span><span><span class="cat-name">Conjuros</span><br><span class="cat-hint">Magia y sus efectos</span></span></button>
+</section>
+<div class="future"><div><strong>Creación de personaje</strong><small>Se incorporará en una etapa posterior.</small></div><span class="soon">PRÓXIMAMENTE</span></div>
+<div class="results-head"><h2 id="resultTitle">Consulta rápida</h2><span class="count" id="count">8 ejemplos</span></div>
+<div class="filters" id="filters"><button class="chip active" data-filter="all">Todos</button><button class="chip" data-filter="basic">Básico</button><button class="chip" data-filter="check">Pruebas</button><button class="chip" data-filter="combat">Combate</button><button class="chip" data-filter="condition">Condiciones</button><button class="chip" data-filter="magic">Magia</button></div>
+<section class="entries" id="entries"></section><div class="empty" id="empty">No se encontraron coincidencias. Prueba con otro término o categoría.</div>
 </main>
-<footer><div class="shell">COMPENDIO D&D 2024 · Prototipo visual · Contenido de ejemplo, pendiente de revisión y carga</div></footer>
+<nav class="bottom" id="bottomNav" aria-label="Navegación principal">
+<button class="active" data-category="all"><span>⌂</span>Todo</button><button data-category="general"><span>⚖</span>Reglas</button><button data-category="combat"><span>⚔</span>Combate</button><button data-category="traits"><span>✧</span>Rasgos</button>
+</nav>
+<footer><div class="wrap">COMPENDIO D&D 2024 · Prototipo de interfaz · Los registros visibles son ejemplos de diseño, no una base de datos definitiva.</div></footer>
 <script>
-const sections=[
- {id:'inicio',name:'Inicio',icon:'⌂',desc:'Acceso rápido a las secciones principales.'},
- {id:'reglas',name:'Reglas',icon:'⚖',desc:'Reglas generales, acciones y procedimientos.'},
- {id:'combate',name:'Combate',icon:'⚔',desc:'Turnos, ataques, daño y situaciones de combate.'},
- {id:'personajes',name:'Personajes',icon:'♙',desc:'Creación, clases, especies, trasfondos y dotes.'},
- {id:'equipo',name:'Equipo',icon:'⚒',desc:'Armas, armaduras, herramientas y objetos.'},
- {id:'magia',name:'Conjuros',icon:'✧',desc:'Conjuros organizados por nivel, escuela y clase.'},
- {id:'monstruos',name:'Monstruos',icon:'♜',desc:'Criaturas, estadísticas y capacidades.'},
- {id:'condiciones',name:'Condiciones',icon:'◈',desc:'Estados y efectos que modifican a una criatura.'}
+const data=[
+{id:'g1',cat:'general',title:'Pruebas de característica',desc:'Cuándo realizar una prueba y cómo determinar el resultado de una tirada.',tags:['Básico','Pruebas'],kind:['basic','check'],source:'Manual del Jugador · ejemplo de ficha'},
+{id:'g2',cat:'general',title:'Competencia',desc:'Cómo se aplica el bonificador por competencia a las tiradas y a la CD.',tags:['Regla general','Personajes'],kind:['basic'],source:'Manual del Jugador · ejemplo de ficha'},
+{id:'g3',cat:'general',title:'Descansos',desc:'Reglas para los descansos cortos y largos y sus efectos.',tags:['Exploración','Recuperación'],kind:['basic'],source:'Manual del Jugador · ejemplo de ficha'},
+{id:'c1',cat:'combat',title:'Orden de combate',desc:'Iniciativa, turnos y orden en que actúan las criaturas.',tags:['Turnos','Iniciativa'],kind:['combat'],source:'Manual del Jugador · ejemplo de ficha'},
+{id:'c2',cat:'combat',title:'Acciones en combate',desc:'Acciones, acciones adicionales, reacciones y movimiento.',tags:['Acciones','Turnos'],kind:['combat'],source:'Manual del Jugador · ejemplo de ficha'},
+{id:'c3',cat:'combat',title:'Aturdido',desc:'Condición que limita las acciones y capacidades de una criatura.',tags:['Condición','Estado'],kind:['condition','combat'],source:'Manual del Jugador · ejemplo de ficha'},
+{id:'c4',cat:'combat',title:'Agarrado',desc:'Condición que afecta la velocidad de una criatura y su movimiento.',tags:['Condición','Estado'],kind:['condition','combat'],source:'Manual del Jugador · ejemplo de ficha'},
+{id:'t1',cat:'traits',title:'Visión en la oscuridad',desc:'Ejemplo de rasgo con descripción, alcance y funcionamiento.',tags:['Rasgo','Sentidos'],kind:['basic'],source:'Ejemplo de estructura · pendiente de cotejo'},
+{id:'t2',cat:'traits',title:'Ataque furtivo',desc:'Ejemplo de rasgo con requisitos y efecto.',tags:['Rasgo','Clase'],kind:['combat'],source:'Ejemplo de estructura · pendiente de cotejo'},
+{id:'s1',cat:'spells',title:'Bola de fuego',desc:'Ficha de conjuro con nivel, escuela, alcance, componentes y duración.',tags:['Nivel 3','Evocación'],kind:['magic'],source:'Ejemplo de estructura · pendiente de cotejo'},
+{id:'s2',cat:'spells',title:'Curar heridas',desc:'Ficha de conjuro con tiempo de lanzamiento, alcance y efecto.',tags:['Nivel 1','Abjuración'],kind:['magic'],source:'Ejemplo de estructura · pendiente de cotejo'}
 ];
-const samples=[
- {title:'La ventaja y la desventaja',cat:'Reglas',type:'Básico',desc:'Cómo resolver una prueba cuando las circunstancias favorecen o dificultan una tirada.',meta:['Regla general','Pruebas']},
- {title:'La economía de acciones',cat:'Combate',type:'Combate',desc:'Acción, acción adicional, reacción y movimiento durante tu turno.',meta:['Combate','Turnos']},
- {title:'Aturdido',cat:'Condiciones',type:'Consulta rápida',desc:'Efectos de la condición y cómo afecta las capacidades de una criatura.',meta:['Condición','Estado']},
- {title:'Armadura',cat:'Equipo',type:'Básico',desc:'Clases de armadura, categorías y requisitos de uso.',meta:['Equipo','Defensa']},
- {title:'Bola de fuego',cat:'Conjuros',type:'Consulta rápida',desc:'Ejemplo de ficha de conjuro con nivel, alcance, componentes y descripción.',meta:['Nivel 3','Evocación']},
- {title:'Ogro',cat:'Monstruos',type:'Combate',desc:'Ejemplo de ficha de criatura con estadísticas, sentidos, rasgos y acciones.',meta:['Grande','Gigante']}
-];
-let current='inicio',filter='Todos';
-function renderNav(){const html=sections.map(s=>'<button data-id="'+s.id+'" class="'+(current===s.id?'active':'')+'"><span class="ico">'+s.icon+'</span>'+s.name+'</button>').join('');document.getElementById('sideNav').innerHTML=html;document.getElementById('mobileNav').innerHTML=html}
-function render(){const q=document.getElementById('search').value.toLowerCase().trim();let list=samples.filter(x=>(current==='inicio'||x.cat.toLowerCase()===sections.find(s=>s.id===current)?.name.toLowerCase())&&(filter==='Todos'||x.type===filter)&&(!q||(x.title+' '+x.cat+' '+x.desc+' '+x.meta.join(' ')).toLowerCase().includes(q)));if(q&&current!=='inicio')list=samples.filter(x=>(filter==='Todos'||x.type===filter)&&(x.title+' '+x.cat+' '+x.desc+' '+x.meta.join(' ')).toLowerCase().includes(q));document.getElementById('cards').innerHTML=list.map(x=>'<article class="card"><div class="cardtop"><span class="tag">'+x.cat+'</span><button class="bookmark" aria-label="Guardar referencia">☆</button></div><h3>'+x.title+'</h3><p>'+x.desc+'</p><div class="meta">'+x.meta.map(m=>'<span>'+m+'</span>').join('')+'</div></article>').join('');document.getElementById('empty').style.display=list.length?'none':'block';document.getElementById('cards').style.display=list.length?'grid':'none';document.getElementById('count').textContent=list.length+' '+(list.length===1?'resultado':'resultados');}
-function selectSection(id){current=id;const s=sections.find(x=>x.id===id);document.getElementById('sectionTitle').textContent=id==='inicio'?'Explorar el compendio':s.name;document.getElementById('sectionDesc').textContent=s.desc;renderNav();render()}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)selectSection(b.dataset.id);const f=e.target.closest('[data-filter]');if(f){filter=f.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===f));render()}const mark=e.target.closest('.bookmark');if(mark)mark.textContent=mark.textContent==='☆'?'★':'☆'});
-document.getElementById('search').addEventListener('input',render);renderNav();render();
+const names={all:'Consulta rápida',general:'Reglas generales',combat:'Reglas de combate',traits:'Rasgos',spells:'Conjuros'};
+let category='all',filter='all';
+function render(){
+ const q=document.getElementById('search').value.toLocaleLowerCase('es').trim();
+ const list=data.filter(x=>(category==='all'||x.cat===category)&&(filter==='all'||x.kind.includes(filter))&&(!q||(x.title+' '+x.desc+' '+x.tags.join(' ')+' '+names[x.cat]).toLocaleLowerCase('es').includes(q)));
+ document.getElementById('entries').innerHTML=list.map(x=>'<article class="entry"><div class="entry-top"><span class="tag">'+names[x.cat]+'</span></div><h3>'+x.title+'</h3><p>'+x.desc+'</p><div class="entry-meta">'+x.tags.map(t=>'<span>'+t+'</span>').join('')+'</div><div class="source">'+x.source+'</div></article>').join('');
+ document.getElementById('entries').style.display=list.length?'grid':'none';
+ document.getElementById('empty').style.display=list.length?'none':'block';
+ document.getElementById('count').textContent=list.length+' '+(list.length===1?'resultado':'resultados');
+ document.getElementById('resultTitle').textContent=q?'Resultados de búsqueda':names[category];
+}
+function setCategory(id){
+ category=id;
+ document.querySelectorAll('[data-category]').forEach(b=>b.classList.toggle('active',b.dataset.category===id));
+ document.getElementById('search').value='';
+ render();
+}
+document.addEventListener('click',e=>{
+ const c=e.target.closest('[data-category]');if(c)setCategory(c.dataset.category);
+ const f=e.target.closest('[data-filter]');if(f){filter=f.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b===f));render();}
+});
+document.getElementById('search').addEventListener('input',render);
+render();
 </script>
 </body>
 </html>
