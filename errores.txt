@@ -832,6 +832,13 @@ CATÁLOGO DE RASGOS — AUDITORÍA
 No se modificó data/traits.json.
 
 ============================================================
+[PENDIENTE DE ALCANCE] T2. Dones sobrenaturales del DMG no incluidos en traits.json
+- La Guía del Dungeon Master 2024, capítulo 3, incluye siete Bendiciones y siete Sortilegios que pueden concederse a personajes.
+- Ninguno aparece en traits.json:
+  • Bendiciones: Cerrar heridas, Mejora de arma, Protección, Salud, Resistencia mágica, Entendimiento y Valhalla.
+  • Sortilegios: Caída de pluma, Conjuración animal, Visión en la oscuridad, Vitalidad, Heroísmo, Matador y Restablecimiento.
+- No son rasgos de clase o subclase, pero sí capacidades que puede recibir un personaje. Debe decidirse si se integran en Rasgos o en una categoría separada.
+
 CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 ============================================================
 
@@ -856,27 +863,19 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - No existe una entrada equivalente en rules.json.
 - Faltan las reglas de armas inadecuadas bajo el agua: desventaja en ataques cuerpo a cuerpo para criaturas sin velocidad nadando, excepción de armas perforantes, ataques a distancia que fallan fuera del alcance normal y desventaja dentro del alcance normal. También falta la resistencia al daño de fuego de todo lo que esté bajo el agua.
 
-[PENDIENTE DE COBERTURA] R5. Secciones de herramientas del DM ausentes en rules.json
-- La Guía del Dungeon Master 2024, capítulo 3, contiene apartados con reglas y procedimientos que no aparecen como entradas en rules.json:
-  • Efectos ambientales: agua helada, aguas profundas, altitud elevada, calor y frío extremos, hielo delgado o resbaladizo, precipitaciones intensas y viento fuerte.
-  • Maldiciones y enfermedades mágicas: imponer maldiciones, criaturas u objetos malditos, maldiciones narrativas y ambientales, enfermedades mágicas y recuperación.
-  • Peligros: reglas para evaluar peligros y ejemplos como aludes, arenas movedizas, gas venenoso, limo verde, mohos, telarañas y otros.
+[PENDIENTE DE ALCANCE] R5. Reglas y herramientas del capítulo 3 de la Guía del Dungeon Master ausentes
+- El capítulo 3 contiene procedimientos que no aparecen en rules.json y que pueden afectar directamente al juego:
+  • Efectos ambientales: agua helada, aguas profundas, altitud elevada, calor y frío extremos, hielo delgado y resbaladizo, precipitaciones intensas, viento fuerte, efectos planares, zonas de magia salvaje y zonas sin magia.
+  • Peligros: el catálogo contiene cinco peligros básicos del Manual del jugador, pero no las reglas ni los ejemplos del DMG: alud, arenas movedizas, boletus bola de fuego, enredaderas, gas venenoso, infierno, limo verde, mohos, río Estigio y telarañas.
+  • Maldiciones y enfermedades mágicas: imponer maldiciones, criaturas y objetos malditos, maldiciones narrativas y ambientales, enfermedades mágicas y recuperación.
+  • Persecuciones: iniciar, dirigir y terminar una persecución, correr, usar conjuros y ataques, separarse, invertir los papeles y resolver complicaciones.
   • Puertas: puertas normales, atrancadas, cerradas con llave, secretas y rastrillos.
-  • Trampas: partes de una trampa, ejemplos, creación y reglas para detectar o evitar sus efectos.
-  • Veneno: compra, recolección y ejemplos de venenos.
-- El catálogo sí contiene cinco peligros básicos (asfixia, caídas, deshidratación, desnutrición y fuego), pero no recoge las secciones ampliadas del Dungeon Master.
-- Se deja como pendiente de alcance: confirmar si el compendio debe incluir todas estas herramientas de DM o solo las reglas generales y de combate que afectan directamente a los personajes.
-
-CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
------------------------------------------
-- rules.json contiene 757 registros.
-- No hay nombres duplicados ni descripciones vacías.
-- Categorías: 117 General, 15 Estado, 12 Acción, 5 Peligro, 3 Actitud, 6 Área de efecto, 33 Abreviatura, 73 Armas, 39 Armaduras y escudos y 454 Equipo.
-- Fuentes: 444 registros del Manual del jugador 2024 y 313 de la Guía del Dungeon Master 2024.
-- Se compararon 191 registros no relacionados con Equipo, Armas o Armaduras y escudos. 189 coinciden literalmente con el texto del manual después de normalizar saltos de página. Las dos diferencias aparentes (Capacidad de carga y Tipos de daño) corresponden a tablas del glosario y no son errores.
-- Los problemas de armas, equipo y armaduras se registran en los apartados O6, O17–O21 y O26–O34.
-- No se modificó data/rules.json.
-
+  • Trampas: partes de una trampa, detección, efectos, ejemplos y creación de trampas.
+  • Veneno: compra, recolección, aplicación y tabla de venenos de ejemplo. rules.json solo tiene el objeto Veneno básico y algunos objetos relacionados, no el procedimiento ni la tabla del DMG.
+  • Miedo y estrés psicológico: efectos inmediatos y prolongados.
+  • Muchedumbres: resolución de resultados medios y adjudicación de áreas de efecto.
+- El capítulo también contiene herramientas de preparación del DM (asentamientos, PNJ, lealtad, prestigio, signos de renombre, creación de criaturas, conjuros y objetos, entre otras). Debe decidirse si el compendio incorporará esas herramientas o se limitará a reglas aplicables durante la partida.
+- Se mantiene como pendiente de alcance hasta decidir qué partes del DMG formarán parte del compendio.
 [CONFIRMADO] R6. Falta la regla de sacar 1 natural en una tirada de ataque
 - El Manual del jugador, capítulo 1, apartado “Sacar 20 o 1”, establece que un 20 natural acierta automáticamente y es un crítico, mientras que un 1 natural falla automáticamente.
 - rules.json contiene la regla de CRÍTICO para el 20 natural, pero no registra el fallo automático con un 1 natural.
