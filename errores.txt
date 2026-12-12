@@ -661,6 +661,11 @@ VERIFICACIÓN DE ERRATAS Y FORMATO DE LOS STATBLOCKS
 - “De monta”, “Exótica” y “Militar” son sillas de montar, no vehículos.
 - En items.json los cinco registros usan el tipo “Vehículo y transporte”. Deben reclasificarse en categorías coherentes con su función cuando se normalice la taxonomía.
 
+[CONFIRMADO] O46. Sillas de montar — faltan sus reglas de uso
+- La ficha “Militar” describe una silla reforzada, pero omite que otorga ventaja en las pruebas de característica para permanecer montado.
+- La ficha “Exótica” describe una silla adaptada a criaturas poco comunes, pero omite que es necesaria para montar criaturas acuáticas o voladoras.
+- Estas condiciones aparecen en el apartado “Sillas” del Manual del jugador y deben añadirse a las fichas.
+
 CATÁLOGO DE MONSTRUOS — ERRATAS OFICIALES
 ============================================================
 
