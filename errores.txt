@@ -463,3 +463,14 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
 - La versión mejorada mantiene la invisibilidad durante 1 hora y no termina antes por realizar ataques, infligir daño o lanzar conjuros.
 - La regla completa debe quedar en ambos catálogos; la descripción actual de rules.json también es insuficiente.
 - Fuente oficial: D&D Beyond, “10 New Magic Items from the 2024 Dungeon Master's Guide”.
+
+CONTROL ESTRUCTURAL DEL CATÁLOGO DE OBJETOS
+-------------------------------------------
+- items.json contiene 567 registros, todos con nombre, tipo, precio, peso, fuente y descripción.
+- No hay nombres duplicados ni descripciones vacías.
+- Se identificaron 194 registros del Manual del jugador y 373 de la Guía del Dungeon Master.
+- 566 nombres tienen correspondencia en rules.json; Cubo es el único registro sin pareja exacta.
+- Los precios y pesos coinciden entre ambos catálogos en los 566 registros que comparten nombre.
+- Los perfiles de armas y armaduras básicas fueron contrastados con las tablas del Manual del jugador. Se encontraron discrepancias de maestría, munición y “Gran alcance” ya registradas en O19–O21.
+- El inventario de objetos sigue abierto por las 106 fichas con descripciones más cortas que rules.json y pendientes de clasificación individual (O26), además de los errores confirmados registrados en O1–O34.
+- No se ha modificado data/items.json ni data/rules.json.
