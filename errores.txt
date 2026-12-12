@@ -898,12 +898,10 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - La sección de viaje establece cómo organizar la marcha y los ritmos de desplazamiento; la sección de vehículos contiene reglas de movimiento y uso que no se conservan como reglas independientes.
 - Los objetos y vehículos que aparecen en items.json no sustituyen estas reglas de viaje.
 
-[REVISADO — FORMATO PENDIENTE] R9. Cuarenta y nueve registros contienen tablas aplanadas
-- 49 descripciones de rules.json incluyen los marcadores INICIO TABLA, COLUMNAS, FILA y FIN TABLA.
-- Todas tienen marcador de cierre y la cantidad de filas coincide con las tablas del manual.
-- No se detectaron tablas truncadas en rules.json en esta comprobación.
-- El problema es de presentación: si los marcadores se muestran como texto, la tabla no se lee correctamente. Deben renderizarse como tablas reales o almacenarse en una estructura de datos separada.
-
+[REVISADO — FORMATO PENDIENTE] R9. Cincuenta y seis tablas de rules.json están almacenadas como texto marcado
+- 49 registros de rules.json contienen 56 tablas en total mediante los marcadores TABLA, COLUMNAS, FILA y FIN DE TABLA.
+- Las 56 tablas tienen cierre y al menos una fila; no se detectaron tablas truncadas en esta comprobación.
+- El problema es de presentación: los marcadores están incrustados en las descripciones. Si se muestran literalmente, la tabla no se lee correctamente. Deben renderizarse como tablas reales o almacenarse en una estructura de datos separada.
 [CONFIRMADO] R10. Sesenta objetos tienen la fuente equivocada en rules.json
 - Se comparó el campo source de los 566 objetos que aparecen en items.json y rules.json.
 - 60 objetos están marcados en items.json como procedentes de la Guía del Dungeon Master, pero en rules.json aparecen como procedentes del Manual del jugador 2024.
@@ -1023,4 +1021,4 @@ La revisión de los statblocks confirma que las 24 erratas ya registradas siguen
 - 757 registros, sin nombres duplicados ni campos principales vacíos.
 - Categorías: 454 Equipo, 117 General, 15 Estado, 73 Armas, 3 Actitud, 39 Armaduras y escudos, 5 Peligro, 12 Acción, 33 Abreviatura y 6 Área de efecto.
 - Fuentes declaradas: 444 Manual del Jugador 2024 y 313 Guía del Dungeon Master 2024.
-- Los 49 registros con tablas tienen marcador de cierre y al menos una fila. La integridad estructural no descarta las omisiones y discrepancias de contenido anotadas en R1–R26.
+- 49 registros contienen 56 tablas; las 56 tienen marcador de cierre y al menos una fila. La integridad estructural no descarta las omisiones y discrepancias de contenido anotadas en R1–R26.
