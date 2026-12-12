@@ -167,6 +167,44 @@ footer{border-color:var(--line);color:#877761}
 .results-toolbar h2,.section-head h2,.results-head h2,.hero h1,.entry h3{color:#30271f}
 @media(max-width:650px){.bottom{background:#e9dfcbed}}
 
+
+/* Presentaciones específicas por tipo de contenido */
+.entry{padding:0;overflow:hidden;border-radius:10px}
+.entry summary{padding:14px 16px}
+.entry .detail-body{padding:0 16px 16px}
+.entry .detail-body p{font-size:13px;line-height:1.65;color:#40372d;margin:0 0 10px;white-space:pre-wrap}
+.entry .detail-body p:last-child{margin-bottom:0}
+.entry.spell-entry{border:1px solid #a98a65;background:#f6eedf}
+.spell-entry .spell-heading{padding:13px 16px;background:#e8d9bd;border-bottom:1px solid #b9a889}
+.spell-entry h3{font:700 20px Georgia,serif;margin:4px 0;color:#30271f}
+.spell-entry .spell-level{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#8b3028;font-weight:800}
+.spell-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px 16px;background:#f0e5d1;border-bottom:1px solid #c9b797}
+.spell-fact{min-width:0}.spell-fact b,.item-fact b{display:block;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#8a3028;margin-bottom:2px}
+.spell-fact span,.item-fact span{font-size:12px;color:#42372a;overflow-wrap:anywhere}
+.spell-entry .detail-body{padding-top:13px}
+.spell-entry .spell-classes{padding:8px 16px;border-top:1px solid #d5c5a7;font-size:10px;color:#75634c}
+.monster-entry{background:#f4ead8;border:1px solid #9e7656}
+.monster-entry .monster-banner{padding:13px 16px;background:#e5d2b5;border-bottom:3px solid #963c2d}
+.monster-entry .monster-banner h3{font:700 21px Georgia,serif;margin:3px 0;color:#33251d}
+.monster-entry .monster-sub{font-size:10px;color:#70533e;font-style:italic}
+.monster-entry .monster-stats{padding:12px 16px;font-size:12px;line-height:1.55;color:#352b23;white-space:pre-wrap}
+.monster-entry .monster-stats .stat-line{padding:2px 0;border-bottom:1px solid #d9c8aa}
+.monster-entry .monster-stats .stat-section{margin:10px -2px 4px;padding:4px 6px;background:#e7d5b9;color:#8a3028;font-weight:900;font-size:10px;letter-spacing:.12em}
+.monster-entry .monster-stats .stat-line strong{color:#6f2d25}
+.item-entry .item-heading{padding:13px 16px 8px}
+.item-entry h3{font:700 19px Georgia,serif;margin:5px 0;color:#30271f}
+.item-facts{display:flex;flex-wrap:wrap;gap:8px;padding:4px 16px 12px}
+.item-fact{flex:1 1 70px;padding:7px 9px;background:#e8dcc5;border:1px solid #d1bea0;border-radius:7px}
+.item-entry .detail-body{padding-top:10px}
+.rule-entry .rule-heading{padding:13px 16px 8px;border-bottom:1px solid #d2c0a0}
+.rule-entry h3{font:700 19px Georgia,serif;margin:5px 0;color:#30271f}
+.rule-entry .detail-body{padding-top:12px}
+.trait-entry .trait-heading{padding:13px 16px 8px}
+.trait-entry h3{font:700 18px Georgia,serif;margin:5px 0;color:#30271f}
+.trait-facts{display:flex;gap:7px;flex-wrap:wrap;padding:0 16px 10px}
+.trait-facts span{font-size:10px;color:#704331;background:#e9dcc5;padding:4px 8px;border-radius:5px}
+@media(max-width:520px){.spell-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.monster-entry .monster-stats{font-size:11px}}
+
 </style>
 </head>
 <body>
@@ -230,16 +268,47 @@ function metaFor(x){
  const bits=[];if(x.category)bits.push(x.category);if(x.type)bits.push(x.type);if(x.level!==undefined)bits.push('Nivel '+x.level);if(x.school)bits.push(x.school);if(x.classes?.length)bits.push(x.classes.join(', '));if(x.group)bits.push(x.group);if(x.cr)bits.push('Desafío '+x.cr);
  const cl=getClassAndLevel(x),sub=(x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();if(cl.className)bits.push(cl.className);if(sub)bits.push(sub);if(cl.level!==null)bits.push('Nivel '+cl.level);return [...new Set(bits)];
 }
+function paragraphs(value){
+ return String(value||'').trim().split(/\n\s*\n/).filter(Boolean).map(p=>'<p>'+esc(p.trim())+'</p>').join('');
+}
+function statBlockHTML(value){
+ const lines=String(value||'').split(/\n/).map(v=>v.trim()).filter(Boolean);
+ const sections=new Set(['TRAITS','ACTIONS','BONUS ACTIONS','REACTIONS','LEGENDARY ACTIONS','MYTHIC ACTIONS']);
+ return lines.map(line=>{
+  if(sections.has(line.toUpperCase()))return '<div class="stat-section">'+esc(line)+'</div>';
+  const m=line.match(/^([^.;:]{2,55}\.)\s*(.*)$/);
+  if(m && !/^(AC|HP|CR|Speed|STR|DEX|CON|INT|WIS|CHA)\b/i.test(line))return '<div class="stat-line"><strong>'+esc(m[1])+'</strong> '+esc(m[2])+'</div>';
+  return '<div class="stat-line">'+esc(line)+'</div>';
+ }).join('');
+}
 function render(){
  let list=categoryRecords(category);buildFilters(list);
  list=list.filter(x=>passesFilter(x)&&(!searchTerm||searchable(x).includes(searchTerm)));
  list.sort((a,b)=>(a.name||'').localeCompare(b.name||'','es'));
  $('entries').innerHTML=list.map(x=>{
-  const name=x.name||x.title||'Sin nombre',desc=x.description||x.statBlock||'Sin descripción disponible.';
-  const meta=metaFor(x).map(v=>'<span>'+esc(v)+'</span>').join('');
+  const name=x.name||x.title||'Sin nombre';
   const source=[x.source,x.printedPage?'p. '+x.printedPage:null,x.pdfPage?'PDF p. '+x.pdfPage:null].filter(Boolean).join(' · ');
-  const extra=x.statBlock&&x.description?'<div class="full-description"><strong>Estadísticas</strong>\n'+esc(x.statBlock)+'</div>':'';
-  return '<details class="entry"><summary><div class="entry-top"><span class="tag">'+esc(names[x._section||category]||names[category])+'</span></div><h3>'+esc(name)+'</h3><p>'+esc((desc.split('\n')[0]||'').slice(0,180))+'</p><div class="entry-meta">'+meta+'</div><div class="source">'+esc(source)+'</div></summary><div class="full-description">'+esc(desc)+'</div>'+extra+'</details>';
+  const meta=metaFor(x).map(v=>'<span>'+esc(v)+'</span>').join('');
+  if(category==='monsters'){
+   const stat=String(x.statBlock||'').split('\n');
+   const identity=stat[0]||'';
+   const cr=x.cr||stat.find(v=>/^CR\b/.test(v))||'';
+   return '<article class="entry monster-entry"><div class="monster-banner"><span class="tag">Monstruo · '+esc(x.group||'Bestiario')+'</span><h3>'+esc(name)+'</h3><div class="monster-sub">'+esc(identity)+' · Desafío '+esc(cr)+'</div></div><div class="monster-stats">'+statBlockHTML(x.statBlock)+'</div><div class="source" style="padding:0 16px 12px">'+esc(source)+'</div></article>';
+  }
+  if(category==='spells'){
+   const facts=[['Lanzamiento',x.castingTime],['Alcance',x.range],['Componentes',x.components],['Duración',x.duration]].filter(v=>v[1]);
+   return '<article class="entry spell-entry"><div class="spell-heading"><span class="spell-level">Nivel '+esc(x.level)+' · '+esc(x.school||'Conjuro')+'</span><h3>'+esc(name)+'</h3></div><div class="spell-facts">'+facts.map(([k,v])=>'<div class="spell-fact"><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="spell-classes">'+esc((x.classes||[]).join(' · '))+' · '+esc(source)+'</div></article>';
+  }
+  if(category==='items'){
+   const facts=[['Tipo',x.type],['Precio',x.price],['Peso',x.weight]].filter(v=>v[1]);
+   return '<article class="entry item-entry"><div class="item-heading"><span class="tag">Objeto</span><h3>'+esc(name)+'</h3></div><div class="item-facts">'+facts.map(([k,v])=>'<div class="item-fact"><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="source" style="padding:8px 16px 12px">'+esc(source)+'</div></article>';
+  }
+  if(category==='general'||category==='combat'){
+   const label=category==='combat'?'Regla de combate':'Regla general';
+   return '<article class="entry rule-entry"><div class="rule-heading"><span class="tag">'+label+(x.category?' · '+esc(x.category):'')+'</span><h3>'+esc(name)+'</h3></div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="source" style="padding:0 16px 12px">'+esc(source)+'</div></article>';
+  }
+  const cl=getClassAndLevel(x),sub=(x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();
+  return '<article class="entry trait-entry"><div class="trait-heading"><span class="tag">'+esc(x.category||'Rasgo')+'</span><h3>'+esc(name)+'</h3></div><div class="trait-facts">'+[cl.className,sub,cl.level!==null?'Nivel '+cl.level:null].filter(Boolean).map(v=>'<span>'+esc(v)+'</span>').join('')+'</div><div class="detail-body">'+paragraphs((x.description||'').replace(/^Clase:[^\n]*\n|^Subclase:[^\n]*\n|^Nivel:\s*\d+\n/gm,'').trim())+'</div><div class="source" style="padding:0 16px 12px">'+esc(source)+'</div></article>';
  }).join('');
  $('entries').style.display=list.length?'block':'none';$('empty').style.display=list.length?'none':'block';
  $('count').textContent=list.length+' '+(list.length===1?'resultado':'resultados');$('resultTitle').textContent=names[category];
