@@ -381,3 +381,23 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
 - En rules.json aparece “alcance” en lugar de “Gran alcance”.
 - Registros afectados: Alabarda, Guja, Lanza de caballería, Látigo y Pica.
 - El Manual del jugador utiliza “Gran alcance” como nombre de la propiedad. Debe conservarse esa denominación exacta.
+
+[CONFIRMADO] O22. Arma lanzaconjuro — faltan las reglas de funcionamiento
+- La ficha de items.json solo contiene la tabla de nivel, rareza, CD y bonificador de ataque.
+- Omite que el arma tiene un conjuro vinculado de nivel 8 o inferior, limitado a determinadas escuelas; que posee 6 cargas; que recupera 1d6 cargas al amanecer y que quien la sostiene puede gastar 1 carga para lanzar el conjuro.
+- rules.json solo conserva tipo, precio y peso. Las reglas completas deben recuperarse del capítulo 7 de la Guía del Dungeon Master.
+
+[CONFIRMADO] O23. Bastón de curación — faltan las reglas de recuperación de cargas
+- items.json incluye el bastón de 10 cargas y su tabla de conjuros, pero omite que recupera 1d6 + 4 cargas cada día al amanecer.
+- También omite la posibilidad de que el bastón se desvanezca y se pierda para siempre si se gasta la última carga y el resultado de 1d20 es 1.
+- rules.json conserva estas reglas; deben añadirse a la ficha de items.json.
+
+[CONFIRMADO] O24. Collar de plegarias — falta la regla principal de uso
+- items.json solo contiene la tabla de cuentas y conjuros.
+- Omite que el collar tiene 1d4 + 2 cuentas mágicas, que retirar una cuenta mágica la destruye, que se debe llevar puesto para usarlo y que cada cuenta permite lanzar su conjuro como acción adicional; después no puede reutilizarse hasta el siguiente amanecer.
+- rules.json conserva el texto completo; debe incorporarse a la ficha de items.json.
+
+[CONFIRMADO] O25. Pergamino de protección — falta el efecto del pergamino
+- items.json conserva la tabla que determina el tipo de criatura, pero omite el efecto principal.
+- La Guía del Dungeon Master establece que leerlo crea una emanación de 1,5 m durante 5 minutos que impide a las criaturas del tipo elegido entrar o afectar a nada dentro de la zona. También permite que una criatura afectada intente superar el efecto con una tirada de salvación de Carisma CD 15.
+- rules.json conserva el efecto completo; debe añadirse a la ficha de items.json.
