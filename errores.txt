@@ -878,3 +878,30 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE REGLAS
   • Polvo de estornudar y atragantarse: falta la incapacitación, la asfixia, las salvaciones repetidas al final de cada turno y la forma de terminar el efecto.
   • Polvo de sequedad: falta su uso contra elementales compuestos principalmente de agua y el daño necrótico de 10d6.
 - Las reglas completas están presentes en rules.json; deben recuperarse al corregir items.json.
+
+[CONFIRMADO] O40. Veintitrés fichas de objetos — omisiones mecánicas adicionales
+- La comparación con rules.json y el Manual del Dungeon Master confirma que items.json omite los siguientes efectos:
+  • Alfombra voladora: falta la tabla de tamaños, capacidad de carga y velocidad de vuelo.
+  • Bastón del cautivador: falta la recuperación diaria de 1d8 + 2 cargas y la posible destrucción al gastar la última.
+  • Bastón de marchitamiento: faltan las 3 cargas iniciales y la recuperación diaria de 1d3 cargas.
+  • Botella siemprehumeante: falta cómo aumenta la emanación 3 m por minuto hasta 36 m, cómo queda al cerrar la botella y cómo la disipa el viento.
+  • Canica de fuerza: falta que una criatura encerrada puede mover la esfera a la mitad de su velocidad y que esta pesa solo 0,5 kg.
+  • Escoba danzante de Baba Yaga: faltan la destrucción al llegar a 0 PG y la recuperación de todos sus PG si vuelve a su forma inanimada antes de destruirse.
+  • Escoba voladora: falta ordenarle que viaje por sí sola hasta 1,5 km y la acción para hacerla regresar.
+  • Morral práctico de Heward: faltan sobrecarga y rotura de bolsillos, pérdida o volcado del contenido, aire disponible y la interacción destructiva con otros espacios extradimensionales.
+  • Ojo de bruja: falta la propiedad Sensor del aquelarre, que permite a las sagas creadoras ver a través del ojo.
+  • Pergamino de conjuro: faltan la tabla de nivel/rareza/CD/bonificador de ataque y la regla para copiar un conjuro de mago al libro de conjuros, que destruye el pergamino.
+  • Pergamino de invocar titán: falta la tabla de 1d100 que determina qué titán aparece y la condición especial del Kraken.
+  • Tablero de espiritismo: falta la tabla de conjuros disponibles y el coste en cargas.
+  • Varita de parálisis: falta la recuperación diaria de 1d6 + 1 cargas y la posible destrucción al gastar la última.
+  • Defensora: falta el bonificador inicial de +3 a las tiradas de ataque y daño; solo se conserva la transferencia posterior del bonificador a la CA.
+  • Silla de monta del caballero: falta que las tiradas de ataque contra la montura tienen desventaja.
+  • Tomo de la lengua detenida: falta que solo el usuario puede retirar la lengua de la cubierta, que hacerlo borra permanentemente los conjuros y que Vecna puede escribir mensajes crípticos.
+  • Libro de la oscuridad vil: falta casi toda la descripción del artefacto: sintonización y transformación en larva, estudio de 80 horas, ajuste de características, conjuros, conocimiento y discurso vil, inmunidad al cansancio, condiciones para conservarlo, consecuencias de muerte y reglas para destruirlo.
+  • Maravillosos pigmentos de Nolzur: faltan la conversión de los dibujos en objetos reales, los límites de valor por objeto y por botecito y la desaparición de dibujos de energía.
+  • Cetro de poder señorial: faltan los seis botones y sus transformaciones, además de Aterrorizar, Drenar vida y Paralizar.
+  • Cuerno del valhalla: faltan los tipos de cuerno, número de espíritus, requisitos para invocarlos, duración, inmunidades y recuperación tras siete días.
+  • Gema elemental: falta la tabla que relaciona cada gema con el tipo de elemental invocado.
+  • Manual de rapidez de acción: falta el aumento de Destreza en 2, hasta 30, y la recuperación de su magia después de un siglo.
+  • Poción de entendimiento: falta el efecto de entender idiomas durante 1 hora; la ficha solo conserva el texto narrativo del líquido.
+- Estas omisiones afectan efectos, tablas, cargas o condiciones de uso; no son simples diferencias de redacción.
