@@ -651,17 +651,17 @@ VERIFICACIÓN DE ERRATAS Y FORMATO DE LOS STATBLOCKS
 - Fuentes: 194 registros del Manual del jugador y 373 de la Guía del Dungeon Master.
 - La revisión de integridad no descarta los errores de contenido, truncamientos y omisiones detallados en O1–O43.
 
-[CONFIRMADO] O45. Cinco registros están clasificados como “Vehículo y transporte” sin ser vehículos
+[RESUELTO] O45. Cinco registros estaban clasificados como “Vehículo y transporte” sin ser vehículos
 - “Alimento por día” y “Estabulado por día” son suministros o servicios, no vehículos.
 - “De monta”, “Exótica” y “Militar” son sillas de montar, no vehículos.
-- En items.json los cinco registros usan el tipo “Vehículo y transporte”. Deben reclasificarse en categorías coherentes con su función cuando se normalice la taxonomía.
+- Se comprobó el JSON actual: Alimento por día, Estabulado por día y las tres sillas están clasificados como “Equipo”. La clasificación ya está corregida.
 
-[CONFIRMADO] O46. Sillas de montar — faltan sus reglas de uso
+[RESUELTO] O46. Sillas de montar — faltaban sus reglas de uso
 - La ficha “Militar” describe una silla reforzada, pero omite que otorga ventaja en las pruebas de característica para permanecer montado.
 - La ficha “Exótica” describe una silla adaptada a criaturas poco comunes, pero omite que es necesaria para montar criaturas acuáticas o voladoras.
-- Estas condiciones aparecen en el apartado “Sillas” del Manual del jugador y deben añadirse a las fichas.
+- Se comprobó el JSON actual: “Silla militar” incluye la ventaja para evitar caer y “Exótica” indica que es necesaria para montar criaturas acuáticas o voladoras. Ambas reglas están incorporadas.
 
-[CONFIRMADO] O47. Faltan los catorce venenos de ejemplo del DMG
+[RESUELTO] O47. Faltaban los catorce venenos de ejemplo del DMG
 - El capítulo 3 de la Guía del Dungeon Master incluye catorce venenos con precio y efecto:
   • Aceite de Taggit
   • Aguijón de Lolth
@@ -678,7 +678,7 @@ VERIFICACIÓN DE ERRATAS Y FORMATO DE LOS STATBLOCKS
   • Veneno de guiverno
   • Veneno de gusano púrpura
 - Ninguno aparece como objeto en items.json ni como regla en rules.json. El catálogo solo contiene Veneno básico y Útiles de envenenador, que no sustituyen estos venenos.
-- Deben añadirse con precio, tipo de aplicación, salvación, efecto y duración, según el manual.
+- Los catorce venenos ya están incorporados en ambos catálogos, según la corrección documentada en O55.
 
 CATÁLOGO DE MONSTRUOS — ERRATAS OFICIALES
 ============================================================
