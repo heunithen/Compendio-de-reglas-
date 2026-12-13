@@ -1556,7 +1556,7 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Esta validación comprueba estructura y cobertura de los casos ya detectados; no sustituye el cotejo semántico completo del resto del catálogo.
 
 
-[CONFIRMADO — AMPLIACIÓN DE O54] Regla de la propiedad «Ráfaga» ausente
+[RESUELTO — AMPLIACIÓN DE O54] Regla de la propiedad «Ráfaga» ausente
 - Se verificó la propiedad «Ráfaga» en la sección «Armas de fuego», capítulo 3 de la Guía del Dungeon Master 2024 (página impresa 72; PDF, página 76).
 - Regla completa: como acción, puedes gastar 10 unidades de munición de un arma con la propiedad Ráfaga para disparar sobre un cubo de 3 m de lado situado dentro del alcance normal del arma. Cada criatura situada en la zona debe superar una tirada de salvación de Destreza CD 15 o recibe daño. Se tira una sola vez el daño del arma y se aplica el mismo resultado a cada criatura que falle la salvación.
 - En data/items.json, Rifle automático solo enumera «ráfaga» entre sus propiedades y añade una descripción ambiental; no contiene el procedimiento, el gasto de munición, el área, la CD ni el efecto de la salvación.
@@ -1567,7 +1567,7 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Estado: omisión confirmada; pendiente de corrección de rules.json. No se modificaron los catálogos JSON durante esta auditoría.
 
 
-[CONFIRMADO] O59. Un objeto mágico ausente y cuatro nombres truncados en el catálogo
+[RESUELTO] O59. Un objeto mágico ausente y cuatro nombres truncados en el catálogo
 - Se compararon los encabezados de las entradas «Objetos mágicos de la A a la Z» del capítulo 7 de la Guía del Dungeon Master 2024 con los nombres de data/items.json y data/rules.json.
 - Falta por completo «Rubí del mago de guerra» en ambos catálogos. La entrada del manual lo clasifica como objeto maravilloso común que requiere sintonización por parte de un lanzador de conjuros. Permite utilizar un arma sencilla o marcial como canalizador mágico tras engarzar el rubí en ella durante al menos 10 minutos. Referencia: página PDF 311 (impresa 310).
 - Cuatro fichas sí existen y conservan su descripción mecánica, pero sus nombres están truncados respecto del encabezado del manual:
@@ -1579,7 +1579,7 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Estado: falta añadir el Rubí del mago de guerra y normalizar los cuatro nombres truncados. No se modificaron data/items.json ni data/rules.json.
 
 
-[CONFIRMADO] O60. Reglas generales y procedimientos de explosivos incompletos
+[RESUELTO] O60. Reglas generales y procedimientos de explosivos incompletos
 - Se cotejaron los siete registros de la tabla «Explosivos» del capítulo 3 de la Guía del Dungeon Master 2024. Los siete nombres, precios y pesos están presentes en los catálogos; los efectos básicos de Bomba, Granada de fragmentación, Granada de humo, Lanzagranadas y ambos contenedores de pólvora coinciden con el manual.
 - Dinamita (barra): falta la regla para combinar dos o más barras. Atarlas requiere 1 minuto; cada barra adicional aumenta el daño en 1d6 (máximo 10d6) y el radio de la explosión en 1,5 m (máximo 6 m). También falta la opción de colocar una mecha más larga, que requiere 1 minuto y permite fijar un retraso, por ejemplo de 1 o 10 minutos. La ficha actual solo conserva el efecto de una barra.
 - Granada de fragmentación y Granada de humo: sus fichas explican el alcance y el efecto, pero omiten que arrojar una granada o utilizar un lanzagranadas para propulsarla requiere una acción.
@@ -1623,3 +1623,9 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Retirados los residuos «CAPÍTULO 7» de Dominar bestia, Rayo de hechicería y Orbe cromático.
 - Reconstruida la descripción de Zona de la verdad eliminando el bloque ajeno del Apéndice B; se conserva íntegro el efecto del conjuro.
 - Se validó que data/spells.json mantiene 391 registros y JSON válido.
+
+
+[RESUELTO — OBJETOS O54, O59 Y O60]
+- Se añadió la regla completa de la propiedad Ráfaga como entrada independiente en rules.json.
+- Se incorporó Rubí del mago de guerra a ambos catálogos y se normalizaron los cuatro nombres truncados de los objetos para controlar elementales.
+- Se completaron las reglas de dinamita (barras combinadas y mecha larga), el requisito de acción para granadas y lanzagranadas, y la regla general de disponibilidad de explosivos.
