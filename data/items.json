@@ -2264,7 +2264,7 @@
     "description": "Como acción de magia, puedes abrir o cerrar esta botella.\n\nAbrirla provoca que una nube de denso humo salga de\nella y llene una emanación de 18 m que se origina en la\nbotella. El área se considera muy oscura.\n\nCada minuto que la botella permanezca abierta, el\ntamaño de la emanación aumenta en 3 m, hasta que\nalcance su tamaño máximo de 36 m.\n\nCerrar la botella hace que la nube se quede en su sitio\nhasta que se disipe tras 10 minutos. Un viento fuerte\n(como el que crea el conjuro ráfaga de viento) la disipará\ndespués de 1 minuto."
   },
   {
-    "name": "Brasero para controlar",
+    "name": "Brasero para controlar elementales de fuego",
     "type": "Objeto maravilloso",
     "price": "—",
     "weight": "—",
@@ -2520,7 +2520,7 @@
     "description": "Este cubo Diminuto parece una caja sorpresa. Si giras la\nmanivela como acción de magia, la caja emite una alegre\nmelodía. La tapa se abrirá, de la caja surgirá una criatura\nen el espacio sin ocupar más cercano y luego la tapa se\ncerrará. La tapa no puede abrirse de ninguna otra forma.\nTira en la tabla “Cubo de invocación” para determinar\nqué conjuro lanza el cubo para invocar a la criatura.\nEl conjuro se lanza a nivel 5 (CD de salvación 17, bonificador de ataque de +9) y no requiere concentración. Por lo\ndemás, actuarás como lanzador del conjuro.\nCuando el cubo invoque a una criatura, no podrá volver\na hacerlo hasta el siguiente amanecer.\n\nINICIO TABLA: Cubo de invocación\nCOLUMNAS: 1d6 | Conjuro\nFILA: 1 | Invocar aberración\nFILA: 2 | Invocar autómata\nFILA: 3 | Invocar bestia\nFILA: 4 | Invocar dragón\nFILA: 5 | Invocar elemental\nFILA: 6 | Invocar feérico\nFIN TABLA"
   },
   {
-    "name": "Cuenco para controlar",
+    "name": "Cuenco para controlar elementales de agua",
     "type": "Objeto maravilloso",
     "price": "—",
     "weight": "—",
@@ -3056,7 +3056,7 @@
     "description": "De todos los objetos mágicos creados por los elfos, las\nhojas lunares son de los más apreciados y guardados con\nmayor celo. Antaño, casi todas las casas nobles élficas\nposeían una de estas armas. Con el paso de los siglos,\nalgunas han desaparecido del mundo y su magia se ha\nperdido al extinguirse los linajes. Otras se han desvanecido junto con sus portadores durante misiones importantes. Así pues, solo quedan unas pocas de estas armas.\n\nCada hoja lunar elige a un portador cuyo carácter\ny objetivos sean compatibles con los suyos. Si intentas\nsintonizarte con una hoja lunar que no te quiera como\nportador, el arma no solo te rechazará, sino que también\nte maldecirá. Esta maldición provocará que hagas las\npruebas con d20 con desventaja durante 24 horas o hasta\nque se le ponga fin mediante un conjuro levantar maldición\nu otro efecto mágico similar. Si el arma te acepta e intentas sintonizarte con ella, lo harás al instante y una nueva\nruna aparecerá sobre ella. Conservarás la sintonización\ncon el arma hasta que mueras o hasta que sea destruida.\nUna hoja lunar funciona como un arma no mágica de su\ntipo si la empuña alguien distinto a su portador elegido.\n\nUna hoja lunar posee una runa en ella por cada\nportador al que haya servido por voluntad propia\n(normalmente 1d6 + 1). La primera runa proporciona un\nbonificador de +1 a las tiradas de ataque y de daño que\nhagas con esta arma mágica. Cada runa después de la\nprimera otorga a la hoja lunar una propiedad adicional.\n\nTu DM elige cada propiedad o la determina al azar\ntirando en la tabla “Propiedades de las hojas lunares”.\n\nPropiedad menor. Aparte de las propiedades ya mencionadas, cada hoja lunar tiene una propiedad menor\nque se establece tirando en la tabla “Propiedad menor\ndel objeto mágico” (consúltala en páginas anteriores\nde este capítulo).\n\nConsciencia. Una hoja lunar es un arma consciente con\nuna Inteligencia de 12, una Sabiduría de 10 y un Carisma\nde 12. Puede oír y tiene visión en la oscuridad hasta 36 m.\nSu alineamiento coincide con el de su creador.\n\nEl arma se comunica transmitiendo emociones, enviando\nuna sensación de hormigueo a través de la mano de quien\nla empuña cuando quiere informar sobre algo que ha\npercibido. También puede comunicarse mediante visiones\no sueños cuando el portador está en trance o dormido.\n\nPersonalidad. Una hoja lunar tiene una personalidad\nsimilar a la de su creador. Una vez que ha decidido un\nportador, la hoja lunar cree que solo esa persona debe\nempuñarla, aunque el alineamiento del portador difiera\ndel alineamiento del arma o sus objetivos choquen con\nlos del arma.\n\nINICIO TABLA: Propiedades de las hojas lunares (continúa en PDF 286)\nCOLUMNAS: 1d100 | Propiedad\nFILA: 01–60 | Incrementa el bonificador a las tiradas de ataque y de daño del arma en 1, hasta un máximo de +3. Vuelve a tirar si la hoja lunar ya tiene un modificador de +3.\nFILA: 61–75 | Cuando aciertes con una tirada de ataque usando la hoja lunar, el ataque inflige 1d6 de daño de fuerza adicional. Cada vez que el arma obtenga esta propiedad después de la primera, el daño adicional aumenta en 1d6 hasta un máximo de 3d6. Vuelve a tirar si la hoja lunar ya causa 3d6 de daño de fuerza adicional si acierta.\nFIN TABLA\nINICIO TABLA: Propiedades de las hojas lunares (continuación de PDF 285)\nCOLUMNAS: 1d100 | Propiedad\nFILA: 76–80 | La hoja lunar tiene la propiedad “arrojadiza”, con un alcance normal de 6 m y un alcance largo de 18 m. Cada vez que lances el arma, regresa volando a tu mano tras el ataque.\nFILA: 81–85 | La hoja lunar causará críticos con un resultado de 19 o 20 en el d20.\nFILA: 86–95 | Puedes emplear una acción adicional para hacer que la hoja lunar refulja. Todas las criaturas situadas a 9 m o menos de ti y que no estén tras cobertura completa deberán superar una tirada de salvación de Constitución con CD 15 o tendrán el estado de cegadas durante 1 minuto. Las criaturas repetirán la tirada de salvación al final de cada uno de sus turnos y, si tienen éxito, se librarán del efecto. No podrás volver a usar esta propiedad hasta que finalices un descanso corto o largo.\nFILA: 96–99 | La hoja lunar tiene las propiedades de un anillo de almacenamiento de conjuros.\nFILA: 00 | Puedes emplear una acción de magia para conjurar una entidad espectral que se parece a una sombra élfica, siempre que no tengas ya una a tu servicio. Esta entidad aparece en un espacio sin ocupar a 36 m o menos de ti. Utiliza el perfil de una sombra con estos cambios: es un feérico, tiene alineamiento neutral y no crea nuevas sombras. Tú controlas a esta entidad y decides cómo actúa y se mueve. Permanecerá hasta que sus puntos de golpe se reduzcan a 0 o hasta que la desconvoques como acción de magia.\nFIN TABLA"
   },
   {
-    "name": "Incensario de controlar",
+    "name": "Incensario de controlar elementales de aire",
     "type": "Objeto maravilloso",
     "price": "—",
     "weight": "—",
@@ -3488,7 +3488,7 @@
     "description": "Este objeto funciona como una pértiga. Mientras la sostienes, puedes emplear una acción de magia para transformarla en una caña de pescar con un anzuelo, un sedal y un carrete o hacer que vuelva a ser una pértiga."
   },
   {
-    "name": "Piedra de controlar",
+    "name": "Piedra de controlar elementales de tierra",
     "type": "Objeto maravilloso",
     "price": "—",
     "weight": "—",
@@ -4413,7 +4413,7 @@
     "price": "—",
     "weight": "0,5 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Como acción, puedes encender la barra y arrojarla hasta 18 m. Explota en una esfera de 1,5 m de radio; las criaturas en el área hacen una salvación de Destreza CD 12 y reciben 3d6 de daño de fuerza si fallan, o la mitad si tienen éxito."
+    "description": "Como acción, puedes encender la barra y arrojarla hasta 18 m. Explota en una esfera de 1,5 m de radio; las criaturas en el área hacen una salvación de Destreza CD 12 y reciben 3d6 de daño de fuerza si fallan, o la mitad si tienen éxito.\n\nPuedes atar varias barras juntas; hacerlo requiere 1 minuto. Cada barra adicional aumenta el daño en 1d6 y el radio en 1,5 m, hasta un máximo de 10d6 de daño y 6 m de radio. También puedes instalar una mecha más larga, lo que requiere 1 minuto y permite establecer un retraso, por ejemplo de 1 o 10 minutos."
   },
   {
     "name": "Granada de fragmentación",
@@ -4421,7 +4421,7 @@
     "price": "—",
     "weight": "0,5 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Puede arrojarse hasta 18 m o dispararse con un lanzagranadas hasta 300 m. Explota en una esfera de 6 m de radio; las criaturas en el área hacen una salvación de Destreza CD 15 y reciben 5d6 de daño perforante si fallan, o la mitad si tienen éxito."
+    "description": "Arrojar esta granada o utilizar un lanzagranadas para propulsarla requiere una acción. Puede arrojarse hasta 18 m o dispararse con un lanzagranadas hasta 300 m. Explota en una esfera de 6 m de radio; las criaturas en el área hacen una salvación de Destreza CD 15 y reciben 5d6 de daño perforante si fallan, o la mitad si tienen éxito."
   },
   {
     "name": "Granada de humo",
@@ -4429,7 +4429,7 @@
     "price": "50 po",
     "weight": "1 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Puede arrojarse hasta 18 m o dispararse con un lanzagranadas hasta 300 m. Genera una esfera de humo de 6 m de radio que deja la zona muy oscura durante 1 minuto; un viento fuerte dispersa el humo."
+    "description": "Arrojar esta granada o utilizar un lanzagranadas para propulsarla requiere una acción. Puede arrojarse hasta 18 m o dispararse con un lanzagranadas hasta 300 m. Genera una esfera de humo de 6 m de radio que deja la zona muy oscura durante 1 minuto; un viento fuerte dispersa el humo."
   },
   {
     "name": "Lanzagranadas",
@@ -4726,5 +4726,13 @@
     "weight": "—",
     "source": "Manual del jugador",
     "description": "Velocidad: 3 km/h. Tripulación: 20. Pasajeros: 20. Cargamento: 100 toneladas. Clase de armadura: 15. Puntos de golpe: 300. Umbral de daño: 15."
+  },
+  {
+    "name": "Rubí del mago de guerra",
+    "type": "Objeto maravilloso",
+    "price": "—",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Este rubí puede engarzarse en un arma sencilla o marcial que no tenga ya un objeto mágico engarzado. Para engarzarlo se necesitan 10 minutos. Mientras el rubí esté engarzado, el arma puede utilizarse como canalizador arcano. Para sintonizarte con el rubí debes ser un lanzador de conjuros."
   }
 ]
