@@ -1998,7 +1998,7 @@
   {
     "name": "Escopeta",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: 3,5 kg\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
+    "description": "Perfil de arma: 2d8 perforante. Propiedades: A dos manos; cargador (2 disparos); munición (alcance 9/27; bala). Maestría: Empujar. Peso: 3,5 kg.\n\nTipo: Arma\nPrecio: —\nPeso: 3,5 kg",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -3652,13 +3652,13 @@
   {
     "name": "Pistola láser",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: 1 kg\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
+    "description": "Perfil de arma: 3d6 radiante. Propiedades: Cargador (50 disparos); munición (alcance 12/36; célula de energía). Maestría: Molestar. Peso: 1 kg.\n\nTipo: Arma\nPrecio: —\nPeso: 1 kg",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Pistola semiautomática",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: 1,5 kg\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
+    "description": "Perfil de arma: 2d6 perforante. Propiedades: Cargador (15 disparos); munición (alcance 15/45; bala). Maestría: Molestar. Peso: 1,5 kg.\n\nTipo: Arma\nPrecio: —\nPeso: 1,5 kg",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -4050,31 +4050,31 @@
   {
     "name": "Revólver",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: 1,5 kg\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
+    "description": "Perfil de arma: 2d8 perforante. Propiedades: Cargador (6 disparos); munición (alcance 12/36; bala). Maestría: Debilitar. Peso: 1,5 kg.\n\nTipo: Arma\nPrecio: —\nPeso: 1,5 kg",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Rifle automático",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: 4 kg\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
+    "description": "Perfil de arma: 2d8 perforante. Propiedades: A dos manos; cargador (30 disparos); munición (alcance 24/72; bala); ráfaga. Maestría: Ralentizar. Peso: 4 kg.\n\nTipo: Arma\nPrecio: —\nPeso: 4 kg",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Rifle de antimateria",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: 5 kg\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
+    "description": "Perfil de arma: 6d8 necrótico. Propiedades: A dos manos; cargador (2 disparos); munición (alcance 36/108; célula de energía). Maestría: Debilitar. Peso: 5 kg.\n\nTipo: Arma\nPrecio: —\nPeso: 5 kg",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Rifle de caza",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: 4 kg\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
+    "description": "Perfil de arma: 2d10 perforante. Propiedades: A dos manos; cargador (5 disparos); munición (alcance 24/72; bala). Maestría: Ralentizar. Peso: 4 kg.\n\nTipo: Arma\nPrecio: —\nPeso: 4 kg",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Rifle láser",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: 3,5 kg\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
+    "description": "Perfil de arma: 3d8 radiante. Propiedades: A dos manos; cargador (30 disparos); munición (alcance 30/90; célula de energía). Maestría: Ralentizar. Peso: 3,5 kg.\n\nTipo: Arma\nPrecio: —\nPeso: 3,5 kg",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -4748,7 +4748,7 @@
   {
     "name": "Vehículo lanzallamas",
     "category": "Equipo",
-    "description": "Clase de armadura: 19 Puntos de golpe: 100 Lanzallamas. Tirada de salvación de Destreza: CD 15, todas las criaturas en una línea de 18 m de largo y 1,5 m de ancho. Fallo: 14 (4d6) de daño de fuego y la criatura comenzará a arder. Éxito: solo la mitad del daño.\n\nTipo: Equipo de asedio\nPrecio: —\nPeso: —",
+    "description": "Clase de armadura: 19 Puntos de golpe: 100 Lanzallamas. Tirada de salvación de Destreza: CD 15, todas las criaturas en una línea de 18 m de largo y 1,5 m de ancho. Fallo: 14 (4d6) de daño de fuego y la criatura comenzará a arder. Éxito: solo la mitad del daño.\n\nTipo: Equipo de asedio\nPrecio: —\nPeso: —\n\nEste vehículo de hierro funciona con magia y tiene una torreta lanzallamas instalada en lo alto. En él caben hasta dos criaturas Medianas, que acceden a través de una trampilla de hierro en la parte inferior. Unas estrechas aspilleras en la parte delantera, los laterales y la parte trasera del vehículo permiten que sus ocupantes vean lo que hay fuera. Una criatura en el vehículo tiene cobertura tres cuartos contra ataques y otros efectos que procedan del exterior. El vehículo está diseñado para dos tripulantes: un conductor y un artillero. El conductor puede emplear la acción de utilizar para mover y virar el vehículo, que tiene una velocidad de 9 m y se maneja con palancas y pedales, mientras que el artillero puede usar la acción de lanzallamas para apuntar y disparar.",
     "source": "Guía del Dungeon Master 2024"
   },
   {
