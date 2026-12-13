@@ -1989,3 +1989,15 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - No se detectaron ausencias reales. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - La tabla cubre 01–00 sin huecos ni solapamientos. Con esta incorporación quedan completadas las 20 tablas aleatorias de objetos mágicos de O64.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Relics Tables»; Roll20 Compendium, «Relics Tables».
+
+
+[VERIFICACIÓN GLOBAL — O64: CAPÍTULO 7, TESORO]
+- Auditoría de integridad de los cinco catálogos: rules.json (846 registros), items.json (592), monsters.json (503), traits.json (417) y spells.json (391). Los cinco archivos se pueden interpretar como JSON válido.
+- No se encontraron nombres duplicados dentro de ninguno de los cinco catálogos.
+- Los registros de reglas, objetos, rasgos y conjuros contienen sus campos esenciales. Los 503 monstruos tienen nombre, CR y bloque de estadísticas; el campo «group» se utiliza como agrupador y puede quedar vacío cuando el monstruo no pertenece a un grupo.
+- O64 contiene exactamente las 20 tablas previstas: cinco rarezas para cada uno de los cuatro temas (Arcana, Armamentos, Implementos y Reliquias). Todas tienen fuente y referencia de página PDF/impresa.
+- Se verificaron los intervalos de las 20 tablas interpretando «00» como el resultado 100. Las 20 cubren del 1 al 100, sin huecos ni solapamientos. Conteos de intervalos: Arcana 36/62/55/40/26; Armamentos 10/21/36/33/18; Implementos 35/43/24/14/6; Reliquias 9/17/30/18/11.
+- Cruce de las tablas O64 con items.json: se mantienen identificadas 11 denominaciones distintas sin ficha individual, correspondientes a 12 apariciones en las tablas (Varita de conducción aparece en dos temas): Abalorio de nutrición, Abalorio de refrigerio, Varita de conducción, Cuenta de fuerza, Cadena efreeti, Martillo de las tormentas, Hoja de la suerte, Ojo de reemplazo, Flautas de terror, Vara tentacular y Tablero espiritual. Las variantes cubiertas por fichas generales no se cuentan como ausencias.
+- Se comprobó que las 11 ausencias anteriores ya están mencionadas en este registro de errores. No se añadieron fichas ni se inventaron descripciones para cubrirlas.
+- Contraste externo de la estructura de las tablas: Roll20 Compendium, «Random Magic Items», «Arcana Tables» y «Relics Tables». La organización de los cuatro temas y sus rarezas coincide con la referencia.
+- Resultado: no se detectan errores estructurales ni de cobertura pendientes en las 20 tablas O64. Las ausencias de fichas individuales quedan documentadas como pendientes del catálogo de objetos, no como huecos de las tablas. O64 queda cerrado en su alcance de tablas aleatorias y auditoría de integridad.
