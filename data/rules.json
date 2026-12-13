@@ -3710,7 +3710,7 @@
   {
     "name": "Poción de curación",
     "category": "Equipo",
-    "description": "Brebaje mágico que restaura puntos de golpe cuando se bebe.\n\nTipo: Equipo\nPrecio: 50 po\nPeso: 250 g",
+    "description": "Cuando bebas esta poción, recuperas 2d4 + 2 puntos de golpe. Poción común.\n\nTipo: Poción\nPrecio: —\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -4928,5 +4928,23 @@
     "category": "Equipo",
     "description": "Recipiente rígido con asa que sirve para transportar líquidos, tierra y otros materiales. Tiene una capacidad de 15 l.\n\nTipo: Equipo\nPrecio: 5 pc\nPeso: 1 kg",
     "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Poción de curación mayor",
+    "category": "Equipo",
+    "description": "Cuando bebas esta poción, recuperas 4d4 + 4 puntos de golpe. Poción infrecuente.\n\nTipo: Poción\nPrecio: —\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Poción de curación superior",
+    "category": "Equipo",
+    "description": "Cuando bebas esta poción, recuperas 8d4 + 8 puntos de golpe. Poción rara.\n\nTipo: Poción\nPrecio: —\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Poción de curación suprema",
+    "category": "Equipo",
+    "description": "Cuando bebas esta poción, recuperas 10d4 + 20 puntos de golpe. Poción muy rara.\n\nTipo: Poción\nPrecio: —\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
   }
 ]
