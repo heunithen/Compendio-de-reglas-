@@ -1981,3 +1981,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - Resta una tabla de Reliquias (objetos legendarios). O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Relics Tables»; Roll20 Compendium, «Relics Tables».
+
+
+[RESUELTO — O64: RELIQUIAS, OBJETOS LEGENDARIOS]
+- Se incorporó en rules.json la tabla completa «Reliquias — objetos legendarios», con sus 11 intervalos 1d100 (01–00), cotejados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Relics Tables».
+- Cruce con items.json (592 fichas): los 11 resultados tienen correspondencia directa o mediante fichas generales. «Armadura +3» se vincula a «Armadura +1, +2 o +3»; las variantes de «Bastón lanzaconjuro» y «Pergamino de conjuro» se vinculan a sus fichas generales. También se identifican «Armadura de invulnerabilidad», «Vengadora sagrada», «Cuerno del Valhalla», «Vara de la resurrección», «Escarabajo protector», «Pergamino de invocar titán», «Talismán del bien puro» y «Talismán del mal definitivo».
+- No se detectaron ausencias reales. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- La tabla cubre 01–00 sin huecos ni solapamientos. Con esta incorporación quedan completadas las 20 tablas aleatorias de objetos mágicos de O64.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Relics Tables»; Roll20 Compendium, «Relics Tables».
