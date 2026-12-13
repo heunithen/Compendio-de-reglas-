@@ -290,7 +290,7 @@ function getClassAndLevel(x){const d=x.description||'';const cm=d.match(/Clase:\
 function categoryRecords(id){
  if(id==='all')return Object.entries(catalogs).flatMap(([key,arr])=>arr.map(x=>({...x,_section:key})));
  if(id==='general')return (catalogs.general||[]).filter(x=>x.category==='General'||x.category==='Reglas generales').map(x=>({...x,_section:'general'}));
- if(id==='combat')return (catalogs.general||[]).filter(x=>x.category==='Reglas de combate').map(x=>({...x,_section:'general'}));
+ if(id==='combat')return (catalogs.general||[]).filter(x=>x.category==='Reglas de combate'||combatRuleCategories.has(x.category)).map(x=>({...x,_section:'general'}));
  if(id==='items')return [...(catalogs.items||[]).map(x=>({...x,_section:'items'})),...(catalogs.general||[]).filter(x=>x.category==='Objetos').map(x=>({...x,_section:'general'}))];
  return (catalogs[id]||[]).map(x=>({...x,_section:id}));
 }
@@ -373,6 +373,7 @@ function buildFilters(list){
   addGroup('ruleType','Tipo',['General','Reglas generales']);
  }else if(category==='combat'){
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
+  addGroup('ruleType','Tipo',uniqueSorted(list.map(x=>x.category)));
  }else if(category==='traits'){
   addGroup('class','Clase',uniqueSorted(list.map(traitClass)));
   let traitsForSelection=list;
@@ -385,7 +386,7 @@ function buildFilters(list){
   addGroup('spellClass','Clases',uniqueSorted(list.flatMap(x=>x.classes||[])));
   addGroup('school','Escuela',uniqueSorted(list.map(x=>x.school)));
  }else if(category==='items'){
-  addGroup('itemType','Categoría',['Equipo','Armadura','Escudo','Armas']);
+  addGroup('itemType','Categoría',['Equipo','Armadura','Escudo','Armas','Reglas de objetos']);
  }else if(category==='monsters'){
   addGroup('cr','CD',uniqueSorted(list.map(monsterCR),true));
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
@@ -412,7 +413,8 @@ function passesFilters(x){
  if(filtersState.school&&x.school!==filtersState.school)return false;
  if(filtersState.itemType){
   const typeMap={Equipo:'Equipo',Armadura:'Armadura',Escudo:'Escudo',Armas:'Arma'};
-  if(x._section==='items'&&x.type!==typeMap[filtersState.itemType])return false;
+  if(filtersState.itemType==='Reglas de objetos'){if(x._section!=='general')return false;}
+  else if(x._section!=='items'||x.type!==typeMap[filtersState.itemType])return false;
  }
  if(filtersState.cr&&monsterCR(x)!==filtersState.cr)return false;
  return true;
