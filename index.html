@@ -289,7 +289,9 @@ function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function getClassAndLevel(x){const d=x.description||'';const cm=d.match(/Clase:\s*([^\n]+)/i),lm=d.match(/Nivel:\s*(\d+)/i);return {className:cm?.[1]?.trim()||'',level:lm?Number(lm[1]):null};}
 function categoryRecords(id){
  if(id==='all')return Object.entries(catalogs).flatMap(([key,arr])=>arr.map(x=>({...x,_section:key})));
+ if(id==='general')return (catalogs.general||[]).filter(x=>x.category==='General'||x.category==='Reglas generales').map(x=>({...x,_section:'general'}));
  if(id==='combat')return (catalogs.general||[]).filter(x=>x.category==='Reglas de combate').map(x=>({...x,_section:'general'}));
+ if(id==='items')return [...(catalogs.items||[]).map(x=>({...x,_section:'items'})),...(catalogs.general||[]).filter(x=>x.category==='Objetos').map(x=>({...x,_section:'general'}))];
  return (catalogs[id]||[]).map(x=>({...x,_section:id}));
 }
 function traitClass(x){return getClassAndLevel(x).className;}
@@ -368,7 +370,7 @@ function buildFilters(list){
  const addGroup=(key,label,options)=>groups.push({key,label,options});
  if(category==='general'){
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
-  addGroup('ruleType','Tipo',['Reglas generales','Reglas de combate']);
+  addGroup('ruleType','Tipo',['General','Reglas generales']);
  }else if(category==='combat'){
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
  }else if(category==='traits'){
@@ -410,7 +412,7 @@ function passesFilters(x){
  if(filtersState.school&&x.school!==filtersState.school)return false;
  if(filtersState.itemType){
   const typeMap={Equipo:'Equipo',Armadura:'Armadura',Escudo:'Escudo',Armas:'Arma'};
-  if(x.type!==typeMap[filtersState.itemType])return false;
+  if(x._section==='items'&&x.type!==typeMap[filtersState.itemType])return false;
  }
  if(filtersState.cr&&monsterCR(x)!==filtersState.cr)return false;
  return true;
