@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 26 de 503 monstruos comprobados y traducidos (5,2 %).
+Avance: 32 de 503 monstruos comprobados y traducidos (6,4 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -1210,6 +1210,200 @@ Estallido helador. Tirada de salvación de Constitución: CD 20, cada criatura e
 Presencia aterradora. El dragón lanza terror, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD 18). El dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
 
 
+
+============================================================
+28. SEÑOR DE LOS ANIMALES
+============================================================
+Desafío: 20 (25.000 PX; bonificador de competencia +6)
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +19 (29)
+Puntos de golpe: 323 (34d8 + 170)
+Velocidad: 60 pies, vuelo 60 pies (levitar), nado 60 pies.
+
+FUE: 24 (+7); salvación +7
+DES: 25 (+7); salvación +7
+CON: 20 (+5); salvación +11
+INT: 19 (+4); salvación +4
+SAB: 23 (+6); salvación +12
+CAR: 22 (+6); salvación +6
+
+Habilidades: Acrobacias +13, Atletismo +13, Percepción +18, Sigilo +13
+Resistencias: frío, fuego, necrótico, psíquico, radiante
+Inmunidades: hechizado, asustado, aturdido
+Sentidos: visión verdadera 120 pies; Percepción pasiva 28
+Idiomas: todos
+Desafío: 20 (25.000 PX; bonificador de competencia +6)
+
+RASGOS
+Señorío de los animales. El señor de los animales representa a un Recolector, Cazador o Erudito (a elección del DM), lo que determina ciertos rasgos de este bloque de estadísticas.
+Resistencia legendaria (4/día). Si el señor de los animales falla una tirada de salvación, puede elegir tener éxito en su lugar.
+Presencia señorial. Tirada de salvación de Sabiduría: CD 20, cualquier enemigo que comience su turno en un aura de 30 pies que emana del señor de los animales. Fallo: el objetivo sufre uno de los siguientes efectos:
+Cautivado (solo Recolector). El objetivo queda hechizado hasta el final de su siguiente turno. Mientras esté hechizado, también queda incapacitado.
+Temeroso (solo Cazador). El objetivo queda asustado hasta el final de su siguiente turno.
+Turbado (solo Erudito). El objetivo recibe 10 (3d6) de daño psíquico y queda mágicamente desconcertado hasta el final de su siguiente turno. Mientras esté desconcertado, resta 1d4 a sus tiradas de salvación.
+Resistencia mágica. El señor de los animales tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El señor de los animales realiza dos ataques, usando Desgarro o Rayo radiante en cualquier combinación, y utiliza Espíritu animal.
+Desgarro. Ataque cuerpo a cuerpo: +13 al ataque; alcance 5 pies. Impacto: 14 (2d6 + 7) de daño cortante más 7 (2d6) de daño de fuerza.
+Rayo radiante. Ataque a distancia: +12 al ataque; alcance 120 pies. Impacto: 20 (4d6 + 6) de daño radiante.
+Espíritu animal. El señor de los animales conjura un espíritu animal que golpea a una criatura y luego desaparece. Tirada de salvación de Destreza: CD 20, una criatura que el señor de los animales pueda ver a 120 pies o menos. Fallo: 28 (4d10 + 6) de daño radiante. Éxito: la mitad del daño. Tanto si tiene éxito como si falla, se produce uno de los siguientes efectos:
+Fortificar (solo Recolector). El señor de los animales obtiene 20 puntos de golpe temporales.
+Marcado como presa (solo Cazador). El señor de los animales tiene ventaja en las tiradas de ataque contra el objetivo hasta el comienzo de su siguiente turno.
+Enjambre molesto (solo Erudito). El objetivo tiene desventaja en las tiradas de ataque y pruebas de característica hasta el final de su siguiente turno.
+Lanzamiento de conjuros. El señor de los animales lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD 20):
+A voluntad: amistad animal, hablar con los animales, mensajero animal.
+2/día cada uno: despertar, restablecimiento mayor.
+1/día cada uno (solo Erudito): formas animales, estallido solar.
+
+ACCIONES ADICIONALES
+Cambio de forma. El señor de los animales cambia de forma a una versión Enorme o más pequeña del animal que representa, o a un humanoide Mediano o Pequeño, o recupera su forma verdadera. Sus estadísticas de juego, salvo su tamaño, son las mismas en cada forma. Cualquier equipo que lleve puesto o transporte no se transforma.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3. Inmediatamente después del turno de otra criatura, el señor de los animales puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+Asalto salvaje. El señor de los animales se mueve hasta su velocidad sin provocar ataques de oportunidad y realiza un ataque de Desgarro.
+Golpe radiante. El señor de los animales realiza un ataque de Rayo radiante.
+
+============================================================
+29. ARMADURA ANIMADA
+============================================================
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +2 (12)
+Puntos de golpe: 33 (6d8 + 6)
+Velocidad: 25 pies.
+
+FUE: 14 (+2); salvación +2
+DES: 11 (+0); salvación +0
+CON: 13 (+1); salvación +1
+INT: 1 (−5); salvación −5
+SAB: 3 (−4); salvación −4
+CAR: 1 (−5); salvación −5
+
+Inmunidades: veneno, psíquico; hechizado, ensordecido, agotamiento, asustado, paralizado, petrificado, envenenado
+Sentidos: visión ciega 60 pies; Percepción pasiva 6
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. La armadura realiza dos ataques de Golpe.
+Golpe. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño contundente.
+
+============================================================
+30. ESCOBA ANIMADA
+============================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +5 (15)
+Puntos de golpe: 14 (4d6)
+Velocidad: 5 pies, vuelo 50 pies (levitar).
+
+FUE: 10 (+0); salvación +0
+DES: 17 (+3); salvación +3
+CON: 10 (+0); salvación +0
+INT: 1 (−5); salvación −5
+SAB: 5 (−3); salvación −3
+CAR: 1 (−5); salvación −5
+
+Inmunidades: veneno, psíquico; hechizado, ensordecido, agotamiento, asustado, paralizado, petrificado, envenenado
+Sentidos: visión ciega 60 pies; Percepción pasiva 7
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Pasar volando. La escoba no provoca ataques de oportunidad cuando vuela para salir del alcance de un enemigo.
+
+ACCIONES
+Golpe. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño contundente.
+
+============================================================
+31. ESPADA VOLADORA ANIMADA
+============================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +4 (14)
+Puntos de golpe: 14 (4d6)
+Velocidad: 5 pies, vuelo 50 pies (levitar).
+
+FUE: 12 (+1); salvación +1
+DES: 15 (+2); salvación +4
+CON: 11 (+0); salvación +0
+INT: 1 (−5); salvación −5
+SAB: 5 (−3); salvación −3
+CAR: 1 (−5); salvación −5
+
+Inmunidades: veneno, psíquico; hechizado, ensordecido, agotamiento, asustado, paralizado, petrificado, envenenado
+Sentidos: visión ciega 60 pies; Percepción pasiva 7
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Corte. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño cortante.
+
+============================================================
+32. ALFOMBRA ASFIXIANTE ANIMADA
+============================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +4 (14)
+Puntos de golpe: 27 (5d10)
+Velocidad: 10 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 14 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 1 (−5); salvación −5
+SAB: 3 (−4); salvación −4
+CAR: 1 (−5); salvación −5
+
+Inmunidades: veneno, psíquico; hechizado, ensordecido, agotamiento, asustado, paralizado, petrificado, envenenado
+Sentidos: visión ciega 60 pies; Percepción pasiva 6
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ACCIONES
+Ahogar. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, la alfombra puede imponerle el estado de agarrado (CD 13 para escapar) en vez de causarle daño. Hasta que el agarre termine, el objetivo queda cegado y apresado, se asfixia y recibe 10 (2d6 + 3) de daño contundente al comienzo de cada uno de sus turnos. La alfombra solo puede ahogar a una criatura a la vez. Mientras tenga agarrado al objetivo, no puede realizar esta acción y reduce a la mitad el daño que recibe (redondeado hacia abajo); el objetivo recibe esa misma cantidad de daño.
+
+============================================================
+33. ANKHEG
+============================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +0 (10)
+Puntos de golpe: 45 (6d10 + 12)
+Velocidad: 30 pies, excavar 10 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 11 (+0); salvación +0
+CON: 14 (+2); salvación +2
+INT: 1 (−5); salvación −5
+SAB: 13 (+1); salvación +1
+CAR: 6 (−2); salvación −2
+
+Sentidos: visión en la oscuridad 60 pies, sentido de las vibraciones 60 pies; Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Excavador. El ankheg puede excavar a través de roca sólida a la mitad de su velocidad de excavación y deja a su paso un túnel de 10 pies de diámetro.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque (con ventaja si el objetivo está agarrado por el ankheg); alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante más 3 (1d6) de daño de ácido. Si el objetivo es una criatura Grande o más pequeña, queda agarrado (CD 13 para escapar).
+Chorro de ácido (recarga 6). Tirada de salvación de Destreza: CD 12, cada criatura en una línea de 30 pies de largo y 5 pies de ancho. Fallo: 14 (4d6) de daño de ácido. Éxito: la mitad del daño.
+
+
 ============================================================
 NOTAS DE AUDITORÍA
 ============================================================
@@ -1217,6 +1411,6 @@ NOTAS DE AUDITORÍA
 - Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
-- Se han incorporado y contrastado las fichas completas del elemental de aire, el alosaurio y los diez primeros dragones ancianos.
-- Avance: 26 de 503 monstruos comprobados y traducidos (5,2 %).
-- Siguiente monstruo pendiente en orden alfabético: Animal Lord (Señor de los animales).
+- Se han incorporado y contrastado las fichas completas del elemental de aire, el alosaurio, los diez primeros dragones ancianos, el señor de los animales, cuatro autómatas animados y el ankheg.
+- Avance: 32 de 503 monstruos comprobados y traducidos (6,4 %).
+- Siguiente monstruo pendiente en orden alfabético: Ankylosaurus (anquilosaurio).
