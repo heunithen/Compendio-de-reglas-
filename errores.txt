@@ -988,7 +988,7 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - rules.json no contiene entradas equivalentes; “Dados” aparece únicamente como objeto de equipo.
 - Se debe decidir si se incorporan estas explicaciones básicas sobre notación (por ejemplo, 2d6 + 3) y tiradas percentiles.
 
-[CONFIRMADO] R19. Tres acciones remiten a tablas que no están en rules.json
+[RESUELTO] R19. Tres acciones remiten a tablas que no están en rules.json
 - BUSCAR [ACCIÓN] remite a la tabla “Búsqueda”, con las habilidades apropiadas para detectar dolencias o causas de muerte, criaturas u objetos ocultos, estados mentales, huellas y alimentos. La tabla no está incluida.
 - ESTUDIAR [ACCIÓN] remite a la tabla “Áreas de conocimiento”, con cinco ámbitos y sus habilidades correspondientes. La tabla no está incluida.
 - INFLUIR [ACCIÓN] remite a la tabla “Pruebas de influencia”, que relaciona las formas de interacción con las pruebas de característica adecuadas. La tabla no está incluida.
@@ -1668,3 +1668,7 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Incorporado el apartado de Daño y curación: puntos de golpe, tiradas de daño, críticos, daño a varios objetivos, resistencia, vulnerabilidad, inmunidad, curación, muerte instantánea, muerte de personajes, inconsciencia y tiradas de salvación contra muerte.
 - Incorporadas las reglas de viaje, orden de marcha y ritmo de viaje, con sus efectos y distancias.
 - Añadida la tabla de vehículos acuáticos y aéreos con velocidad, tripulación, pasajeros, carga, CA, PG, umbral de daño y precio.
+
+
+[RESUELTO — REGLAS R19]
+- Añadidas las tablas Búsqueda, Áreas de conocimiento y Pruebas de influencia, referenciadas por las acciones Buscar, Estudiar e Influir.
