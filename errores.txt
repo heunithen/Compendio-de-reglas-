@@ -1825,3 +1825,10 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - No se añadieron tablas incompletas ni se inventaron intervalos. El siguiente paso es transcribir y cotejar cada tabla con la fuente del capítulo 7, y después cruzar todos sus resultados con items.json para detectar nombres ausentes, duplicados o fichas inexistentes.
 - Fuentes de contraste: Guía del Dungeon Master 2024, capítulo 7, «Random Magic Items»; D&D Beyond, índice del capítulo 7; reproducción consultada del capítulo 7 para el texto de las tablas.
 - Estado: confirmado; auditoría abierta. No se modifica rules.json en esta fase porque aún no se ha completado la transcripción verificable de las 20 tablas.
+
+[RESUELTO PARCIALMENTE — O64: ARCANA, OBJETOS COMUNES]
+- Se incorporó en rules.json la tabla completa «Arcana — objetos comunes», con sus 35 resultados y todos los intervalos 1d100 (01–00). Se cotejaron los intervalos y nombres con la tabla Arcana—Common de la Guía del Dungeon Master 2024 y Roll20 Compendium.
+- Cruce con items.json (592 fichas): 32 de los 35 resultados tienen una ficha identificable en el catálogo. No se localizaron fichas para Bead of Nourishment, Bead of Refreshment ni Wand of Conducting; se conservaron sus nombres originales entre paréntesis en la tabla para no ocultar la ausencia ni inventar una equivalencia española.
+- No se crearon fichas de objetos individuales sin cotejar sus descripciones y datos. Estos tres objetos quedan como omisiones del catálogo items.json para una revisión posterior.
+- Quedan pendientes las otras cuatro tablas de rareza de Arcana y las quince tablas de Armamentos, Implementos y Reliquias. O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Arcana Tables»; Roll20 Compendium, «Arcana Tables».
