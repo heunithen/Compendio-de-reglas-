@@ -879,7 +879,7 @@ No se modificó data/traits.json.
 CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 ============================================================
 
-[CONFIRMADO] R1. Falta “Estabilizar a un personaje”
+[RESUELTO] R1. Falta “Estabilizar a un personaje”
 - Fuente: Manual del jugador 2024, capítulo 1, apartado “Estabilizar a un personaje”.
 - No existe una entrada equivalente en rules.json. La entrada “Estable” solo define el estado y remite al capítulo, pero no incluye el procedimiento para estabilizar.
 - Regla omitida: se usa la acción Ayudar y se supera una prueba de Sabiduría (Medicina) CD 10 para estabilizar a una criatura con 0 puntos de golpe. Una criatura estable no hace tiradas de salvación contra muerte, pero sigue inconsciente; si recibe daño, deja de estar estable. Si no recibe curación, recupera 1 punto de golpe tras 1d4 horas.
@@ -890,12 +890,12 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - El apartado incluye inicio y dirección de una persecución, iniciativa, distancia entre participantes, líder, acciones de correr y cansancio, conjuros y ataques, finalización, separación, inversión de papeles, cartografía y tablas de complicaciones urbanas y naturales.
 - No es una simple referencia narrativa: contiene reglas de movimiento, turnos y pruebas que faltan en el compendio.
 
-[CONFIRMADO] R3. Falta “Combate montado”
+[RESUELTO] R3. Falta “Combate montado”
 - Fuente: Manual del jugador 2024, capítulo 1, páginas impresas 26–27.
 - No existe una entrada equivalente en rules.json.
 - Faltan los requisitos para usar una montura, montar y desmontar, controlar una montura entrenada, iniciativa y acciones de monturas controladas o independientes, y las tiradas para no caer cuando la montura se mueve contra su voluntad o es derribada.
 
-[CONFIRMADO] R4. Falta “Combate bajo el agua”
+[RESUELTO] R4. Falta “Combate bajo el agua”
 - Fuente: Manual del jugador 2024, capítulo 1, página impresa 27.
 - No existe una entrada equivalente en rules.json.
 - Faltan las reglas de armas inadecuadas bajo el agua: desventaja en ataques cuerpo a cuerpo para criaturas sin velocidad nadando, excepción de armas perforantes, ataques a distancia que fallan fuera del alcance normal y desventaja dentro del alcance normal. También falta la resistencia al daño de fuego de todo lo que esté bajo el agua.
@@ -957,12 +957,12 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
   • Bonificador por competencia: 8 rangos de nivel o VD, desde +2 hasta +9.
 - Las entradas Puntuación de característica y modificador, Habilidad, Clase de dificultad, Tirada de ataque, Tirada de salvación y Competencia solo contienen definiciones y referencias al capítulo 1; no incorporan las tablas que permiten aplicar esas reglas.
 
-[CONFIRMADO] R13. Falta la regla “El bonificador no se acumula”
+[RESUELTO] R13. Falta la regla “El bonificador no se acumula”
 - El Manual del jugador explica que el bonificador por competencia solo se suma una vez a una tirada o número, aunque la criatura sea competente en más de una habilidad aplicable.
 - También explica que el bonificador solo puede multiplicarse o dividirse una vez.
 - La entrada COMPETENCIA de rules.json no contiene estas reglas. No debe confundirse con la regla de que ventaja y desventaja no se acumulan, que sí está registrada.
 
-[CONFIRMADO] R14. Falta “Cómo tratar las repeticiones de tiradas”
+[RESUELTO] R14. Falta “Cómo tratar las repeticiones de tiradas”
 - El Manual del jugador establece que cuando una regla permite repetir una tirada, debe utilizarse el nuevo resultado.
 - No existe una entrada equivalente en rules.json.
 - La regla es aplicable a rasgos, conjuros, objetos y otros efectos que permiten repetir dados.
@@ -972,7 +972,7 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - rules.json conserva las definiciones breves de Ataque con arma, Ataque de conjuro, Tirada de ataque y Alcance, pero no incluye los procedimientos completos de esos apartados.
 - Faltan, entre otros, el alcance normal y largo de las armas a distancia, cuándo un ataque a distancia tiene desventaja por tener un enemigo cerca, cuándo no puede realizarse por exceder el alcance y las reglas específicas de los ataques cuerpo a cuerpo.
 
-[CONFIRMADO] R16. Faltan partes de “Movimiento y posición”
+[RESUELTO] R16. Faltan partes de “Movimiento y posición”
 - El catálogo incluye Velocidad, Terreno difícil, Arrastrarse, Nadar, Trepar, Saltar, Tamaño y los espacios ocupados o sin ocupar.
 - No incluye las reglas completas de Dividir el movimiento, Tirarse al suelo y Moverse alrededor de otras criaturas.
 - La entrada Derribado explica cómo levantarse, pero no sustituye la regla para dejarse caer voluntariamente.
@@ -1016,13 +1016,13 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - La entrada COMPETENCIA de rules.json solo contiene una definición breve; no incluye estos procedimientos.
 - La determinación de competencias iniciales durante la creación del personaje se deja fuera de esta auditoría porque la sección de creación de personaje está aplazada.
 
-[CONFIRMADO] R24. Faltan reglas generales de interacción con objetos
+[RESUELTO] R24. Faltan reglas generales de interacción con objetos
 - El Manual del jugador incluye el apartado “Interactuar con objetos”, pero rules.json no conserva dos de sus procedimientos:
   • Interacción gratuita: una interacción con un objeto sin coste por turno durante el movimiento o una acción; las interacciones adicionales requieren la acción Utilizar.
   • Encontrar objetos escondidos: cuándo procede una prueba de Sabiduría (Percepción), la necesidad de examinar las proximidades y el límite de lo que puede revelar la prueba.
 - La definición de OBJETO y la regla de Capacidad de carga sí están presentes; no se consideran omisiones.
 - Las reglas de romper objetos se revisan por separado en R25.
-[CONFIRMADO] R25. ROMPER OBJETOS — el procedimiento de objetos frágiles está alterado
+[RESUELTO] R25. ROMPER OBJETOS — el procedimiento de objetos frágiles está alterado
 - Actual en rules.json: “Si un objeto es extremadamente frágil, tu DM puede permitir que una criatura lo rompa automáticamente con las acciones de atacar o utilizar”.
 - El Manual del jugador establece: “Como acción, puedes romper automáticamente o destruir de algún modo un objeto no mágico frágil, como un recipiente de cristal o un trozo de papel”.
 - La ficha actual convierte una regla directa en una decisión opcional del DM y cambia la acción indicada.
@@ -1043,7 +1043,7 @@ Estado de esta pasada
 ---------------------
 La revisión de los statblocks confirma que las 24 erratas ya registradas siguen pendientes en los datos actuales y añade un problema de capitalización en 49 encabezados. La auditoría semántica de los 503 monstruos no se considera cerrada; quedan pendientes la revisión de acciones, rasgos, daños, condiciones, idiomas, sentidos y traducción.
 
-[CONFIRMADO] R26. Falta la tabla “Tamaño y espacio de las criaturas”
+[RESUELTO] R26. Falta la tabla “Tamaño y espacio de las criaturas”
 - El Manual del jugador incluye seis filas que relacionan cada tamaño de criatura con el espacio que ocupa en combate.
 - rules.json contiene la definición general de TAMAÑO y las entradas ESPACIO OCUPADO y ESPACIO SIN OCUPAR, pero no incluye la tabla que indica el espacio concreto de cada tamaño.
 - Esta información es necesaria para resolver movimiento, alcance, ocupación de casillas y combate con criaturas Grandes o mayores.
@@ -1643,3 +1643,8 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 
 [RESUELTO — RASGOS T1]
 - Completadas las 13 filas que faltaban en la tabla Sobrecarga de magia salvaje, desde 49–52 hasta 97–00, cotejadas con el texto del Manual del jugador 2024 incluido en el repositorio.
+
+
+[RESUELTO — REGLAS GENERALES DEL MANUAL DEL JUGADOR]
+- Incorporadas entradas independientes para estabilizar a un personaje, combate montado, combate bajo el agua, bonificador por competencia no acumulable, repeticiones de tiradas, ejemplos de pruebas de característica, interacción con objetos, movimiento y posición, y tamaño/espacio de criaturas.
+- Corregida la entrada ROMPER OBJETOS para que conserve el procedimiento del Manual del Jugador 2024.
