@@ -2201,7 +2201,7 @@ Ataque múltiple. La banshee realiza dos ataques de Toque corruptor y utiliza At
 
 Toque corruptor. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño necrótico.
 
-Aterrorizar. Tirada de salvación de Sabiduría: CD 13, una criatura que la banshee pueda ver a 60 pies o menos y que pueda verla. Fallo: el objetivo queda asustado hasta el comienzo del siguiente turno de la banshee. Éxito: el objetivo es inmune a la Apariencia aterradora de esta banshee durante 24 horas.
+Aterrorizar. Tirada de salvación de Sabiduría: CD 13, una criatura que la banshee pueda ver a 60 pies o menos y que pueda verla. Fallo: el objetivo queda asustado hasta el comienzo del siguiente turno de la banshee. Éxito: el objetivo es inmune a la acción Aterrorizar de esta banshee durante 24 horas.
 
 Lamento mortal (1/día). La banshee emite un lamento fúnebre si no está bajo la luz del sol. Tirada de salvación de Constitución: CD 13, cada criatura a 30 pies o menos que pueda oír el lamento y que no sea un autómata ni un muerto viviente. Fallo: si el objetivo tiene 25 puntos de golpe o menos, sus puntos de golpe se reducen a 0. De lo contrario, recibe 10 (3d6) de daño psíquico.
 
@@ -2216,7 +2216,6 @@ NOTAS DE AUDITORÍA
 - Se han incorporado y contrastado las fichas completas del elemental de aire, el alosaurio, los diez primeros dragones ancianos, el señor de los animales, cuatro autómatas animados y el ankheg.
 - Se han incorporado y contrastado las fichas completas del anquilosaurio, el simio, el arcanaloth y la archisaga.
 - Se han incorporado y contrastado las fichas completas del archelon, archimago, arcipreste, asesino, arbusto despertado y árbol despertado.
-- Avance: 42 de 503 monstruos comprobados y traducidos (8,3 %).
 - Se han incorporado y contrastado las fichas completas del pico de hacha, azer piromante, azer centinela, babuino, tejón, balor, bandido, bandido capitán, bandido señor del crimen, embaucador bandido y banshee.
 - Avance: 53 de 503 monstruos comprobados y traducidos (10,5 %).
 - Siguiente monstruo pendiente en orden alfabético: Barlgura.
