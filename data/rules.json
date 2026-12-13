@@ -5502,5 +5502,13 @@
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
     "pdfPage": 329,
     "printedPage": 328
+  },
+  {
+    "name": "Reliquias — objetos infrecuentes",
+    "category": "General",
+    "description": "Tabla de selección aleatoria de objetos mágicos infrecuentes del tema Reliquias. Tira 1d100 y consulta el resultado:\n\n01–05: Bastón lanzaconjuro (truco o conjuro de nivel 1).\n06–10: Ungüento de Keoghtom.\n11–15: Armadura de marinero.\n16–20: Manto de la naturaleza.\n21–25: Perla de poder.\n26–30: Amuleto de salud.\n31–35: Talismán de cerrar heridas.\n36–40: Poción de amistad animal.\n41–55: Poción de curación mayor.\n56–60: Poción de resistencia.\n61–65: Anillo de caminar sobre las aguas.\n66–70: Piedras mensajeras.\n71–80: Pergamino de conjuro (nivel 2 o 3).\n81–85: Bastón de la víbora.\n86–90: Bastón de la pitón.\n91–95: Varita de detección mágica.\n96–00: Varita del mago de guerra +1.\n\nLa tabla contiene 17 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los resultados tienen correspondencia en items.json. «Amuleto de salud» y «Talismán de cerrar heridas» son las fichas del catálogo que corresponden a los Periapts de salud y cierre de heridas; el bastón lanzaconjuro y el pergamino se vinculan a sus fichas generales.",
+    "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
+    "pdfPage": 329,
+    "printedPage": 328
   }
 ]
