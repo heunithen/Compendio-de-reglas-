@@ -5494,5 +5494,13 @@
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Implements Tables»",
     "pdfPage": 328,
     "printedPage": 327
+  },
+  {
+    "name": "Reliquias — objetos comunes",
+    "category": "General",
+    "description": "Tabla de selección aleatoria de objetos mágicos comunes del tema Reliquias. Tira 1d100 y consulta el resultado:\n\n01–08: Trompetilla de escucha.\n09–28: Poción de curación.\n29–36: Maceta del despertar.\n37–44: Rubí del mago de guerra.\n45–52: Escudo expresivo.\n53–60: Armadura de rescoldos.\n61–80: Pergamino de conjuro (truco o conjuro de nivel 1).\n81–90: Bastón del adorno.\n91–00: Bastón de las flores.\n\nLa tabla contiene 9 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los nueve resultados tienen correspondencia en items.json; el pergamino de conjuro se vincula a sus fichas generales de truco y nivel 1.",
+    "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
+    "pdfPage": 329,
+    "printedPage": 328
   }
 ]
