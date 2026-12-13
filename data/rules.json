@@ -5478,5 +5478,13 @@
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Implements Tables»",
     "pdfPage": 328,
     "printedPage": 327
+  },
+  {
+    "name": "Implementos — objetos muy raros",
+    "category": "General",
+    "description": "Tabla de selección aleatoria de objetos mágicos muy raros del tema Implementos. Tira 1d100 y consulta el resultado:\n\n01–07: Munición +3.\n08–14: Bolsa devoradora.\n15–21: Alfombra voladora.\n22–28: Arma lanzaconjuro (conjuro de nivel 4 o 5).\n29–35: Herraduras del céfiro.\n36–42: Instrumento de los bardos (arpa Anstruth).\n43–49: Piedra Ioun (agilidad).\n50–56: Laúd de acometida atronadora.\n57–63: Manual de rapidez de acción.\n64–70: Maravillosos pigmentos de Nolzur.\n71–77: Poción de vuelo.\n78–86: Poción de curación suprema.\n87–93: Poción de velocidad.\n94–00: Tomo de liderazgo e influencia.",
+    "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Implements Tables»",
+    "pdfPage": 328,
+    "printedPage": 327
   }
 ]
