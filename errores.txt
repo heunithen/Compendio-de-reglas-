@@ -1933,3 +1933,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - Restan dos tablas de Implementos y cinco de Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Implements Tables»; Roll20 Compendium, «Implements Tables».
+
+
+[RESUELTO PARCIALMENTE — O64: IMPLEMENTOS, OBJETOS MUY RAROS]
+- Se incorporó en rules.json la tabla completa «Implementos — objetos muy raros», con sus 14 intervalos 1d100 (01–00), contrastados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Implements Tables».
+- Cruce con items.json (592 fichas): los 14 resultados tienen correspondencia. Las variantes se vinculan a fichas generales existentes: Munición +3; Arma lanzaconjuro (conjuro de nivel 4 o 5); Instrumento de los bardos (arpa Anstruth); y Piedra Ioun (agilidad). «Poción de vuelo» se vincula a la ficha homónima. No se detectaron ausencias reales.
+- La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- Resta una tabla de Implementos y cinco de Reliquias. O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Implements Tables»; Roll20 Compendium, «Implements Tables».
