@@ -1474,3 +1474,30 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Vehículos acuáticos y aéreos y los catorce venenos de ejemplo: siguen ausentes.
 - Faltan por resolver otros casos puntuales de descripciones, nombres, rarezas, categorías y datos mecánicos.
 - La auditoría de objetos no está cerrada. Antes de cerrarla habrá que revisar las fichas pendientes y comprobar que las correcciones aplicadas no hayan introducido duplicados ni inconsistencias.
+
+
+[RESUELTO] O51. Omisiones mecánicas en doce objetos mágicos y de asedio
+- Se verificó que las doce fichas señaladas contienen ahora las propiedades, cargas, tablas y procedimientos que faltaban: Varita de pirotecnia, Varita de telaraña, Vela de invocación, Yelmo de fulgor, Ariete, Balista, Caldero suspendido, Cañón, Cañón de relámpagos, Fundíbulo, Lanzabarriles y Mangana.
+- Las descripciones de items.json coinciden con las de rules.json una vez retirados los metadatos de tipo, precio y peso.
+- No quedan acciones correctivas pendientes para O51.
+
+[RESUELTO] O53. Vehículo lanzallamas
+- Se completaron data/items.json y data/rules.json con la descripción del vehículo, capacidad para dos criaturas Medianas, acceso por trampilla, aspilleras, cobertura tres cuartos, tripulación de conductor y artillero, velocidad de 9 m y acciones necesarias para conducir y disparar.
+- Se conservó el perfil de ataque ya presente.
+- La corrección se cotejó con la Guía del Dungeon Master 2024, capítulo 3, página PDF 71 (impresa 70).
+
+[CONFIRMADO] O54. Perfiles de armas de fuego incompletos
+- Se compararon las ocho armas de fuego de la tabla “Armas de fuego” de la Guía del Dungeon Master 2024 con sus registros en ambos catálogos.
+- Los registros de items.json solo contenían descripciones ambientales; rules.json remitía genéricamente a las reglas de armas. Faltaban daño, propiedades, cargador, alcance y maestría.
+- Se incorporaron los perfiles exactos de la tabla a data/items.json y data/rules.json:
+  - Escopeta: 2d8 perforante; dos manos; cargador de 2; alcance 9/27; bala; Empujar.
+  - Pistola semiautomática: 2d6 perforante; cargador de 15; alcance 15/45; bala; Molestar.
+  - Revólver: 2d8 perforante; cargador de 6; alcance 12/36; bala; Debilitar.
+  - Rifle automático: 2d8 perforante; dos manos; cargador de 30; alcance 24/72; bala; ráfaga; Ralentizar.
+  - Rifle de caza: 2d10 perforante; dos manos; cargador de 5; alcance 24/72; bala; Ralentizar.
+  - Pistola láser: 3d6 radiante; cargador de 50; alcance 12/36; célula de energía; Molestar.
+  - Rifle de antimateria: 6d8 necrótico; dos manos; cargador de 2; alcance 36/108; célula de energía; Debilitar.
+  - Rifle láser: 3d8 radiante; dos manos; cargador de 30; alcance 30/90; célula de energía; Ralentizar.
+- Fuente: Guía del Dungeon Master 2024, tabla “Armas de fuego”, capítulo 3.
+- Se mantiene pendiente verificar la regla detallada de la propiedad “ráfaga” en el texto de reglas correspondiente y comprobar que no existan otras armas omitidas.
+
