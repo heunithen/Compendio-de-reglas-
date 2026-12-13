@@ -509,7 +509,7 @@ function normaliseLines(value){
  const isSubheading=s=>/^[A-ZÁÉÍÓÚÜÑ][^.!?]{2,58}\.$/.test(s);
  const isTable=s=>s.includes('|')&&s.split('|').filter(x=>x.trim()).length>=2;
  for(let i=0;i<raw.length;i++){
-  const line=raw[i].trim();if(!line){flush();continue;}
+  const line=raw[i].trim();if(!line){flush();if(blocks.length&&blocks[blocks.length-1].type!=='separator')blocks.push({type:'separator'});continue;}
   if(isTable(line)){flush();const rows=[];while(i<raw.length&&isTable(raw[i].trim())){rows.push(raw[i].trim().split('|').map(v=>v.trim()).filter(Boolean));i++;}i--;blocks.push({type:'table',rows});continue;}
   if(isList(line)){flush();blocks.push({type:'list',text:line.replace(/^(?:[•●▪◦*-]|\d+[.)])\s+/,'').trim(),ordered:/^\d+[.)]/.test(line)});continue;}
   if(isHeading(line)){flush();blocks.push({type:'heading',text:line});continue;}
@@ -530,6 +530,7 @@ function paragraphs(value){
  const blocks=normaliseLines(value);let html='',listType=null;
  const close=()=>{if(listType){html+=listType==='ol'?'</ol>':'</ul>';listType=null;}};
  for(const b of blocks){
+  if(b.type==='separator')continue;
   if(b.type==='list'){const t=b.ordered?'ol':'ul';if(listType!==t){close();html+=t==='ol'?'<ol>':'<ul>';listType=t;}html+='<li>'+inlineRich(b.text)+'</li>';continue;}
   close();
   if(b.type==='loose-list')html+='<ul class="compact-list">'+b.items.map(v=>'<li>'+inlineRich(v)+'</li>').join('')+'</ul>';
