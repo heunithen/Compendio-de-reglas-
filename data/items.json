@@ -1141,7 +1141,7 @@
     "price": "400 po",
     "weight": "—",
     "source": "Manual del jugador",
-    "description": "Caballo robusto y entrenado para soportar el combate, transportar a un jinete equipado y mantener la calma ante el peligro."
+    "description": "Caballo robusto y entrenado para soportar el combate, transportar a un jinete equipado y mantener la calma ante el peligro.\n\nCapacidad de carga: 270 kg."
   },
   {
     "name": "Caballo de monta",
@@ -1149,7 +1149,7 @@
     "price": "75 po",
     "weight": "—",
     "source": "Manual del jugador",
-    "description": "Caballo criado y entrenado para transportar jinetes durante los desplazamientos."
+    "description": "Caballo criado y entrenado para transportar jinetes durante los desplazamientos.\n\nCapacidad de carga: 240 kg."
   },
   {
     "name": "Caballo de tiro",
@@ -1157,7 +1157,7 @@
     "price": "50 po",
     "weight": "—",
     "source": "Manual del jugador",
-    "description": "Caballo fuerte utilizado para arrastrar vehículos y cargas pesadas."
+    "description": "Caballo fuerte utilizado para arrastrar vehículos y cargas pesadas.\n\nCapacidad de carga: 270 kg."
   },
   {
     "name": "Camello",
@@ -1165,7 +1165,7 @@
     "price": "50 po",
     "weight": "—",
     "source": "Manual del jugador",
-    "description": "Animal de monta y carga adaptado a recorrer largas distancias en regiones áridas."
+    "description": "Animal de monta y carga adaptado a recorrer largas distancias en regiones áridas.\n\nCapacidad de carga: 225 kg."
   },
   {
     "name": "Elefante",
@@ -1173,7 +1173,7 @@
     "price": "200 po",
     "weight": "—",
     "source": "Manual del jugador",
-    "description": "Animal enorme y poderoso que puede transportar criaturas y cargas, además de servir como montura imponente."
+    "description": "Animal enorme y poderoso que puede transportar criaturas y cargas, además de servir como montura imponente.\n\nCapacidad de carga: 660 kg."
   },
   {
     "name": "Mastín",
@@ -1181,7 +1181,7 @@
     "price": "25 po",
     "weight": "—",
     "source": "Manual del jugador",
-    "description": "Perro grande y robusto, capaz de acompañar a sus dueños, vigilar y proteger."
+    "description": "Perro grande y robusto, capaz de acompañar a sus dueños, vigilar y proteger.\n\nCapacidad de carga: 97,5 kg."
   },
   {
     "name": "Mula",
@@ -1189,7 +1189,7 @@
     "price": "8 po",
     "weight": "—",
     "source": "Manual del jugador",
-    "description": "Animal resistente de carga, adecuado para transportar equipo por caminos difíciles."
+    "description": "Animal resistente de carga, adecuado para transportar equipo por caminos difíciles.\n\nCapacidad de carga: 210 kg."
   },
   {
     "name": "Poni",
@@ -1197,7 +1197,7 @@
     "price": "30 po",
     "weight": "—",
     "source": "Manual del jugador",
-    "description": "Caballo pequeño que puede servir como montura para criaturas de tamaño apropiado o como animal de carga."
+    "description": "Caballo pequeño que puede servir como montura para criaturas de tamaño apropiado o como animal de carga.\n\nCapacidad de carga: 112,5 kg."
   },
   {
     "name": "Alimento por día",
