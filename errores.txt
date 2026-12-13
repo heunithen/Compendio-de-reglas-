@@ -502,6 +502,7 @@ HALLAZGOS ADICIONALES DE OBJETOS
 - También faltan en rules.json las reglas generales de «Monturas y carga»: un animal que tira de un carruaje, carreta, carro, trineo o vagoneta puede transportar hasta cinco veces su capacidad de carga base, incluido el peso del vehículo; si varios animales tiran del mismo vehículo, se suman sus capacidades.
 - Falta la regla de «Barda»: cualquier tipo de armadura de la tabla de armaduras puede comprarse como barda; cuesta cuatro veces el precio normal y pesa el doble.
 - La regla de sillas ya está incorporada: «Silla militar» concede ventaja en las pruebas para permanecer montado y «Exótica» es necesaria para montar criaturas acuáticas o voladoras. Esta parte de O36 queda resuelta.
+- Comprobación adicional de los ocho registros actuales: los precios de las monturas coinciden con la tabla oficial (400, 75, 50, 50, 200, 25, 8 y 30 po, respectivamente). No se registra error de precio; la omisión pendiente es la capacidad de carga y las reglas generales indicadas arriba.
 - Fuente de contraste: Manual del Jugador 2024, capítulo 6, «Monturas y vehículos», y SRD 5.2.1 en español, sección «Monturas y vehículos».
 [CONFIRMADO] O37. Cubo — falta la ficha correspondiente en rules.json
 - items.json contiene el objeto Cubo (Equipo, 5 pc, 1 kg), procedente del Manual del jugador.
