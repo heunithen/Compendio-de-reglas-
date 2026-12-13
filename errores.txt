@@ -1775,3 +1775,13 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Collar de plegarias (O24) ya incluye 1d4 + 2 cuentas mágicas, pérdida de magia al retirar una cuenta, requisito de llevarlo puesto, uso como acción adicional y recuperación al siguiente amanecer.
 - Pergamino de protección (O25) ya incluye la emanación de 1,5 m durante 5 minutos, sus restricciones y la salvación de Carisma CD 15 para dejar de estar afectado.
 - Las tres fichas actuales de items.json coinciden con las reglas completas de rules.json. No se realizaron cambios adicionales.
+
+
+[CONFIRMADO — O62. Tablas de rasgos especiales, propiedades de artefactos y objetos conscientes incompletas]
+- Se cotejaron las tres entradas generales de rules.json con el texto completo de la Guía del Dungeon Master 2024, capítulo 7, páginas PDF 223–228 (impresas 222–227).
+- «Rasgos especiales de objetos mágicos» solo enumera las cuatro tablas, pero no contiene sus resultados: Creador o destinatario (1d20), Historia (1d8), Propiedad menor (1d20) y Peculiaridad (1d8).
+- «Artefactos» explica cuántas propiedades puede tener un artefacto, pero omite los resultados de las cuatro tablas 1d100: propiedades beneficiosas menores, beneficiosas mayores, perjudiciales menores y perjudiciales mayores.
+- «Objetos mágicos conscientes» resume la creación y el conflicto, pero omite los resultados de las tablas de Alineamiento (1d100), Comunicación (1d10), Sentidos (1d4) y Propósito especial (1d10). La explicación del conflicto sí está resumida en la entrada actual, pero debe comprobarse que conserve todas sus exigencias y consecuencias.
+- Se confirma una omisión de cobertura en rules.json: las entradas permiten conocer qué tablas existen, pero no consultar sus resultados. No se duplican aquí las reglas marco ya incorporadas en O61.
+- Fuente primaria de contraste: Guia_Dungeon_Master_REGLAS_Y_HERRAMIENTAS.txt del repositorio, capítulo 7; contraste de estructura con la Guía del Dungeon Master 2024.
+- Estado: confirmado; pendiente de completar las tablas y cotejar el procedimiento de conflicto. No se modificaron los catálogos JSON en esta revisión.
