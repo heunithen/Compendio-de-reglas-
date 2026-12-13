@@ -1737,3 +1737,9 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Las fichas compartidas con O7 (Amuleto de la esquirla oscura, Arma de advertencia, Espada hiriente, Hacha berserker y Munición +1, +2 o +3) fueron cotejadas. Las cuatro primeras están completas; Munición +1, +2 o +3 es una ficha genérica que remite a las reglas de armas, no una descripción narrativa individual.
 - Hoja lunar y Espada de la respuesta se cotejaron con rules.json. Sus textos mecánicos coinciden; Espada de la respuesta contiene una repetición del encabezado dentro de la descripción, pero no se detectó truncamiento mecánico en el cuerpo.
 - Fuentes de contraste: D&D Beyond, Magic Items A–Z 2024 y fichas oficiales de objetos; AideDD, índice español de objetos mágicos de la Guía del Dungeon Master 2024.
+
+
+[ACLARACIÓN DE ALCANCE — O7/O8]
+- Las correcciones de truncamiento de O7 quedan aplicadas en 37 de las 38 fichas. La ficha «Munición +1, +2 o +3» sigue separada para una revisión específica: su texto coincide con una plantilla genérica de armas y esa coincidencia no demuestra por sí sola que la regla de munición mágica esté completa.
+- O8 queda corregido en sus siete fichas originales. Las fichas que se solapaban con O7 se consideran cubiertas por las correcciones o verificaciones anteriores, salvo la Munición +1, +2 o +3, que permanece pendiente por la razón indicada.
+- Hoja lunar y Espada de la respuesta no presentan diferencias de contenido frente a rules.json en esta comprobación; no se añadieron correcciones.
