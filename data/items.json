@@ -1461,7 +1461,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Mientras sostengas este abanico, puedes lanzar ráfaga de viento (CD de salvación 13) desde él. Cada vez siguiente que se utilice el abanico antes del próximo amanecer, existe una posibilidad acumulativa del 20 % de que no funcione y se desgarre en jirones inútiles y carentes"
+    "description": "Mientras sostengas este abanico, puedes lanzar ráfaga\nde viento (CD de salvación 13) desde él. Cada vez siguiente\nque se utilice el abanico antes del próximo amanecer,\nexiste una posibilidad acumulativa del 20 % de que no\nfuncione y se desgarre en jirones inútiles y carentes\nde magia."
   },
   {
     "name": "Aceite de afilado",
@@ -3957,7 +3957,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Esta bolsita parece vacía y tiene 10 cargas. Mientras la sostienes, puedes emplear una acción de magia para gastar 1 carga, nombrar cualquier condimento no mágico (como sal, pimienta, azafrán o cilantro) y sacar una pizca del mismo que basta para sazonar una sola comida. La bolsita recupera 1d6 + 4 cargas empleadas cada día,"
+    "description": "Esta bolsita parece vacía y tiene 10 cargas. Mientras\nla sostienes, puedes emplear una acción de magia para\ngastar 1 carga, nombrar cualquier condimento no mágico\n(como sal, pimienta, azafrán o cilantro) y sacar una\npizca del mismo que basta para sazonar una sola comida.\nLa bolsita recupera 1d6 + 4 cargas empleadas cada día,\nal amanecer."
   },
   {
     "name": "Vara de la absorción",
