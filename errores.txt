@@ -1941,3 +1941,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - Resta una tabla de Implementos y cinco de Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Implements Tables»; Roll20 Compendium, «Implements Tables».
+
+
+[RESUELTO PARCIALMENTE — O64: IMPLEMENTOS, OBJETOS LEGENDARIOS]
+- Se incorporó en rules.json la tabla completa «Implementos — objetos legendarios», con sus 6 intervalos 1d100 (01–00), contrastados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Implements Tables».
+- Cruce con items.json (592 fichas): los seis resultados tienen correspondencia. «Arma lanzaconjuro» e «Instrumento de los bardos» se vinculan a sus fichas generales, ya que el nivel del conjuro y el modelo del instrumento son variantes de esas fichas. También existen Pegamento soberano, Esfera de aniquilación, Talismán de la esfera y Disolvente universal.
+- La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- Con esta incorporación quedan completadas las cinco tablas de Implementos. Restan las cinco tablas de Reliquias. O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Implements Tables»; Roll20 Compendium, «Implements Tables».
