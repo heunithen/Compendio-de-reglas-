@@ -80,9 +80,101 @@ Garras. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 
 Jabalina del viento. Ataque cuerpo a cuerpo o a distancia: +4 al ataque; alcance 5 pies o alcance a distancia 30/120 pies. Impacto: 5 (1d6 + 2) de daño perforante más 2 (1d4) de daño de trueno. Impacte o falle: la jabalina regresa mágicamente a la mano del aarakocra inmediatamente después de un ataque a distancia.
 
 ============================================================
-NOTAS DE AUDITORÍA
+3. ABOLETH
 ============================================================
-- Los dos primeros registros del catálogo tienen correspondencia en el listado español de AideDD.
-- Se han conservado los valores numéricos y las expresiones de dados del archivo original.
-- Las traducciones de términos de juego se han normalizado al español.
-- Los siguientes registros se incorporarán después de contrastar su identidad y su ficha. No se considerará completado un monstruo cuya traducción o correspondencia no esté verificada.
+Desafío: 10 (5.900 PX, o 7.200 PX en su guarida; bonificador de competencia +4)
+Página del documento: 15
+Página impresa: 12
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +7 (17)
+Puntos de golpe: 150 (20d10 + 40)
+Velocidad: 10 pies, nado 40 pies.
+
+FUE: 21 (+5); salvación +5
+DES: 9 (-1); salvación +3
+CON: 15 (+2); salvación +6
+INT: 18 (+4); salvación +8
+SAB: 15 (+2); salvación +6
+CAR: 18 (+4); salvación +4
+
+Habilidades: Historia +12, Percepción +10
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 20
+Idiomas: habla de las profundidades; telepatía 120 pies
+Desafío: 10 (5.900 PX, o 7.200 PX en su guarida; bonificador de competencia +4)
+
+RASGOS
+Anfibio. El aboleth puede respirar aire y agua.
+
+Restauración sobrenatural. Si es destruido, el aboleth obtiene un cuerpo nuevo en 5d10 días y revive con todos sus puntos de golpe en el Reino Lejano o en otro lugar elegido por el director de juego.
+
+Resistencia legendaria (3/día, o 4/día en su guarida). Si el aboleth falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Nube de mucosidad. Mientras está bajo el agua, el aboleth está rodeado de mucosidad. Tirada de salvación de Constitución: CD 14, cada criatura en un área de emanación de 5 pies originada en el aboleth al final del turno de este. Fallo: el objetivo queda maldito. Mientras dure la maldición, su piel se vuelve viscosa, puede respirar aire y agua, y no puede recuperar puntos de golpe a menos que esté bajo el agua. Mientras la criatura maldita esté fuera del agua, recibe 6 (1d12) de daño de ácido al final de cada periodo de 10 minutos, salvo que se aplique humedad a su piel antes de que transcurra ese tiempo.
+
+Telepatía inquisitiva. Si una criatura que el aboleth puede ver se comunica telepáticamente con él, el aboleth descubre los mayores deseos de esa criatura.
+
+ACCIONES
+Ataque múltiple. El aboleth realiza dos ataques de Tentáculo y utiliza Consumir recuerdos o Dominar mente, si está disponible.
+
+Tentáculo. Ataque cuerpo a cuerpo: +9 al ataque; alcance 15 pies. Impacto: 12 (2d6 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, queda apresada (CD 14 para escapar) por uno de los cuatro tentáculos.
+
+Consumir recuerdos. Tirada de salvación de Inteligencia: CD 16, una criatura a 30 pies o menos que esté hechizada o apresada por el aboleth. Fallo: 10 (3d6) de daño psíquico. Éxito: la mitad del daño. Con éxito o fallo: el aboleth obtiene los recuerdos del objetivo si este es un humanoide y queda reducido a 0 puntos de golpe por esta acción.
+
+Dominar mente (2/día). Tirada de salvación de Sabiduría: CD 16, una criatura que el aboleth pueda ver a 30 pies o menos. Fallo: el objetivo queda hechizado hasta que el aboleth muera o se encuentre en un plano de existencia distinto al del objetivo. Mientras esté hechizado, el objetivo actúa como aliado del aboleth y está bajo su control mientras se encuentre a 60 pies o menos de él. Además, el aboleth y el objetivo pueden comunicarse telepáticamente entre sí a cualquier distancia. El objetivo repite la tirada de salvación cada vez que recibe daño y también después de cada periodo de 24 horas que pase a una distancia de al menos 1 milla del aboleth. Si tiene éxito, el efecto termina sobre él.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el aboleth puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Latigazo. El aboleth realiza un ataque de Tentáculo.
+
+Drenaje psíquico. Si el aboleth tiene al menos una criatura hechizada o apresada, utiliza Consumir recuerdos y recupera 5 (1d10) puntos de golpe.
+
+============================================================
+4. YETI ABOMINABLE
+============================================================
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Página del documento: 343
+Página impresa: 340
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +4 (14)
+Puntos de golpe: 137 (11d12 + 66)
+Velocidad: 40 pies, trepar 40 pies.
+
+FUE: 24 (+7); salvación +7
+DES: 10 (+0); salvación +0
+CON: 22 (+6); salvación +6
+INT: 9 (-1); salvación -1
+SAB: 13 (+1); salvación +1
+CAR: 9 (-1); salvación -1
+
+Habilidades: Percepción +9, Sigilo +8
+Inmunidades: frío
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 19
+Idiomas: yeti
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+
+RASGOS
+Miedo al fuego. Si el yeti recibe daño de fuego, tiene desventaja en las tiradas de ataque y pruebas de característica hasta el final de su siguiente turno.
+
+ACCIONES
+Ataque múltiple. El yeti puede utilizar Mirada heladora y realiza dos ataques, utilizando Garra o Lanzamiento de hielo en cualquier combinación.
+
+Garra. Ataque cuerpo a cuerpo: +11 al ataque; alcance 5 pies. Impacto: 14 (2d6 + 7) de daño cortante más 7 (2d6) de daño de frío.
+
+Lanzamiento de hielo. Ataque a distancia: +11 al ataque; alcance 60/240 pies. Impacto: 12 (2d4 + 7) de daño contundente más 7 (2d6) de daño de frío.
+
+Mirada heladora. Tirada de salvación de Constitución: CD 18, una criatura que el yeti pueda ver a 30 pies o menos. Fallo: 21 (6d6) de daño de frío y el objetivo queda paralizado hasta el comienzo del siguiente turno del yeti, salvo que tenga inmunidad al daño de frío. Éxito: el objetivo es inmune a la Mirada heladora de este yeti durante 1 hora.
+
+Aliento gélido (recarga 6). Tirada de salvación de Constitución: CD 18, cada criatura en un cono de 30 pies. Fallo: 45 (10d8) de daño de frío. Éxito: la mitad del daño.
+
+============================================================
+NOTAS DE AUDITORÍA ACTUALIZADAS
+============================================================
+- Correspondencias comprobadas en AideDD: Aarakocra aeromante, Aarakocra experto en escaramuzas, Aboleth y Yeti abominable.
+- Aberrant Cultist aparece en el listado inglés de AideDD, pero no se ha localizado una entrada equivalente en el listado español consultado. Se mantiene pendiente y no se cuenta como completado.
+- Las traducciones de las dos fichas añadidas conservan los valores numéricos, dados y reglas del registro original.
+- Avance: 4 de 503 monstruos comprobados y traducidos (0,8 %). El tercer registro del catálogo continúa pendiente de traducción verificada.
