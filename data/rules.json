@@ -5072,5 +5072,117 @@
     "category": "Equipo",
     "description": "Velocidad: 3 km/h. Tripulación: 20. Pasajeros: 20. Cargamento: 100 toneladas. Clase de armadura: 15. Puntos de golpe: 300. Umbral de daño: 15.\n\nTipo: Vehículo y transporte\nPrecio: 10 000 po\nPeso: —",
     "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Categorías de objetos mágicos",
+    "category": "General",
+    "pdfPage": 217,
+    "printedPage": 216,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Todos los objetos mágicos pertenecen a una categoría. Las nueve categorías son: anillos, armaduras, armas, bastones, objetos maravillosos, pergaminos, pociones, varas y varitas.\n\nAnillos: deben llevarse en un dedo o dígito similar para que funcionen, salvo que su descripción indique lo contrario.\n\nArmaduras: deben vestirse para que funcionen. Si la descripción no especifica el tipo de armadura, el DM puede elegirlo o determinarlo al azar.\n\nArmas: si un arma mágica tiene la propiedad Munición, la munición disparada con ella se considera mágica a efectos de las reglas que comprueban si el arma es mágica.\n\nBastones: suelen pesar entre 1 y 3,5 kg y sirven también para caminar. Salvo que se indique lo contrario, pueden usarse como bastón no mágico y como canalizador arcano.\n\nObjetos maravillosos: incluyen objetos que se visten (botas, cinturones, capas, amuletos, broches y diademas), así como bolsas, alfombras, estatuillas, cuernos e instrumentos musicales.\n\nPergaminos: son consumibles. Liberar su magia requiere leerlos; después no pueden volver a usarse. Salvo indicación contraria, cualquier criatura que entienda un lenguaje escrito puede leerlos y activarlos.\n\nPociones: son infusiones mágicas consumibles o aceites que se aplican a criaturas u objetos. Normalmente contienen 30 ml. Beber una poción o dársela a otra criatura requiere una acción adicional; aplicar un aceite puede llevar más tiempo según su descripción. Una vez usada, surte efecto inmediatamente y se gasta.\n\nVaras: suelen ser cetros de metal, madera o hueso, de 1 a 2,5 kg. Salvo indicación contraria, pueden usarse como canalizador arcano.\n\nVaritas: suelen medir entre 30 y 37,5 cm y están hechas de metal, hueso o madera. Salvo indicación contraria, pueden usarse como canalizador arcano."
+  },
+  {
+    "name": "Miscibilidad de pociones",
+    "category": "General",
+    "pdfPage": 217,
+    "printedPage": 216,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Cuando un personaje mezcla dos pociones, tira 1d100 en esta tabla. Si mezcla más de dos, tira de nuevo por cada poción posterior y combina los resultados. Si los efectos no son evidentes de inmediato, no los reveles hasta que se manifiesten.\n\n01: Ambas pociones pierden sus efectos y la mezcla explota mágicamente en una esfera de 1,5 m de radio. Todas las criaturas en la zona reciben 4d10 de daño de fuerza.\n02–08: Ambas pierden sus efectos y la mezcla se convierte en un veneno ingerido a elección del DM.\n09–15: Ambas pierden sus efectos.\n16–25: Una poción pierde sus efectos.\n26–35: Ambas funcionan, pero sus efectos numéricos y duraciones se reducen a la mitad. Una poción sin efecto numérico ni duración pierde sus efectos.\n36–90: Ambas funcionan con normalidad.\n91–99: Ambas funcionan, pero se duplican los efectos y la duración de una de ellas. Si ninguna tiene algo que pueda duplicarse, funcionan normalmente.\n00: Solo funciona una poción, pero su efecto es permanente. El DM elige el efecto más sencillo de hacer permanente o el más divertido. Un efecto permanente podría terminar mediante disipar magia u otro efecto similar, a criterio del DM."
+  },
+  {
+    "name": "Sintonización: requisitos y casos especiales",
+    "category": "General",
+    "pdfPage": 218,
+    "printedPage": 217,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Requisitos de clase: si un objeto mágico exige pertenecer a una clase para sintonizarse con él, la criatura debe ser miembro de esa clase. Si exige ser lanzador de conjuros, la criatura cumple el requisito si puede lanzar al menos un conjuro mediante sus atributos o rasgos, no mediante otro objeto mágico.\n\nObjetos creados para criaturas concretas: los objetos mágicos diseñados para llevarse puestos suelen ajustarse mágicamente a quien los porte. El DM puede decidir que un objeto no cambie de tamaño y solo pueda usarlo una criatura de tamaño o forma determinados.\n\nAnatomía inusual: el DM decide si una criatura puede vestir un objeto que no se diseñó para su anatomía.\n\nObjetos emparejados: el DM puede permitir excepciones a la regla de que los objetos emparejados deban llevarse juntos; por ejemplo, usar un guante atrapaflechas llevando el otro guante consigo aunque no se lleve puesto.\n\nSi un objeto mágico incluye un objeto con precio de compra (como un arma o armadura), se suma ese precio al valor del objeto mágico."
+  },
+  {
+    "name": "Rareza y valor de objetos mágicos",
+    "category": "General",
+    "pdfPage": 218,
+    "printedPage": 217,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "La rareza permite comparar aproximadamente el poder de los objetos mágicos y orienta su disponibilidad y precio. Valores de referencia:\n\nComún: 100 po.\nInfrecuente: 400 po.\nRaro: 4000 po.\nMuy raro: 40 000 po.\nLegendario: 200 000 po.\nArtefacto: incalculable.\n\nUn objeto consumible vale la mitad, excepto un pergamino de conjuro. El valor de un pergamino de conjuro equivale al doble del coste de escribirlo según el Manual del jugador.\n\nSi el objeto mágico incorpora un arma, armadura u otro objeto que tenga precio propio, suma ese precio al valor mágico. Por ejemplo, una armadura +1 de placas vale 5500 po: 4000 po por ser un objeto mágico raro y 1500 po por la armadura de placas."
+  },
+  {
+    "name": "Objetos mágicos concedidos según el nivel",
+    "category": "General",
+    "pdfPage": 219,
+    "printedPage": 218,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "La tabla orienta la cantidad de objetos mágicos que un grupo suele obtener durante una campaña. Los artefactos no se incluyen, pues suelen ser recursos argumentales de niveles altos y los personajes no suelen conservarlos mucho tiempo.\n\nNivel 1–4: 6 comunes, 4 infrecuentes, 1 raro, 0 muy raros, 0 legendarios; total 11.\nNivel 5–10: 10 comunes, 17 infrecuentes, 6 raros, 1 muy raro, 0 legendarios; total 34.\nNivel 11–16: 3 comunes, 7 infrecuentes, 11 raros, 7 muy raros, 2 legendarios; total 30.\nNivel 17–20: 0 comunes, 0 infrecuentes, 5 raros, 11 muy raros, 9 legendarios; total 25.\nTotales de campaña: 19 comunes, 28 infrecuentes, 23 raros, 19 muy raros y 11 legendarios: 100 objetos.\n\nUna aventura puede incluir normalmente hasta un 25 % más de objetos que los indicados para el tramo de niveles (redondeando hacia arriba), ya que es posible que el grupo no encuentre todos. El DM puede elegir los objetos, permitir que los jugadores elijan dentro de la rareza indicada o determinarlos al azar."
+  },
+  {
+    "name": "Rareza aleatoria de objetos mágicos",
+    "category": "General",
+    "pdfPage": 219,
+    "printedPage": 218,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Cuando un tesoro contiene un objeto mágico, el DM puede elegir su rareza según los objetos ya concedidos o tirar 1d100 en la columna correspondiente al nivel del grupo:\n\nResultado 1–54 (niveles 1–4), 1–30 (niveles 5–10), 1–11 (niveles 11–16): común.\n\n55–91 (niveles 1–4), 31–81 (niveles 5–10), 12–34 (niveles 11–16): infrecuente.\n\n92–00 (niveles 1–4), 82–98 (niveles 5–10), 35–70 (niveles 11–16), 01–20 (niveles 17–20): raro.\n\n99–00 (niveles 5–10), 71–93 (niveles 11–16), 21–64 (niveles 17–20): muy raro.\n\n94–00 (niveles 11–16), 65–00 (niveles 17–20): legendario."
+  },
+  {
+    "name": "Activar objetos mágicos",
+    "category": "General",
+    "pdfPage": 219,
+    "printedPage": 218,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Normalmente, activar un objeto mágico requiere una acción de magia, aunque el usuario podría tener que realizar algo especial. La descripción de la categoría o del objeto indica cómo se activa.\n\nPalabra de activación: es una palabra o frase corta que debe pronunciarse o signarse para que el objeto funcione. Las palabras pronunciadas deben poder escucharse y no funcionan en zonas donde no se pueden emitir sonidos, como el área del conjuro silencio.\n\nObjetos consumibles: algunos objetos se gastan al activarse. Una poción debe ingerirse y las palabras de un pergamino se desvanecen al leerlo. Después de usarse, el objeto consumible pierde su magia."
+  },
+  {
+    "name": "Conjuros lanzados desde objetos mágicos",
+    "category": "General",
+    "pdfPage": 221,
+    "printedPage": 220,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Cuando un objeto mágico permite lanzar un conjuro, este se lanza con el nivel mínimo de conjuro y el nivel mínimo de lanzador posible. No utiliza espacios de conjuro del usuario ni requiere componentes, salvo que la descripción indique lo contrario.\n\nEl conjuro conserva su tiempo de lanzamiento, alcance y duración normales, y el usuario debe mantener la concentración si corresponde. Algunos objetos, como las pociones, omiten el lanzamiento y otorgan directamente los efectos del conjuro durante su duración habitual. La descripción de ciertos objetos puede modificar el tiempo de lanzamiento, la duración u otros aspectos.\n\nSi el objeto requiere que el usuario emplee su propia aptitud mágica, este elige cuál usar si tiene más de una. Si no tiene ninguna, su modificador por aptitud mágica para ese objeto es +0, pero se aplica su bonificador por competencia."
+  },
+  {
+    "name": "Cargas y recarga de objetos mágicos",
+    "category": "General",
+    "pdfPage": 221,
+    "printedPage": 220,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Algunos objetos mágicos tienen cargas que deben gastarse para activar sus propiedades. El conjuro identificar revela cuántas cargas quedan. Una criatura sintonizada con el objeto sabe cuántas cargas tiene y cuántas recupera.\n\nLos objetos pueden recuperar cargas o propiedades al siguiente amanecer o en otro momento indicado. Si están en un mundo o plano donde ese fenómeno no se produce, el DM determina cuándo se recargan."
+  },
+  {
+    "name": "Objetos mágicos malditos y resistencia",
+    "category": "General",
+    "pdfPage": 221,
+    "printedPage": 220,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "La descripción de un objeto mágico indica si está maldito. La mayoría de métodos para identificar objetos, incluido el conjuro identificar, no revelan las maldiciones.\n\nLa sintonización con un objeto maldito no puede terminarse voluntariamente hasta que se rompa la maldición, por ejemplo mediante levantar maldición.\n\nUn objeto mágico es como mínimo tan duradero como un objeto no mágico del mismo tipo. La mayoría de objetos mágicos, excepto pociones y pergaminos, tienen resistencia a todo el daño. Los artefactos solo pueden destruirse mediante un método especial; por lo demás, son inmunes al daño. Descubrir cómo destruir un artefacto suele requerir investigación o completar una misión."
+  },
+  {
+    "name": "Fabricar objetos mágicos",
+    "category": "General",
+    "pdfPage": 221,
+    "printedPage": 220,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Para fabricar un objeto mágico distinto de una poción de curación o un pergamino de conjuro, el personaje y sus ayudantes deben tener competencia en Conocimiento arcano y en la herramienta necesaria para la categoría del objeto. Todos los ayudantes también deben ser competentes con esa herramienta.\n\nHerramientas por categoría:\nAnillo: herramientas de joyero.\nArmadura: herramientas de curtidor, herrero o tejedor, según el tipo.\nArma: herramientas de curtidor, ebanista o herrero, según el tipo.\nBastón: herramientas de ebanista.\nObjeto maravilloso: herramientas de manitas o la herramienta necesaria para fabricar el objeto no mágico en que se basa.\nPergamino: suministros de calígrafo.\nPoción: suministros de alquimista o útiles de herborista.\nVara y varita: herramientas de ebanista.\n\nSi el objeto permite lanzar conjuros, el fabricante debe tener preparados esos conjuros cada día de fabricación.\n\nTiempo y coste: común, 5 días y 50 po; infrecuente, 10 días y 200 po; raro, 50 días y 2000 po; muy raro, 125 días y 20 000 po; legendario, 250 días y 100 000 po. Para un objeto consumible distinto de un pergamino de conjuro, el tiempo y el coste se reducen a la mitad. El tiempo y coste de los pergaminos de conjuro se rigen por el Manual del jugador.\n\nTrabajo: se requieren 8 horas por día; los días no tienen que ser consecutivos. Los personajes pueden dividir el tiempo entre quienes colaboren; normalmente puede ayudar otro personaje, aunque el DM puede permitir más. El coste cubre las materias primas. El DM determina su disponibilidad: 75 % de probabilidad en una ciudad y 25 % en otro asentamiento. Si no están disponibles, hay que esperar al menos 7 días para volver a comprobarlo. Si el objeto incluye un arma, armadura u otro objeto con precio, también debe pagarse ese coste o fabricarse por separado."
+  },
+  {
+    "name": "Rasgos especiales de objetos mágicos",
+    "category": "General",
+    "pdfPage": 223,
+    "printedPage": 222,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "El DM puede dar identidad a un objeto mágico definiendo quién lo creó o recibió, su historia, propiedades menores y peculiaridades. Las tablas del manual permiten determinar estos rasgos al azar o escogerlos. Si un resultado no encaja con el objeto, se puede repetir, elegir otro más apropiado o usarlo como inspiración.\n\nCreador o destinatario: tabla 1d20. Historia del objeto: tabla 1d8. Propiedad menor: tabla 1d20. Peculiaridad: tabla 1d8. La segunda persona de las tablas se refiere a quien porta el objeto.\n\nEstos rasgos sirven para añadir trasfondo y características distintivas; no sustituyen las propiedades mágicas principales del objeto."
+  },
+  {
+    "name": "Artefactos",
+    "category": "General",
+    "pdfPage": 225,
+    "printedPage": 224,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Un artefacto es un objeto mágico único de poder extraordinario, con origen e historia singulares. Los personajes no suelen encontrarlo durante aventuras normales: aparece cuando el DM decide incorporarlo como elemento central de la trama. Recuperarlo suele requerir investigar rumores, superar desafíos y explorar lugares peligrosos; también puede estar en manos de un villano.\n\nAdemás de sus propiedades definidas, un artefacto puede tener propiedades beneficiosas o perjudiciales, elegidas por el DM o determinadas al azar. También pueden inventarse propiedades que cambien cada vez que el artefacto aparece en el mundo.\n\nUn artefacto puede tener hasta cuatro propiedades beneficiosas menores y dos mayores, además de hasta cuatro perjudiciales menores y dos mayores. Las tablas del manual determinan estas propiedades mediante 1d100."
+  },
+  {
+    "name": "Objetos mágicos conscientes",
+    "category": "General",
+    "pdfPage": 227,
+    "printedPage": 226,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Algunos objetos mágicos tienen consciencia y personalidad, por estar poseídos por el espíritu de su dueño anterior o por la magia con que fueron creados. La mayoría son armas; los objetos consumibles, como pociones y pergaminos, no son conscientes. El DM controla el objeto y sus propiedades activadas. Si la relación con su portador se deteriora, puede surgir un conflicto.\n\nAtributos: el objeto tiene Inteligencia, Sabiduría y Carisma. El DM elige sus puntuaciones o tira 4d6 para cada una, descarta el dado más bajo y suma los otros tres. También tiene alineamiento, forma de comunicación, sentidos y propósito especial, elegidos o determinados mediante las tablas del manual.\n\nComunicación: puede transmitir emociones, hablar idiomas o comunicarse telepáticamente. Sentidos: puede tener oído y visión estándar a 9, 18 o 36 m, o visión en la oscuridad a 36 m.\n\nConflicto: si el portador actúa contra el alineamiento o propósito del objeto, realiza una salvación de Carisma CD 12 + el modificador de Carisma del objeto. Si falla, el objeto exige que se deshaga de algo que le repugna, que lo entregue, que lo lleve siempre o que persiga sus fines. Si el portador no obedece, el objeto puede impedir la sintonización, suprimir propiedades activadas o intentar controlarlo. Para resistir el control, el portador repite una salvación de Carisma CD 12 + el modificador de Carisma del objeto; si falla, queda hechizado durante 1d12 horas y debe intentar obedecer. Si recibe daño, repite la salvación y, si tiene éxito, termina el efecto. El objeto no puede volver a intentar controlar al portador hasta el siguiente amanecer."
   }
 ]
