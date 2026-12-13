@@ -551,30 +551,57 @@ const leftClones=originalCards.map(card=>{const clone=card.cloneNode(true);clone
 const rightClones=originalCards.map(card=>{const clone=card.cloneNode(true);clone.setAttribute('aria-hidden','true');return clone;});
 leftClones.reverse().forEach(card=>carousel.prepend(card));
 rightClones.forEach(card=>carousel.append(card));
-function centerCard(card){const box=carousel.getBoundingClientRect(),rect=card.getBoundingClientRect();return rect.left+rect.width/2-(box.left+box.width/2);}
+let carouselCenters=[];
+let carouselLoopShift=0;
+let activeCarouselIndex=-1;
+let carouselFrame=0;
+function measureCarousel(){
+ const box=carousel.getBoundingClientRect();
+ const cards=[...carousel.querySelectorAll('.category')];
+ carouselCenters=cards.map(card=>{
+  const rect=card.getBoundingClientRect();
+  return rect.left-box.left+carousel.scrollLeft+rect.width/2;
+ });
+ carouselLoopShift=carouselCenters[cardCount]-carouselCenters[0]||0;
+}
 function updateCarousel(){
- const cards=[...carousel.querySelectorAll('.category')],box=carousel.getBoundingClientRect();
+ if(!carouselCenters.length)measureCarousel();
+ const target=carousel.scrollLeft+carousel.clientWidth/2;
  let best=0,dist=Infinity;
- cards.forEach((card,i)=>{const r=card.getBoundingClientRect(),d=Math.abs((r.left+r.right)/2-(box.left+box.right)/2);if(d<dist){dist=d;best=i;}});
+ for(let i=0;i<carouselCenters.length;i++){
+  const d=Math.abs(carouselCenters[i]-target);
+  if(d<dist){dist=d;best=i;}
+  else if(carouselCenters[i]>target)break;
+ }
  const logicalIndex=(best-cardCount+cardCount*10)%cardCount;
- $('cardCounter').textContent=String(logicalIndex+1).padStart(2,'0')+' / '+String(cardCount).padStart(2,'0');
- document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===logicalIndex));
+ if(logicalIndex!==activeCarouselIndex){
+  activeCarouselIndex=logicalIndex;
+  $('cardCounter').textContent=String(logicalIndex+1).padStart(2,'0')+' / '+String(cardCount).padStart(2,'0');
+  document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===logicalIndex));
+ }
  if(best<cardCount){
-  const shift=centerCard(originalCards[0])-centerCard(leftClones[cardCount-1]);
-  carousel.scrollLeft+=shift;
+  carousel.scrollLeft+=carouselLoopShift;
  }else if(best>=cardCount*2){
-  const shift=centerCard(rightClones[0])-centerCard(originalCards[0]);
-  carousel.scrollLeft-=shift;
+  carousel.scrollLeft-=carouselLoopShift;
  }
 }
+function scheduleCarouselUpdate(){
+ if(carouselFrame)return;
+ carouselFrame=requestAnimationFrame(()=>{
+  carouselFrame=0;
+  updateCarousel();
+ });
+}
 carousel.addEventListener('click',e=>{const card=e.target.closest('.category');if(card)openCategory(card.dataset.category);});
-let carouselTimer;
-carousel.addEventListener('scroll',()=>{
- clearTimeout(carouselTimer);
- carouselTimer=setTimeout(updateCarousel,120);
+carousel.addEventListener('scroll',scheduleCarouselUpdate,{passive:true});
+window.addEventListener('resize',()=>{
+ measureCarousel();
+ scheduleCarouselUpdate();
 },{passive:true});
 requestAnimationFrame(()=>{
- carousel.scrollLeft+=centerCard(originalCards[0]);
+ measureCarousel();
+ carousel.scrollLeft+=carouselCenters[cardCount]-carouselCenters[0]-(carousel.clientWidth/2-carouselCenters[0]);
+ scheduleCarouselUpdate();
  loadCardCovers();
 });
 $('backButton').addEventListener('click',goHome);
