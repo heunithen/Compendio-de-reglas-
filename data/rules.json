@@ -5486,5 +5486,13 @@
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Implements Tables»",
     "pdfPage": 328,
     "printedPage": 327
+  },
+  {
+    "name": "Implementos — objetos legendarios",
+    "category": "General",
+    "description": "Tabla de selección aleatoria de objetos mágicos legendarios del tema Implementos. Tira 1d100 y consulta el resultado:\n\n01–17: Arma lanzaconjuro (conjuro de nivel 6, 7 u 8).\n18–34: Instrumento de los bardos (arpa Ollamh).\n35–54: Pegamento soberano.\n55–70: Esfera de aniquilación.\n71–83: Talismán de la esfera.\n84–00: Disolvente universal.\n\nLa tabla contiene 6 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los seis resultados tienen correspondencia en items.json; las variantes de nivel y modelo se vinculan a las fichas generales de Arma lanzaconjuro e Instrumento de los bardos.",
+    "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Implements Tables»",
+    "pdfPage": 328,
+    "printedPage": 327
   }
 ]
