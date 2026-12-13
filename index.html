@@ -272,8 +272,8 @@ function categoryRecords(id){
  return (catalogs[id]||[]).map(x=>({...x,_section:id}));
 }
 function traitClass(x){return getClassAndLevel(x).className;}
-function traitSubclass(x){return (x.description||'').match(/Subclase:\\s*([^\\n]+)/i)?.[1]?.trim()||'';}
-function monsterCR(x){return String(x.cr||'').trim().match(/^(\\d+\\/\\d+|\\d+(?:\\.\\d+)?)/)?.[1]||'';}
+function traitSubclass(x){return (x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim()||'';}
+function monsterCR(x){return String(x.cr||'').trim().match(/^(\d+\/\d+|\d+(?:\.\d+)?)/)?.[1]||'';}
 function firstLetter(x){return String(x.name||x.title||'').trim().charAt(0).toLocaleUpperCase('es');}
 function uniqueSorted(values, numeric=false){
  const result=[...new Set(values.filter(Boolean))];
