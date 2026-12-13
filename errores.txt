@@ -1973,3 +1973,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - Restan dos tablas de Reliquias (objetos muy raros y legendarios). O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Relics Tables»; Roll20 Compendium, «Relics Tables».
+
+[RESUELTO PARCIALMENTE — O64: RELIQUIAS, OBJETOS MUY RAROS]
+- Se incorporó en rules.json la tabla completa «Reliquias — objetos muy raros», con sus 18 intervalos 1d100 (01–00), cotejados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Relics Tables».
+- Cruce con items.json (592 fichas): 17 resultados tienen correspondencia directa o mediante fichas generales. Las variantes de Armadura +2, Bastón lanzaconjuros, Cuerno del Valhalla, Piedra Ioun, Pergamino de conjuro y Varita del mago de guerra se vinculan a fichas generales existentes.
+- Se detectó una ausencia real: «Tablero espiritual» (Spirit Board), sin ficha identificable en items.json. Se conserva en la tabla sin inventar una ficha ni descripción.
+- La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- Resta una tabla de Reliquias (objetos legendarios). O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Relics Tables»; Roll20 Compendium, «Relics Tables».
