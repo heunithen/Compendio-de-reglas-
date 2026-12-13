@@ -8,7 +8,7 @@ Avance de revisión
 - Objetos: 592 registros actuales (incluye Rubí del mago de guerra); se corrigieron descripciones, perfiles de armas, armaduras, venenos y vehículos.
 - Monstruos: 503 registros revisados; 24 erratas oficiales corregidas y estructura normalizada.
 - Rasgos: 417 registros revisados; tabla de Sobrecarga de magia salvaje completada.
-- Reglas: 809 registros actuales; se incorporaron reglas generales omitidas y quedan otros bloques por completar.
+- Reglas: 821 registros actuales; se incorporaron reglas generales omitidas y quedan otros bloques por completar.
 
 Este archivo distingue errores confirmados, omisiones de cobertura, problemas de extracción y puntos pendientes. Catálogos actuales: data/spells.json (391), data/items.json (592), data/monsters.json (503), data/traits.json (417) y data/rules.json (809). Las correcciones aplicadas se detallan al final; la auditoría de objetos sigue abierta.
 
