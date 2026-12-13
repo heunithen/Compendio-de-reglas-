@@ -3664,7 +3664,7 @@ Página del documento: 200
 Página impresa: 197
 
 ESTADÍSTICAS
-Clase de Armadura: 13 Initiative +0 (10)
+Clase de Armadura: 13
 Iniciativa: +0 (10)
 Puntos de golpe: 33 (6d8 + 6)
 Velocidad: 30 pies, excavar 20 pies, nadar 30 pies
@@ -3675,7 +3675,7 @@ CON 13 (+1); salvación +1
 INT 10 (+0); salvación +0
 SAB 15 (+2); salvación +2
 CAR 8 (-1); salvación -1
-Habilidades: Nature +2, Perception +4, Stealth +4
+Habilidades: Naturaleza +2, Percepción +4, Sigilo +4
 Sentidos: Percepción pasiva 14
 Idiomas: dracónico, primordial (terráneo)
 
@@ -3695,12 +3695,12 @@ A voluntad: Elementalismo.
 94. HOMBRE LAGARTO SOBERANO
 ============================================================
 Grupo: Elemental
-Desafío: 4 (PX 1,100; bonificador de competencia +2)
+Desafío: 4 (PX 1.100; bonificador de competencia +2)
 Página del documento: 200
 Página impresa: 197
 
 ESTADÍSTICAS
-Clase de Armadura: 15 Initiative +1 (11)
+Clase de Armadura: 15
 Iniciativa: +1 (11)
 Puntos de golpe: 78 (12d8 + 24)
 Velocidad: 30 pies, excavar 20 pies, nadar 30 pies
@@ -3711,7 +3711,7 @@ CON 15 (+2); salvación +4
 INT 11 (+0); salvación +0
 SAB 11 (+0); salvación +2
 CAR 15 (+2); salvación +2
-Habilidades: Perception +4, Stealth +5
+Habilidades: Percepción +4, Sigilo +5
 Inmunidades: asustado
 Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
 Idiomas: dracónico, primordial (terráneo)
@@ -3731,12 +3731,12 @@ Carga. El hombre lagarto se desplaza en línea recta hacia un enemigo que pueda 
 95. MAGO
 ============================================================
 Grupo: Humanoide (mago)
-Desafío: 6 (PX 2,300; bonificador de competencia +3)
+Desafío: 6 (PX 2.300; bonificador de competencia +3)
 Página del documento: 202
 Página impresa: 199
 
 ESTADÍSTICAS
-Clase de Armadura: 15 Initiative +2 (12)
+Clase de Armadura: 15
 Iniciativa: +2 (12)
 Puntos de golpe: 81 (18d8)
 Velocidad: 30 pies
@@ -3747,7 +3747,7 @@ CON 11 (+0); salvación +0
 INT 17 (+3); salvación +6
 SAB 12 (+1); salvación +4
 CAR 11 (+0); salvación +0
-Habilidades: Arcana +6, History +6, Perception +4
+Habilidades: Arcanos +6, Historia +6, Percepción +4
 Sentidos: Percepción pasiva 14
 Idiomas: común y otros tres idiomas
 
@@ -3777,7 +3777,7 @@ Página del documento: 201
 Página impresa: 198
 
 ESTADÍSTICAS
-Clase de Armadura: 15 Initiative +2 (12)
+Clase de Armadura: 15
 Iniciativa: +2 (12)
 Puntos de golpe: 49 (9d8 + 9)
 Velocidad: 30 pies
@@ -3788,7 +3788,7 @@ CON 12 (+1); salvación +1
 INT 16 (+3); salvación +5
 SAB 13 (+1); salvación +3
 CAR 10 (+0); salvación +0
-Habilidades: Arcana +5, Perception +3
+Habilidades: Arcanos +5, Percepción +3
 Equipo: Bolsa de componentes
 Sentidos: Percepción pasiva 13
 Idiomas: común y otro idioma
@@ -3805,12 +3805,12 @@ A voluntad: Mano de mago, Prestidigitación.
 97. MAMUT
 ============================================================
 Grupo: Bestia
-Desafío: 6 (PX 2,300; bonificador de competencia +3)
+Desafío: 6 (PX 2.300; bonificador de competencia +3)
 Página del documento: 368
 Página impresa: 365
 
 ESTADÍSTICAS
-Clase de Armadura: 13 Initiative +2 (12)
+Clase de Armadura: 13
 Iniciativa: +2 (12)
 Puntos de golpe: 126 (11d12 + 55)
 Velocidad: 50 pies
@@ -3842,7 +3842,7 @@ Página del documento: 204
 Página impresa: 201
 
 ESTADÍSTICAS
-Clase de Armadura: 9 Initiative -1 (9)
+Clase de Armadura: 9
 Iniciativa: -1 (9)
 Puntos de golpe: 9 (2d6 + 2)
 Velocidad: 20 pies
@@ -3871,7 +3871,7 @@ Página del documento: 204
 Página impresa: 201
 
 ESTADÍSTICAS
-Clase de Armadura: 13 Initiative +1 (11)
+Clase de Armadura: 13
 Iniciativa: +1 (11)
 Puntos de golpe: 19 (3d8 + 6)
 Velocidad: 30 pies
