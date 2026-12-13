@@ -1517,7 +1517,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Mientras lo llevas puesto, quedas protegido frente a la magia de adivinación: los efectos mágicos no pueden localizarte ni percibirte a distancia."
+    "description": "Mientras lleves puesto este amuleto, no podrás ser\nobjetivo de conjuros de adivinación ni ser percibido\nmediante sensores mágicos de escudriñamiento salvo\nque lo permitas."
   },
   {
     "name": "Amuleto de la esquirla oscura",
@@ -1685,7 +1685,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Mientras lleves puesto este anillo, tendrás resistencia a un tipo de daño. La piedra preciosa engastada indica el tipo, que tu DM elige o determina al azar tirando en la siguiente tabla.\n\nAnillo de resistencia\n1d10 | Tipo de daño | Piedra preciosa\n• 1 | Ácido | Perla\n• 2 | Frío | Turmalina\n• 3 | Fuego | Granate\n• 4 | Fuerza | Zafiro\n• 5 | Necrótico | Azabache\n• 6 | Psíquico | Jade\n• 7 | Radiante | Topacio\n• 8 | Relámpago | Citrino\n• 9 | Trueno | Espinela\n• 10 | Veneno | Amatista"
+    "description": "Mientras lleves puesto este anillo, tendrás resistencia\na un tipo de daño. La piedra preciosa engastada indica\nel tipo, que tu DM elige o determina al azar tirando\nen la siguiente tabla.\n\nINICIO TABLA: Anillo de resistencia\nCOLUMNAS: 1d10 | Tipo de daño | Piedra preciosa\nFILA: 1 | Ácido | Perla\nFILA: 2 | Frío | Turmalina\nFILA: 3 | Fuego | Granate\nFILA: 4 | Fuerza | Zafiro\nFILA: 5 | Necrótico | Azabache\nFILA: 6 | Psíquico | Jade\nFILA: 7 | Radiante | Topacio\nFILA: 8 | Relámpago | Citrino\nFILA: 9 | Trueno | Espinela\nFILA: 10 | Veneno | Amatista\nFIN TABLA"
   },
   {
     "name": "Anillo de retorno de conjuros",
@@ -2517,7 +2517,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Este cubo Diminuto parece una caja sorpresa. Si giras la manivela como acción de magia, la caja emite una alegre melodía. La tapa se abrirá, de la caja surgirá una criatura en el espacio sin ocupar más cercano y luego la tapa se cerrará. La tapa no puede abrirse de ninguna otra forma. Tira en la tabla “Cubo de invocación” para determinar qué conjuro lanza el cubo para invocar a la criatura. El conjuro se lanza a nivel 5 (CD de salvación 17, bonificador de ataque de +9) y no requiere concentración. Por lo demás, actuarás como lanzador del conjuro. Cuando el cubo invoque a una criatura, no podrá volver a hacerlo hasta el siguiente amanecer.\n\nCubo de invocación\n1d6 | Conjuro\n• 1 | Invocar aberración\n• 2 | Invocar autómata\n• 3 | Invocar bestia\n• 4 | Invocar dragón\n• 5 | Invocar elemental\n• 6 | Invocar feérico"
+    "description": "Este cubo Diminuto parece una caja sorpresa. Si giras la\nmanivela como acción de magia, la caja emite una alegre\nmelodía. La tapa se abrirá, de la caja surgirá una criatura\nen el espacio sin ocupar más cercano y luego la tapa se\ncerrará. La tapa no puede abrirse de ninguna otra forma.\nTira en la tabla “Cubo de invocación” para determinar\nqué conjuro lanza el cubo para invocar a la criatura.\nEl conjuro se lanza a nivel 5 (CD de salvación 17, bonificador de ataque de +9) y no requiere concentración. Por lo\ndemás, actuarás como lanzador del conjuro.\nCuando el cubo invoque a una criatura, no podrá volver\na hacerlo hasta el siguiente amanecer.\n\nINICIO TABLA: Cubo de invocación\nCOLUMNAS: 1d6 | Conjuro\nFILA: 1 | Invocar aberración\nFILA: 2 | Invocar autómata\nFILA: 3 | Invocar bestia\nFILA: 4 | Invocar dragón\nFILA: 5 | Invocar elemental\nFILA: 6 | Invocar feérico\nFIN TABLA"
   },
   {
     "name": "Cuenco para controlar",
@@ -2781,7 +2781,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "que pudiera tener el objetivo a ese tipo de daño."
+    "description": "Arma (espada larga), legendaria (requiere sintonización)\n\nArma (espada larga), legendaria (requiere sintonización)\nRecibes un bonificador de +3 a las tiradas de ataque y de\ndaño que hagas con esta espada. Además, mientras la\nempuñes, puedes usar una reacción para hacer un ataque\ncuerpo a cuerpo con ella contra cualquier criatura dentro\nde tu alcance que te inflija daño. Tienes ventaja en esa\ntirada de ataque y cualquier daño realizado con este\nataque especial ignora las inmunidades o resistencias\n\nque pudiera tener el objetivo a ese tipo de daño."
   },
   {
     "name": "Espada de la venganza",
@@ -3005,7 +3005,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "rara (requiere sintonización) Recibes un bonificador de +1 a las tiradas de ataque y de"
+    "description": "Arma (alabarda, hacha a dos manos o hacha de guerra), rara (requiere sintonización)\n\nRecibes un bonificador de +1 a las tiradas de ataque y de\n\ndaño que hagas con esta arma mágica. Además, mientras\n\ntengas sintonización con ella, tus puntos de golpe máximos aumentan en 1 por cada nivel que hayas alcanzado.\nMaldición. Esta arma está maldita y, al sintonizarte\n\ncon ella, te afectará la maldición. Mientras sufras la maldición, no querrás deshacerte voluntariamente del arma\n\ny la mantendrás siempre a tu alcance. También tendrás\n\ndesventaja en las tiradas de ataque con otras armas.\n\nSiempre que otra criatura te haga daño, si tienes el\narma en tu posesión, deberás superar una tirada de salvación de Sabiduría con CD 15 o sucumbirás a una furia\nberserk. Este estado termina cuando comiences tu turno\ny no haya criaturas que puedas ver u oír a 18 m o menos\nde ti.\n\nMientras estés bajo los efectos de la furia berserk,\nconsiderarás a la criatura más cercana a ti que puedas\nver u oír como tu enemigo. Si hay varias criaturas posibles, elige una al azar. Durante cada uno de tus turnos,\ndebes acercarte todo lo posible a la criatura y emplear\nla acción de atacar contra ella. Si no puedes acercarte lo\nsuficiente a la criatura como para atacarla con el arma,\ntu turno termina cuando hayas gastado todo tu movimiento disponible. Si la criatura muere o dejas de verla\nu oírla, la siguiente criatura más cercana que puedas\nver u oír será tu nuevo objetivo."
   },
   {
     "name": "Hacha de los señores enanos",
