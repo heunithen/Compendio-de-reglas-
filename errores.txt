@@ -1346,3 +1346,21 @@ OBSERVACIÓN SOBRE EL INVENTARIO O26
 - La lista de nombres publicada bajo O26 contiene actualmente 102 nombres separados por punto y coma, aunque el encabezado declara 106.
 - Esta tanda utiliza los puestos 76–90 de la lista visible. Antes de cerrar la auditoría habrá que identificar los cuatro nombres que faltan en el inventario o corregir el total declarado.
 - No se modificaron data/items.json ni data/rules.json.
+
+
+[CONFIRMADO] O51. Doce fichas de objetos — faltan propiedades y procedimientos mecánicos
+- Se cotejaron los doce nombres restantes de la lista enumerada en O26 con rules.json y con la Guía del Dungeon Master 2024.
+- Varita de pirotecnia: falta que la luz tiene el brillo de una antorcha y dura solo un segundo; también faltan la recuperación diaria de 1d6 + 1 cargas y la posibilidad de destrucción al gastar la última carga.
+- Varita de telaraña: faltan la recuperación diaria de 1d6 + 1 cargas y la posibilidad de convertirse en cenizas al gastar la última carga.
+- Vela de invocación: falta la alternativa de lanzar portal al encenderla por primera vez, que destruye la vela, y la tabla 1d100 de Planos Exteriores.
+- Yelmo de fulgor: faltan todos los beneficios posteriores a la descripción de las gemas: los cuatro conjuros asociados a cada gema, las llamas de ópalo de fuego, la luz de diamante que daña muertos vivientes, la explosión de rayos al recibir cierto daño de fuego y la resistencia al fuego proporcionada por los rubíes.
+- Ariete: faltan la descripción de la galería móvil, las tres acciones necesarias para posicionarla y la cobertura completa que proporciona su techo contra ataques y efectos desde arriba.
+- Balista: falta la descripción del arma y el procedimiento de carga y apuntado, que requiere una acción de utilizar para cada operación.
+- Caldero suspendido: faltan la descripción, las tres acciones para llenarlo y la posibilidad de usar sustancias distintas del aceite hirviendo, con sus efectos propios.
+- Cañón: faltan la descripción y el procedimiento de carga y apuntado, que requiere una acción de utilizar para cada operación.
+- Cañón de relámpagos: faltan la descripción y la acción de utilizar necesaria para apuntarlo.
+- Fundíbulo: faltan la descripción y el procedimiento de carga y apuntado, que requiere dos acciones de utilizar para cada operación.
+- Lanzabarriles: faltan la descripción y el procedimiento de carga y apuntado, que requiere una acción de utilizar para cada operación.
+- Mangana: faltan la descripción y el procedimiento de carga y apuntado, que requiere dos acciones de utilizar para cada operación.
+- Las reglas completas de los doce objetos están presentes en rules.json y en la Guía del Dungeon Master. Deben recuperarse al corregir las fichas de items.json.
+- Esta tanda agota los 102 nombres que realmente aparecen enumerados en O26. La cabecera de O26 sigue declarando 106 nombres adicionales; quedan cuatro nombres por localizar o debe corregirse el recuento tras revisar el origen de esa discrepancia.
