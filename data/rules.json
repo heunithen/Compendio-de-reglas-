@@ -4087,8 +4087,8 @@
   },
   {
     "name": "ROMPER OBJETOS",
-    "category": "General",
-    "description": "Los objetos pueden dañarse con ataques y algunos\nconjuros, conforme a las siguientes reglas. Si un objeto\nes extremadamente frágil, tu DM puede permitir que una\ncriatura lo rompa automáticamente con las acciones de\natacar o utilizar.\nClase de armadura. La tabla “Clase de armadura de\nobjetos” muestra las CA de varias sustancias.",
+    "category": "Reglas generales",
+    "description": "Como acción, puedes romper automáticamente o destruir\nde algún modo un objeto no mágico frágil, como un\nrecipiente de cristal o un trozo de papel. Si tratas de dañar\nalgo más resistente, tu DM podría aplicar las reglas sobre\nromper objetos del glosario de reglas.",
     "pdfPage": 375,
     "printedPage": 373,
     "source": "Manual del Jugador 2024"
@@ -5207,6 +5207,60 @@
     "name": "Capacidad de carga, animales de tiro y bardas",
     "category": "Equipo",
     "description": "Capacidad de carga. La capacidad de carga de una criatura es el peso que puede transportar. Un animal de tiro puede arrastrar un peso total de hasta cinco veces su capacidad de carga, incluido el peso del vehículo. Si varios animales tiran del mismo vehículo, se suman sus capacidades.\n\nBardas. La armadura diseñada para un animal cuesta cuatro veces lo que cuesta una armadura equivalente para humanoides y pesa el doble.",
+    "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Estabilizar a un personaje",
+    "category": "Reglas generales",
+    "description": "Puedes llevar a cabo la acción de ayudar para tratar de\nestabilizar a una criatura que tenga 0 puntos de golpe.\nPara ello, tendrás que superar una prueba de Sabiduría\n(Medicina) con CD 10.\nUna criatura estable no tendrá que hacer tiradas de\nsalvación contra muerte aunque tenga 0 puntos de golpe,\npero conservará el estado de inconsciente. Si la criatura\nsufre daño, dejará de estar estable y empezará a hacer\ntiradas de salvación contra muerte otra vez. Una criatura\nestable a la que no se cure recuperará 1 punto de golpe tras\n1d4 horas.",
+    "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Combate montado",
+    "category": "Reglas generales",
+    "description": "Se puede usar como montura a cualquier criatura\nvoluntaria que sea al menos una categoría de tamaño\nsuperior al jinete y que tenga la anatomía apropiada para\nesa función conforme a las siguientes reglas.\nMONTAR Y DESMONTAR\nDurante tu movimiento, puedes montar o desmontar\nde una criatura que esté a 1,5 m o menos de ti. Para ello,\nnecesitarás invertir la mitad de tu velocidad (redondeada\nhacia abajo). Por ejemplo, si tu velocidad fuera de 9 m,\ngastarías 4,5 m para montar en un caballo.\nCONTROLAR UNA MONTURA\nSolo puedes controlar la montura si está entrenada para\naceptar un jinete. Los caballos domesticados, mulas y otras\ncriaturas similares cuentan con ese adiestramiento.\nLa iniciativa de una montura controlada cambiará para\ncoincidir con la tuya cuando montes. Se moverá en tu\nturno siguiendo tus órdenes y solo tendrá tres opciones\npara su acción durante ese turno: correr, destrabarse\ny esquivar. Una montura controlada puede moverse\ny actuar incluso desde el mismo turno en que la montas.\nPor el contrario, una montura independiente (una que te\ndeja montarla, pero no se somete a tu control) conserva su\nposición en el orden de iniciativa y actúa según su criterio.\n\nFIN PÁGINA PDF: 28\n\nINICIO PÁGINA PDF: 29\nPÁGINA IMPRESA: 27\n\nCAERSE\nSi un efecto está a punto de mover tu montura en contra\nde su voluntad mientras estás sobre ella, deberás superar\nuna tirada de salvación de Destreza con CD 10 o te caerás\nde ella y aterrizarás con el estado de derribado (consulta\nel glosario de reglas) en un espacio sin ocupar a 1,5 m de la\nmontura.\nTambién tendrás que hacer esta tirada de salvación si te\nderriban o derriban a la montura mientras estás montado\nsobre ella.",
+    "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Combate bajo el agua",
+    "category": "Reglas generales",
+    "description": "Una lucha bajo el agua sigue estas reglas:\nARMAS INADECUADAS\nCuando se realiza un ataque cuerpo a cuerpo con un\narma bajo el agua, las criaturas que carezcan de velocidad\nnadando tendrán desventaja en la tirada de ataque salvo\nque el arma cause daño perforante.\nUn ataque a distancia con un arma bajo el agua falla\nautomáticamente si el objetivo se encuentra más allá del\nalcance normal del arma. Además, la tirada de ataque\ntiene desventaja contra un objetivo que esté dentro del\nalcance normal.\nRESISTENCIA AL FUEGO\nTodo lo que haya bajo el agua tiene resistencia al daño\nde fuego (consulta “Daño y curación”).",
+    "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "El bonificador no se acumula",
+    "category": "Reglas generales",
+    "description": "Tu bonificador por competencia no se puede sumar a una\ntirada o a otro número más de una vez. Por ejemplo, si una\nregla te permite realizar una prueba de Carisma (Engaño\no Persuasión), sumarás tu bonificador por competencia si\neres competente en alguna de esas habilidades, pero no lo\nsumarás dos veces si eres competente en ambas.\nEn ocasiones, tu bonificador por competencia se podría\nmultiplicar o dividir (duplicarse o reducirse a la mitad,\npor ejemplo) antes de sumarlo. Por ejemplo, el rasgo Pericia\n(consulta el glosario de reglas) duplica el bonificador por\ncompetencia en determinadas pruebas de característica.\nCuando se emplee el bonificador, se podrá multiplicar\no dividir solo una vez.",
+    "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Cómo tratar las repeticiones de tiradas",
+    "category": "Reglas generales",
+    "description": "Si tienes ventaja o desventaja y algún aspecto del juego te\npermite volver a tirar o sustituir el d20, solo podrás volver\na tirar o sustituir uno de los dados, no los dos. Tendrás que\nescoger cuál.\nPor ejemplo, si tienes inspiración heroica (consulta el\ncuadro) y sacas un 3 y un 18 en una prueba de característica\nque tenga ventaja o desventaja, podrás usar tu inspiración\nheroica para repetir la tirada de uno de los dados, no de\nambos.",
+    "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Ejemplos de pruebas de característica",
+    "category": "Reglas generales",
+    "description": "COLUMNAS: Característica | Haz una prueba para...\nFILA: Fuerza | Levantar, empujar, tirar o romper algo.\nFILA: Destreza | Moverte de forma ágil, rápida o silenciosa.\nFILA: Constitución | Rebasar tus capacidades físicas normales.\nFILA: Inteligencia | Razonar o recordar algo.\nFILA: Sabiduría | Percatarte de algo en tu entorno o en la conducta de las criaturas.\nFILA: Carisma | Influir, entretener o engañar.\nFIN DE TABLA",
+    "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Interacción con objetos",
+    "category": "Reglas generales",
+    "description": "interactuar con un objeto\no un elemento del entorno sin coste alguno como parte de\ntu movimiento o acción. Por ejemplo, podrías abrir una\npuerta durante tu movimiento cuando avances hacia un\nenemigo.\nSi quieres interactuar con un segundo objeto, tendrás\nque realizar la acción de utilizar. Algunos objetos mágicos,\nasí como otros objetos especiales, precisan siempre de\nuna acción para poder usarlos, como se indica en sus\ndescripciones.\nEn cualquier caso, tu DM tiene libertad de exigirte\nusar una acción para estas actividades si se requiere un\ncuidado especial o si se trata de un obstáculo fuera de lo\nnormal. Por ejemplo, tu DM te podría pedir que uses la\nacción de utilizar para abrir una puerta atascada o girar\nuna manivela que baje un puente levadizo.",
+    "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Movimiento y posición",
+    "category": "Reglas generales",
+    "description": "En tu turno puedes moverte una distancia igual o inferior\na tu velocidad, o incluso puedes decidir no moverte.\nTu movimiento puede incluir arrastrarse, nadar, saltar\ny trepar (todo ello explicado en el glosario de reglas).\nEstas formas de movimiento pueden combinarse con tu\nmovimiento normal o pueden constituir la totalidad de\ntu movimiento.\nIndependientemente de cómo te muevas con tu velocidad,\nle restarás la distancia recorrida en cada parte de tu\nmovimiento hasta que la uses por completo o acabes\nde moverte, lo que se cumpla primero.\nLa velocidad de un personaje se define durante su\ncreación. La velocidad de un monstruo aparece en su\nperfil. Consulta el glosario de reglas para obtener más\ninformación sobre la velocidad y sobre las velocidades\nespeciales, como la velocidad nadando, trepando o volando.\nTERRENO DIFÍCIL\nA veces, los combatientes se verán frenados por un\nterreno difícil. Muebles bajos, escombros, sotobosque,\nescaleras empinadas, nieve y lodazales poco profundos\nson algunos ejemplos de terreno difícil.\n\nFIN PÁGINA PDF: 26\n\nINICIO PÁGINA PDF: 27\nPÁGINA IMPRESA: 25\n\nINICIO RECUADRO: JUGAR CON UNA CUADRÍCULA\nSi juegas con una cuadrícula y miniaturas u otras\nfichas, sigue estas reglas.\nCasillas. Cada casilla representa 1,5 m.\nVelocidad. Te desplazas casilla a casilla por\nla cuadrícula, por lo que utilizas tu velocidad en\nincrementos de 1,5 m. Puedes traducir tu velocidad\nen casillas dividiéndola entre 1,5. Por ejemplo, una\nvelocidad de 9 m se traduce en 6 casillas. Si sueles\nemplear una cuadrícula, plantéate anotar tu velocidad\nen casillas en tu hoja de personaje.\nEntrar en una casilla. Para entrar en una casilla,\nte debe quedar movimiento suficiente que tendrás\nque invertir. Cuesta 1 casilla de movimiento entrar en\nuna casilla sin ocupar que esté adyacente a la casilla\nen la que te encuentras (en perpendicular o diagonal).\nEntrar en una casilla de terreno difícil cuesta 2 casillas\nde movimiento. Otros efectos podrían aumentar el\ncoste en casillas.\nEsquinas. Los movimientos en diagonal no pueden\natravesar la esquina de un muro, un árbol grande\nu otro elemento del terreno que ocupe su espacio.\nAlcances. Para determinar el alcance entre dos\nelementos (criaturas u objetos) en una cuadrícula,\ncuenta las casillas que los separan comenzando por\nla casilla adyacente a uno de ellos y terminando en\nla casilla del otro. Sigue el camino más corto.\nFIN RECUADRO\nCada metro de movimiento en terreno difícil cuesta\n1 m adicional, incluso si en el mismo espacio hay varios\nobstáculos que se consideren terreno difícil.\nDIVIDIR EL MOVIMIENTO\nPuedes repartir tu movimiento y utilizar una parte antes\ny otra después de cualquier acción, acción adicional\no reacción que lleves a cabo en el mismo turno. Por ejemplo,\nsi tu velocidad es de 9 m, puedes moverte 3 m, hacer tu\nacción y después moverte 6 m.\nTIRARSE AL SUELO\nEn tu turno, puedes tirarte al suelo para adoptar el estado\nde derribado (consulta el glosario de reglas) sin emplear\nninguna acción ni gastar parte de tu velocidad, pero no\npuedes hacerlo si tu velocidad restante es 0.\nTAMAÑO DE UNA CRIATURA\nCada criatura pertenece a una categoría de tamaño, que\ndetermina la anchura del espacio de la casilla que ocupa\nen un mapa, como se muestra en la tabla “Tamaño y espacio\nde las criaturas”. En la tabla, los tamaños aparecen de\nmenor (Diminuto) a mayor (Gargantuesco). El espacio\nde una criatura es la zona que controla de forma efectiva\nen el combate y la zona que necesita para luchar en\ncondiciones.\nEl tamaño de un personaje lo determina su especie,\nmientras que el de un monstruo se detalla en su perfil.\nTABLA: Tamaño y espacio de las criaturas\nCOLUMNAS: Tamaño | Espacio (metros) | Espacio (casillas)\nFILA: Diminuto | 0,75 por 0,75 m | 4 por casilla\nFILA: Pequeño | 1,5 por 1,5 m | 1 casilla\nFILA: Mediano | 1,5 por 1,5 m | 1 casilla\nFILA: Grande | 3 por 3 m | 4 casillas (2 por 2)\nFILA: Enorme | 4,5 por 4,5 m | 9 casillas (3 por 3)\nFILA: Gargantuesco | 6 por 6 m | 16 casillas (4 por 4)\nFIN DE TABLA\nMOVERSE ALREDEDOR DE OTRAS CRIATURAS\nDurante tu movimiento, puedes atravesar el espacio de un\naliado, de una criatura que tenga el estado de incapacitada\n(consulta el glosario de reglas), de una criatura Diminuta\no de una criatura cuyo tamaño sea dos categorías superior\no inferior al tuyo.\nEl espacio de otra criatura es terreno difícil para ti salvo\nque la criatura sea Diminuta o tu aliada.\nNo puedes terminar voluntariamente un movimiento\nen un espacio que ocupa otra criatura. Si, por lo que sea,\nterminas tu turno en un espacio con otra criatura, tendrás\nel estado de derribado (consulta el glosario de reglas) salvo\nque seas Diminuto o tengas un tamaño superior al de la\notra criatura.",
+    "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Tamaño y espacio de las criaturas",
+    "category": "Reglas generales",
+    "description": "COLUMNAS: Tamaño | Espacio (metros) | Espacio (casillas)\nFILA: Diminuto | 0,75 por 0,75 m | 4 por casilla\nFILA: Pequeño | 1,5 por 1,5 m | 1 casilla\nFILA: Mediano | 1,5 por 1,5 m | 1 casilla\nFILA: Grande | 3 por 3 m | 4 casillas (2 por 2)\nFILA: Enorme | 4,5 por 4,5 m | 9 casillas (3 por 3)\nFILA: Gargantuesco | 6 por 6 m | 16 casillas (4 por 4)\nFIN DE TABLA",
     "source": "Manual del Jugador 2024"
   }
 ]
