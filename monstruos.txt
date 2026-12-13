@@ -5029,9 +5029,14 @@ Furia de sangre. Mientras está maltrecho, tiene ventaja en las tiradas de ataqu
 ACCIONES
 Ataque múltiple. Realiza dos ataques de Garra.
 
-Garra. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño cortante, o 13 (3d6 + 3) si está maltrecho.
+Garra. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño cortante más 5 (2d4) de daño psíquico.
 
-Lanzamiento de conjuros. Lanza conjuros usando Sabiduría como característica para lanzar conjuros. (La lista y los usos se deben confirmar con la ficha completa de esta variante).
+Lanzamiento de conjuros. Lanza los siguientes conjuros sin componentes, usando Sabiduría como característica para lanzar conjuros (CD de salvación 12):
+A voluntad: Mano de mago (la mano es invisible), Ilusión menor.
+2/día: Pincho mental.
+
+REACCIONES
+Defensa psiónica (3/día). Lanza Caída de pluma o Escudo en respuesta al desencadenante del conjuro, sin componentes y usando la misma característica para lanzar conjuros.
 
 ============================================================
 132. QUASIT
