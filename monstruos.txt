@@ -7769,3 +7769,237 @@ Desgarrar. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 11 (2
 
 ACCIONES BONUS
 Embestida. El troll se mueve hasta la mitad de su velocidad en línea recta hacia un enemigo que pueda ver.
+
+============================================================
+206. EXTREMIDAD DE TROLL
+============================================================
+Grupo: Gigante
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 313
+Página impresa: 310
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 14 (4d6)
+Velocidad: 20 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 12 (+1); salvación +1
+CON: 10 (+0); salvación +0
+INT: 1 (−5); salvación −5
+SAB: 9 (−1); salvación −1
+CAR: 1 (−5); salvación −5
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: ninguno
+
+RASGOS
+Regeneración. La extremidad recupera 5 puntos de golpe al comienzo de cada uno de sus turnos. Si recibe daño de ácido o fuego, este rasgo no funciona durante su siguiente turno. La extremidad solo muere si comienza su turno con 0 puntos de golpe y no se regenera.
+
+Progenie de troll. La extremidad posee de forma sobrenatural los mismos sentidos que un troll completo. Si no es destruida en 24 horas, tira 1d12. Con un 12, la extremidad se convierte en un troll. Con cualquier otro resultado, se marchita.
+
+ACCIONES
+Desgarrar. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 9 (2d4 + 4) de daño cortante.
+
+============================================================
+207. MARCHITA RAMA
+============================================================
+Grupo: Planta
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 46
+Página impresa: 43
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 7 (2d6)
+Velocidad: 20 pies.
+
+FUE: 6 (−2); salvación −2
+DES: 14 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 4 (−3); salvación −3
+SAB: 8 (−1); salvación −1
+CAR: 3 (−4); salvación −4
+
+Habilidades: Sigilo +4
+Vulnerabilidades: fuego
+Inmunidades a estados: ensordecido
+Sentidos: visión ciega 60 pies; Percepción pasiva 9
+Idiomas: comprende común, pero no puede hablar.
+
+RASGOS
+Tácticas de grupo. La marchita tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y ese aliado no está incapacitado.
+
+ACCIONES
+Garra. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño cortante.
+
+============================================================
+208. TIRANOSAURIO REX
+============================================================
+Grupo: Bestia (dinosaurio)
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 375
+Página impresa: 372
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 136 (13d12 + 52)
+Velocidad: 50 pies.
+
+FUE: 25 (+7); salvación +10
+DES: 10 (+0); salvación +0
+CON: 19 (+4); salvación +4
+INT: 2 (−4); salvación −4
+SAB: 12 (+1); salvación +4
+CAR: 9 (−1); salvación −1
+
+Habilidades: Percepción +4
+Sentidos: Percepción pasiva 14
+Idiomas: ninguno
+
+ACCIONES
+Ataque múltiple. El tiranosaurio realiza un ataque de Mordisco y un ataque de Cola.
+
+Mordisco. Ataque cuerpo a cuerpo: +10 al ataque; alcance 10 pies. Impacto: 33 (4d12 + 7) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, queda agarrado (CD 17 para escapar). Mientras esté agarrado, el objetivo queda apresado y no puede ser objetivo del ataque de Cola del tiranosaurio.
+
+Cola. Ataque cuerpo a cuerpo: +10 al ataque; alcance 15 pies. Impacto: 25 (4d8 + 7) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, queda derribado.
+
+============================================================
+209. ULTROLOTH
+============================================================
+Grupo: Infernal (yugoloth)
+Desafío: 13 (10.000 PX; bonificador de competencia +5)
+Página del documento: 314
+Página impresa: 311
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +8 (18)
+Puntos de golpe: 221 (26d8 + 104)
+Velocidad: 30 pies, volar 60 pies (flotar).
+
+FUE: 19 (+4); salvación +4
+DES: 16 (+3); salvación +3
+CON: 18 (+4); salvación +4
+INT: 19 (+4); salvación +4
+SAB: 15 (+2); salvación +2
+CAR: 18 (+4); salvación +4
+
+Habilidades: Engaño +9, Percepción +7, Sigilo +8
+Resistencias: frío, fuego, relámpago
+Inmunidades al daño: ácido, veneno
+Inmunidades a estados: hechizado, asustado, envenenado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 17
+Idiomas: abisal, infernal; telepatía 120 pies
+
+RASGOS
+Restauración infernal. Si el ultroloth muere fuera de Gehenna, su cuerpo se disuelve en icor y obtiene instantáneamente un cuerpo nuevo, resucitando con todos sus puntos de golpe en algún lugar de Gehenna.
+
+Resistencia mágica. El ultroloth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El ultroloth utiliza Mirada hipnótica y realiza dos ataques de Látigo voluble.
+
+Látigo voluble. Ataque cuerpo a cuerpo: +9 al ataque; alcance 15 pies. Impacto: 25 (6d6 + 4) de daño de fuerza, y el ultroloth puede teletransportar al objetivo hasta 10 pies a un espacio desocupado que pueda ver y que no esté en el aire.
+
+Mirada hipnótica. Tirada de salvación de Sabiduría: CD 17, cada criatura en un cono de 30 pies. Fallo: 10 (3d6) de daño psíquico y el objetivo queda aturdido hasta el comienzo del siguiente turno del ultroloth. Éxito: el objetivo es inmune a la Mirada hipnótica de este ultroloth durante 24 horas.
+
+Lanzamiento de conjuros. El ultroloth lanza uno de los siguientes conjuros, sin componentes materiales y utilizando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 17):
+A voluntad: alterar el propio aspecto, clarividencia, detectar magia.
+1/día cada uno: puerta dimensional, bola de fuego (versión de nivel 5), muro de fuego.
+
+ACCIONES BONUS
+Astucia infernal (recarga 4–6). El ultroloth lanza disipar magia, invisibilidad (solo sobre sí mismo), paso brumoso o sugestión, sin componentes materiales y utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+============================================================
+210. MOLE SOMBRÍA
+============================================================
+Grupo: Monstruosidad
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 315
+Página impresa: 312
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +4 (14)
+Puntos de golpe: 93 (11d10 + 33)
+Velocidad: 30 pies, excavar 20 pies.
+
+FUE: 20 (+5); salvación +5
+DES: 13 (+1); salvación +1
+CON: 16 (+3); salvación +3
+INT: 9 (−1); salvación −1
+SAB: 10 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Sentidos: visión en la oscuridad 120 pies, sentido de las vibraciones 60 pies; Percepción pasiva 10
+Idiomas: mole sombría
+
+RASGOS
+Excavador. La mole sombría puede excavar a través de roca sólida a la mitad de su velocidad de excavación y deja a su paso un túnel de 10 pies de diámetro.
+
+ACCIONES
+Ataque múltiple. La mole sombría realiza tres ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 12 (2d6 + 5) de daño cortante.
+
+ACCIONES BONUS
+Mirada confusora (recarga 5–6). Tirada de salvación de Sabiduría: CD 14, cada criatura en un cono de 30 pies. Fallo: el objetivo no puede realizar reacciones hasta el comienzo del siguiente turno de la mole sombría y tira 1d8 para determinar qué hace en su siguiente turno:
+1–4. El objetivo no hace nada.
+5–6. El objetivo no realiza ninguna acción ni acción adicional y utiliza todo su movimiento para desplazarse en una dirección aleatoria.
+7–8. El objetivo realiza un ataque cuerpo a cuerpo contra una criatura aleatoria que esté a su alcance, o no hace nada si no puede realizar ese ataque.
+
+============================================================
+211. UNICORNIO
+============================================================
+Grupo: Celestial
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 316
+Página impresa: 313
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +8 (18)
+Puntos de golpe: 97 (13d10 + 26)
+Velocidad: 50 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 15 (+2); salvación +2
+INT: 11 (+0); salvación +0
+SAB: 17 (+3); salvación +3
+CAR: 16 (+3); salvación +3
+
+Inmunidades al daño: veneno
+Inmunidades a estados: hechizado, paralizado, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: celestial, élfico y silvano; telepatía 120 pies
+
+RASGOS
+Resistencia legendaria (3/día). Si el unicornio falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Resistencia mágica. El unicornio tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El unicornio realiza un ataque de Cascos y un ataque de Cuerno radiante.
+
+Cascos. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 11 (2d6 + 4) de daño contundente.
+
+Cuerno radiante. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 9 (1d10 + 4) de daño radiante.
+
+Lanzamiento de conjuros. El unicornio lanza uno de los siguientes conjuros, sin componentes y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 14):
+A voluntad: detectar el bien y el mal, druidismo.
+1/día cada uno: calmar emociones, disipar el bien y el mal, enmarañar, pasar sin dejar rastro, palabra de regreso.
+
+ACCIONES BONUS
+Bendición del unicornio (3/día). El unicornio toca a otra criatura con su cuerno y lanza curar heridas o restauración menor sobre ella, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3. Inmediatamente después del turno de otra criatura, el unicornio puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Cuerno arrollador. El unicornio se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad y realiza un ataque de Cuerno radiante.
+
+Escudo resplandeciente. El unicornio elige como objetivo a sí mismo o a una criatura que pueda ver a 60 pies o menos. El objetivo obtiene 10 (3d6) puntos de golpe temporales y su CA aumenta en 2 hasta el final del siguiente turno del unicornio. El unicornio no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
