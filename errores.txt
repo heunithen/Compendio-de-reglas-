@@ -695,101 +695,101 @@ VERIFICACIÓN DE ERRATAS Y FORMATO DE LOS STATBLOCKS
 CATÁLOGO DE MONSTRUOS — ERRATAS OFICIALES
 ============================================================
 
-[CONFIRMADO] M1. Ancient Red Dragon — uso de conjuros
+[RESUELTO] M1. Ancient Red Dragon — uso de conjuros
 - Actual: “1/Day”.
 - Correcto: “1/Day Each”.
 - El límite diario se aplica por separado a cada conjuro indicado.
 
-[CONFIRMADO] M2. Ancient White Dragon — Carisma
+[RESUELTO] M2. Ancient White Dragon — Carisma
 - Actual: CHA 14 (+4).
 - Correcto: CHA 18 (+4).
 
-[CONFIRMADO] M3. Arcanaloth — clase de armadura
+[RESUELTO] M3. Arcanaloth — clase de armadura
 - Actual: AC 17.
 - Correcto: AC 18.
 
-[CONFIRMADO] M4. Balor — puntos de golpe
+[RESUELTO] M4. Balor — puntos de golpe
 - Actual: 300 (24d12 + 144).
 - Correcto: 287 (23d12 + 138).
 
-[CONFIRMADO] M5. Carrion Crawler — salvación de tentáculos paralizantes
+[RESUELTO] M5. Carrion Crawler — salvación de tentáculos paralizantes
 - Actual: Dexterity Saving Throw.
 - Correcto: Constitution Saving Throw.
 
-[CONFIRMADO] M6. Cloaker — texto de Attach
+[RESUELTO] M6. Cloaker — texto de Attach
 - Actual: “the cloaker can’t make Bite attacks against other targets”.
 - Correcto: “the cloaker can’t make Attach attacks against other targets”.
 
-[CONFIRMADO] M7. Cultist Hierophant — lista de conjuros
+[RESUELTO] M7. Cultist Hierophant — lista de conjuros
 - Actual: incluye “Mage Armor (included in AC)”.
 - Correcto: retirar Mage Armor de la lista de conjuros.
 
-[CONFIRMADO] M8. Cyclops Sentry — nombre del arma
+[RESUELTO] M8. Cyclops Sentry — nombre del arma
 - Actual: Greatclub en Multiattack y en el nombre de la acción.
 - Correcto: Stone Club en ambos lugares.
 
-[CONFIRMADO] M9. Death Knight — uso de conjuros
+[RESUELTO] M9. Death Knight — uso de conjuros
 - Actual: “2/Day”.
 - Correcto: “2/Day Each”.
 
-[CONFIRMADO] M10. Death Knight Aspirant — uso de conjuros
+[RESUELTO] M10. Death Knight Aspirant — uso de conjuros
 - Actual: “1/Day”.
 - Correcto: “1/Day Each”.
 
-[CONFIRMADO] M11. Fomorian — nombre del arma
+[RESUELTO] M11. Fomorian — nombre del arma
 - Actual: Greatclub en Multiattack y en el nombre de la acción.
 - Correcto: Stone Club en ambos lugares.
 
-[CONFIRMADO] M12. Galeb Duhr — iniciativa
+[RESUELTO] M12. Galeb Duhr — iniciativa
 - Actual: Initiative +2 (17).
 - Correcto: Initiative +2 (12).
 
-[CONFIRMADO] M13. Giant Frog — bonificador de ataque de Bite
+[RESUELTO] M13. Giant Frog — bonificador de ataque de Bite
 - Actual: +4.
 - Correcto: +3.
 
-[CONFIRMADO] M14. Githyanki Warrior — uso de conjuros
+[RESUELTO] M14. Githyanki Warrior — uso de conjuros
 - Actual: “2/Day Each”.
 - Correcto: “2/Day”.
 
-[CONFIRMADO] M15. Goblin Boss — alcance de Shortbow
+[RESUELTO] M15. Goblin Boss — alcance de Shortbow
 - Actual: range 80/230 ft.
 - Correcto: range 80/320 ft.
 - La línea del PDF de erratas contiene una errata tipográfica en el valor anterior entre corchetes; el Changelog oficial de D&D Beyond confirma que el valor vigente es 80/320 ft.
 
-[CONFIRMADO] M16. Green Slaad — uso de conjuros
+[RESUELTO] M16. Green Slaad — uso de conjuros
 - Actual: “1/Day”.
 - Correcto: “1/Day Each”.
 
-[CONFIRMADO] M17. Ice Devil — sentidos
+[RESUELTO] M17. Ice Devil — sentidos
 - Actual: Blindsight 60 ft. (unimpeded by magical Darkness), Darkvision 120 ft.
 - Correcto: Blindsight 120 ft.
 
-[CONFIRMADO] M18. Kraken — tamaño permitido en Fling
+[RESUELTO] M18. Kraken — tamaño permitido en Fling
 - Actual: “a Large creature”.
 - Correcto: “a Large or smaller creature”.
 
-[CONFIRMADO] M19. Performer Legend — iniciativa
+[RESUELTO] M19. Performer Legend — iniciativa
 - Actual: Initiative +10 (20).
 - Correcto: Initiative +9 (19).
 
-[CONFIRMADO] M20. Performer Maestro — iniciativa
+[RESUELTO] M20. Performer Maestro — iniciativa
 - Actual: Initiative +8 (18).
 - Correcto: Initiative +7 (17).
 
-[CONFIRMADO] M21. Priest — bonificador de ataque de Radiant Flame
+[RESUELTO] M21. Priest — bonificador de ataque de Radiant Flame
 - Actual: +4.
 - Correcto: +5.
 
-[CONFIRMADO] M22. Pseudodragon — efecto de Sting
+[RESUELTO] M22. Pseudodragon — efecto de Sting
 - Actual: la inconsciencia solo se aplica con “Failure by 5 or More”.
 - Correcto: mientras el objetivo esté envenenado, también tiene el estado de inconsciente; este termina antes si recibe daño o una criatura a 5 pies emplea una acción para despertarlo.
 
-[CONFIRMADO] M23. Swarm of Lemures — puntuación de Destreza y tamaño de paso
+[RESUELTO] M23. Swarm of Lemures — puntuación de Destreza y tamaño de paso
 - Actual: DEX 8 y puede pasar por una abertura para una criatura Pequeña.
 - Correcto: DEX 7 y puede pasar por una abertura para una criatura Mediana.
 
-[CONFIRMADO] M24. Violet Fungus — iniciativa
+[RESUELTO] M24. Violet Fungus — iniciativa
 - Actual: Initiative −5 (10).
 - Correcto: Initiative −5 (5).
 
@@ -799,7 +799,7 @@ Fuentes oficiales:
 
 REVISIÓN ESTRUCTURAL Y DE EXTRACCIÓN — MONSTRUOS
 
-[CONFIRMADO] M25. Nueve statblocks tienen etiquetas sin espacios
+[RESUELTO] M25. Nueve statblocks tienen etiquetas sin espacios
 - Black Pudding: “AC7” debe mostrarse como “AC 7”.
 - Gelatinous Cube: “AC6” debe mostrarse como “AC 6”.
 - Giant Crocodile: “AC14” y “HP85” deben mostrarse como “AC 14” y “HP 85”.
@@ -811,7 +811,7 @@ REVISIÓN ESTRUCTURAL Y DE EXTRACCIÓN — MONSTRUOS
 - Violet Fungus Necrohulk: “CR7” debe mostrarse como “CR 7”.
 - El texto extraído del manual presenta los mismos espacios omitidos; se registra como problema de extracción/formato y conviene contrastarlo visualmente con el PDF antes de corregirlo.
 
-[PENDIENTE DE NORMALIZACIÓN] M26. Nombre duplicado dentro del statblock
+[RESUELTO] M26. Nombre duplicado dentro del statblock
 - 405 registros comienzan el campo statBlock repitiendo el nombre de la criatura.
 - 98 registros comienzan directamente por tamaño y tipo de criatura.
 - El nombre ya existe en el campo name. Hay que decidir una estructura uniforme para que la ficha no repita el nombre ni dependa de una línea inicial irregular.
@@ -846,7 +846,7 @@ REVISIÓN ESTRUCTURAL Y DE EXTRACCIÓN — MONSTRUOS
 CATÁLOGO DE RASGOS — AUDITORÍA
 ============================================================
 
-[CONFIRMADO] T1. Hechicero — Hechicería de magia salvaje — Sobrecarga domada
+[RESUELTO] T1. Hechicero — Hechicería de magia salvaje — Sobrecarga domada
 - La descripción de traits.json contiene solo 12 resultados de la tabla “Sobrecarga de magia salvaje”, hasta el rango 45–48.
 - El Manual del jugador contiene 25 filas para una tirada de 1d100.
 - Faltan 13 filas: los rangos 49–52, 53–56, 57–60 y todos los rangos desde 61–64 hasta 97–00.
@@ -1028,7 +1028,7 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - La ficha actual convierte una regla directa en una decisión opcional del DM y cambia la acción indicada.
 - Debe restituirse la formulación del manual. Las tablas de CA y puntos de golpe de objetos sí están presentes y no se marcan como faltantes.
 
-[CONFIRMADO] M31. Cuarenta y nueve encabezados de statblock tienen capitalización irregular
+[RESUELTO] M31. Cuarenta y nueve encabezados de statblock tienen capitalización irregular
 - El campo statBlock repite el nombre de la criatura como primera línea en varios registros.
 - En 49 de esos encabezados, la capitalización está alterada de forma inconsistente, en lugar de conservar el nombre o usar mayúsculas uniformes.
 - Ejemplos: “AiR ELEMENTAL”, “ANIMATED FLYING SwoRD”, “BANDIT CriME LorD”, “CycLops SENTRY”, “GoBLIN Boss”, “IcE DEVIL”, “LicH”, “NoTHIC” y “YOUNG CopPER DRAGON”.
@@ -1634,3 +1634,12 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 [RESUELTO — OBJETOS O36]
 - Añadida la capacidad de carga a Caballo de guerra (270 kg), Caballo de monta (240 kg), Caballo de tiro (270 kg), Camello (225 kg), Elefante (660 kg), Mastín (97,5 kg), Mula (210 kg) y Poni (112,5 kg).
 - Incorporadas las reglas generales de carga de animales de tiro y el coste/peso de las bardas.
+
+
+[RESUELTO — MONSTRUOS M1–M26 Y M31]
+- Aplicadas las 24 correcciones de erratas oficiales del Monster Manual 2025 en los statblocks afectados.
+- Corregidos los espacios de las etiquetas de los nueve statblocks identificados.
+- Normalizados los 503 statblocks: se eliminó el nombre repetido en el cuerpo cuando estaba presente y se uniformó el encabezado.
+
+[RESUELTO — RASGOS T1]
+- Completadas las 13 filas que faltaban en la tabla Sobrecarga de magia salvaje, desde 49–52 hasta 97–00, cotejadas con el texto del Manual del jugador 2024 incluido en el repositorio.
