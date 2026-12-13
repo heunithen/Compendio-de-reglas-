@@ -1501,3 +1501,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Fuente: Guía del Dungeon Master 2024, tabla “Armas de fuego”, capítulo 3.
 - Se mantiene pendiente verificar la regla detallada de la propiedad “ráfaga” en el texto de reglas correspondiente y comprobar que no existan otras armas omitidas.
 
+
+
+[RESUELTO] O55. Venenos de ejemplo ausentes
+- Se localizaron los catorce venenos de ejemplo del capítulo 3 de la Guía del Dungeon Master 2024.
+- Se añadieron sus fichas completas a data/items.json y data/rules.json, incluyendo tipo de exposición, precio, CD, duración, daño y condiciones.
+- Venenos añadidos: Aceite de Taggit, Aguijón de Lolth, Esencia de éter, Lágrimas de medianoche, Letargo, Malicia, Moco de carroñero reptante, Ponzoña de serpiente, Sangre de asesino, Suero de la verdad, Tintura pálida, Vapores de Othur quemado, Veneno de guiverno y Veneno de gusano púrpura.
+- Fuente: Guía del Dungeon Master 2024, capítulo 3, “Venenos de ejemplo”, páginas PDF 103–104 (impresas 102–103).
+- Los venenos de ejemplo se añadieron como fichas de equipo consumible de tipo Veneno. No se modificó la ficha preexistente de Veneno básico del Manual del jugador.
