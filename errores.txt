@@ -1916,3 +1916,12 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La tabla cubre los resultados 01–00 sin huecos ni solapamientos. No se modificaron fichas individuales de items.json.
 - Restan cuatro tablas de Implementos y cinco de Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Implements Tables»; Roll20 Compendium, «Implements Tables».
+
+
+[RESUELTO PARCIALMENTE — O64: IMPLEMENTOS, OBJETOS INFRECUENTES]
+- Se incorporó en rules.json la tabla completa «Implementos — objetos infrecuentes», con sus 43 intervalos 1d100 (01–00), cotejados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Implements Tables».
+- Cruce con items.json (592 fichas): los resultados con ficha general se vincularon a ella cuando correspondía, incluidas Munición +1, Arma lanzaconjuro, Instrumento de los bardos y Ficha de pluma de Quaal.
+- Se detectó un resultado sin ficha individual identificable en items.json: Pipes of Haunting (registrado como «Flautas de terror»). Se conserva en la tabla sin inventar una ficha.
+- La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- Restan tres tablas de Implementos y cinco de Reliquias. O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Implements Tables»; Roll20 Compendium, «Implements Tables».
