@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 32 de 503 monstruos comprobados y traducidos (6,4 %).
+Avance: 36 de 503 monstruos comprobados y traducidos (7,2 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -1405,6 +1405,184 @@ Chorro de ácido (recarga 6). Tirada de salvación de Destreza: CD 12, cada cria
 
 
 ============================================================
+34. ANQUILOSAURIO
+============================================================
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 351
+Página impresa: 348
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +0 (10)
+Puntos de golpe: 68 (8d12 + 16)
+Velocidad: 30 pies.
+
+FUE: 19 (+4); salvación +6
+DES: 11 (+0); salvación +0
+CON: 15 (+2); salvación +2
+INT: 2 (−4); salvación −4
+SAB: 12 (+1); salvación +1
+CAR: 5 (−3); salvación −3
+
+Sentidos: Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El anquilosaurio realiza dos ataques con la cola.
+
+Cola. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 9 (1d10 + 4) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, queda derribado.
+
+
+============================================================
+35. SIMIO
+============================================================
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 351
+Página impresa: 348
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 19 (3d8 + 6)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 14 (+2); salvación +2
+CON: 14 (+2); salvación +2
+INT: 6 (−2); salvación −2
+SAB: 12 (+1); salvación +1
+CAR: 7 (−2); salvación −2
+
+Habilidades: Atletismo +5, Percepción +3
+Sentidos: Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El simio realiza dos ataques de puñetazo.
+
+Puñetazo. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño contundente.
+
+Piedra (recarga 6). Ataque a distancia: +5 al ataque; alcance 25/50 pies. Impacto: 10 (2d6 + 3) de daño contundente.
+
+
+============================================================
+36. ARCANALOTH
+============================================================
+Desafío: 12 (8.400 PX; bonificador de competencia +4)
+Página del documento: 22
+Página impresa: 19
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +5 (15)
+Puntos de golpe: 175 (27d8 + 54)
+Velocidad: 30 pies, vuelo 30 pies (levitar).
+
+FUE: 17 (+3); salvación +3
+DES: 12 (+1); salvación +5
+CON: 14 (+2); salvación +6
+INT: 20 (+5); salvación +9
+SAB: 16 (+3); salvación +7
+CAR: 17 (+3); salvación +3
+
+Habilidades: Arcanos +9, Engaño +7, Perspicacia +7, Percepción +7
+Resistencias: frío, fuego, relámpago
+Inmunidades: ácido, veneno; hechizado, envenenado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 17
+Idiomas: todos; telepatía 120 pies
+Desafío: 12 (8.400 PX; bonificador de competencia +4)
+
+RASGOS
+Restauración infernal. Si el arcanaloth muere fuera de Gehenna, su cuerpo se disuelve en icor y obtiene instantáneamente un cuerpo nuevo; revive con todos sus puntos de golpe en Gehenna.
+
+Resistencia mágica. El arcanaloth tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Libro del alma. El arcanaloth posee un libro mágico. Mientras lo sostenga o lo lleve consigo, puede utilizar su acción Garra desterradora.
+El libro tiene CA 17, 35 puntos de golpe e inmunidad al daño necrótico, de veneno y psíquico. Recupera todos sus puntos de golpe al final de cada turno, pero se convierte en polvo si sus puntos de golpe se reducen a 0 o cuando muere el arcanaloth. Si el libro es destruido, el arcanaloth puede crear uno nuevo al terminar un descanso corto o largo.
+
+ACCIONES
+Ataque múltiple. El arcanaloth realiza tres ataques de Estallido infernal. Puede sustituir uno de esos ataques por un ataque de Garra desterradora.
+
+Estallido infernal. Ataque cuerpo a cuerpo o a distancia: +9 al ataque; alcance 5 pies o alcance a distancia 120 pies. Impacto: 31 (4d12 + 5) de daño necrótico.
+
+Garra desterradora (requiere el Libro del alma). Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 10 (2d4 + 5) de daño cortante más 19 (3d12) de daño psíquico. Si el objetivo es una criatura, queda sometido al siguiente efecto. Tirada de salvación de Carisma: CD 17. Fallo: el objetivo queda atrapado en un semiplano dentro del Libro del alma. Mientras esté atrapado allí, queda incapacitado. Al final de cada uno de sus turnos, repite la tirada de salvación y escapa del libro si tiene éxito. Cuando escapa, aparece en el espacio que abandonó o, si ese espacio está ocupado, en el espacio desocupado más cercano.
+Si el objetivo falla tres de estas tiradas de salvación mientras está en el semiplano, queda ligado al libro y solo puede escapar si el libro se reduce a 0 puntos de golpe.
+
+Lanzamiento de conjuros. El arcanaloth lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 17):
+A voluntad: alterar el propio aspecto, detectar magia, identificar, mano de mago, prestidigitación.
+1/día cada uno: contactar con otro plano, detectar pensamientos, puerta dimensional, mente en blanco.
+
+ACCIONES ADICIONALES
+Teletransporte. El arcanaloth se teletransporta hasta 30 pies a un espacio desocupado que pueda ver.
+
+REACCIONES
+Contraconjuro. El arcanaloth lanza contraconjuro en respuesta al desencadenante de ese conjuro, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+
+============================================================
+37. ARCHISAGA
+============================================================
+Desafío: 21 (33.000 PX, o 41.000 PX en su guarida; bonificador de competencia +7)
+Página del documento: 24
+Página impresa: 21
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +16 (26)
+Puntos de golpe: 333 (29d10 + 174)
+Velocidad: 40 pies.
+
+FUE: 24 (+7); salvación +7
+DES: 15 (+2); salvación +9
+CON: 23 (+6); salvación +6
+INT: 19 (+4); salvación +4
+SAB: 19 (+4); salvación +11
+CAR: 25 (+7); salvación +7
+
+Habilidades: Engaño +14, Percepción +11, Persuasión +21
+Resistencias: frío, fuego, psíquico
+Inmunidades: hechizado, cansancio, asustado
+Sentidos: visión verdadera 60 pies; Percepción pasiva 21
+Idiomas: todos
+Desafío: 21 (33.000 PX, o 41.000 PX en su guarida; bonificador de competencia +7)
+
+RASGOS
+Magia del aquelarre. Mientras esté a 30 pies o menos de al menos dos aliadas brujas, la bruja puede lanzar uno de los siguientes conjuros, sin necesitar componentes materiales, utilizando el tiempo de lanzamiento normal del conjuro e Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 19): augurio, encontrar familiar, identificar, localizar objeto, escudriñar o sirviente invisible. La bruja debe terminar un descanso largo antes de volver a utilizar este rasgo para lanzar ese conjuro.
+
+Resistencia legendaria (4/día, o 5/día en la guarida). Si la bruja falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Resistencia mágica. La bruja tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Huida rencorosa. Cuando la bruja queda reducida a 0 puntos de golpe, solo muere si está a 30 pies o menos de su anatema (un objeto o ser que el director de juego elige como aquello que más odia la bruja). De lo contrario, queda reducida a 1 punto de golpe y se teletransporta a un semiplano inofensivo; no puede regresar al plano que abandonó durante 2d6 días. Cuando la bruja se teletransporta, cada criatura a 60 pies o menos del espacio que dejó queda maldita. Mientras dure la maldición, la criatura tiene desventaja en las pruebas de característica y las tiradas de salvación, y la bruja conoce su ubicación en cualquier lugar del multiverso.
+
+ACCIONES
+Ataque múltiple. La bruja realiza dos ataques de Garra espectral y utiliza Onda chisporroteante.
+
+Garra espectral. Ataque cuerpo a cuerpo o a distancia: +14 al ataque; alcance 10 pies o alcance a distancia 60 pies. Impacto: 17 (3d6 + 7) de daño de fuerza. Si el objetivo es una criatura Grande o más pequeña, queda derribado.
+
+Onda chisporroteante. Tirada de salvación de Destreza: CD 22, cada criatura en un cono de 60 pies. Fallo: 32 (5d12) de daño de relámpago. Éxito: la mitad del daño. Tanto si tiene éxito como si falla, el objetivo queda maldito hasta el final del siguiente turno de la bruja. Mientras dure la maldición, el objetivo no puede realizar reacciones.
+
+Lanzamiento de conjuros. La bruja lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 22):
+A voluntad: detectar pensamientos, puerta dimensional, disipar magia, pauta hipnótica.
+2/día cada uno: sugestión en masa, modificar recuerdos, cambio de plano.
+
+ACCIONES ADICIONALES
+Ataque de bruja. Cada criatura maldita por la bruja que esté a 60 pies o menos de ella recibe 14 (4d6) de daño de relámpago.
+
+REACCIONES
+Traba lingüística. La bruja lanza contraconjuro en respuesta al desencadenante de ese conjuro, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros. Si el objetivo falla su tirada de salvación, queda maldito hasta el final de su siguiente turno. Mientras dure la maldición, el objetivo no puede lanzar conjuros con componente verbal y, cuando habla, dice lo contrario de lo que quiere decir.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en la guarida). Inmediatamente después del turno de otra criatura, la bruja puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Golpe de saga. La bruja realiza un ataque de Garra espectral.
+
+Magia maliciosa. La bruja utiliza Lanzamiento de conjuros para lanzar puerta dimensional o pauta hipnótica. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
@@ -1412,5 +1590,6 @@ NOTAS DE AUDITORÍA
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
 - Se han incorporado y contrastado las fichas completas del elemental de aire, el alosaurio, los diez primeros dragones ancianos, el señor de los animales, cuatro autómatas animados y el ankheg.
-- Avance: 32 de 503 monstruos comprobados y traducidos (6,4 %).
-- Siguiente monstruo pendiente en orden alfabético: Ankylosaurus (anquilosaurio).
+- Se han incorporado y contrastado las fichas completas del anquilosaurio, el simio, el arcanaloth y la archisaga.
+- Avance: 36 de 503 monstruos comprobados y traducidos (7,2 %).
+- Siguiente monstruo pendiente en orden alfabético: Archelon.
