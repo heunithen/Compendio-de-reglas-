@@ -1542,3 +1542,14 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - No se detectaron descripciones vacías ni fichas de objetos de la Guía del Dungeon Master con descripciones inferiores a 45 caracteres.
 - Se verificó la presencia de los 14 venenos de ejemplo, los siete vehículos acuáticos y aéreos, las ocho armas de fuego, las 23 armaduras y escudos mágicos, y las correcciones de objetos registradas en O51 y O53–O58.
 - Esta validación comprueba estructura y cobertura de los casos ya detectados; no sustituye el cotejo semántico completo del resto del catálogo.
+
+
+[CONFIRMADO — AMPLIACIÓN DE O54] Regla de la propiedad «Ráfaga» ausente
+- Se verificó la propiedad «Ráfaga» en la sección «Armas de fuego», capítulo 3 de la Guía del Dungeon Master 2024 (página impresa 72; PDF, página 76).
+- Regla completa: como acción, puedes gastar 10 unidades de munición de un arma con la propiedad Ráfaga para disparar sobre un cubo de 3 m de lado situado dentro del alcance normal del arma. Cada criatura situada en la zona debe superar una tirada de salvación de Destreza CD 15 o recibe daño. Se tira una sola vez el daño del arma y se aplica el mismo resultado a cada criatura que falle la salvación.
+- En data/items.json, Rifle automático solo enumera «ráfaga» entre sus propiedades y añade una descripción ambiental; no contiene el procedimiento, el gasto de munición, el área, la CD ni el efecto de la salvación.
+- En data/rules.json, la ficha del Rifle automático también enumera «ráfaga» en el perfil del arma, pero no incluye la definición de la propiedad. No se encontró una entrada independiente que conserve esta regla.
+- Se confirma una omisión mecánica compartida: la regla general de Ráfaga debe incorporarse a la sección de reglas de armas de fuego de rules.json y quedar accesible desde la ficha del Rifle automático. No basta con añadirla como texto descriptivo del objeto.
+- La regla se aplica al Rifle automático de la tabla de armas de fuego. No se debe confundir con la propiedad «Ráfaga» de otros objetos ni con un ataque adicional gratuito.
+- Fuente de contraste: Guía del Dungeon Master 2024, capítulo 3, «Armas de fuego», apartado «Propiedades». Texto corroborado con la transcripción del capítulo y la reproducción digital del manual.
+- Estado: omisión confirmada; pendiente de corrección de rules.json. No se modificaron los catálogos JSON durante esta auditoría.
