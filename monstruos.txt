@@ -7057,3 +7057,224 @@ Drenar energía. Tirada de salvación de Constitución: CD 19, una criatura que 
 Vuelo de polvo sepulcral. El semilich vuela hasta su velocidad de vuelo y desprende polvo sepulcral. Cada criatura que se encuentre a 5 pies del semilich mientras se mueve es objetivo una vez del siguiente efecto. Tirada de salvación de Constitución: CD 19. Fallo: el objetivo queda cegado hasta el final del siguiente turno del semilich. Tanto si falla como si tiene éxito, el semilich no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
 
 Necrosis. El semilich realiza un ataque de Estallido necrótico.
+
+============================================================
+186. ESQUELETO LLAMEANTE
+============================================================
+Grupo: Muerto viviente
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 286
+Página impresa: 283
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 65 (10d8 + 20)
+Velocidad: 30 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 14 (+2); salvación +2
+CON: 15 (+2); salvación +2
+INT: 10 (+0); salvación +0
+SAB: 15 (+2); salvación +2
+CAR: 8 (−1); salvación −1
+
+Vulnerabilidades: contundente
+Inmunidades al daño: fuego, veneno
+Inmunidades a estados: agotamiento, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: comprende común y otro idioma, pero no puede hablar.
+
+RASGOS
+Explosión mortal. El esqueleto explota cuando muere. Tirada de salvación de Destreza: CD 12, cada criatura en una emanación de 10 pies originada en el esqueleto. Fallo: 14 (4d6) de daño de fuego. Éxito: la mitad del daño.
+
+Iluminación. El esqueleto emite luz brillante en un radio de 15 pies y luz tenue en 15 pies adicionales.
+
+ACCIONES
+Ataque múltiple. El esqueleto realiza dos ataques, en cualquier combinación de Cetro llameante o Lanzar llama.
+
+Cetro llameante. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño contundente más 3 (1d6) de daño de fuego.
+
+Lanzar llama. Ataque a distancia: +4 al ataque; alcance 60 pies. Impacto: 7 (1d10 + 2) de daño de fuego.
+
+============================================================
+187. ESTIRGE
+============================================================
+Grupo: Monstruosidad
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 302
+Página impresa: 299
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 5 (2d4)
+Velocidad: 10 pies, volar 40 pies.
+
+FUE: 4 (−3); salvación −3
+DES: 16 (+3); salvación +3
+CON: 11 (+0); salvación +0
+INT: 2 (−4); salvación −4
+SAB: 8 (−1); salvación −1
+CAR: 6 (−2); salvación −2
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: ninguno
+
+ACCIONES
+Probóscide. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño perforante y la estirge se adhiere al objetivo. Mientras esté adherida, la estirge no puede realizar ataques de Probóscide y el objetivo recibe 5 (2d4) de daño necrótico al comienzo de cada uno de los turnos de la estirge. La estirge puede desprenderse gastando 5 pies de su movimiento. El objetivo o una criatura a 5 pies o menos de él puede desprender a la estirge usando una acción.
+
+============================================================
+188. ESPÍA
+============================================================
+Grupo: Humanoide
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 298
+Página impresa: 295
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +4 (14)
+Puntos de golpe: 27 (6d8)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 15 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 12 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 16 (+3); salvación +3
+
+Habilidades: Engaño +5, Perspicacia +4, Investigación +5, Percepción +6, Juego de manos +4, Sigilo +6
+Equipamiento: ballesta de mano, espada corta, herramientas de ladrón
+Sentidos: Percepción pasiva 16
+Idiomas: común y otro idioma
+
+ACCIONES
+Espada corta. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante más 7 (2d6) de daño de veneno.
+
+Ballesta de mano. Ataque a distancia: +4 al ataque; alcance 30/120 pies. Impacto: 5 (1d6 + 2) de daño perforante más 7 (2d6) de daño de veneno.
+
+ACCIONES BONUS
+Acción astuta. El espía realiza la acción de Correr, Destrabarse o Esconderse.
+
+============================================================
+189. ESPÍA MAESTRO
+============================================================
+Grupo: Humanoide
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 298
+Página impresa: 295
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +9 (19)
+Puntos de golpe: 137 (25d8 + 25)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 20 (+5); salvación +9
+CON: 12 (+1); salvación +5
+INT: 18 (+4); salvación +8
+SAB: 16 (+3); salvación +7
+CAR: 16 (+3); salvación +3
+
+Habilidades: Engaño +7, Perspicacia +7, Investigación +8, Percepción +11, Juego de manos +9, Sigilo +13
+Equipamiento: ballesta de mano, estoque, herramientas de ladrón
+Sentidos: Percepción pasiva 21
+Idiomas: común y otros dos idiomas
+
+ACCIONES
+Ataque múltiple. El espía realiza tres ataques, en cualquier combinación de Estoque o Ballesta de mano.
+
+Estoque. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 14 (2d8 + 5) de daño perforante más 7 (2d6) de daño de veneno.
+
+Ballesta de mano. Ataque a distancia: +9 al ataque; alcance 30/120 pies. Impacto: 12 (2d6 + 5) de daño perforante más 9 (2d8) de daño de veneno.
+
+Bomba de humo (1/día). El espía lanza una bomba a un punto que pueda ver a 30 pies o menos de sí mismo. Tirada de salvación de Constitución: CD 16, cada criatura en una esfera de 20 pies de radio centrada en ese punto. Fallo: 28 (8d6) de daño de veneno y el objetivo queda cegado hasta el final del siguiente turno del espía. Éxito: solo recibe la mitad del daño.
+
+ACCIONES BONUS
+Acción astuta. El espía realiza la acción de Correr, Destrabarse o Esconderse.
+
+============================================================
+190. SÚCUBO
+============================================================
+Grupo: Infernal
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 306
+Página impresa: 303
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +3 (13)
+Puntos de golpe: 71 (13d8 + 13)
+Velocidad: 30 pies, volar 60 pies.
+
+FUE: 8 (−1); salvación −1
+DES: 17 (+3); salvación +3
+CON: 13 (+1); salvación +1
+INT: 15 (+2); salvación +2
+SAB: 12 (+1); salvación +1
+CAR: 20 (+5); salvación +5
+
+Habilidades: Engaño +9, Perspicacia +5, Percepción +5, Persuasión +9, Sigilo +7
+Resistencias: frío, fuego, veneno, psíquico
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: abisal, común, infernal; telepatía 60 pies
+
+RASGOS
+Forma de íncubo. Cuando el súcubo termina un descanso largo, puede cambiar de forma a un íncubo y utilizar ese bloque de estadísticas en lugar de este.
+
+ACCIONES
+Ataque múltiple. El súcubo realiza un ataque de Toque infernal y utiliza Encantar o Beso drenador.
+
+Toque infernal. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 16 (2d10 + 5) de daño psíquico.
+
+Encantar. El súcubo lanza Dominar persona (versión de nivel 8), sin componentes de conjuro y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 15).
+
+Beso drenador. Tirada de salvación de Constitución: CD 15, una criatura hechizada por el súcubo a 5 pies o menos. Fallo: 13 (3d8) de daño psíquico. Éxito: la mitad del daño. Tanto si falla como si tiene éxito, el máximo de puntos de golpe del objetivo se reduce en una cantidad igual al daño recibido.
+
+ACCIONES BONUS
+Cambiar de forma. El súcubo cambia a un humanoide Mediano o Pequeño, o vuelve a su forma verdadera. Sus estadísticas de juego son las mismas en cada forma, salvo que su velocidad de vuelo solo está disponible en su forma verdadera. El equipo que lleve o transporte no se transforma.
+
+============================================================
+191. DRAGÓN SOMBRÍO JOVEN
+============================================================
+Grupo: Dragón
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 278
+Página impresa: 275
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +4 (14)
+Puntos de golpe: 45 (6d8 + 18)
+Velocidad: 30 pies, trepar 30 pies, volar 60 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 14 (+2); salvación +4
+CON: 17 (+3); salvación +3
+INT: 12 (+1); salvación +1
+SAB: 11 (+0); salvación +0
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +4, Sigilo +6
+Resistencias: ver el rasgo Sombra viviente
+Inmunidades al daño: necrótico
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: común, dracónico
+
+RASGOS
+Sombra viviente. Mientras está en luz tenue o en oscuridad, el dragón tiene resistencia al daño que no sea de fuerza, psíquico o radiante.
+
+Sensibilidad a la luz solar. Mientras está bajo la luz del sol, el dragón tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Ataque múltiple. El dragón realiza dos ataques de Desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +5 al ataque; alcance 10 pies. Impacto: 7 (1d8 + 3) de daño cortante más 3 (1d6) de daño necrótico.
+
+Aliento de sombras (recarga 5–6). Tirada de salvación de Destreza: CD 13, cada criatura en un cono de 30 pies. Fallo: 17 (5d6) de daño necrótico. Éxito: la mitad del daño. Tanto si falla como si tiene éxito, un humanoide reducido a 0 puntos de golpe por este daño muere y una sombra surge de su cadáver. La sombra está bajo el control del dragón, comparte su iniciativa y actúa inmediatamente después de él.
+
+ACCIONES BONUS
+Sigilo sombrío. Mientras está en luz tenue o en oscuridad, el dragón realiza la acción de Esconderse.
