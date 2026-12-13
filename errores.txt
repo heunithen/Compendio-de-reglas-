@@ -1708,3 +1708,10 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se corrigió «Abanico del viento», que terminaba truncado en «carentes» y ahora conserva el cierre «de magia».
 - Se corrigió «Útil bolsita de especias de Heward», añadiendo el cierre «al amanecer» a la recuperación diaria de cargas.
 - Las dos correcciones se copiaron de las descripciones completas ya existentes en rules.json. No se modificó rules.json.
+
+
+[RESUELTO — REVISIÓN DE ESTADO DE O50, O42 Y O43]
+- O50: se cotejaron los diez objetos enumerados como omisiones nuevas. Las diez descripciones actuales de items.json coinciden íntegramente con las fichas completas de rules.json. El caso adicional de Escoba voladora ya estaba incluido en O40 y no se cuenta dos veces. No quedan omisiones nuevas de O50.
+- O42: se cotejaron las seis pociones desplazadas y los cuatro objetos adicionales. Las fichas actuales de Poción de heroísmo, Poción de respirar bajo el agua, Poción de trepar, Poción de velocidad, Poción de veneno, Poción de vitalidad, Amuleto de la esquirla oscura, Anillo de almacenamiento de conjuros, Espada de la respuesta y Hacha berserker coinciden con sus descripciones completas en rules.json.
+- O43: Arco de energía contiene actualmente las propiedades Escalera de energía y Flecha apresadora; su descripción coincide con rules.json.
+- No se modificaron los catálogos en esta revisión, porque estas descripciones ya estaban completas.
