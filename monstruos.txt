@@ -1219,4 +1219,4 @@ NOTAS DE AUDITORÍA
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
 - Se han incorporado y contrastado las fichas completas del elemental de aire, el alosaurio y los diez primeros dragones ancianos.
 - Avance: 26 de 503 monstruos comprobados y traducidos (5,2 %).
-- Siguiente monstruo pendiente en orden alfabético: Ancient Copper Dragon (dragón de cobre anciano).
+- Siguiente monstruo pendiente en orden alfabético: Animal Lord (Señor de los animales).
