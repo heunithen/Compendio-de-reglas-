@@ -1438,3 +1438,11 @@ OBSERVACIÓN SOBRE EL INVENTARIO O26
 - Vehículo lanzallamas es la omisión nueva confirmada de esta pasada y queda registrada en O53.
 - La auditoría semántica de objetos continúa abierta; esta revisión no autoriza a considerar cerrados todos los aspectos del catálogo.
 - No se modificaron data/items.json ni data/rules.json.
+
+
+[REVISIÓN — ERRATA OFICIAL DE LA GUÍA DEL DUNGEON MASTER 2024]
+- Se consultó la errata oficial publicada por Wizards of the Coast / D&D Beyond.
+- La versión localizada corrige dos puntos: la regla de carrera durante persecuciones (capítulo 3) y una cifra de la tabla de tesoros (capítulo 4).
+- El documento no incluye correcciones para objetos mágicos ni para los objetos de equipo de asedio revisados en esta auditoría.
+- Esta consulta no sustituye el cotejo con el texto del manual y no permite descartar errores de transcripción del catálogo.
+- Fuente oficial: https://media.dndbeyond.com/compendium-images/errata/DMG-24/DMG-24_v1.pdf
