@@ -1832,3 +1832,9 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - No se crearon fichas de objetos individuales sin cotejar sus descripciones y datos. Estos tres objetos quedan como omisiones del catálogo items.json para una revisión posterior.
 - Quedan pendientes las otras cuatro tablas de rareza de Arcana y las quince tablas de Armamentos, Implementos y Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Arcana Tables»; Roll20 Compendium, «Arcana Tables».
+
+[RESUELTO PARCIALMENTE — O64: ARCANA, OBJETOS INFRECUENTES]
+- Se incorporó en rules.json la tabla completa «Arcana — objetos infrecuentes», con sus 62 resultados y todos los intervalos 1d100 (01–00). Se cotejaron los nombres y rangos con Arcana—Uncommon de la Guía del Dungeon Master 2024 y Roll20 Compendium.
+- Cruce con items.json (592 fichas): los 62 resultados tienen correspondencia en el catálogo. Siete resultados son variantes de fichas generales (Bastón lanzaconjuros, Estatuilla de poder maravilloso, Poción de fuerza de gigante, Ficha de pluma de Quaal, Vara del pacto, Pergamino de conjuro y Varita del mago de guerra); no se detectaron objetos completamente ausentes para esta tabla.
+- No se crearon fichas nuevas ni se alteraron descripciones individuales. O64 continúa abierto: quedan pendientes las tres rarezas restantes de Arcana y las quince tablas de Armamentos, Implementos y Reliquias.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Arcana Tables»; Roll20 Compendium, «Arcana Tables».
