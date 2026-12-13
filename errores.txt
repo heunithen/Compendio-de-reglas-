@@ -1845,3 +1845,8 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Las variantes de objetos compuestos y de nivel se mantienen dentro de la tabla, aunque items.json pueda contener una ficha general sin separar cada variante.
 - Quedan pendientes dos tablas de Arcana y las quince tablas de Armamentos, Implementos y Reliquias. O64 sigue abierto.
 - Fuentes: Guía del Dungeon Master 2024, capítulo 7, «Arcana Tables»; Roll20 Compendium, «Arcana Tables»; reproducción del capítulo 7 en AnyFlip.
+
+[ACLARACIÓN DE CRUCE — O64: ARCANA, OBJETOS RAROS]
+- Se refinó el cruce de los 55 intervalos de Arcana rara con items.json. La comprobación inicial por nombre completo marcó diez variantes como ausencias, pero siete son variantes de fichas generales existentes: Bastón lanzaconjuros, Estatuilla de poder maravilloso, Piedra Ioun, Poción de fuerza de gigante, Ficha de pluma de Quaal, Vara del pacto y Varita del mago de guerra; el Pergamino de conjuro también tiene ficha general.
+- La única ausencia real confirmada en este cruce es «Cuenta de fuerza» (Bead of Force), que no aparece en items.json. No se crea una ficha sin verificar sus datos completos.
+- Se corrigió además la repetición accidental del nombre original de Bead of Force en la descripción de la tabla.
