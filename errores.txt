@@ -1699,3 +1699,12 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - O33: se cotejaron los 35 objetos enumerados con sus fichas actuales en items.json y rules.json. Las 35 descripciones de items.json coinciden íntegramente con el contenido mecánico de rules.json; este último solo añade al final los campos de tipo, precio y peso. No quedan omisiones de O33.
 - O38: se cotejaron los 18 objetos enumerados con ambos catálogos. Las 18 descripciones de items.json coinciden íntegramente con el contenido mecánico de rules.json, tras excluir los metadatos finales de tipo, precio y peso. No quedan omisiones de O38.
 - No se modificaron los catálogos JSON porque las descripciones completas ya estaban incorporadas. Se actualiza el estado de los hallazgos para evitar que vuelvan a tratarse como pendientes.
+
+
+[RESUELTO — REVISIÓN DE ESTADO DE O39 Y O40; CORRECCIONES O41]
+- O39: se cotejaron los 23 objetos enumerados con items.json y rules.json. Las 23 descripciones de items.json coinciden íntegramente con el contenido mecánico de rules.json, sin contar los metadatos finales. No quedan omisiones de O39.
+- O40: se cotejaron los 23 objetos enumerados. Las 23 fichas contienen las descripciones completas en items.json y coinciden con rules.json. No quedan omisiones de O40.
+- O41: 34 de las fichas enumeradas ya estaban completas y coinciden con rules.json. Incensario de controlar y Piedra de controlar ya figuran con sus nombres completos normalizados como «Incensario de controlar elementales de aire» y «Piedra de controlar elementales de tierra»; ambas descripciones también coinciden.
+- Se corrigió «Abanico del viento», que terminaba truncado en «carentes» y ahora conserva el cierre «de magia».
+- Se corrigió «Útil bolsita de especias de Heward», añadiendo el cierre «al amanecer» a la recuperación diaria de cargas.
+- Las dos correcciones se copiaron de las descripciones completas ya existentes en rules.json. No se modificó rules.json.
