@@ -1404,3 +1404,11 @@ OBSERVACIÓN SOBRE EL INVENTARIO O26
 - 35 registros son armas. La ficha de rules.json remite a las reglas generales de armas; las propiedades particulares se encuentran en items.json. Los truncamientos de descripciones ya detectados siguen cubiertos por O7 y O8, entre otros hallazgos existentes.
 - Los 2 registros restantes son objetos maravillosos con descripciones específicas en items.json; su coincidencia con una categoría genérica de rules.json no demuestra una omisión.
 - Conclusión: se descarta la hipótesis de 60 errores adicionales. No se modifican los catálogos JSON.
+
+
+[REVISIÓN ESTRUCTURAL] Correspondencia de los 194 objetos del Manual del jugador
+- Los 194 registros con source “Manual del jugador” tienen nombre y descripción no vacíos y todos cuentan con una entrada del mismo nombre en rules.json etiquetada como “Manual del Jugador 2024”.
+- No se encontraron objetos sin correspondencia ni diferencias de procedencia en este grupo.
+- En 53 registros la descripción breve de items.json no coincide literalmente con la descripción extensa de rules.json. La comparación confirma que items.json usa textos descriptivos breves, mientras que rules.json contiene los datos de juego (daño, propiedades, maestría, precio y peso, según corresponda). No se considera una omisión por sí sola y no se duplica contenido mecánico.
+- Comprobación de integridad de items.json: los 567 registros tienen nombre, tipo, precio, peso, fuente y descripción no vacíos; no se detectaron nombres duplicados. Las diferencias de contenido ya confirmadas permanecen en los hallazgos específicos anteriores.
+- No se modificaron los catálogos JSON.
