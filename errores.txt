@@ -1877,3 +1877,10 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - No se detectaron objetos ausentes. No se crearon fichas nuevas ni se modificaron objetos individuales.
 - Restan las cuatro tablas de Armamentos (infrecuentes, raros, muy raros y legendarios), además de las cinco tablas de Implementos y las cinco de Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Armaments Tables»; Roll20 Compendium, «Armaments Tables».
+
+[RESUELTO PARCIALMENTE — O64: ARMAMENTOS, OBJETOS INFRECUENTES]
+- Se incorporó en rules.json la tabla completa «Armamentos — objetos infrecuentes», con sus 21 intervalos 1d100 (01–00), contrastados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Armaments Tables».
+- Cruce con items.json (592 fichas): los 21 resultados tienen correspondencia. Las variantes se vinculan a fichas generales existentes: Munición +1, +2 o +3; Armadura lanzaconjuro; Arma lanzaconjuro; Poción de fuerza de gigante; Escudo +1, +2 o +3; Arma +1, +2 o +3; y Vendas de poder sin armas. No se detectaron ausencias reales.
+- La tabla cubre los valores 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- Restan tres tablas de Armamentos, cinco de Implementos y cinco de Reliquias. O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Armaments Tables»; Roll20 Compendium, «Armaments Tables».
