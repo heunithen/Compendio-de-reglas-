@@ -893,7 +893,7 @@
     "price": "50 po",
     "weight": "250 g",
     "source": "Manual del jugador",
-    "description": "Brebaje mágico que restaura puntos de golpe cuando se bebe."
+    "description": "Cuando bebas esta poción, recuperas 2d4 + 2 puntos de golpe. Poción común."
   },
   {
     "name": "Polipasto",
@@ -1525,7 +1525,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "por parte de un brujo) Este amuleto está creado a partir de una esquirla de un material resistente de un reino sobrenatural. Mientras lo lleves puesto, obtendrás los siguientes beneficios:"
+    "description": "Este amuleto está creado a partir de una esquirla de un\nmaterial resistente de un reino sobrenatural. Mientras\nlo lleves puesto, obtendrás los siguientes beneficios:\n\nCanalizador mágico. Puedes utilizar el amuleto como\ncanalizador mágico para tus conjuros de brujo.\n\nConjuro desconocido. Como acción de magia, puedes\nintentar lanzar un truco que no conozcas. El truco debe\nestar en la lista de conjuros de brujo y tener un tiempo de\nlanzamiento de una acción. Además, tendrás que realizar\nuna prueba de Inteligencia (Conocimiento arcano) con\nCD 10. Si la superas, lanzarás el conjuro. Si la fallas,\nel conjuro fallará y la acción empleada para lanzarlo se\ndesperdiciará. En cualquiera de los casos, no podrás volver a usar esta propiedad hasta que finalices un descanso\nlargo."
   },
   {
     "name": "Amuleto de los planos",
@@ -1557,7 +1557,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "El anillo puede almacenar hasta cinco niveles de conjuros. Una criatura puede introducir en él un conjuro y otra puede lanzarlo más tarde desde el anillo, utilizando la aptitud mágica y la CD del lanzador original."
+    "description": "Este anillo almacena los conjuros que se lanzan sobre él\ny los conserva hasta que el portador sintonizado decida\nusarlos. El anillo puede guardar conjuros con un valor\nde hasta 5 niveles. Cuando lo encuentres, contendrá\n1d6 - 1 niveles de conjuros almacenados, a elección\nde tu DM.\nCualquier criatura puede lanzar un conjuro de niveles 1\na 5 sobre el anillo si lo toca mientras lanza el conjuro.\nEl único efecto que tendrá el conjuro es que quedará\nalmacenado en el anillo. Si el anillo no puede albergarlo, el\nconjuro se gastará sin efecto. El nivel del espacio utilizado\npara lanzar el conjuro determina cuánto espacio utiliza.\nMientras lleves puesto este anillo, podrás lanzar cualquiera de los conjuros almacenados. El conjuro utiliza el\nnivel del espacio, la CD de salvación de conjuros, el bonificador de ataque de conjuros y la aptitud mágica del\nlanzador original, pero, por lo demás, funciona como\nsi tú lo hubieses lanzado. El conjuro lanzado desde el\nanillo deja de estar almacenado en él, por lo que deja\nespacio libre."
   },
   {
     "name": "Anillo de caída de pluma",
@@ -1989,7 +1989,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Este bastón tiene 10 cargas. Mientras lo empuñes, puedes lanzar un conjuro de la tabla a continuación desde él empleando tu modificador por aptitud mágica. En ella se indica cuántas cargas debes gastar para lanzar el conjuro.\n\nBastón de curación: conjuros\nConjuro | Coste en cargas\n• Curar heridas | 1 carga por nivel del conjuro (máximo 4 para un conjuro de nivel 4)\n• Curar heridas en masa | 5\n• Restablecimiento menor | 2"
+    "description": "Este bastón tiene 10 cargas. Mientras lo empuñes, puedes\nlanzar un conjuro de la tabla a continuación desde él\nempleando tu modificador por aptitud mágica. En ella se\nindica cuántas cargas debes gastar para lanzar el conjuro.\n\nINICIO TABLA: Bastón de curación: conjuros\nCOLUMNAS: Conjuro | Coste en cargas\nFILA: Curar heridas | 1 carga por nivel del conjuro (máximo 4 para un conjuro de nivel 4)\nFILA: Curar heridas en masa | 5\nFILA: Restablecimiento menor | 2\nFIN TABLA\n\nRecuperar cargas. El bastón recupera 1d6 + 4 cargas\nempleadas cada día, al amanecer. Si gastas la última carga,\ntira 1d20. Si el resultado es 1, el bastón se desvanece tras\nun destello y se pierde para siempre."
   },
   {
     "name": "Bastón de enjambre de insectos",
@@ -2253,7 +2253,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "La primera vez que se abra la botella, tu DM tira en la siguiente tabla para determinar qué pasa.\n\nBotella de ifrit\n1d10 | Efecto\n• 1 | El ifrit te ataca. Tras luchar durante 5 asaltos, el ifrit desaparecerá y la botella perderá su magia.\n• 2–9 | El ifrit entiende tus idiomas y obedece tus órdenes durante 1 hora, tras lo cual volverá a la botella y un nuevo tapón le impedirá salir. El tapón no se puede quitar durante 24 horas. Las dos siguientes veces que se abra la botella, ocurrirá el mismo efecto. Si la botella se abre una cuarta vez, el ifrit se escapará y desaparecerá, y la botella perderá su magia.\n• 10 | El ifrit entiende tus idiomas y puede lanzar deseo una vez para ti. Desaparecerá cuando conceda el deseo o después de 1 hora y la botella perderá su magia."
+    "description": "Cuando usas una acción de magia para quitar el tapón\nde esta botella de latón pintado, una nube de humo espeso\nsale de ella. Al final de tu turno, el humo desaparece con\nun fogonazo inofensivo y un ifrit se manifestará en un\nespacio sin ocupar a 9 m o menos de ti.\n\nLa primera vez que se abra la botella, tu DM tira en la\nsiguiente tabla para determinar qué pasa.\n\nINICIO TABLA: Botella de ifrit\nCOLUMNAS: 1d10 | Efecto\nFILA: 1 | El ifrit te ataca. Tras luchar durante 5 asaltos, el ifrit desaparecerá y la botella perderá su magia.\nFILA: 2–9 | El ifrit entiende tus idiomas y obedece tus órdenes durante 1 hora, tras lo cual volverá a la botella y un nuevo tapón le impedirá salir. El tapón no se puede quitar durante 24 horas. Las dos siguientes veces que se abra la botella, ocurrirá el mismo efecto. Si la botella se abre una cuarta vez, el ifrit se escapará y desaparecerá, y la botella perderá su magia.\nFILA: 10 | El ifrit entiende tus idiomas y puede lanzar deseo una vez para ti. Desaparecerá cuando conceda el deseo o después de 1 hora y la botella perderá su magia.\nFIN TABLA"
   },
   {
     "name": "Botella siemprehumeante",
@@ -2453,7 +2453,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Mientras lleves puesto este cinturón, tu Fuerza cambiará a una puntuación proporcionada por el cinturón. El tipo de gigante determina la puntuación (consulta la tabla más adelante). No tendrá ningún efecto si tu Fuerza sin el cinturón es igual o superior a la que proporciona.\n\nCinturón de fuerza de gigante\nCinturón | Fue | Rareza\n• Cinturón de fuerza de gigante (colinas) | 21 | Raro\n• Cinturón de fuerza de gigante (escarcha o piedra) | 23 | Muy raro\n• Cinturón de fuerza de gigante (fuego) | 25 | Muy raro\n• Cinturón de fuerza de gigante (nubes) | 27 | Legendario\n• Cinturón de fuerza de gigante (tormentas) | 29 | Legendario"
+    "description": "Mientras lleves puesto este cinturón, tu Fuerza cambiará\na una puntuación proporcionada por el cinturón. El tipo\nde gigante determina la puntuación (consulta la tabla\nmás adelante). No tendrá ningún efecto si tu Fuerza sin\nel cinturón es igual o superior a la que proporciona.\n\nINICIO TABLA: Cinturón de fuerza de gigante\nCOLUMNAS: Cinturón | Fue | Rareza\nFILA: Cinturón de fuerza de gigante (colinas) | 21 | Raro\nFILA: Cinturón de fuerza de gigante (escarcha o piedra) | 23 | Muy raro\nFILA: Cinturón de fuerza de gigante (fuego) | 25 | Muy raro\nFILA: Cinturón de fuerza de gigante (nubes) | 27 | Legendario\nFILA: Cinturón de fuerza de gigante (tormentas) | 29 | Legendario\nFIN TABLA"
   },
   {
     "name": "Cinturón enano",
@@ -2493,7 +2493,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Collar de plegarias\n1d20 | Cuenta | Conjuro\n• 1–2 | Cuenta castigadora | Castigo brillante\n• 3–8 | Cuenta curativa | Curar heridas (versión de nivel 2)\n• 9–14 | Cuenta de bendición | Bendición\n• 15 | Cuenta de caminar vientos | Viajar con el viento\n• 16–19 | Cuenta de favor | Restablecimiento mayor\n• 20 | Cuenta invocadora | Guardián de la fe"
+    "description": "Este collar tiene 1d4 + 2 cuentas mágicas hechas de aguamarina, perla negra o topacio. También posee muchas\ncuentas no mágicas hechas de piedras como ámbar,\ncitrino, coral, cuarzo, jade, perla o sanguino. Si se retira\nuna cuenta mágica del collar, esta pierde su magia.\nExisten seis tipos de cuentas mágicas. Tu DM decide\nel tipo de cada cuenta o lo determina al azar tirando en\nla tabla a continuación. Un collar puede tener más de una\ncuenta del mismo tipo. Para usar una, debes llevar puesto\nel collar. Cada cuenta alberga un conjuro que puedes\nlanzar desde ella como acción adicional (usa tu CD de\nsalvación de conjuros si fuera necesaria una tirada de\nsalvación). Una vez que se lanza el conjuro de una cuenta\nmágica, esa cuenta no puede volver a usarse hasta el\nsiguiente amanecer.\n\nINICIO TABLA: Collar de plegarias\nCOLUMNAS: 1d20 | Cuenta | Conjuro\nFILA: 1–2 | Cuenta castigadora | Castigo brillante\nFILA: 3–8 | Cuenta curativa | Curar heridas (versión de nivel 2)\nFILA: 9–14 | Cuenta de bendición | Bendición\nFILA: 15 | Cuenta de caminar vientos | Viajar con el viento\nFILA: 16–19 | Cuenta de favor | Restablecimiento mayor\nFILA: 20 | Cuenta invocadora | Guardián de la fe\nFIN TABLA"
   },
   {
     "name": "Cota de escamas de dragón",
@@ -3333,7 +3333,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "o muy rara (+3) Tienes un bonificador a las tiradas de ataque y de daño"
+    "description": "Tipo: Arma\nPrecio: —\nPeso: —\nConsulta las propiedades y el perfil de daño específico en las reglas de armas."
   },
   {
     "name": "Munición asesina",
@@ -3461,7 +3461,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Cada pergamino de protección funciona contra un tipo específico de criatura a elección de tu DM o determinado al azar tirando en la siguiente tabla.\n\nPergamino de protección\n1d100 | Tipo de criatura\n• 01–10 | Aberraciones\n• 11–15 | Autómatas\n• 16–20 | Bestias\n• 21–25 | Celestiales\n• 26–30 | Cienos\n• 31–40 | Dragones\n• 41–50 | Elementales\n• 51–60 | Feéricos\n• 61–65 | Gigantes\n• 66–70 | Humanoides\n• 71–80 | Infernales\n• 81–85 | Monstruosidades\n• 86–95 | Muertos vivientes\n• 96–00 | Plantas"
+    "description": "Cada pergamino de protección funciona contra un tipo\nespecífico de criatura a elección de tu DM o determinado\nal azar tirando en la siguiente tabla.\n\nINICIO TABLA: Pergamino de protección\nCOLUMNAS: 1d100 | Tipo de criatura\nFILA: 01–10 | Aberraciones\nFILA: 11–15 | Autómatas\nFILA: 16–20 | Bestias\nFILA: 21–25 | Celestiales\nFILA: 26–30 | Cienos\nFILA: 31–40 | Dragones\nFILA: 41–50 | Elementales\nFILA: 51–60 | Feéricos\nFILA: 61–65 | Gigantes\nFILA: 66–70 | Humanoides\nFILA: 71–80 | Infernales\nFILA: 81–85 | Monstruosidades\nFILA: 86–95 | Muertos vivientes\nFILA: 96–00 | Plantas\nFIN TABLA\n\nUtilizar una acción de magia para leer el conjuro crea\nuna emanación de 1,5 m que se origina en ti. Durante\n5 minutos, las criaturas del tipo especificado no pueden\nentrar o afectar a nada dentro de la zona. Sin embargo, si te\ndesplazas de tal manera que una criatura del tipo indicado\nfuese a acabar dentro de la emanación, el efecto terminará.\nComo acción de magia, una criatura a 1,5 m o menos de\nla emanación puede intentar sobreponerse a ella, lo que\nla obliga a hacer una tirada de salvación de Carisma con\nCD 15. Si la supera, la criatura dejará de estar afectada\npor la emanación."
   },
   {
     "name": "Perla de poder",
@@ -3613,7 +3613,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Cuando bebas esta poción, obtendrás el estado de invisible durante 1 hora. El efecto no termina antes de tiempo si haces una tirada de ataque, causas daño o lanzas un conjuro."
+    "description": "El frasco de esta poción parece vacío, pero, al mismo tiempo, da la impresión de contener líquido. Cuando bebas esta poción, obtendrás el estado de invisible durante 1 hora. El efecto no termina antes de tiempo si haces una tirada de ataque, causas daño o lanzas un conjuro."
   },
   {
     "name": "Poción de invulnerabilidad",
@@ -3645,7 +3645,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Durante 10 minutos después de beber esta poción, cada ataque sin armas que acierte causa 1d6 de daño de fuerza adicional. El líquido espeso y verdoso sabe a espinacas."
+    "description": "Cuando bebas esta poción, cada ataque sin armas que\nhagas causará 1d6 de daño de fuerza adicional si acierta.\nEste efecto dura 10 minutos.\n\nEl líquido espeso y verdoso de esta poción sabe\na espinacas."
   },
   {
     "name": "Poción de resistencia",
@@ -3653,7 +3653,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Cuando bebas esta poción, tendrás resistencia a un tipo de daño durante 1 hora. Tu DM elige el tipo o lo determina al azar tirando en la tabla a continuación.\n\nPoción de resistencia\n1d10 | Tipo de daño\n• 1 | Ácido\n• 2 | Frío\n• 3 | Fuego\n• 4 | Fuerza\n• 5 | Necrótico\n• 6 | Psíquico\n• 7 | Radiante\n• 8 | Relámpago\n• 9 | Trueno\n• 10 | Veneno"
+    "description": "Cuando bebas esta poción, tendrás resistencia a un tipo\nde daño durante 1 hora. Tu DM elige el tipo o lo determina\nal azar tirando en la tabla a continuación.\n\nINICIO TABLA: Poción de resistencia\nCOLUMNAS: 1d10 | Tipo de daño\nFILA: 1 | Ácido\nFILA: 2 | Frío\nFILA: 3 | Fuego\nFILA: 4 | Fuerza\nFILA: 5 | Necrótico\nFILA: 6 | Psíquico\nFILA: 7 | Radiante\nFILA: 8 | Relámpago\nFILA: 9 | Trueno\nFILA: 10 | Veneno\nFIN TABLA"
   },
   {
     "name": "Poción de respirar bajo el agua",
@@ -3701,7 +3701,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Al beberla, obtienes una velocidad volando igual a tu velocidad durante 1 hora y puedes levitar. Si el efecto termina mientras vuelas, caes salvo que otro medio te mantenga en el aire."
+    "description": "Cuando bebas esta poción, obtendrás una velocidad volando igual a tu velocidad durante 1 hora y podrás levitar. Si te encuentras en pleno vuelo cuando el efecto de la poción termine, te caerás salvo que cuentes con otros medios que te mantengan en el aire.\nEl líquido transparente de esta poción flota en la parte superior del frasco y tiene impurezas blancas con forma de nube."
   },
   {
     "name": "Polvo de desaparición",
@@ -3997,7 +3997,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "(requiere sintonización por parte de un brujo) Mientras sostienes esta vara, obtienes un bonificador"
+    "description": "Mientras sostienes esta vara, obtienes un bonificador\na las tiradas de ataque de conjuro y a las CD de las tiradas\nde salvación de tus conjuros de brujo. El bonificador\ndepende de la rareza de la vara.\n\nAdemás, mientras sostienes la vara, puedes emplear una\nacción de magia para recuperar un espacio de conjuro.\nNo podrás volver a utilizar esta propiedad hasta que\nfinalices un descanso largo."
   },
   {
     "name": "Vara de tentáculos",
@@ -4077,7 +4077,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Conjuros. Mientras sostengas la varita, puedes lanzar desde ella un conjuro (CD de salvación 15) de la tabla a continuación. En ella se indica cuántas cargas debes gastar para lanzar el conjuro.\n\nVarita del terror\nConjuro | Coste en cargas\n• Orden imperiosa (solo “huye” o “póstrate”) | 1\n• Terror (cono de 18 m) | 3"
+    "description": "Esta varita tiene 7 cargas.\n\nConjuros. Mientras sostengas la varita, puedes lanzar\ndesde ella un conjuro (CD de salvación 15) de la tabla\na continuación. En ella se indica cuántas cargas debes\ngastar para lanzar el conjuro.\n\nINICIO TABLA: Varita del terror\nCOLUMNAS: Conjuro | Coste en cargas\nFILA: Orden imperiosa (solo “huye” o “póstrate”) | 1\nFILA: Terror (cono de 18 m) | 3\nFIN TABLA\n\nRecuperar cargas. La varita recupera 1d6 + 1 cargas\nempleadas cada día, al amanecer. Si gastas la última carga\nde la varita, tira 1d20. Si el resultado es 1, la varita se\nconvierte en cenizas y se destruye."
   },
   {
     "name": "Varita de Orcus",
@@ -4534,5 +4534,29 @@
     "weight": "—",
     "source": "Guía del Dungeon Master",
     "description": "Clase de armadura: 19 Puntos de golpe: 100 Lanzallamas. Tirada de salvación de Destreza: CD 15, todas las criaturas en una línea de 18 m de largo y 1,5 m de ancho. Fallo: 14 (4d6) de daño de fuego y la criatura comenzará a arder. Éxito: solo la mitad del daño."
+  },
+  {
+    "name": "Poción de curación mayor",
+    "type": "Poción",
+    "price": "—",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Cuando bebas esta poción, recuperas 4d4 + 4 puntos de golpe. Poción infrecuente."
+  },
+  {
+    "name": "Poción de curación superior",
+    "type": "Poción",
+    "price": "—",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Cuando bebas esta poción, recuperas 8d4 + 8 puntos de golpe. Poción rara."
+  },
+  {
+    "name": "Poción de curación suprema",
+    "type": "Poción",
+    "price": "—",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Cuando bebas esta poción, recuperas 10d4 + 20 puntos de golpe. Poción muy rara."
   }
 ]
