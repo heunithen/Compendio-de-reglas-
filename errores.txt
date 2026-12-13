@@ -1785,3 +1785,13 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se confirma una omisión de cobertura en rules.json: las entradas permiten conocer qué tablas existen, pero no consultar sus resultados. No se duplican aquí las reglas marco ya incorporadas en O61.
 - Fuente primaria de contraste: Guia_Dungeon_Master_REGLAS_Y_HERRAMIENTAS.txt del repositorio, capítulo 7; contraste de estructura con la Guía del Dungeon Master 2024.
 - Estado: confirmado; pendiente de completar las tablas y cotejar el procedimiento de conflicto. No se modificaron los catálogos JSON en esta revisión.
+
+
+[RESUELTO — O62. Tablas de rasgos especiales, artefactos y objetos conscientes]
+- Se completaron en rules.json las cuatro tablas de rasgos especiales: Creador o destinatario (1d20), Historia (1d8), Propiedad menor (1d20) y Peculiaridad (1d8).
+- Se incorporaron las cuatro tablas de propiedades de artefactos: beneficiosas menores y mayores, y perjudiciales menores y mayores (todas 1d100), con todos sus intervalos y efectos.
+- Se completaron las cuatro tablas de objetos conscientes: Alineamiento (1d100), Comunicación (1d10), Sentidos (1d4) y Propósito especial (1d10).
+- Se amplió el apartado de conflicto para conservar: desencadenante, salvación inicial de Carisma CD 12 + modificador de Carisma del objeto, las cuatro exigencias posibles, las tres respuestas del objeto ante la desobediencia, la segunda salvación para resistir el control, duración de 1d12 horas, repetición de salvación al recibir daño y límite de uso hasta el siguiente amanecer.
+- Las tres entradas siguen en la categoría General y conservan sus referencias de capítulo/página y fuente. No se modificó items.json porque este hallazgo afecta a reglas generales, no a fichas individuales.
+- Contraste: Guía del Dungeon Master 2024, capítulo 7, páginas PDF 223–228; D&D Beyond, sección «Sentient Magic Items»; Roll20 Compendium, sección «Artifact Properties».
+- Estado: resuelto. Las doce tablas ya son consultables desde rules.json.
