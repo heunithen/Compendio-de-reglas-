@@ -6777,7 +6777,7 @@ NOTAS DE AUDITORÍA
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
 - Las fichas de los sectarios aberrante, de la muerte, elemental, hierofante e infernal siguen pendientes: AideDD muestra sus estadísticas y nombres de acciones, pero no las descripciones completas de varias acciones. El sectario fanático sí se incorporó usando su ficha española y los datos completos del catálogo original.
 - La salamandra maestra infernal y el espantapájaros se incorporaron traduciendo los datos y mecánicas del catálogo original, contrastando nombres y términos con AideDD en español.
-- La saga de los mares, el diablo espinoso, la esfinge de los secretos y la naga espiritual se incorporaron desde sus fichas españolas completas de AideDD.
+- La saga de los mares, el diablo espinoso y la naga espiritual se contrastaron con sus fichas españolas completas de AideDD. La esfinge de los secretos se tradujo desde el registro original completo, usando AideDD para comprobar la denominación y los términos disponibles.
 - Avance: 178 de 503 monstruos incorporados (35,4 %).
 - En una tanda anterior se añadieron: Quaggoth, Quaggoth thonot, Quasit, Rakshasa, Rata, Cuervo, Cría de dragón rojo, Tiburón de arrecife, Remorhaz, Rinoceronte, Caballo de monta, Roc, Lacero y Monstruo oxidante.
 - En esta tanda se incorporaron: salamandra maestra infernal, sectario fanático, espantapájaros, saga de los mares, esfinge de los secretos, diablo espinoso y naga espiritual.
