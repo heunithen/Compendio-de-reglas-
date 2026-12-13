@@ -1629,3 +1629,8 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se añadió la regla completa de la propiedad Ráfaga como entrada independiente en rules.json.
 - Se incorporó Rubí del mago de guerra a ambos catálogos y se normalizaron los cuatro nombres truncados de los objetos para controlar elementales.
 - Se completaron las reglas de dinamita (barras combinadas y mecha larga), el requisito de acción para granadas y lanzagranadas, y la regla general de disponibilidad de explosivos.
+
+
+[RESUELTO — OBJETOS O36]
+- Añadida la capacidad de carga a Caballo de guerra (270 kg), Caballo de monta (240 kg), Caballo de tiro (270 kg), Camello (225 kg), Elefante (660 kg), Mastín (97,5 kg), Mula (210 kg) y Poni (112,5 kg).
+- Incorporadas las reglas generales de carga de animales de tiro y el coste/peso de las bardas.
