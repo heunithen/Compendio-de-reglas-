@@ -1837,7 +1837,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (ligera, media o pesada), rara (+1), muy rara (+2)\no legendaria (+3)\n\nObtienes un bonificador a la clase de armadura mientras\n\nlleves esta armadura. El bonificador depende de su rareza."
   },
   {
     "name": "Armadura adamantina",
@@ -1845,7 +1845,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (cualquier armadura media o pesada,\nsalvo armadura de pieles), infrecuente\n\nEsta armadura viene reforzada con adamantina, una de\nlas sustancias más duras que existen. Mientras la lleves\npuesta, cualquier crítico contra ti se convierte en un\nimpacto normal."
   },
   {
     "name": "Armadura de invulnerabilidad",
@@ -1853,7 +1853,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (armadura de placas),\n\nlegendaria (requiere sintonización)\n\nTienes resistencia al daño contundente, cortante\ny perforante mientras lleves esta armadura.\n\nArmazón de metal. Puedes emplear una acción de\nmagia para concederte inmunidad al daño contundente,\ncortante y perforante durante 10 minutos o hasta que\ndejes de llevar esta armadura. Una vez utilizada, esta\npropiedad no puede volver a usarse hasta el siguiente\namanecer."
   },
   {
     "name": "Armadura de marinero",
@@ -1861,7 +1861,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (ligera, media o pesada), infrecuente\n\nMientras lleves esta armadura, tienes una velocidad\nnadando igual a tu velocidad. Además, si empiezas tu\nturno bajo el agua con 0 puntos de golpe, recuperas\ninmediatamente 1d4 puntos de golpe. La armadura no\npodrá curar a nadie más hasta el siguiente amanecer.\n\nEsta armadura está decorada con motivos de peces\ny conchas."
   },
   {
     "name": "Armadura de mithral",
@@ -1869,7 +1869,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (cualquier armadura media o pesada,\nsalvo armadura de pieles), infrecuente\n\nEl mithral es un metal flexible y ligero. Una armadura\nhecha de esta sustancia puede ponerse bajo ropajes\nnormales. Si la armadura normalmente causa desventaja\nen pruebas de Destreza (Sigilo) o tiene un requisito de\nFuerza, la versión de mithral no lo hace."
   },
   {
     "name": "Armadura de placas de etereidad",
@@ -1877,7 +1877,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (armadura de placas o media armadura),\nlegendaria (requiere sintonización)\n\nMientras lleves esta armadura, puedes emplear una\nacción de magia y usar una palabra de activación para\nobtener los efectos del conjuro excursión etérea. El conjuro\ntermina inmediatamente si te quitas la armadura o si\nempleas una acción de magia para repetir la palabra\n\nde activación. Esta propiedad de la armadura no puede\nvolver a usarse hasta el siguiente amanecer."
   },
   {
     "name": "Armadura de placas enana",
@@ -1885,7 +1885,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (media armadura o armadura de placas), muy rara\n\nMientras lleves esta armadura, obtendrás un bonificador\nde +2 a la clase de armadura. Además, si cualquier efecto\nte desplaza por el suelo contra tu voluntad, puedes usar\nuna reacción para reducir hasta 3 m la distancia en que\nte mueves."
   },
   {
     "name": "Armadura de quita y pon",
@@ -1893,7 +1893,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (ligera, media o pesada), común\n\nPuedes quitarte esta armadura como acción de magia."
   },
   {
     "name": "Armadura de rescoldos",
@@ -1901,7 +1901,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (ligera, media o pesada), común\n\nUnas volutas de humo inofensivas y sin olor emanan\nde esta armadura mientras la lleves puesta."
   },
   {
     "name": "Armadura de resistencia",
@@ -1909,7 +1909,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (ligera, media o pesada),\n\nrara (requiere sintonización)\n\nTienes resistencia a un tipo de daño mientras lleves esta\narmadura. Tu DM elige el tipo o lo determina al azar\ntirando en la tabla a continuación.\n\nINICIO TABLA: Armadura de resistencia\nCOLUMNAS: 1d10 | Tipo de daño\nFILA: 1 | Ácido\nFILA: 2 | Frío\nFILA: 3 | Fuego\nFILA: 4 | Fuerza\nFILA: 5 | Necrótico\nFILA: 6 | Psíquico\nFILA: 7 | Radiante\nFILA: 8 | Relámpago\nFILA: 9 | Trueno\nFILA: 10 | Veneno\nFIN TABLA"
   },
   {
     "name": "Armadura de vulnerabilidad",
@@ -1917,7 +1917,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (ligera, media o pesada),\n\nrara (requiere sintonización)\n\nMientras lleves esta armadura, tienes resistencia a un tipo\n\nde daño de entre los siguientes: contundente, cortante\n\no perforante. Tu DM elige el tipo o lo determina al azar.\nMaldición. Esta armadura está maldita, circunstancia\n\nque solo se revela cuando se lanza el conjuro identificar\n\nsobre ella o te sintonizas con ella. Al sintonizarte con la\n\narmadura, sufres la maldición hasta que seas el objetivo\ndel conjuro levantar maldición u otro efecto mágico\nsimilar. Quitarse la armadura no pone fin a la maldición.\nMientras sufras la maldición, serás vulnerable a dos de\nlos tres tipos de daño asociados con la armadura (salvo\nal que tienes resistencia gracias a ella)."
   },
   {
     "name": "Armadura demoníaca",
@@ -1925,7 +1925,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (ligera, media o pesada),\nmuy rara (requiere sintonización)\n\nMientras lleves esta armadura, obtendrás un bonificador\nde +1 a la clase de armadura y conocerás el idioma abisal.\nAdemás, los guanteletes con garras de la armadura\npermiten que tus ataques sin armas causen 1d8 de daño\ncortante en lugar del daño contundente habitual, y obtienes un bonificador de +1 a las tiradas de ataque y de daño\nde tus ataques sin armas.\n\nMaldición. Una vez que te pones esta armadura, no\npuedes quitártela hasta que seas el objetivo de un conjuro\nlevantar maldición u otro efecto mágico similar. Mientras\nla lleves puesta, tendrás desventaja en las tiradas de ataque contra demonios y en las tiradas de salvación contra\nsus conjuros y capacidades especiales."
   },
   {
     "name": "Armadura lanzaconjuro",
@@ -1933,7 +1933,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (ligera, media o pesada),\nrareza variable (requiere sintonización)\n\nEsta armadura tiene vinculado un conjuro de nivel 8\n\no inferior. El conjuro se determina cuando se crea la\narmadura y debe pertenecer a las escuelas mágicas de\nabjuración o ilusionismo. La armadura tiene 6 cargas\n\ny recupera 1d6 cargas empleadas cada día, al amanecer.\nMientras la lleves puesta, puedes gastar 1 carga para\nlanzar su conjuro.\n\nEl nivel del conjuro vinculado a la armadura determina\nla CD de la tirada de salvación y el bonificador de ataque\ndel conjuro, además de la rareza de la armadura, como\nse indica en la tabla a continuación.\n\nINICIO TABLA: Armadura lanzaconjuro\nCOLUMNAS: Nivel del conjuro | Rareza | CD de salvación | Bonificador de ataque\nFILA: Truco | Infrecuente | 13 | +5\nFILA: 1 | Infrecuente | 13 | +5\nFILA: 2 | Rara | 13 | +5\nFILA: 3 | Rara | 15 | +7\nFILA: 4 | Muy rara | 15 | +7\nFILA: 5 | Muy rara | 17 | +9\nFILA: 6 | Legendaria | 17 | +9\nFILA: 7 | Legendaria | 18 | +10\nFILA: 8 | Legendaria | 18 | +10\nFIN TABLA"
   },
   {
     "name": "Armadura resplandeciente",
@@ -1941,7 +1941,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (ligera, media o pesada), común\n\nEsta armadura no se ensucia nunca."
   },
   {
     "name": "Babuchas de trepar cual arácnido",
@@ -2501,7 +2501,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección que se viste para reducir el daño recibido en combate."
+    "description": "Armadura (cota de escamas), muy rara (requiere sintonización)\n\nUna cota de escamas de dragón está hecha con las escamas\nde un dragón de un tipo concreto. A veces, los dragones\nrecogen las escamas que se les caen para regalarlas. Otras\nveces, un cazador preserva cuidadosamente la piel de un\ncadáver de dragón. En cualquier caso, una cota de escamas\nde dragón es muy valiosa.\n\nMientras lleves esta armadura, obtendrás un bonificador de +1 a la clase de armadura, tendrás ventaja en\ntiradas de salvación contra los ataques de aliento de los\ndragones y tendrás resistencia contra un tipo de daño\ndeterminado por el dragón que proporcionó las escamas\n(consulta la tabla a continuación).\n\nAdemás, puedes concentrar tus sentidos como acción\nde magia y discernir la distancia y la dirección del dragón\nmás cercano que esté a 45 km o menos de ti y sea del\nmismo tipo que la armadura. Esta acción no puede volver\na emplearse hasta el siguiente amanecer.\n\nINICIO TABLA: Cota de escamas de dragón\nCOLUMNAS: Dragón | Resistencia\nFILA: Azul | Relámpago\nFILA: Blanco | Frío\nFILA: Bronce | Relámpago\nFILA: Cobre | Ácido\nFILA: Negro | Ácido\nFILA: Oro | Fuego\nFILA: Oropel | Fuego\nFILA: Plata | Frío\nFILA: Rojo | Fuego\nFILA: Verde | Veneno\nFIN TABLA"
   },
   {
     "name": "Cubo de fuerza",
@@ -2685,7 +2685,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección portátil que se lleva en una mano para aumentar la defensa frente a ataques."
+    "description": "Armadura (escudo), infrecuente (+1), rara (+2) o muy rara (+3)\n\nMientras lleves embrazado este escudo, tienes un bonificador a la clase de armadura determinado por su rareza,\nademás del bonificador a la CA normal del escudo."
   },
   {
     "name": "Escudo animado",
@@ -2693,7 +2693,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección portátil que se lleva en una mano para aumentar la defensa frente a ataques."
+    "description": "Armadura (escudo), muy rara (requiere sintonización)\n\nMientras lleves embrazado este escudo, puedes emplear\nuna acción adicional para darle vida. El escudo saltará de\ntu mano y levitará en tu espacio para protegerte como si\nlo embrazaras, pero dejará tus manos libres. Permanecerá\nanimado durante 1 minuto, hasta que utilices una acción\nadicional para poner fin a este efecto o hasta que tengas\nel estado de incapacitado o mueras, momento en el que el\nescudo caerá al suelo o en tu mano si tienes una libre."
   },
   {
     "name": "Escudo atrapaflechas",
@@ -2701,7 +2701,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección portátil que se lleva en una mano para aumentar la defensa frente a ataques."
+    "description": "Armadura (escudo), rara (requiere sintonización)\n\nMientras embraces este escudo, obtienes un bonificador\nde +2 a la clase de armadura contra las tiradas de ataque\na distancia. Este bonificador se suma al bonificador\n\na la CA normal del escudo.\n\nCuando una criatura realice una tirada de ataque a distancia contra un objetivo que esté a 1,5 m o menos de ti,\npodrás usar una reacción para convertirte en el objetivo\ndel ataque."
   },
   {
     "name": "Escudo centinela",
@@ -2709,7 +2709,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección portátil que se lleva en una mano para aumentar la defensa frente a ataques."
+    "description": "Armadura (escudo), infrecuente\n\nMientras lleves embrazado este escudo, tienes ventaja\nen las tiradas de iniciativa y en las pruebas de Sabiduría\n(Percepción). El blasón que lo adorna posee el símbolo\nde un ojo."
   },
   {
     "name": "Escudo de atraer proyectiles",
@@ -2717,7 +2717,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección portátil que se lleva en una mano para aumentar la defensa frente a ataques."
+    "description": "Armadura (escudo), rara (requiere sintonización)\n\nMientras lleves embrazado este escudo, tendrás resistencia al daño de los ataques con armas a distancia.\n\nMaldición. Este escudo está maldito. Al sintonizarte\ncon él, sufres la maldición hasta que seas el objetivo del\nconjuro levantar maldición u otro efecto mágico similar.\nQuitarse el escudo no acaba con la maldición. Siempre\nque un ataque con un arma a distancia tenga como objetivo a una criatura a 3 m o menos de ti, la maldición hará\nque tú seas el objetivo en su lugar."
   },
   {
     "name": "Escudo de caballero",
@@ -2725,7 +2725,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección portátil que se lleva en una mano para aumentar la defensa frente a ataques."
+    "description": "Armadura (escudo), muy rara (requiere sintonización)\nMientras lleves embrazado este escudo, tendrás un bonificador de +2 a la clase de armadura. Este bonificador se\nsuma al bonificador a la CA normal del escudo.\n\n\n\n\nEl escudo tiene las siguientes propiedades adicionales\nque puedes usar mientras lo lleves embrazado.\n\nCampo protector. Como reacción, cuando tú o un aliado\nque puedas ver a 1,5 m o menos de ti seáis el objetivo\nde un ataque o hagáis una tirada de salvación contra\nun área de efecto, puedes usar el escudo para crear una\nemanación inmóvil de 1,5 m que se origina en ti. Cuando\naparezca la emanación, las criaturas u objetos que no\nestén completamente en su interior se verán empujados\na los espacios sin ocupar más cercanos fuera de ella.\nEl ataque o área de efecto que provocó la reacción no\ntendrá efecto sobre las criaturas y objetos dentro de la\nemanación, que durará mientras mantengas la concentración, hasta 1 minuto. Nada puede entrar ni salir de la\nemanación. Una criatura o un objeto en su interior no\npuede sufrir daño por ataques o efectos que se originen\nen el exterior y tampoco puede dañar a nada que haya\nfuera de la emanación. Una vez utilizada, esta propiedad\nno puede volver a usarse hasta el siguiente amanecer.\n\nGolpe contundente. Cuando emplees la acción de\natacar, puedes hacer una de las tiradas de ataque usando\nel escudo contra un objetivo a 1,5 m o menos de ti. Aplica\ntu bonificador por competencia y modificador por Fuerza\na la tirada de ataque. Si acierta, el escudo causa una cantidad de daño de fuerza al objetivo igual a 2d6 + 2 más\ntu modificador por Fuerza y, si el objetivo es una criatura,\npuedes empujarla hasta 3 m respecto a ti. Si la criatura es\nde tu tamaño o más pequeña, también puedes imponerle\nel estado de derribada."
   },
   {
     "name": "Escudo de guarda contra conjuros",
@@ -2733,7 +2733,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección portátil que se lleva en una mano para aumentar la defensa frente a ataques."
+    "description": "Armadura (escudo), muy rara (requiere sintonización)\n\nMientras lleves embrazado este escudo, tendrás ventaja\nen las tiradas de salvación contra conjuros y otros efectos\nmágicos, y las tiradas de ataque de conjuro tendrán\ndesventaja contra ti."
   },
   {
     "name": "Escudo expresivo",
@@ -2741,7 +2741,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Protección portátil que se lleva en una mano para aumentar la defensa frente a ataques."
+    "description": "Armadura (escudo), común\n\nEl frontal de este escudo está esculpido para formar\nuna cara. Mientras lo lleves embrazado, puedes usar una\nacción adicional para cambiar la expresión de su rostro."
   },
   {
     "name": "Esfera de aniquilación",
