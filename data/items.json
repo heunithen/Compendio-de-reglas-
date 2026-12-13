@@ -1828,8 +1828,8 @@
     "type": "Arma",
     "price": "—",
     "weight": "—",
-    "source": "Guía del Dungeon Master",
-    "description": "El nivel del conjuro vinculado al arma determina la CD de la tirada de salvación y el bonificador de ataque del conjuro, además de la rareza del arma, como se indica en la tabla a continuación.\n\nArma lanzaconjuro\nNivel del conjuro | Rareza | CD de salvación | Bonificador de ataque\n• Truco | Infrecuente | 13 | +5\n• 1 | Infrecuente | 13 | +5\n• 2 | Rara | 13 | +5\n• 3 | Rara | 15 | +7\n• 4 | Muy rara | 15 | +7\n• 5 | Muy rara | 17 | +9\n• 6 | Legendaria | 17 | +9\n• 7 | Legendaria | 18 | +10\n• 8 | Legendaria | 18 | +10"
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Arma (cualquier arma sencilla o marcial), rareza variable (requiere sintonización).\n\nEste arma contiene un conjuro de nivel 8 o inferior, determinado cuando se crea. El conjuro debe pertenecer a una de estas escuelas de magia: Conjuración, Adivinación, Evocación, Nigromancia o Transmutación.\n\nEl arma tiene 6 cargas y recupera 1d6 cargas gastadas cada día al amanecer. Mientras la empuñes, puedes gastar 1 carga para lanzar el conjuro vinculado.\n\nEl nivel del conjuro vinculado determina la CD de la tirada de salvación, el bonificador de ataque del conjuro y la rareza del arma, según la tabla siguiente.\n\nEl nivel del conjuro vinculado al arma determina la CD de la tirada de salvación y el bonificador de ataque del conjuro, además de la rareza del arma, como se indica en la tabla a continuación.\n\nArma lanzaconjuro\nNivel del conjuro | Rareza | CD de salvación | Bonificador de ataque\n• Truco | Infrecuente | 13 | +5\n• 1 | Infrecuente | 13 | +5\n• 2 | Rara | 13 | +5\n• 3 | Rara | 15 | +7\n• 4 | Muy rara | 15 | +7\n• 5 | Muy rara | 17 | +9\n• 6 | Legendaria | 17 | +9\n• 7 | Legendaria | 18 | +10\n• 8 | Legendaria | 18 | +10"
   },
   {
     "name": "Armadura +1, +2 o +3",
