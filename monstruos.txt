@@ -7497,3 +7497,275 @@ Respiración acuática. El tiburón solo puede respirar bajo el agua.
 
 ACCIONES
 Mordisco. Ataque cuerpo a cuerpo: +6 al ataque (con ventaja si el objetivo no tiene todos sus puntos de golpe); alcance 5 pies. Impacto: 14 (3d6 + 4) de daño perforante.
+
+============================================================
+198. TIGRE
+============================================================
+Grupo: Bestia
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 374
+Página impresa: 371
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 30 (4d10 + 8)
+Velocidad: 40 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 16 (+3); salvación +3
+CON: 14 (+2); salvación +2
+INT: 3 (−4); salvación −4
+SAB: 12 (+1); salvación +1
+CAR: 8 (−1); salvación −1
+
+Habilidades: Percepción +3, Sigilo +7
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+
+ACCIONES
+Desgarrar. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, queda derribado.
+
+ACCIONES BONUS
+Escape ágil. El tigre realiza la acción de Destrabarse o Esconderse.
+
+============================================================
+199. PENDENCIERO
+============================================================
+Grupo: Humanoide
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 310
+Página impresa: 307
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +1 (11)
+Puntos de golpe: 32 (5d8 + 10)
+Velocidad: 30 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 12 (+1); salvación +1
+CON: 14 (+2); salvación +2
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 11 (+0); salvación +0
+
+Equipamiento: ballesta pesada, armadura de cuero, maza
+Sentidos: Percepción pasiva 10
+Idiomas: común
+
+RASGOS
+Tácticas de grupo. El pendenciero tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y ese aliado no está incapacitado.
+
+ACCIONES
+Maza. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño contundente.
+
+Ballesta pesada. Ataque a distancia: +3 al ataque; alcance 100/400 pies. Impacto: 6 (1d10 + 1) de daño perforante.
+
+============================================================
+200. PENDENCIERO JEFE
+============================================================
+Grupo: Humanoide
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 310
+Página impresa: 307
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +2 (12)
+Puntos de golpe: 82 (11d8 + 33)
+Velocidad: 30 pies.
+
+FUE: 17 (+3); salvación +5
+DES: 14 (+2); salvación +2
+CON: 16 (+3); salvación +5
+INT: 11 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 11 (+0); salvación +2
+
+Equipamiento: cota de malla, ballesta pesada, martillo de guerra
+Sentidos: Percepción pasiva 10
+Idiomas: común y otro idioma
+
+RASGOS
+Tácticas de grupo. El pendenciero tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y ese aliado no está incapacitado.
+
+ACCIONES
+Ataque múltiple. El pendenciero realiza dos ataques, en cualquier combinación de Martillo de guerra o Ballesta pesada.
+
+Martillo de guerra. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 12 (2d8 + 3) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, el pendenciero lo empuja hasta 10 pies en línea recta alejándolo de sí mismo.
+
+Ballesta pesada. Ataque a distancia: +4 al ataque; alcance 100/400 pies. Impacto: 13 (2d10 + 2) de daño perforante.
+
+============================================================
+201. ENT
+============================================================
+Grupo: Planta
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Página del documento: 311
+Página impresa: 308
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +3 (13)
+Puntos de golpe: 138 (12d12 + 60)
+Velocidad: 30 pies.
+
+FUE: 23 (+6); salvación +6
+DES: 8 (−1); salvación −1
+CON: 21 (+5); salvación +5
+INT: 12 (+1); salvación +1
+SAB: 16 (+3); salvación +3
+CAR: 12 (+1); salvación +1
+
+Vulnerabilidades: fuego
+Resistencias: contundente y perforante
+Sentidos: Percepción pasiva 13
+Idiomas: común, druídico, élfico y silvano
+
+RASGOS
+Monstruo de asedio. El ent inflige el doble de daño a objetos y estructuras.
+
+ACCIONES
+Ataque múltiple. El ent realiza dos ataques de Golpe.
+
+Golpe. Ataque cuerpo a cuerpo: +10 al ataque; alcance 5 pies. Impacto: 16 (3d6 + 6) de daño contundente.
+
+Lluvia de corteza. Ataque a distancia: +10 al ataque; alcance 180 pies. Impacto: 28 (4d10 + 6) de daño perforante.
+
+Animar árboles (1/día). El ent anima mágicamente hasta dos árboles que pueda ver a 60 pies o menos de sí mismo. Cada árbol utiliza el bloque de estadísticas del ent, salvo que sus puntuaciones de Inteligencia y Carisma son 1, no puede hablar y carece de esta acción. El árbol realiza su turno inmediatamente después del ent en el mismo valor de iniciativa y obedece al ent. Permanece animado durante 1 día o hasta que muera el árbol, muera el ent o se encuentre a más de 120 pies del ent. Después, el árbol echa raíces si es posible.
+
+============================================================
+202. MARCHITO ÁRBOL
+============================================================
+Grupo: Planta
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+Página del documento: 47
+Página impresa: 44
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +3 (13)
+Puntos de golpe: 115 (10d12 + 50)
+Velocidad: 30 pies.
+
+FUE: 23 (+6); salvación +6
+DES: 10 (+0); salvación +0
+CON: 20 (+5); salvación +5
+INT: 6 (−2); salvación −2
+SAB: 10 (+0); salvación +0
+CAR: 3 (−4); salvación −4
+
+Inmunidades a estados: ensordecido
+Sentidos: visión ciega 60 pies; Percepción pasiva 10
+Idiomas: comprende común y druídico, pero no puede hablar.
+
+ACCIONES
+Ataque múltiple. El marchito realiza dos ataques de Rama y utiliza Raíz apresadora.
+
+Rama. Ataque cuerpo a cuerpo: +9 al ataque; alcance 15 pies. Impacto: 16 (3d6 + 6) de daño contundente.
+
+Raíz apresadora. Tirada de salvación de Fuerza: CD 17, una criatura Grande o más pequeña que el marchito pueda ver a 15 pies o menos. Fallo: el objetivo es atraído hasta 10 pies en línea recta hacia el marchito y queda agarrado (CD 16 para escapar) por una de sus seis raíces. Mientras dure el agarre, el objetivo recibe 13 (2d6 + 6) de daño contundente al comienzo de cada uno de sus turnos.
+
+ACCIONES BONUS
+Mordisco. Tirada de salvación de Destreza: CD 17, una criatura agarrada por el marchito. Fallo: 19 (3d8 + 6) de daño perforante. Éxito: la mitad del daño.
+
+============================================================
+203. TRICERÁTOPS
+============================================================
+Grupo: Bestia (dinosaurio)
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 375
+Página impresa: 372
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: −1 (9)
+Puntos de golpe: 114 (12d12 + 36)
+Velocidad: 50 pies.
+
+FUE: 22 (+6); salvación +6
+DES: 9 (−1); salvación −1
+CON: 17 (+3); salvación +3
+INT: 2 (−4); salvación −4
+SAB: 11 (+0); salvación +0
+CAR: 5 (−3); salvación −3
+
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+
+ACCIONES
+Ataque múltiple. El tricerátops realiza dos ataques de Cornada.
+
+Cornada. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 19 (2d12 + 6) de daño perforante. Si el objetivo es Enorme o más pequeño y el tricerátops se movió 20 pies o más en línea recta hacia él inmediatamente antes del impacto, el objetivo recibe 9 (2d8) de daño perforante adicional y queda derribado.
+
+============================================================
+204. TROGLODITA
+============================================================
+Grupo: Monstruosidad
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 312
+Página impresa: 309
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +0 (10)
+Puntos de golpe: 13 (2d8 + 4)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 14 (+2); salvación +2
+DES: 10 (+0); salvación +0
+CON: 14 (+2); salvación +2
+INT: 6 (−2); salvación −2
+SAB: 10 (+0); salvación +0
+CAR: 6 (−2); salvación −2
+
+Habilidades: Sigilo +4
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: troglodita
+
+RASGOS
+Hedor. Tirada de salvación de Constitución: CD 12, cualquier criatura (salvo un troglodita) que comience su turno en una emanación de 5 pies originada en el troglodita. Fallo: el objetivo queda envenenado hasta el comienzo de su siguiente turno. Éxito: el objetivo es inmune al Hedor de todos los trogloditas durante 1 hora.
+
+Sensibilidad a la luz solar. Mientras está bajo la luz del sol, el troglodita tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Desgarrar. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño cortante.
+
+============================================================
+205. TROLL
+============================================================
+Grupo: Gigante
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 313
+Página impresa: 310
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +1 (11)
+Puntos de golpe: 94 (9d10 + 45)
+Velocidad: 30 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 13 (+1); salvación +1
+CON: 20 (+5); salvación +5
+INT: 7 (−2); salvación −2
+SAB: 9 (−1); salvación −1
+CAR: 7 (−2); salvación −2
+
+Habilidades: Percepción +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: gigante
+
+RASGOS
+Extremidades repugnantes (4/día). Si el troll termina un turno maltrecho y recibió 15 o más de daño cortante durante ese turno, una de sus extremidades se desprende, cae en su espacio y se convierte en una Extremidad de troll. La extremidad actúa inmediatamente después del turno del troll. El troll tiene 1 nivel de agotamiento por cada extremidad que le falte y le crecen extremidades de reemplazo la próxima vez que recupere puntos de golpe.
+
+Regeneración. El troll recupera 15 puntos de golpe al comienzo de cada uno de sus turnos. Si recibe daño de ácido o fuego, este rasgo no funciona durante su siguiente turno. El troll solo muere si comienza su turno con 0 puntos de golpe y no se regenera.
+
+ACCIONES
+Ataque múltiple. El troll realiza tres ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño cortante.
+
+ACCIONES BONUS
+Embestida. El troll se mueve hasta la mitad de su velocidad en línea recta hacia un enemigo que pueda ver.
