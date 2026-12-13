@@ -913,7 +913,7 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
   • Muchedumbres: resolución de resultados medios y adjudicación de áreas de efecto.
 - El capítulo también contiene herramientas de preparación del DM (asentamientos, PNJ, lealtad, prestigio, signos de renombre, creación de criaturas, conjuros y objetos, entre otras). Debe decidirse si el compendio incorporará esas herramientas o se limitará a reglas aplicables durante la partida.
 - Se mantiene como pendiente de alcance hasta decidir qué partes del DMG formarán parte del compendio.
-[CONFIRMADO] R6. Falta la regla de sacar 1 natural en una tirada de ataque
+[RESUELTO] R6. Falta la regla de sacar 1 natural en una tirada de ataque
 - El Manual del jugador, capítulo 1, apartado “Sacar 20 o 1”, establece que un 20 natural acierta automáticamente y es un crítico, mientras que un 1 natural falla automáticamente.
 - rules.json contiene la regla de CRÍTICO para el 20 natural, pero no registra el fallo automático con un 1 natural.
 - Debe añadirse la regla para que la entrada de ataque esté completa.
@@ -967,7 +967,7 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - No existe una entrada equivalente en rules.json.
 - La regla es aplicable a rasgos, conjuros, objetos y otros efectos que permiten repetir dados.
 
-[CONFIRMADO] R15. Faltan reglas específicas de ataques cuerpo a cuerpo y a distancia
+[RESUELTO] R15. Faltan reglas específicas de ataques cuerpo a cuerpo y a distancia
 - El Manual del jugador tiene apartados separados para Ataques a distancia, Ataques a distancia en combate cuerpo a cuerpo y Ataques cuerpo a cuerpo.
 - rules.json conserva las definiciones breves de Ataque con arma, Ataque de conjuro, Tirada de ataque y Alcance, pero no incluye los procedimientos completos de esos apartados.
 - Faltan, entre otros, el alcance normal y largo de las armas a distancia, cuándo un ataque a distancia tiene desventaja por tener un enemigo cerca, cuándo no puede realizarse por exceder el alcance y las reglas específicas de los ataques cuerpo a cuerpo.
@@ -978,7 +978,7 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - La entrada Derribado explica cómo levantarse, pero no sustituye la regla para dejarse caer voluntariamente.
 - Debe incorporarse el texto que explica el movimiento entre ataques, cuándo puede dividirse el movimiento y por qué espacios puede pasar una criatura.
 
-[CONFIRMADO] R17. Falta la estructura completa de un turno de combate
+[RESUELTO] R17. Falta la estructura completa de un turno de combate
 - El Manual del jugador explica el combate paso a paso, qué ocurre en tu turno y cómo termina el combate.
 - rules.json contiene las acciones, acciones adicionales y reacciones por separado, pero no una entrada que reúna el orden de iniciativa, el inicio de la ronda, el movimiento, las acciones disponibles en el turno, las interacciones gratuitas con objetos y el paso al siguiente combatiente.
 - La entrada INICIATIVA también remite al capítulo 1 para explicar cómo tirar iniciativa, pero no incluye el procedimiento completo.
@@ -1000,7 +1000,7 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - Sin esas definiciones, el nombre que aparece en la ficha de un arma no explica qué efecto produce.
 - Deben incorporarse las ocho reglas con los nombres oficiales del manual. Esta omisión se suma a las discrepancias de traducción de nombres registradas en O19.
 
-[CONFIRMADO] R21. Falta la tabla “Ejemplos de pruebas de característica”
+[RESUELTO] R21. Falta la tabla “Ejemplos de pruebas de característica”
 - El Manual del jugador incluye una tabla que muestra ejemplos de uso de las seis características (Fuerza, Destreza, Constitución, Inteligencia, Sabiduría y Carisma).
 - La entrada PRUEBA DE CARACTERÍSTICA de rules.json solo define la prueba y remite al capítulo 1; no incluye esta tabla de ejemplos.
 - La tabla ayuda a decidir qué característica corresponde a una acción y debe incorporarse.
@@ -1654,3 +1654,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Añadidas las reglas completas de las pruebas con d20 y las ocho propiedades de maestría con armas.
 - Ampliada la entrada COMPETENCIA con las reglas de habilidades, salvaciones y equipo.
 - Reconstruida la entrada ROMPER OBJETOS con el procedimiento completo del glosario: CA por material, puntos de golpe, inmunidades y tipos de daño, umbral de daño y ausencia de puntuaciones de característica.
+
+
+[RESUELTO — REGLAS DE COMBATE Y MOVIMIENTO]
+- Añadida la regla de fallo automático con 1 natural en una tirada de ataque.
+- Incorporados los procedimientos de ataques a distancia, ataques a distancia en combate cuerpo a cuerpo, ataques cuerpo a cuerpo y ataques de oportunidad.
+- Añadidas las reglas para dividir el movimiento, tirarse al suelo y moverse alrededor de otras criaturas.
+- Incorporada la secuencia del combate: establecer posiciones, tirar iniciativa, orden de iniciativa y turno de cada combatiente.
+- La tabla de ejemplos de pruebas de característica y las reglas que la acompañan ya están incorporadas.
