@@ -1715,3 +1715,8 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - O42: se cotejaron las seis pociones desplazadas y los cuatro objetos adicionales. Las fichas actuales de Poción de heroísmo, Poción de respirar bajo el agua, Poción de trepar, Poción de velocidad, Poción de veneno, Poción de vitalidad, Amuleto de la esquirla oscura, Anillo de almacenamiento de conjuros, Espada de la respuesta y Hacha berserker coinciden con sus descripciones completas en rules.json.
 - O43: Arco de energía contiene actualmente las propiedades Escalera de energía y Flecha apresadora; su descripción coincide con rules.json.
 - No se modificaron los catálogos en esta revisión, porque estas descripciones ya estaban completas.
+
+
+[RESUELTO — REVISIÓN DE ESTADO DE O9 Y O34]
+- O9: el registro independiente «Militar» ya no existe. La variante figura como «Silla militar» en items.json y rules.json, con su descripción de silla de montar reforzada, ventaja para evitar caer de la montura, precio y peso. Se considera normalizado.
+- O34: «Poción de invisibilidad mejorada» ya contiene en ambos catálogos el efecto completo: invisibilidad durante 1 hora que no termina antes por realizar ataques, causar daño o lanzar conjuros. La ficha de rules.json coincide con items.json, salvo los metadatos finales. No requiere corrección adicional.
