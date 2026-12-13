@@ -1720,3 +1720,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 [RESUELTO — REVISIÓN DE ESTADO DE O9 Y O34]
 - O9: el registro independiente «Militar» ya no existe. La variante figura como «Silla militar» en items.json y rules.json, con su descripción de silla de montar reforzada, ventaja para evitar caer de la montura, precio y peso. Se considera normalizado.
 - O34: «Poción de invisibilidad mejorada» ya contiene en ambos catálogos el efecto completo: invisibilidad durante 1 hora que no termina antes por realizar ataques, causar daño o lanzar conjuros. La ficha de rules.json coincide con items.json, salvo los metadatos finales. No requiere corrección adicional.
+
+
+[RESUELTO PARCIALMENTE — O7: TRUNCAMIENTOS DE ARMAS]
+- Se revisaron las 38 fichas de O7 contra rules.json. Treinta y cinco descripciones ya coinciden íntegramente con el texto conservado en rules.json, excluyendo los metadatos finales de tipo, precio y peso.
+- Arma de advertencia: rules.json solo contenía la ficha genérica de arma. Se restauró la descripción completa desde la ficha del objeto de la Guía del Dungeon Master 2024: beneficios de alarma y preparación sobrenatural.
+- Espada hiriente: rules.json solo contenía la ficha genérica. Se restauró la descripción completa y actualizada: armas válidas, 2d6 de daño necrótico adicional, salvación de Constitución CD 15, bloqueo de recuperación de PG durante 1 hora y salvaciones repetidas al final de cada turno.
+- Maza del terror: rules.json solo contenía la ficha genérica. Se restauró la descripción completa: 3 cargas, recuperación de 1d3 al amanecer, acción de magia, salvación de Sabiduría CD 15, estado de asustada y comportamiento mientras dura el efecto.
+- Fuente de contraste para las tres armas: D&D Beyond, Magic Items A–Z 2024; para Arma de advertencia, ficha española de AideDD basada en la Guía del Dungeon Master 2024. No se modificó rules.json, que conserva plantillas genéricas de armas.
