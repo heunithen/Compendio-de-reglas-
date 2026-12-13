@@ -438,6 +438,31 @@ document.addEventListener('keydown',e=>{
   else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
  }
 });
+function itemGroup(type){
+ const groups={
+  'Arma':'Armas',
+  'Armadura':'Protección','Escudo':'Protección',
+  'Equipo':'Equipo y herramientas','Herramienta':'Equipo y herramientas','Equipo de asedio':'Equipo y herramientas',
+  'Objeto maravilloso':'Objetos mágicos','Anillo':'Objetos mágicos','Bastón':'Objetos mágicos','Vara':'Objetos mágicos','Varita':'Objetos mágicos','Poción':'Objetos mágicos','Pergamino':'Objetos mágicos',
+  'Vehículo y transporte':'Transporte','Montura':'Transporte',
+  'Instrumento musical':'Instrumentos y juegos','Juego':'Instrumentos y juegos',
+  'Veneno':'Otros','Explosivo':'Otros'
+ };
+ return groups[type]||'Otros';
+}
+function itemRarities(item){
+ const opening=String(item.description||'').split(/\\n\\s*\\n/)[0].slice(0,260);
+ const text=normalizeText(opening);
+ if(/rareza variable/.test(text))return [];
+ const found=[];
+ if(/\\bartefacto\\b/.test(text))found.push('Artefacto');
+ if(/\\blegendari[oa]s?\\b/.test(text))found.push('Legendario');
+ if(/\\bmuy rar[oa]s?\\b/.test(text))found.push('Muy raro');
+ if(/\\brar[oa]s?\\b/.test(text))found.push('Raro');
+ if(/\\b(?:poco comun|infrecuente)s?\\b/.test(text))found.push('Infrecuente');
+ if(/\\bcomun(?:es)?\\b/.test(text)&&!found.includes('Infrecuente'))found.push('Común');
+ return [...new Set(found)];
+}
 function buildFilters(list){
  const box=$('filters');box.innerHTML='';
  const groups=[];
@@ -460,7 +485,13 @@ function buildFilters(list){
   addGroup('spellClass','Clases',uniqueSorted(list.flatMap(x=>x.classes||[])));
   addGroup('school','Escuela',uniqueSorted(list.map(x=>x.school)));
  }else if(category==='items'){
-  addGroup('itemType','Categoría',['Equipo','Armadura','Escudo','Armas','Reglas de objetos']);
+  const itemRecords=list.filter(x=>x._section==='items');
+  const groupsPresent=[...new Set(itemRecords.map(x=>itemGroup(x.type)).filter(Boolean))];
+  addGroup('itemType','Categoría',groupsPresent.sort((a,b)=>a.localeCompare(b,'es')));
+  const rarities=[...new Set(itemRecords.flatMap(itemRarities))];
+  if(rarities.length)addGroup('itemRarity','Rareza',rarities.sort((a,b)=>['Común','Infrecuente','Raro','Muy raro','Legendario','Artefacto'].indexOf(a)-['Común','Infrecuente','Raro','Muy raro','Legendario','Artefacto'].indexOf(b)));
+  addGroup('itemSource','Fuente',uniqueSorted(itemRecords.map(x=>x.source)));
+  if(list.some(x=>x._section==='general'))addGroup('itemRules','Contenido',['Reglas de objetos']);
  }else if(category==='monsters'){
   addGroup('cr','CD',uniqueSorted(list.map(monsterCR),true));
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
@@ -488,11 +519,10 @@ function passesFilters(x){
  if(filtersState.level&&spellLevelLabel(x.level)!==filtersState.level)return false;
  if(filtersState.spellClass&&!(x.classes||[]).includes(filtersState.spellClass))return false;
  if(filtersState.school&&x.school!==filtersState.school)return false;
- if(filtersState.itemType){
-  const typeMap={Equipo:'Equipo',Armadura:'Armadura',Escudo:'Escudo',Armas:'Arma'};
-  if(filtersState.itemType==='Reglas de objetos'){if(x._section!=='general')return false;}
-  else if(x._section!=='items'||x.type!==typeMap[filtersState.itemType])return false;
- }
+ if(filtersState.itemType&&(x._section!=='items'||itemGroup(x.type)!==filtersState.itemType))return false;
+ if(filtersState.itemRarity&&(x._section!=='items'||!itemRarities(x).includes(filtersState.itemRarity)))return false;
+ if(filtersState.itemSource&&(x._section!=='items'||x.source!==filtersState.itemSource))return false;
+ if(filtersState.itemRules&&x._section!=='general')return false;
  if(filtersState.cr&&monsterCR(x)!==filtersState.cr)return false;
  return true;
 }
