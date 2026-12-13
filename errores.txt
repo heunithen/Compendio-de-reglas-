@@ -1743,3 +1743,10 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Las correcciones de truncamiento de O7 quedan aplicadas en 37 de las 38 fichas. La ficha «Munición +1, +2 o +3» sigue separada para una revisión específica: su texto coincide con una plantilla genérica de armas y esa coincidencia no demuestra por sí sola que la regla de munición mágica esté completa.
 - O8 queda corregido en sus siete fichas originales. Las fichas que se solapaban con O7 se consideran cubiertas por las correcciones o verificaciones anteriores, salvo la Munición +1, +2 o +3, que permanece pendiente por la razón indicada.
 - Hoja lunar y Espada de la respuesta no presentan diferencias de contenido frente a rules.json en esta comprobación; no se añadieron correcciones.
+
+
+[RESUELTO — O7/O8: MUNICIÓN +1, +2 O +3]
+- Se sustituyó la plantilla genérica de «Munición +1, +2 o +3» por la ficha completa de la Guía del Dungeon Master 2024 en items.json y rules.json.
+- Se incorporaron el tipo «arma (cualquier tipo de munición)», las rarezas por bonificador (+1 poco común, +2 rara y +3 muy rara), la ausencia de requisito de sintonización, el bonificador a las tiradas de ataque y daño, y la pérdida de la propiedad mágica al impactar.
+- Se añadió la información de disponibilidad habitual en lotes de diez o veinte piezas y la equivalencia de valor de diez piezas con una poción de la misma rareza.
+- Ambos catálogos quedaron sincronizados. Fuente oficial: D&D Beyond, Basic Rules 2024, «Magic Items A–Z»; Guía del Dungeon Master 2024.
