@@ -4362,12 +4362,217 @@ Perspicacia extraña (recarga 6). Una criatura que pueda ver a 120 pies o menos 
 
 
 ============================================================
+112. NYCALOTH
+============================================================
+Grupo: Infernal (yugoloth)
+Desafío: 9 (PX 5.000; bonificador de competencia +4)
+Página del documento: 232
+Página impresa: 229
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +4 (14)
+Puntos de golpe: 152 (16d10 + 64)
+Velocidad: 40 pies, volar 60 pies
+
+FUE 20 (+5); salvación +5
+DES 11 (+0); salvación +0
+CON 19 (+4); salvación +4
+INT 12 (+1); salvación +1
+SAB 10 (+0); salvación +0
+CAR 15 (+2); salvación +2
+Habilidades: Percepción +4, Sigilo +4
+Resistencias al daño: frío, fuego, relámpago
+Inmunidades al daño: ácido, veneno
+Inmunidades a estados: envenenado
+Sentidos: visión ciega 60 pies; Percepción pasiva 14
+Idiomas: abisal, infernal; telepatía 60 pies
+
+RASGOS
+Restauración infernal. Si muere fuera de Gehenna, su cuerpo se disuelve en icor y obtiene inmediatamente un cuerpo nuevo en algún lugar de Gehenna, reviviendo con todos sus puntos de golpe.
+
+Resistencia mágica. Tiene ventaja en las salvaciones contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Hacha voluble.
+
+Hacha voluble. Ataque cuerpo a cuerpo o a distancia: +9 al ataque; alcance 10 pies o distancia 30/90 pies. Impacto: 18 (2d12 + 5) de daño cortante más 10 (3d6) de daño de fuerza. El hacha regresa mágicamente a su mano inmediatamente después de un ataque a distancia, impacte o falle.
+
+ACCIONES ADICIONALES
+Teletransporte sombrío. Se vuelve invisible durante 1 minuto y se teletransporta hasta 30 pies a un espacio desocupado que pueda ver. La invisibilidad termina inmediatamente después de que inflige daño.
+
+============================================================
+113. OGRILLÓN
+============================================================
+Grupo: Gigante
+Desafío: 1 (PX 200; bonificador de competencia +2)
+Página del documento: 234
+Página impresa: 231
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +0 (10)
+Puntos de golpe: 52 (7d10 + 14)
+Velocidad: 30 pies
+
+FUE 17 (+3); salvación +3
+DES 10 (+0); salvación +0
+CON 14 (+2); salvación +2
+INT 7 (-2); salvación -2
+SAB 9 (-1); salvación -1
+CAR 10 (+0); salvación +0
+Equipo: hacha de batalla, 3 jabalinas
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: común, gigante
+
+ACCIONES
+Hacha de batalla. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño cortante.
+
+Jabalina. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o distancia 30/120 pies. Impacto: 6 (1d6 + 3) de daño perforante.
+
+============================================================
+114. OGRO
+============================================================
+Grupo: Gigante
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 234
+Página impresa: 231
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: -1 (9)
+Puntos de golpe: 68 (8d10 + 24)
+Velocidad: 40 pies
+
+FUE 19 (+4); salvación +4
+DES 8 (-1); salvación -1
+CON 16 (+3); salvación +3
+INT 5 (-3); salvación -3
+SAB 7 (-2); salvación -2
+CAR 7 (-2); salvación -2
+Equipo: garrote grande, 3 jabalinas
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 8
+Idiomas: común, gigante
+
+ACCIONES
+Garrote grande. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño contundente.
+
+Jabalina. Ataque cuerpo a cuerpo o a distancia: +6 al ataque; alcance 5 pies o distancia 30/120 pies. Impacto: 11 (2d6 + 4) de daño perforante.
+
+============================================================
+115. OGRO ZOMBI
+============================================================
+Grupo: Muerto viviente
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 349
+Página impresa: 346
+
+ESTADÍSTICAS
+Clase de Armadura: 8
+Iniciativa: -2 (8)
+Puntos de golpe: 85 (9d10 + 36)
+Velocidad: 30 pies
+
+FUE 19 (+4); salvación +4
+DES 6 (-2); salvación -2
+CON 18 (+4); salvación +4
+INT 3 (-4); salvación -4
+SAB 6 (-2); salvación +0
+CAR 5 (-3); salvación -3
+Inmunidades al daño: veneno
+Inmunidades a estados: agotamiento, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 8
+Idiomas: comprende común y gigante, pero no puede hablar
+
+RASGOS
+Fortaleza de muerto viviente. Si el daño reduce al zombi a 0 puntos de golpe, realiza una salvación de Constitución (CD 5 + el daño recibido), salvo que el daño sea radiante o proceda de un impacto crítico. Si tiene éxito, en lugar de ello queda reducido a 1 punto de golpe.
+
+ACCIONES
+Golpe. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño contundente.
+
+============================================================
+116. ONI
+============================================================
+Grupo: Infernal
+Desafío: 7 (PX 2.900; bonificador de competencia +3)
+Página del documento: 235
+Página impresa: 232
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +0 (10)
+Puntos de golpe: 119 (14d10 + 42)
+Velocidad: 30 pies, volar 30 pies (flotar)
+
+FUE 19 (+4); salvación +4
+DES 11 (+0); salvación +3
+CON 16 (+3); salvación +6
+INT 14 (+2); salvación +2
+SAB 12 (+1); salvación +4
+CAR 15 (+2); salvación +5
+Habilidades: Conocimiento arcano +5, Engaño +8, Percepción +4
+Resistencias al daño: frío
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: común, gigante
+
+RASGOS
+Regeneración. Recupera 10 puntos de golpe al comienzo de cada uno de sus turnos si tiene al menos 1 punto de golpe.
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Garra o Rayo de pesadilla. Puede reemplazar uno de ellos por un uso de Lanzamiento de conjuros.
+
+Garra. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 10 (1d12 + 4) de daño cortante más 9 (2d8) de daño necrótico.
+
+Rayo de pesadilla. Ataque a distancia: +5 al ataque; distancia 60 pies. Impacto: 9 (2d6 + 2) de daño psíquico y el objetivo queda asustado hasta el comienzo del siguiente turno del oni.
+
+Cambio de forma. Adopta la forma de un humanoide Pequeño o Mediano, de un gigante Grande o vuelve a su forma verdadera. Sus estadísticas no cambian, salvo el tamaño. El equipo que lleva o transporta no se transforma.
+
+Lanzamiento de conjuros. Lanza los siguientes conjuros sin componentes materiales, usando Carisma como característica para lanzar conjuros (CD de salvación 13):
+1/día cada uno: Hechizar persona (versión de nivel 2), Oscuridad, Forma gaseosa, Dormir.
+
+ACCIONES ADICIONALES
+Invisibilidad. Se lanza Invisibilidad a sí mismo sin componentes, usando la misma característica para lanzar conjuros.
+
+============================================================
+117. OTYUGH
+============================================================
+Grupo: Aberración
+Desafío: 5 (PX 1.800; bonificador de competencia +3)
+Página del documento: 236
+Página impresa: 233
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +0 (10)
+Puntos de golpe: 104 (11d10 + 44)
+Velocidad: 30 pies
+
+FUE 16 (+3); salvación +3
+DES 11 (+0); salvación +0
+CON 19 (+4); salvación +7
+INT 6 (-2); salvación -2
+SAB 13 (+1); salvación +1
+CAR 6 (-2); salvación -2
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 11
+Idiomas: otyugh; telepatía 120 pies (no permite que la criatura receptora responda telepáticamente)
+
+ACCIONES
+Ataque múltiple. Realiza un ataque de Mordisco y dos ataques de Tentáculo.
+
+Mordisco. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 12 (2d8 + 3) de daño perforante y el objetivo queda envenenado. Cada vez que el objetivo envenenado termina un descanso largo, debe realizar una salvación de Constitución CD 15. Si falla, sus puntos de golpe máximos disminuyen en 5 (1d10), y no se recuperan hasta que termine el estado envenenado. Si tiene éxito, el estado envenenado termina.
+
+Tentáculo. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 12 (2d8 + 3) de daño perforante. Si el objetivo es Mediano o más pequeño, queda agarrado (CD 13 para escapar) por uno de los dos tentáculos.
+
+Golpe de tentáculo. Cada criatura agarrada por el otyugh debe realizar una salvación de Constitución CD 14. Si falla, recibe 16 (3d8 + 3) de daño contundente y queda aturdida hasta el comienzo del siguiente turno del otyugh. Si tiene éxito, recibe solo la mitad del daño.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con el catálogo español de AideDD para D&D 5.5 (2024).
 - Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
-- Avance: 111 de 503 monstruos incorporados (22,1 %).
-- En esta tanda se añadieron: micónido adulto, micónido brote, micónido siervo espora, micónido soberano, noble, noble prodigio y nótico.
-- Siguiente monstruo pendiente en orden alfabético: Nycaloth (la ficha individual en español no se pudo recuperar en AideDD).
+- Avance: 117 de 503 monstruos incorporados (23,3 %).
+- En esta tanda se añadieron: Nycaloth, Ogrillón, Ogro, Ogro zombi, Oni y Otyugh.
+- Siguiente monstruo pendiente en orden alfabético: Owlbear.
