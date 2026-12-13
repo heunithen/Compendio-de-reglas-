@@ -4087,7 +4087,7 @@
   },
   {
     "name": "ROMPER OBJETOS",
-    "category": "Reglas generales",
+    "category": "Objetos",
     "description": "Los objetos pueden dañarse con ataques y algunos\nconjuros, conforme a las siguientes reglas. Si un objeto\nes extremadamente frágil, tu DM puede permitir que una\ncriatura lo rompa automáticamente con las acciones de\natacar o utilizar.\nClase de armadura. La tabla “Clase de armadura de\nobjetos” muestra las CA de varias sustancias.\nCLASE DE ARMADURA DE OBJETOS\nCA | Sustancia\n11 | Tela, papel, cuerda\n13 | Cristal, vidrio, hielo\n15 | Madera\n17 | Piedra\n19 | Hierro, acero\n21 | Mithral\n23 | Adamantina\n\nFIN PÁGINA PDF: 375\n\nINICIO PÁGINA PDF: 376\nPÁGINA IMPRESA: 374\n\nPuntos de golpe. Un objeto se destruye cuando sus\npuntos de golpe se reducen a 0. La tabla “Puntos de\ngolpe de objetos” sugiere puntos de golpe para objetos\nfrágiles y resistentes de tamaño Grande o más pequeño.\nPara asignar puntos de golpe a un objeto Enorme\no Gargantuesco, divídelo en secciones Grandes o más\npequeñas y lleva la cuenta de cada una por separado.\nCada DM determina si destruir parte de un objeto hará\nque se desmorone por completo.\nPUNTOS DE GOLPE DE OBJETOS\nTamaño | Frágil | Resistente\nDiminuto (botella, cerradura) | 2 (1d4) | 5 (2d4)\nPequeño (cofre, laúd) | 3 (1d6) | 10 (3d6)\nMediano (barril, candelabro) | 4 (1d8) | 18 (4d8)\nGrande (carreta, mesa de comedor) | 5 (1d10) | 27 (5d10)\n\nTipos de daño y objetos. Los objetos tienen inmunidad\nal daño psíquico y de veneno. Cada DM puede decidir que\ndeterminados tipos de daño sean más o menos efectivos\ncontra un objeto. Por ejemplo, el daño contundente\nsirve para destrozar cosas a golpes, pero no para cortar.\nLos objetos de papel o tela pueden ser vulnerables al daño\nde fuego.\nUmbral de daño. Los objetos de gran tamaño, como\nlos muros de un castillo, suelen tener una resistencia\nmayor, lo que se representa mediante un umbral de daño.\nConsulta también “Umbral de daño”.\nSin puntuaciones de característica. Los objetos no\ntienen puntuaciones de característica, salvo que una\nregla les asigne puntuaciones. Al no tener puntuaciones\nde característica, los objetos no pueden hacer pruebas\nde característica y fallan todas las tiradas de salvación.",
     "pdfPage": 375,
     "printedPage": 373,
@@ -5075,7 +5075,7 @@
   },
   {
     "name": "Categorías de objetos mágicos",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 217,
     "printedPage": 216,
     "source": "Guía del Dungeon Master 2024",
@@ -5083,7 +5083,7 @@
   },
   {
     "name": "Miscibilidad de pociones",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 217,
     "printedPage": 216,
     "source": "Guía del Dungeon Master 2024",
@@ -5091,7 +5091,7 @@
   },
   {
     "name": "Sintonización: requisitos y casos especiales",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 218,
     "printedPage": 217,
     "source": "Guía del Dungeon Master 2024",
@@ -5099,7 +5099,7 @@
   },
   {
     "name": "Rareza y valor de objetos mágicos",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 218,
     "printedPage": 217,
     "source": "Guía del Dungeon Master 2024",
@@ -5107,7 +5107,7 @@
   },
   {
     "name": "Objetos mágicos concedidos según el nivel",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 219,
     "printedPage": 218,
     "source": "Guía del Dungeon Master 2024",
@@ -5115,7 +5115,7 @@
   },
   {
     "name": "Rareza aleatoria de objetos mágicos",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 219,
     "printedPage": 218,
     "source": "Guía del Dungeon Master 2024",
@@ -5123,7 +5123,7 @@
   },
   {
     "name": "Activar objetos mágicos",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 219,
     "printedPage": 218,
     "source": "Guía del Dungeon Master 2024",
@@ -5131,7 +5131,7 @@
   },
   {
     "name": "Conjuros lanzados desde objetos mágicos",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 221,
     "printedPage": 220,
     "source": "Guía del Dungeon Master 2024",
@@ -5139,7 +5139,7 @@
   },
   {
     "name": "Cargas y recarga de objetos mágicos",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 221,
     "printedPage": 220,
     "source": "Guía del Dungeon Master 2024",
@@ -5147,7 +5147,7 @@
   },
   {
     "name": "Objetos mágicos malditos y resistencia",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 221,
     "printedPage": 220,
     "source": "Guía del Dungeon Master 2024",
@@ -5155,7 +5155,7 @@
   },
   {
     "name": "Fabricar objetos mágicos",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 221,
     "printedPage": 220,
     "source": "Guía del Dungeon Master 2024",
@@ -5163,7 +5163,7 @@
   },
   {
     "name": "Rasgos especiales de objetos mágicos",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 223,
     "printedPage": 222,
     "source": "Guía del Dungeon Master 2024",
@@ -5171,7 +5171,7 @@
   },
   {
     "name": "Artefactos",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 225,
     "printedPage": 224,
     "source": "Guía del Dungeon Master 2024",
@@ -5179,7 +5179,7 @@
   },
   {
     "name": "Objetos mágicos conscientes",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 227,
     "printedPage": 226,
     "source": "Guía del Dungeon Master 2024",
@@ -5211,19 +5211,19 @@
   },
   {
     "name": "Estabilizar a un personaje",
-    "category": "Reglas generales",
+    "category": "Reglas de combate",
     "description": "Puedes llevar a cabo la acción de ayudar para tratar de\nestabilizar a una criatura que tenga 0 puntos de golpe.\nPara ello, tendrás que superar una prueba de Sabiduría\n(Medicina) con CD 10.\nUna criatura estable no tendrá que hacer tiradas de\nsalvación contra muerte aunque tenga 0 puntos de golpe,\npero conservará el estado de inconsciente. Si la criatura\nsufre daño, dejará de estar estable y empezará a hacer\ntiradas de salvación contra muerte otra vez. Una criatura\nestable a la que no se cure recuperará 1 punto de golpe tras\n1d4 horas.",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Combate montado",
-    "category": "Reglas generales",
+    "category": "Reglas de combate",
     "description": "Se puede usar como montura a cualquier criatura\nvoluntaria que sea al menos una categoría de tamaño\nsuperior al jinete y que tenga la anatomía apropiada para\nesa función conforme a las siguientes reglas.\nMONTAR Y DESMONTAR\nDurante tu movimiento, puedes montar o desmontar\nde una criatura que esté a 1,5 m o menos de ti. Para ello,\nnecesitarás invertir la mitad de tu velocidad (redondeada\nhacia abajo). Por ejemplo, si tu velocidad fuera de 9 m,\ngastarías 4,5 m para montar en un caballo.\nCONTROLAR UNA MONTURA\nSolo puedes controlar la montura si está entrenada para\naceptar un jinete. Los caballos domesticados, mulas y otras\ncriaturas similares cuentan con ese adiestramiento.\nLa iniciativa de una montura controlada cambiará para\ncoincidir con la tuya cuando montes. Se moverá en tu\nturno siguiendo tus órdenes y solo tendrá tres opciones\npara su acción durante ese turno: correr, destrabarse\ny esquivar. Una montura controlada puede moverse\ny actuar incluso desde el mismo turno en que la montas.\nPor el contrario, una montura independiente (una que te\ndeja montarla, pero no se somete a tu control) conserva su\nposición en el orden de iniciativa y actúa según su criterio.\n\nFIN PÁGINA PDF: 28\n\nINICIO PÁGINA PDF: 29\nPÁGINA IMPRESA: 27\n\nCAERSE\nSi un efecto está a punto de mover tu montura en contra\nde su voluntad mientras estás sobre ella, deberás superar\nuna tirada de salvación de Destreza con CD 10 o te caerás\nde ella y aterrizarás con el estado de derribado (consulta\nel glosario de reglas) en un espacio sin ocupar a 1,5 m de la\nmontura.\nTambién tendrás que hacer esta tirada de salvación si te\nderriban o derriban a la montura mientras estás montado\nsobre ella.",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Combate bajo el agua",
-    "category": "Reglas generales",
+    "category": "Reglas de combate",
     "description": "Una lucha bajo el agua sigue estas reglas:\nARMAS INADECUADAS\nCuando se realiza un ataque cuerpo a cuerpo con un\narma bajo el agua, las criaturas que carezcan de velocidad\nnadando tendrán desventaja en la tirada de ataque salvo\nque el arma cause daño perforante.\nUn ataque a distancia con un arma bajo el agua falla\nautomáticamente si el objetivo se encuentra más allá del\nalcance normal del arma. Además, la tirada de ataque\ntiene desventaja contra un objetivo que esté dentro del\nalcance normal.\nRESISTENCIA AL FUEGO\nTodo lo que haya bajo el agua tiene resistencia al daño\nde fuego (consulta “Daño y curación”).",
     "source": "Manual del Jugador 2024"
   },
@@ -5253,7 +5253,7 @@
   },
   {
     "name": "Movimiento y posición",
-    "category": "Reglas generales",
+    "category": "Reglas de combate",
     "description": "En tu turno puedes moverte una distancia igual o inferior\na tu velocidad, o incluso puedes decidir no moverte.\nTu movimiento puede incluir arrastrarse, nadar, saltar\ny trepar (todo ello explicado en el glosario de reglas).\nEstas formas de movimiento pueden combinarse con tu\nmovimiento normal o pueden constituir la totalidad de\ntu movimiento.\nIndependientemente de cómo te muevas con tu velocidad,\nle restarás la distancia recorrida en cada parte de tu\nmovimiento hasta que la uses por completo o acabes\nde moverte, lo que se cumpla primero.\nLa velocidad de un personaje se define durante su\ncreación. La velocidad de un monstruo aparece en su\nperfil. Consulta el glosario de reglas para obtener más\ninformación sobre la velocidad y sobre las velocidades\nespeciales, como la velocidad nadando, trepando o volando.\nTERRENO DIFÍCIL\nA veces, los combatientes se verán frenados por un\nterreno difícil. Muebles bajos, escombros, sotobosque,\nescaleras empinadas, nieve y lodazales poco profundos\nson algunos ejemplos de terreno difícil.\n\nFIN PÁGINA PDF: 26\n\nINICIO PÁGINA PDF: 27\nPÁGINA IMPRESA: 25\n\nINICIO RECUADRO: JUGAR CON UNA CUADRÍCULA\nSi juegas con una cuadrícula y miniaturas u otras\nfichas, sigue estas reglas.\nCasillas. Cada casilla representa 1,5 m.\nVelocidad. Te desplazas casilla a casilla por\nla cuadrícula, por lo que utilizas tu velocidad en\nincrementos de 1,5 m. Puedes traducir tu velocidad\nen casillas dividiéndola entre 1,5. Por ejemplo, una\nvelocidad de 9 m se traduce en 6 casillas. Si sueles\nemplear una cuadrícula, plantéate anotar tu velocidad\nen casillas en tu hoja de personaje.\nEntrar en una casilla. Para entrar en una casilla,\nte debe quedar movimiento suficiente que tendrás\nque invertir. Cuesta 1 casilla de movimiento entrar en\nuna casilla sin ocupar que esté adyacente a la casilla\nen la que te encuentras (en perpendicular o diagonal).\nEntrar en una casilla de terreno difícil cuesta 2 casillas\nde movimiento. Otros efectos podrían aumentar el\ncoste en casillas.\nEsquinas. Los movimientos en diagonal no pueden\natravesar la esquina de un muro, un árbol grande\nu otro elemento del terreno que ocupe su espacio.\nAlcances. Para determinar el alcance entre dos\nelementos (criaturas u objetos) en una cuadrícula,\ncuenta las casillas que los separan comenzando por\nla casilla adyacente a uno de ellos y terminando en\nla casilla del otro. Sigue el camino más corto.\nFIN RECUADRO\nCada metro de movimiento en terreno difícil cuesta\n1 m adicional, incluso si en el mismo espacio hay varios\nobstáculos que se consideren terreno difícil.\nDIVIDIR EL MOVIMIENTO\nPuedes repartir tu movimiento y utilizar una parte antes\ny otra después de cualquier acción, acción adicional\no reacción que lleves a cabo en el mismo turno. Por ejemplo,\nsi tu velocidad es de 9 m, puedes moverte 3 m, hacer tu\nacción y después moverte 6 m.\nTIRARSE AL SUELO\nEn tu turno, puedes tirarte al suelo para adoptar el estado\nde derribado (consulta el glosario de reglas) sin emplear\nninguna acción ni gastar parte de tu velocidad, pero no\npuedes hacerlo si tu velocidad restante es 0.\nTAMAÑO DE UNA CRIATURA\nCada criatura pertenece a una categoría de tamaño, que\ndetermina la anchura del espacio de la casilla que ocupa\nen un mapa, como se muestra en la tabla “Tamaño y espacio\nde las criaturas”. En la tabla, los tamaños aparecen de\nmenor (Diminuto) a mayor (Gargantuesco). El espacio\nde una criatura es la zona que controla de forma efectiva\nen el combate y la zona que necesita para luchar en\ncondiciones.\nEl tamaño de un personaje lo determina su especie,\nmientras que el de un monstruo se detalla en su perfil.\nTABLA: Tamaño y espacio de las criaturas\nCOLUMNAS: Tamaño | Espacio (metros) | Espacio (casillas)\nFILA: Diminuto | 0,75 por 0,75 m | 4 por casilla\nFILA: Pequeño | 1,5 por 1,5 m | 1 casilla\nFILA: Mediano | 1,5 por 1,5 m | 1 casilla\nFILA: Grande | 3 por 3 m | 4 casillas (2 por 2)\nFILA: Enorme | 4,5 por 4,5 m | 9 casillas (3 por 3)\nFILA: Gargantuesco | 6 por 6 m | 16 casillas (4 por 4)\nFIN DE TABLA\nMOVERSE ALREDEDOR DE OTRAS CRIATURAS\nDurante tu movimiento, puedes atravesar el espacio de un\naliado, de una criatura que tenga el estado de incapacitada\n(consulta el glosario de reglas), de una criatura Diminuta\no de una criatura cuyo tamaño sea dos categorías superior\no inferior al tuyo.\nEl espacio de otra criatura es terreno difícil para ti salvo\nque la criatura sea Diminuta o tu aliada.\nNo puedes terminar voluntariamente un movimiento\nen un espacio que ocupa otra criatura. Si, por lo que sea,\nterminas tu turno en un espacio con otra criatura, tendrás\nel estado de derribado (consulta el glosario de reglas) salvo\nque seas Diminuto o tengas un tamaño superior al de la\notra criatura.",
     "source": "Manual del Jugador 2024"
   },
@@ -5271,7 +5271,7 @@
   },
   {
     "name": "Propiedades de maestría con armas",
-    "category": "Reglas generales",
+    "category": "Reglas de combate",
     "description": "Si aciertas a una criatura con esta arma, tendrá desventaja\nen su próxima tirada de ataque antes del principio de tu\nsiguiente turno.\nDERRIBAR\nSi aciertas a una criatura con esta arma, puedes obligarla\na hacer una tirada de salvación de Constitución (CD 8\nmás el modificador por característica usado en la tirada\nde ataque y tu bonificador por competencia). Si la falla,\ntendrá el estado de derribada.\nEMPUJAR\nSi aciertas a una criatura con esta arma, puedes empujarla\nhasta 3 m respecto a ti en línea recta si es Grande o más\npequeña.\nHENDER\nSi aciertas a una criatura con una tirada de ataque cuerpo\na cuerpo con esta arma, puedes hacer una tirada de ataque\ncuerpo a cuerpo con el arma contra una segunda criatura\nque se encuentre a 1,5 m o menos de la primera y que\ntambién esté a tu alcance. Si aciertas, la segunda criatura\nsufrirá el daño del arma, pero no sumarás tu modificador\npor característica a ese daño salvo que el modificador sea\nnegativo. Solo puedes hacer este ataque extra una vez por\nturno.\nMELLAR\nCuando hagas el ataque extra de la propiedad “ligera”,\npuedes hacerlo como parte de la acción de atacar en vez\nde como acción adicional. Solo puedes hacer este ataque\nextra una vez por turno.\nMOLESTAR\nSi aciertas a una criatura con esta arma y le causas daño,\ntendrás ventaja en tu siguiente tirada de ataque contra\nesa criatura antes del final de tu siguiente turno.\nRALENTIZAR\nSi aciertas a una criatura con esta arma y le causas daño,\npuedes reducir su velocidad en 3 m hasta el principio de\ntu siguiente turno. Si la criatura sufre más de un ataque\ncon armas que tengan esta propiedad, la reducción de su\nvelocidad no superará los 3 m.\nROZAR\nSi tu tirada de ataque con esta arma no acierta a una\ncriatura, puedes causarle una cantidad de daño igual\nal modificador por característica que hayas usado para\nhacer la tirada de ataque. Este daño es del mismo tipo que\ninflija el arma y solo se puede incrementar si aumentas el\nmodificador por característica.",
     "source": "Manual del Jugador 2024"
   },
@@ -5301,7 +5301,7 @@
   },
   {
     "name": "Daño y curación",
-    "category": "Reglas generales",
+    "category": "Reglas de combate",
     "description": "Las heridas y el riesgo de morir son amenazas habituales\nen D&D, como se detalla en las siguientes reglas.\nPUNTOS DE GOLPE\nLos puntos de golpe representan el aguante físico y la\nvoluntad de vivir. Las criaturas que tienen más puntos\nde golpe son más difíciles de matar. Tus puntos de golpe\nmáximos son la cantidad de puntos de golpe que tienes\ncuando no sufres heridas. Tus puntos de golpe actuales\npueden oscilar entre ese máximo y 0, que es el mínimo\nde puntos de golpe que se puede tener.\nCuando sufras daño, réstalo de tus puntos de golpe.\nEsta pérdida no afecta a tus capacidades siempre y cuando\nno llegues a 0 puntos de golpe.\nSi tienes la mitad de tus puntos de golpe o menos, estarás\nmaltrecho, lo que no tiene ningún efecto por sí mismo en el\njuego, pero podría desencadenar otros efectos.\nTIRADAS DE DAÑO\nTodas las armas, conjuros y capacidades de monstruos\ndañinas indican el daño que causan. Deberás tirar los\ndados de daño, añadir los modificadores que correspondan\ny aplicar el daño resultante al objetivo. Si se impone un\npenalizador al daño, se podrá causar 0 de daño, pero no\nun daño negativo.\nAl atacar con un arma, añade al daño el mismo\nmodificador por característica que se haya usado para\nla tirada de ataque. Un conjuro te indica qué dados\ndebes tirar para calcular el daño y si se deben añadir\nmodificadores. Salvo que una regla indique lo contrario,\nno añadirás tu modificador por característica a una\ncantidad de daño fija que no emplee una tirada, como el\ndaño de una cerbatana. Consulta los dados de daño de las\narmas en el capítulo 6 y los de los conjuros en el capítulo 7.\nCRÍTICOS\nCuando causes un crítico, infligirás daño adicional. Tira\nlos dados de daño del ataque dos veces, súmalos y añade\nlos modificadores que correspondan como de costumbre.\nPor ejemplo, si causas un crítico con una daga, tira 2d4\nINICIO RECUADRO: DESCANSAR\nLos personajes no pueden pasarse cada momento del\ndía enfrascados en sus aventuras. Necesitan descansar.\nTodas las criaturas pueden hacer descansos cortos\nde una hora durante el día y uno largo de 8 horas al\nfinalizarlo. Recuperar puntos de golpe es uno de los\nbeneficios principales de descansar. El glosario de reglas\nexplica cómo funcionan los descansos cortos y los largos.\nFIN RECUADRO\nCAPÍTULO 1\n\nFIN PÁGINA PDF: 29\n\nINICIO PÁGINA PDF: 30\nPÁGINA IMPRESA: 28\n\npara el daño en lugar de 1d4 y añade al total el modificador\npor característica apropiado. Si el ataque emplea dados de\ndaño adicionales, como los del Ataque furtivo del pícaro,\ntambién los tirarás dos veces.\nTIRADAS DE SALVACIÓN Y DAÑO\nEl daño causado por medio de una tirada de salvación\naplica estas reglas.\nDAÑO CONTRA VARIOS OBJETIVOS\nCuando crees un efecto dañino que obligue a dos o más\nobjetivos a hacer tiradas de salvación contra él al mismo\ntiempo, tira el daño una vez para todos los objetivos.\nPor ejemplo, si una maga lanza una bola de fuego, se tira\nel daño del conjuro una única vez para todas las criaturas\natrapadas en la deflagración.\nMITAD DEL DAÑO\nMuchos efectos con tiradas de salvación causan la mitad\ndel daño (redondeado hacia abajo) a un objetivo cuando\neste supera la tirada. El daño reducido equivale a la mitad\ndel daño que habría sufrido al fallar la tirada de salvación.\nTIPOS DE DAÑO\nLos efectos de daño tienen distintos tipos, como cortante\no de fuego. Los tipos de daño se enumeran en el glosario\nde reglas y no tienen reglas propias, pero otras reglas,\ncomo la resistencia o la vulnerabilidad al daño, se basan\nen ellos.\nRESISTENCIA Y VULNERABILIDAD\nAlgunas criaturas y objetos poseen resistencia o vulnerabilidad a determinados tipos de daño. Si tienes resistencia\na un tipo de daño, el daño de ese tipo se reduce a la mitad\ncontra ti (redondeando hacia abajo). Por el contrario,\nsi tienes vulnerabilidad a un tipo de daño, el daño de ese\ntipo se duplica contra ti. Por ejemplo, si tienes resistencia al\ndaño de frío, sufres la mitad de daño de ese tipo y, si tienes\nvulnerabilidad al daño de fuego, sufres el doble de daño de\nese tipo.\nNO SE ACUMULAN\nSi existen varias resistencias o vulnerabilidades que\nafectan al mismo tipo de daño, estas solo cuentan como\nuna. Por ejemplo, si posees resistencia al daño necrótico\ny resistencia a todo el daño, el daño necrótico se reducirá\na la mitad contra ti.\nORDEN DE APLICACIÓN\nLos modificadores al daño se aplican en el siguiente\norden: en primer lugar, los ajustes como bonificadores,\npenalizadores o multiplicadores; en segundo lugar,\nlas resistencias, y en tercer lugar, las vulnerabilidades.\nPor ejemplo, una criatura tiene resistencia a todo el\ndaño y vulnerabilidad al daño de fuego, y se encuentra\ndentro de un aura mágica que reduce todo el daño en 5.\nSi sufre 28 de daño de fuego, el daño primero se reduce\nen 5 (a 23), luego a la mitad por la resistencia de la criatura\n(y se redondea hacia abajo a 11) y, finalmente, se duplica\npor su vulnerabilidad (a 22).\nINMUNIDAD\nAlgunas criaturas y objetos tienen inmunidad a determinados tipos de daño y estados. La inmunidad a un tipo\nde daño significa que no recibes daño de ese tipo y la\ninmunidad a un estado quiere decir que este no te afecta.\nCURACIÓN\nLos puntos de golpe se pueden recuperar con magia,\ncomo el conjuro curar heridas o una poción de curación,\no realizando un descanso corto o largo (consulta el\nglosario de reglas).\nCuando recibes curación, los puntos de golpe recuperados\nse suman a tus puntos de golpe actuales. Tus puntos de\ngolpe no pueden superar tus puntos de golpe máximos.\nPor tanto, los puntos de golpe recuperados que superen este\nvalor se pierden. Por ejemplo, si recuperas 8 puntos de golpe\ncomo curación y tienes 14 puntos de golpe, pero tus puntos\nde golpe máximos son 20, recuperarás 6 puntos de golpe\ny no 8.\nLLEGAR A 0 PUNTOS DE GOLPE\nCuando los puntos de golpe de una criatura se reducen\na 0, muere directamente o cae inconsciente, como se\nexplica a continuación.\nMUERTE INSTANTÁNEA\nEstas son las principales formas de que una criatura\nmuera al instante.\nMuerte de monstruos. Un monstruo muere en cuanto\nsus puntos de golpe se reducen a 0, aunque tu Dungeon\nMaster puede saltarse esta regla con un monstruo\ndeterminado y tratarlo como si fuera un personaje.\nPuntos de golpe máximos de 0. Una criatura muere si\nsus puntos de golpe máximos llegan a 0. Ciertos efectos\nabsorben la energía vital y reducen los puntos de golpe\nmáximos de las criaturas.\nDaño considerable. Si el daño reduce a 0 los puntos de\ngolpe de un personaje y sigue quedando daño por asignar,\nese personaje morirá si el daño restante es mayor o igual\na sus puntos de golpe máximos. Por ejemplo, si tu personaje\ntiene 12 puntos de golpe máximos, pero ahora le quedan\n6 y sufre 18 de daño, sus puntos de golpe se reducirán\na 0 y aún quedarán 12 de daño por asignar. En ese caso,\nel personaje morirá, ya que 12 es igual a sus puntos de\ngolpe máximos.\nMUERTE DE PERSONAJES\nSi tu personaje muere, los otros podrían encontrar un\nmedio mágico de revivirlo, como el conjuro alzar a los\nmuertos. También puedes plantear a tu DM crear un\npersonaje nuevo que se unirá al grupo. El glosario de\nreglas contiene más información sobre estar muerto.\nCAER INCONSCIENTE\nSi tus puntos de golpe se reducen a 0, pero no mueres al\ninstante, tendrás el estado de inconsciente (consulta el\nglosario de reglas) hasta que recuperes cualquier cantidad\nde puntos de golpe y deberás realizar tiradas de salvación\ncontra muerte (consulta a continuación).\n\nFIN PÁGINA PDF: 30\n\nINICIO PÁGINA PDF: 31\nPÁGINA IMPRESA: 29\n\nINICIO RECUADRO: NOQUEAR A UNA CRIATURA\nSi fueses a reducir a 0 los puntos de golpe de una\ncriatura con un ataque cuerpo a cuerpo, puedes\noptar por dejarla con 1 punto de golpe e imponerle el\nestado de inconsciente. En ese caso, comenzará un\ndescanso corto y, al terminarlo, se librará de dicho\nestado. El estado concluirá antes si la criatura recupera\npuntos de golpe o si alguien utiliza una acción para\nadministrarle primeros auxilios superando una prueba\nde Sabiduría (Medicina) con CD 10.\nFIN RECUADRO\nTIRADAS DE SALVACIÓN CONTRA MUERTE\nSiempre que empieces tu turno con 0 puntos de golpe,\ndeberás hacer una tirada de salvación contra muerte, que\ndeterminará si te acercas a la muerte o te aferras a la vida.\nA diferencia del resto de tiradas de salvación, esta no está\nvinculada a ninguna puntuación de característica. Estarás\nen manos del destino.\nTres éxitos o fallos. Tira 1d20. Si el resultado de la tirada\nes 10 o más, tienes éxito. De lo contrario, fallas. Un éxito\no un fallo no tienen efecto alguno en sí mismos, pero en tu\ntercer éxito te estabilizarás (como se explica más adelante\nen “Estabilizar a un personaje”) y con tu tercer fallo morirás.\nLos éxitos y los fallos no tienen por qué ser consecutivos:\nlleva la cuenta de ambos hasta que tengas tres de un mismo\ntipo. La cantidad de ambos vuelve a cero si recuperas\npuntos de golpe o te estabilizas.\nSacar 1 o 20. Cuando sacas un 1 con el d20 en una tirada\nde salvación contra muerte, cuenta como dos fallos,\nmientras que si sacas un 20, recuperas 1 punto de golpe.\nDaño con 0 puntos de golpe. Si recibes cualquier cantidad\nde daño cuando tienes 0 puntos de golpe, es lo mismo que\nfallar en una tirada de salvación contra muerte. Si el daño\nlo causa un crítico, equivale a dos fallos. Además, si el daño\nes mayor o igual a tus puntos de golpe máximos, morirás.\nESTABILIZAR A UN PERSONAJE\nPuedes llevar a cabo la acción de ayudar para tratar de\nestabilizar a una criatura que tenga 0 puntos de golpe.\nPara ello, tendrás que superar una prueba de Sabiduría\n(Medicina) con CD 10.\nUna criatura estable no tendrá que hacer tiradas de\nsalvación contra muerte aunque tenga 0 puntos de golpe,\npero conservará el estado de inconsciente. Si la criatura\nsufre daño, dejará de estar estable y empezará a hacer\ntiradas de salvación contra muerte otra vez. Una criatura\nestable a la que no se cure recuperará 1 punto de golpe tras\n1d4 horas.\nPUNTOS DE GOLPE TEMPORALES\nAlgunos conjuros y otros efectos otorgan puntos de golpe\ntemporales, que evitan la pérdida de puntos de golpe reales,\ncomo se explica a continuación.\nLOS PUNTOS DE GOLPE TEMPORALES\nSE PIERDEN PRIMERO\nSi tienes puntos de golpe temporales y recibes daño,\npierdes primero estos puntos y el daño sobrante se aplica\na tus puntos de golpe normales. Por ejemplo, si tienes\n5 puntos de golpe temporales y recibes 7 de daño, perderás\nesos puntos y luego perderás 2 puntos de golpe.\nDURACIÓN\nLos puntos de golpe temporales duran hasta que se\nhan consumido o hasta que finalices un descanso largo\n(consulta el glosario de reglas).\nNO SE ACUMULAN\nLos puntos de golpe temporales no se pueden sumar.\nSi ya tienes puntos de golpe temporales y recibes más,\ntienes que decidir si conservas los que ya posees o si\nte quedas con los nuevos. Por ejemplo, si un conjuro te\nconcede 12 puntos de golpe temporales cuando ya tienes 10,\nsolo puedes tener 12 o 10, no 22.\nNO SON PUNTOS DE GOLPE NI CURACIÓN\nLos puntos de golpe temporales no se pueden sumar\na tus puntos de golpe, no puedes recuperarlos mediante la\ncuración y recibir puntos de golpe temporales no cuenta\ncomo curación. Como los puntos de golpe temporales no\nson puntos de golpe, una criatura puede tener todos sus\npuntos de golpe y recibir puntos de golpe temporales.\nSi tienes 0 puntos de golpe, no recuperas la consciencia\npor obtener puntos de golpe temporales. Solo la verdadera\ncuración puede salvarte.\nESTADOS\nMuchos efectos imponen un estado que altera temporalmente las capacidades de una criatura. Los siguientes\nestados se definen en el glosario de reglas:\nAgarrado\nCegado\nIncapacitado\nApresado\nDerribado\nInconsciente\nAsustado\nEnsordecido\nInvisible\nAturdido\nEnvenenado\nParalizado\nCansancio\nHechizado\nPetrificado\nLa definición de un estado especifica lo que le ocurre\na la criatura mientras lo sufre. Además, algunos estados\nimponen otros estados a su vez.\nDURACIÓN\nUn estado dura el tiempo especificado por el efecto que lo\ncausó o hasta que se contrarresta (el estado de derribado\nse contrarresta al ponerse de pie, por ejemplo).\nNO SE ACUMULAN\nSi varios efectos te imponen el mismo estado, cada efecto\ntendrá su propia duración, pero las consecuencias del\nestado no empeorarán. O se tiene un estado o no se tiene.\nEl estado de cansancio es una excepción: sus consecuencias\nempeoran si tienes el estado y lo recibes de nuevo.",
     "source": "Manual del Jugador 2024"
   },
@@ -5337,7 +5337,7 @@
   },
   {
     "name": "Temas de tesoro",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 213,
     "printedPage": 212,
     "source": "Guía del Dungeon Master 2024",
@@ -5345,7 +5345,7 @@
   },
   {
     "name": "Monedas y lingotes comerciales",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 213,
     "printedPage": 212,
     "source": "Guía del Dungeon Master 2024",
@@ -5353,7 +5353,7 @@
   },
   {
     "name": "Mercancías comerciales",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 213,
     "printedPage": 212,
     "source": "Guía del Dungeon Master 2024",
@@ -5361,7 +5361,7 @@
   },
   {
     "name": "Gemas",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 213,
     "printedPage": 212,
     "source": "Guía del Dungeon Master 2024",
@@ -5369,7 +5369,7 @@
   },
   {
     "name": "Objetos artísticos",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 213,
     "printedPage": 212,
     "source": "Guía del Dungeon Master 2024",
@@ -5377,7 +5377,7 @@
   },
   {
     "name": "Arcana — objetos comunes",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 327,
     "printedPage": 326,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Arcana Tables»",
@@ -5385,7 +5385,7 @@
   },
   {
     "name": "Arcana — objetos infrecuentes",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 327,
     "printedPage": 326,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Arcana Tables»",
@@ -5393,7 +5393,7 @@
   },
   {
     "name": "Arcana — objetos raros",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 327,
     "printedPage": 326,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Arcana Tables» y reproducción del capítulo 7",
@@ -5401,7 +5401,7 @@
   },
   {
     "name": "Arcana — objetos muy raros",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 327,
     "printedPage": 326,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Arcana Tables»",
@@ -5409,7 +5409,7 @@
   },
   {
     "name": "Arcana — objetos legendarios",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 327,
     "printedPage": 326,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Arcana Tables»",
@@ -5417,7 +5417,7 @@
   },
   {
     "name": "Armamentos — objetos comunes",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 328,
     "printedPage": 327,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Armaments Tables»",
@@ -5425,7 +5425,7 @@
   },
   {
     "name": "Armamentos — objetos infrecuentes",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 328,
     "printedPage": 327,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Armaments Tables»",
@@ -5433,7 +5433,7 @@
   },
   {
     "name": "Armamentos — objetos raros",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 328,
     "printedPage": 327,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Armaments Tables»",
@@ -5441,7 +5441,7 @@
   },
   {
     "name": "Armamentos — objetos muy raros",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 328,
     "printedPage": 327,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Armaments Tables»",
@@ -5449,7 +5449,7 @@
   },
   {
     "name": "Armamentos — objetos legendarios",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 328,
     "printedPage": 327,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Armaments Tables»",
@@ -5457,7 +5457,7 @@
   },
   {
     "name": "Implementos — objetos comunes",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 328,
     "printedPage": 327,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Implements Tables»",
@@ -5465,7 +5465,7 @@
   },
   {
     "name": "Implementos — objetos infrecuentes",
-    "category": "General",
+    "category": "Objetos",
     "pdfPage": 328,
     "printedPage": 327,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Implements Tables»",
@@ -5473,7 +5473,7 @@
   },
   {
     "name": "Implementos — objetos raros",
-    "category": "General",
+    "category": "Objetos",
     "description": "Tabla de selección aleatoria de objetos mágicos raros del tema Implementos. Tira 1d100 y consulta el resultado:\n\n01–04: Munición +2.\n05–08: Bolsa de judías.\n09–12: Cinturón enano.\n13–16: Botas de levitación.\n17–20: Botas de velocidad.\n21–24: Carillón de apertura.\n25–28: Grilletes dimensionales.\n29–32: Arma lanzaconjuro (conjuro de nivel 2 o 3).\n33–36: Bote plegable.\n37–40: Cuero tachonado encantado.\n41–44: Morral práctico de Heward.\n45–48: Herraduras de velocidad.\n49–52: Instrumento de los bardos (mandolina Canaith o lira Cli).\n53–56: Piedra Ioun (conciencia).\n57–60: Agujero portátil.\n61–64: Poción de encoger.\n65–68: Poción de forma gaseosa.\n69–76: Poción de curación superior.\n77–80: Ficha de pluma de Quaal (ave, barco cisne o látigo).\n81–84: Anillo de evasión.\n85–88: Anillo de libertad de acción.\n89–92: Cuerda enredadora.\n93–96: Bastón de curación.\n97–00: Varita de detectar enemigos.",
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Implements Tables»",
     "pdfPage": 328,
@@ -5481,7 +5481,7 @@
   },
   {
     "name": "Implementos — objetos muy raros",
-    "category": "General",
+    "category": "Objetos",
     "description": "Tabla de selección aleatoria de objetos mágicos muy raros del tema Implementos. Tira 1d100 y consulta el resultado:\n\n01–07: Munición +3.\n08–14: Bolsa devoradora.\n15–21: Alfombra voladora.\n22–28: Arma lanzaconjuro (conjuro de nivel 4 o 5).\n29–35: Herraduras del céfiro.\n36–42: Instrumento de los bardos (arpa Anstruth).\n43–49: Piedra Ioun (agilidad).\n50–56: Laúd de acometida atronadora.\n57–63: Manual de rapidez de acción.\n64–70: Maravillosos pigmentos de Nolzur.\n71–77: Poción de vuelo.\n78–86: Poción de curación suprema.\n87–93: Poción de velocidad.\n94–00: Tomo de liderazgo e influencia.",
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Implements Tables»",
     "pdfPage": 328,
@@ -5489,7 +5489,7 @@
   },
   {
     "name": "Implementos — objetos legendarios",
-    "category": "General",
+    "category": "Objetos",
     "description": "Tabla de selección aleatoria de objetos mágicos legendarios del tema Implementos. Tira 1d100 y consulta el resultado:\n\n01–17: Arma lanzaconjuro (conjuro de nivel 6, 7 u 8).\n18–34: Instrumento de los bardos (arpa Ollamh).\n35–54: Pegamento soberano.\n55–70: Esfera de aniquilación.\n71–83: Talismán de la esfera.\n84–00: Disolvente universal.\n\nLa tabla contiene 6 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los seis resultados tienen correspondencia en items.json; las variantes de nivel y modelo se vinculan a las fichas generales de Arma lanzaconjuro e Instrumento de los bardos.",
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Implements Tables»",
     "pdfPage": 328,
@@ -5497,7 +5497,7 @@
   },
   {
     "name": "Reliquias — objetos comunes",
-    "category": "General",
+    "category": "Objetos",
     "description": "Tabla de selección aleatoria de objetos mágicos comunes del tema Reliquias. Tira 1d100 y consulta el resultado:\n\n01–08: Trompetilla de escucha.\n09–28: Poción de curación.\n29–36: Maceta del despertar.\n37–44: Rubí del mago de guerra.\n45–52: Escudo expresivo.\n53–60: Armadura de rescoldos.\n61–80: Pergamino de conjuro (truco o conjuro de nivel 1).\n81–90: Bastón del adorno.\n91–00: Bastón de las flores.\n\nLa tabla contiene 9 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los nueve resultados tienen correspondencia en items.json; el pergamino de conjuro se vincula a sus fichas generales de truco y nivel 1.",
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
     "pdfPage": 329,
@@ -5505,7 +5505,7 @@
   },
   {
     "name": "Reliquias — objetos infrecuentes",
-    "category": "General",
+    "category": "Objetos",
     "description": "Tabla de selección aleatoria de objetos mágicos infrecuentes del tema Reliquias. Tira 1d100 y consulta el resultado:\n\n01–05: Bastón lanzaconjuro (truco o conjuro de nivel 1).\n06–10: Ungüento de Keoghtom.\n11–15: Armadura de marinero.\n16–20: Manto de la naturaleza.\n21–25: Perla de poder.\n26–30: Amuleto de salud.\n31–35: Talismán de cerrar heridas.\n36–40: Poción de amistad animal.\n41–55: Poción de curación mayor.\n56–60: Poción de resistencia.\n61–65: Anillo de caminar sobre las aguas.\n66–70: Piedras mensajeras.\n71–80: Pergamino de conjuro (nivel 2 o 3).\n81–85: Bastón de la víbora.\n86–90: Bastón de la pitón.\n91–95: Varita de detección mágica.\n96–00: Varita del mago de guerra +1.\n\nLa tabla contiene 17 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los resultados tienen correspondencia en items.json. «Amuleto de salud» y «Talismán de cerrar heridas» son las fichas del catálogo que corresponden a los Periapts de salud y cierre de heridas; el bastón lanzaconjuro y el pergamino se vinculan a sus fichas generales.",
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
     "pdfPage": 329,
@@ -5513,7 +5513,7 @@
   },
   {
     "name": "Reliquias — objetos raros",
-    "category": "General",
+    "category": "Objetos",
     "description": "Tabla de selección aleatoria de objetos mágicos raros del tema Reliquias. Tira 1d100 y consulta el resultado:\n\n01–03: Amuleto de salud.\n04–07: Armadura +1.\n08–09: Cuenco para controlar elementales de agua.\n10–11: Brasero para controlar elementales de fuego.\n12–13: Incensario de controlar elementales de aire.\n14–16: Elixir de salud.\n17–19: Bastón lanzaconjuro (conjuro de nivel 2 o 3).\n20–22: Cuerno de estallido.\n23–25: Cuerno del Valhalla (bronce o plata).\n26–28: Piedra Ioun (reserva o sustento).\n29–31: Maza disruptiva.\n32–34: Maza castigadora.\n35–37: Maza del terror.\n38–40: Collar de plegarias.\n41–43: Periapto de protección contra el veneno.\n44–51: Poción de curación superior.\n52–54: Anillo de influencia animal.\n55–58: Anillo de resistencia.\n59–61: Anillo de almacenamiento de conjuros.\n62–65: Pergamino de protección.\n66–73: Pergamino de conjuro (nivel 4 o 5).\n74–76: Bastón del cautivador.\n77–79: Bastón de curación.\n80–82: Bastón de enjambre de insectos.\n83–85: Bastón de los bosques.\n86–88: Bastón de marchitamiento.\n89–90: Piedra de controlar elementales de tierra.\n91–93: Vara de tentáculos (Tentacle Rod).\n94–96: Varita de parálisis.\n97–00: Varita del mago de guerra +2.\n\nLa tabla contiene 30 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los resultados se han cotejado con items.json. Las variantes de armadura, bastón lanzaconjuros, cuerno del Valhalla, piedra Ioun, pergamino de conjuro y varita del mago de guerra se vinculan a fichas generales del catálogo. «Periapto de protección contra el veneno» se vincula a «Colgante de inmunidad al veneno». No se encontró una ficha para «Vara tentacular» (Tentacle Rod), que queda identificada como ausencia real; no se ha creado una ficha ni se ha inventado su descripción.",
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
     "pdfPage": 329,
@@ -5521,7 +5521,7 @@
   },
   {
     "name": "Reliquias — objetos muy raros",
-    "category": "General",
+    "category": "Objetos",
     "description": "Tabla de selección aleatoria de objetos mágicos muy raros del tema Reliquias. Tira 1d100 y consulta el resultado:\n\n01–05: Armadura +2.\n06–10: Vela de invocación.\n11–15: Caldero de renacimiento.\n16–20: Bastón lanzaconjuro (conjuro de nivel 4 o 5).\n21–25: Cuerno del Valhalla (bronce).\n26–30: Piedra Ioun (perspicacia).\n31–35: Manual de la salud corporal.\n36–43: Poción de curación suprema.\n44–50: Poción de vitalidad.\n51–55: Vara de la alerta.\n56–65: Pergamino de conjuro (nivel 6, 7 u 8).\n66–70: Tablero de espiritismo (Spirit Board).\n71–75: Bastón de fuego.\n76–80: Bastón de escarcha.\n81–85: Bastón de impacto.\n86–90: Bastón de truenos y relámpagos.\n91–95: Tomo de entendimiento.\n96–00: Varita del mago de guerra +3.\n\nLa tabla contiene 18 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los resultados se han cotejado con items.json. Las variantes de armadura, bastón lanzaconjuro, cuerno del Valhalla, piedra Ioun, pergamino de conjuro y varita del mago de guerra se vinculan a fichas generales del catálogo. No se encontró ficha para «Tablero espiritual» (Spirit Board), que queda identificado como ausencia real; no se ha creado una ficha ni se ha inventado su descripción.",
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
     "pdfPage": 329,
@@ -5529,7 +5529,7 @@
   },
   {
     "name": "Reliquias — objetos legendarios",
-    "category": "General",
+    "category": "Objetos",
     "description": "Tabla de selección aleatoria de objetos mágicos legendarios del tema Reliquias. Tira 1d100 y consulta el resultado:\n\n01–08: Armadura de invulnerabilidad.\n09–18: Armadura +3.\n19–27: Bastón lanzaconjuro (conjuro de nivel 6, 7 u 8).\n28–36: Vengadora sagrada.\n37–45: Cuerno del Valhalla (hierro).\n46–54: Vara de la resurrección.\n55–63: Escarabajo protector.\n64–72: Pergamino de invocar titán.\n73–80: Pergamino de conjuro (nivel 9).\n81–90: Talismán del bien puro.\n91–00: Talismán del mal definitivo.\n\nLa tabla contiene 11 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los resultados se han cotejado con items.json. Las variantes de Armadura +3, Bastón lanzaconjuro y Pergamino de conjuro se vinculan a fichas generales del catálogo. Los demás resultados tienen ficha identificable, incluidos Vengadora sagrada, Cuerno del Valhalla, Vara de la resurrección, Escarabajo protector, Pergamino de invocar titán y ambos talismanes. No se detectaron ausencias reales; no se crearon fichas nuevas ni se modificaron descripciones individuales.",
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
     "pdfPage": 329,
