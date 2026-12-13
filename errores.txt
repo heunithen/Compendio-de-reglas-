@@ -1925,3 +1925,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - Restan tres tablas de Implementos y cinco de Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Implements Tables»; Roll20 Compendium, «Implements Tables».
+
+
+[RESUELTO PARCIALMENTE — O64: IMPLEMENTOS, OBJETOS RAROS]
+- Se incorporó en rules.json la tabla completa «Implementos — objetos raros», con sus 24 intervalos 1d100 (01–00), cotejados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Implements Tables».
+- Cruce con items.json (592 fichas): los 24 resultados tienen correspondencia. Las variantes se vinculan a fichas generales existentes: Munición +2; Arma lanzaconjuro (conjuro de nivel 2 o 3); Instrumento de los bardos (mandolina Canaith o lira Cli); Piedra Ioun (conciencia); y Ficha de pluma de Quaal (ave, barco cisne o látigo). No se detectaron ausencias reales.
+- La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- Restan dos tablas de Implementos y cinco de Reliquias. O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Implements Tables»; Roll20 Compendium, «Implements Tables».
