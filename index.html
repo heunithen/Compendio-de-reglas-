@@ -410,7 +410,9 @@ function statBlockHTML(value){
 }
 function render(){
  let list=categoryRecords(category);buildFilters(list);
- list=list.filter(x=>passesFilter(x)&&(!searchTerm||searchable(x).includes(searchTerm)));
+ const hasFilter=Object.keys(filtersState).length>0;
+ if(!hasFilter&&!searchTerm){$('entries').innerHTML='';$('entries').style.display='none';$('empty').style.display='none';$('count').textContent='';$('resultTitle').textContent=names[category];return;}
+ list=list.filter(x=>passesFilters(x)&&(!searchTerm||searchable(x).includes(searchTerm)));
  list.sort((a,b)=>(a.name||'').localeCompare(b.name||'','es'));
  $('entries').innerHTML=list.map(x=>{
   const name=x.name||x.title||'Sin nombre';
