@@ -293,7 +293,8 @@ function buildFilters(list){
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
  }else if(category==='traits'){
   addGroup('class','Clase',uniqueSorted(list.map(traitClass)));
-  addGroup('subclass','Subclase',uniqueSorted(list.map(traitSubclass)));
+  const traitsForSubclass=filtersState.class?list.filter(x=>traitClass(x)===filtersState.class):list;
+  addGroup('subclass','Subclase',uniqueSorted(traitsForSubclass.map(traitSubclass)));
  }else if(category==='spells'){
   addGroup('level','Nivel',uniqueSorted(list.map(x=>'Nivel '+x.level),true));
   addGroup('spellClass','Clases',uniqueSorted(list.flatMap(x=>x.classes||[])));
@@ -316,7 +317,12 @@ function buildFilters(list){
   options.forEach(value=>{
    const opt=document.createElement('button');opt.type='button';opt.className='filter-option'+(selected===value?' active':'');opt.textContent=value;
    opt.addEventListener('click',()=>{
-    filtersState[key]=value;box.querySelectorAll('.filter-group').forEach(g=>g.classList.remove('open'));render();
+    filtersState[key]=value;
+    if(category==='traits'&&key==='class'&&filtersState.subclass){
+     const valid=list.some(x=>traitClass(x)===value&&traitSubclass(x)===filtersState.subclass);
+     if(!valid)delete filtersState.subclass;
+    }
+    box.querySelectorAll('.filter-group').forEach(g=>g.classList.remove('open'));render();
    });
    menu.appendChild(opt);
   });
@@ -413,7 +419,14 @@ function render(){
  const hasFilter=Object.keys(filtersState).length>0;
  if(!hasFilter&&!searchTerm){$('entries').innerHTML='';$('entries').style.display='none';$('empty').style.display='none';$('count').textContent='';$('resultTitle').textContent=names[category];return;}
  list=list.filter(x=>passesFilters(x)&&(!searchTerm||searchable(x).includes(searchTerm)));
- list.sort((a,b)=>(a.name||'').localeCompare(b.name||'','es'));
+ if(category==='traits'){
+  list.sort((a,b)=>{
+   const la=getClassAndLevel(a).level,lb=getClassAndLevel(b).level;
+   if(la===null&&lb!==null)return 1;
+   if(lb===null&&la!==null)return -1;
+   return (la??Infinity)-(lb??Infinity)||(a.name||'').localeCompare(b.name||'','es');
+  });
+ }else list.sort((a,b)=>(a.name||'').localeCompare(b.name||'','es'));
  $('entries').innerHTML=list.map(x=>{
   const name=x.name||x.title||'Sin nombre';
   const source=[x.source,x.printedPage?'p. '+x.printedPage:null,x.pdfPage?'PDF p. '+x.pdfPage:null].filter(Boolean).join(' · ');
