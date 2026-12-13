@@ -1,16 +1,15 @@
 AUDITORÍA DE ERRORES — COMPENDIO DE REGLAS
 ===========================================
 
-Estado: auditoría y corrección en curso. Se han aplicado varias tandas de correcciones en los catálogos de objetos; todavía quedan comprobaciones de cobertura y contenido.
+Estado: auditoría rápida de consistencia realizada el 13-12-2026. Las correcciones confirmadas se registran por sección; las notas históricas se conservan como historial.
 
-Avance de revisión
-- Conjuros: 391 registros revisados; 7 hallazgos únicos corregidos.
-- Objetos: 592 registros actuales (incluye Rubí del mago de guerra); se corrigieron descripciones, perfiles de armas, armaduras, venenos y vehículos.
-- Monstruos: 503 registros revisados; 24 erratas oficiales corregidas y estructura normalizada.
-- Rasgos: 417 registros revisados; tabla de Sobrecarga de magia salvaje completada.
-- Reglas: 821 registros actuales; se incorporaron reglas generales omitidas y quedan otros bloques por completar.
+Último recuento verificado en GitHub
+- Conjuros: 391 registros; estructura y campos esenciales completos, sin nombres duplicados.
+- Objetos: 596 registros; estructura y campos esenciales completos, sin nombres duplicados. Las cuatro fichas ausentes detectadas en O64 ya fueron incorporadas.
+- Reglas: 846 registros; estructura y campos esenciales completos. La única coincidencia de nombre repetido es «Cubo», que corresponde a dos entradas distintas: el área de efecto «CUBO» y el equipo «Cubo».
+- Monstruos y rasgos: sus recuentos indicados en las auditorías anteriores son históricos y no se volvieron a comprobar en este barrido.
 
-Este archivo distingue errores confirmados, omisiones de cobertura, problemas de extracción y puntos pendientes. Catálogos actuales: data/spells.json (391), data/items.json (592), data/monsters.json (503), data/traits.json (417) y data/rules.json (809). Las correcciones aplicadas se detallan al final; la auditoría de objetos sigue abierta.
+Este barrido fue preliminar y no sustituye una verificación exhaustiva contra los manuales. No se detectaron errores estructurales evidentes en rules.json, items.json ni spells.json.
 
 CONJUROS — HALLAZGOS
 
@@ -2000,7 +1999,7 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Cruce de las tablas O64 con items.json: la revisión de equivalencias nominales redujo las ausencias reales a 4 objetos distintos, correspondientes a 5 apariciones en las tablas (Varita de conducción aparece en dos temas): Varita de conducción, Cadena efreeti, Hoja de la suerte y Flautas de terror. Los otros siete nombres señalados inicialmente ya estaban representados en el catálogo con denominaciones equivalentes: Abalorio de nutrición, Abalorio de refrigerio, Canica de fuerza, Martillo de rayos, Ojo de imitación, Vara de tentáculos y Tablero de espiritismo.
 - Se corrigió el cruce de denominaciones: siete de las once ausencias iniciales eran falsas alarmas por nombres alternativos ya presentes en items.json. Las cuatro ausencias reales se incorporan mediante fichas individuales en esta corrección.
 - Contraste externo de la estructura de las tablas: Roll20 Compendium, «Random Magic Items», «Arcana Tables» y «Relics Tables». La organización de los cuatro temas y sus rarezas coincide con la referencia.
-- Resultado: no se detectan errores estructurales ni de cobertura pendientes en las 20 tablas O64. Las ausencias de fichas individuales quedan documentadas como pendientes del catálogo de objetos, no como huecos de las tablas. O64 queda cerrado en su alcance de tablas aleatorias y auditoría de integridad.
+- Resultado de la auditoría de tablas: no se detectaron errores estructurales ni de cobertura en las 20 tablas O64. En la comprobación inicial faltaban cuatro fichas de objetos; esas ausencias se resolvieron posteriormente y se registran en el bloque «CORRECCIÓN — O64: AUSENCIAS REALES DE OBJETOS MÁGICOS». O64 queda cerrado en su alcance de tablas aleatorias y auditoría de integridad.
 
 
 [CORRECCIÓN — O64: AUSENCIAS REALES DE OBJETOS MÁGICOS]
