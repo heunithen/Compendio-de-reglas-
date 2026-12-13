@@ -297,11 +297,8 @@ function traitSubclass(x){return (x.description||'').match(/Subclase:\s*([^\n]+)
 function monsterCR(x){return String(x.cr||'').trim().match(/^(\d+\/\d+|\d+(?:\.\d+)?)/)?.[1]||'';}
 function spellLevelLabel(level){return Number(level)===0?'Truco':'Nivel '+level;}
 function spellLevelSort(a,b){if(a==='Truco')return b==='Truco'?0:-1;if(b==='Truco')return 1;return Number(a.replace('Nivel ',''))-Number(b.replace('Nivel ',''));}
-function normalizeText(value){return String(value??'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase('es');}\nfunction firstLetter(x){return normalizeText(String(x.name||x.title||'').trim()).charAt(0).toLocaleUpperCase('es');}
-function uniqueSorted(values, numeric=false){
- const result=[...new Set(values.filter(Boolean))];
- return result.sort((a,b)=>numeric?(Number(a.split('/')[0])/Number(a.split('/')[1]||1))-(Number(b.split('/')[0])/Number(b.split('/')[1]||1)):a.localeCompare(b,'es'));
-}
+function normalizeText(value){return String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('es');}
+function firstLetter(x){return normalizeText(String(x.name||x.title||'').trim()).charAt(0).toLocaleUpperCase('es');}
 function searchable(x){return normalizeText([x.name,x.title,x.description,x.category,x.type,x.group,x.school,x.classes?.join(' '),x.source,x.cr,x.level,x.price,x.weight,getClassAndLevel(x).className].join(' '));}
 function closeFilterModal(){
  const modal=$('filterModal');
