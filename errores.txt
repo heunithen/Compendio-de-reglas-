@@ -1395,3 +1395,12 @@ OBSERVACIÓN SOBRE EL INVENTARIO O26
 - Los 60 casos corresponden principalmente a armas, armaduras y escudos mágicos. En items.json sí se conserva la descripción específica de esos objetos.
 - No se declara todavía que los 60 casos sean errores de contenido: debe comprobarse si rules.json pretende guardar una ficha completa duplicada o si solo funciona como referencia a la categoría de equipo. Se deja pendiente la validación de este comportamiento antes de corregir.
 - Esta comprobación no modifica items.json ni rules.json.
+
+
+[RESUELTO — REVISIÓN DE LAS 60 COINCIDENCIAS DE PROCEDENCIA]
+- Se inspeccionaron individualmente los 60 registros señalados por el cruce entre items.json y rules.json.
+- La diferencia de procedencia no constituye por sí sola un error: rules.json contiene entradas genéricas del Manual del Jugador 2024 para las categorías Armas y Armaduras y escudos, mientras que items.json conserva objetos individuales procedentes de la Guía del Dungeon Master.
+- 23 registros son armaduras y escudos con descripciones genéricas. La omisión de sus propiedades mágicas ya está cubierta por O6; no se crea un hallazgo duplicado.
+- 35 registros son armas. La ficha de rules.json remite a las reglas generales de armas; las propiedades particulares se encuentran en items.json. Los truncamientos de descripciones ya detectados siguen cubiertos por O7 y O8, entre otros hallazgos existentes.
+- Los 2 registros restantes son objetos maravillosos con descripciones específicas en items.json; su coincidencia con una categoría genérica de rules.json no demuestra una omisión.
+- Conclusión: se descarta la hipótesis de 60 errores adicionales. No se modifican los catálogos JSON.
