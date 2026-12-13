@@ -918,7 +918,7 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - rules.json contiene la regla de CRÍTICO para el 20 natural, pero no registra el fallo automático con un 1 natural.
 - Debe añadirse la regla para que la entrada de ataque esté completa.
 
-[CONFIRMADO] R7. El apartado “Daño y curación” está representado solo por definiciones breves
+[RESUELTO] R7. El apartado “Daño y curación” está representado solo por definiciones breves
 - Las entradas DAÑO, CURACIÓN, PUNTOS DE GOLPE, TIRADA DE DAÑO, TIRADA DE SALVACIÓN CONTRA MUERTE y PUNTOS DE GOLPE TEMPORALES remiten al capítulo del manual, pero no contienen las reglas completas.
 - Faltan o están incompletos estos procedimientos del Manual del jugador:
   • Qué ocurre al llegar a 0 puntos de golpe y cuándo se cae inconsciente.
@@ -929,7 +929,7 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
   • Daño contra varios objetivos, mitad del daño y orden de aplicación de resistencia, vulnerabilidad e inmunidad.
 - La definición de estados INCONSCIENTE, ESTABLE y MUERTO sí existe, pero no sustituye los procedimientos que el capítulo explica.
 
-[CONFIRMADO] R8. Faltan reglas de viaje y vehículos
+[RESUELTO] R8. Faltan reglas de viaje y vehículos
 - Fuente: Manual del jugador 2024, capítulo 1, apartados “Viajar”, “Orden de marcha”, “Ritmo de viaje” y “Vehículos”.
 - rules.json no contiene entradas para Orden de marcha, Ritmo de viaje ni Vehículos.
 - La sección de viaje establece cómo organizar la marcha y los ritmos de desplazamiento; la sección de vehículos contiene reglas de movimiento y uso que no se conservan como reglas independientes.
@@ -1662,3 +1662,9 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Añadidas las reglas para dividir el movimiento, tirarse al suelo y moverse alrededor de otras criaturas.
 - Incorporada la secuencia del combate: establecer posiciones, tirar iniciativa, orden de iniciativa y turno de cada combatiente.
 - La tabla de ejemplos de pruebas de característica y las reglas que la acompañan ya están incorporadas.
+
+
+[RESUELTO — DAÑO, CURACIÓN Y VIAJE]
+- Incorporado el apartado de Daño y curación: puntos de golpe, tiradas de daño, críticos, daño a varios objetivos, resistencia, vulnerabilidad, inmunidad, curación, muerte instantánea, muerte de personajes, inconsciencia y tiradas de salvación contra muerte.
+- Incorporadas las reglas de viaje, orden de marcha y ritmo de viaje, con sus efectos y distancias.
+- Añadida la tabla de vehículos acuáticos y aéreos con velocidad, tripulación, pasajeros, carga, CA, PG, umbral de daño y precio.
