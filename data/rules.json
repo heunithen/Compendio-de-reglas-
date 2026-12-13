@@ -1024,7 +1024,7 @@
     "source": "Guía del Dungeon Master 2024"
   },
   {
-    "name": "Brasero para controlar",
+    "name": "Brasero para controlar elementales de fuego",
     "category": "Equipo",
     "description": "Mientras estés a 1,5 m o menos de este brasero, puedes\nemplear una acción de magia para invocar un elemental\nde fuego. El elemental aparece en un espacio sin ocupar\nlo más cerca posible del brasero, entiende tus idiomas,\nobedece tus órdenes y juega su turno inmediatamente\ndespués de ti en tu orden de iniciativa. El elemental\ndesaparecerá tras 1 hora, cuando muera o si lo desconvocas como acción adicional. El brasero no puede volver\na emplearse de esta manera hasta el siguiente amanecer.\n\nTipo: Objeto maravilloso\nPrecio: —\nPeso: —",
     "source": "Guía del Dungeon Master 2024"
@@ -1644,7 +1644,7 @@
     "source": "Guía del Dungeon Master 2024"
   },
   {
-    "name": "Cuenco para controlar",
+    "name": "Cuenco para controlar elementales de agua",
     "category": "Equipo",
     "description": "Mientras este cuenco esté lleno de agua y estés a 1,5 m\no menos de él, puedes emplear una acción de magia para\ninvocar un elemental de agua. El elemental aparece en\nun espacio sin ocupar lo más cerca posible del cuenco,\nentiende tus idiomas, obedece tus órdenes y juega su turno\ninmediatamente después de ti en tu orden de iniciativa.\nEl elemental desaparecerá tras 1 hora, cuando muera\no si lo desconvocas como acción adicional. El cuenco\nno puede volver a emplearse de esta manera hasta el\nsiguiente amanecer.\n\nEl cuenco tiene aproximadamente 30 cm de diámetro,\nla mitad de profundidad y puede contener unos 12 l de\nlíquido.\n\nTipo: Objeto maravilloso\nPrecio: —\nPeso: —",
     "source": "Guía del Dungeon Master 2024"
@@ -1860,7 +1860,7 @@
   {
     "name": "Dinamita (barra)",
     "category": "Equipo",
-    "description": "Como acción, puedes encender la barra y arrojarla hasta 18 m. Explota en una esfera de 1,5 m de radio; las criaturas en el área hacen una salvación de Destreza CD 12 y reciben 3d6 de daño de fuerza si fallan, o la mitad si tienen éxito.\n\nTipo: Explosivo\nPrecio: —\nPeso: 0,5 kg",
+    "description": "Como acción, puedes encender la barra y arrojarla hasta 18 m. Explota en una esfera de 1,5 m de radio; las criaturas en el área hacen una salvación de Destreza CD 12 y reciben 3d6 de daño de fuerza si fallan, o la mitad si tienen éxito.\n\nPuedes atar varias barras juntas; hacerlo requiere 1 minuto. Cada barra adicional aumenta el daño en 1d6 y el radio en 1,5 m, hasta un máximo de 10d6 de daño y 6 m de radio. También puedes instalar una mecha más larga, lo que requiere 1 minuto y permite establecer un retraso, por ejemplo de 1 o 10 minutos.\n\nTipo: Explosivo\nPrecio: —\nPeso: 0,5 kg",
     "source": "Guía del Dungeon Master 2024"
   },
   {
@@ -2406,13 +2406,13 @@
   {
     "name": "Granada de fragmentación",
     "category": "Equipo",
-    "description": "Puede arrojarse hasta 18 m o dispararse con un lanzagranadas hasta 300 m. Explota en una esfera de 6 m de radio; las criaturas en el área hacen una salvación de Destreza CD 15 y reciben 5d6 de daño perforante si fallan, o la mitad si tienen éxito.\n\nTipo: Explosivo\nPrecio: —\nPeso: 0,5 kg",
+    "description": "Arrojar esta granada o utilizar un lanzagranadas para propulsarla requiere una acción.\n\nPuede arrojarse hasta 18 m o dispararse con un lanzagranadas hasta 300 m. Explota en una esfera de 6 m de radio; las criaturas en el área hacen una salvación de Destreza CD 15 y reciben 5d6 de daño perforante si fallan, o la mitad si tienen éxito.\n\nTipo: Explosivo\nPrecio: —\nPeso: 0,5 kg",
     "source": "Guía del Dungeon Master 2024"
   },
   {
     "name": "Granada de humo",
     "category": "Equipo",
-    "description": "Puede arrojarse hasta 18 m o dispararse con un lanzagranadas hasta 300 m. Genera una esfera de humo de 6 m de radio que deja la zona muy oscura durante 1 minuto; un viento fuerte dispersa el humo.\n\nTipo: Explosivo\nPrecio: 50 po\nPeso: 1 kg",
+    "description": "Arrojar esta granada o utilizar un lanzagranadas para propulsarla requiere una acción.\n\nPuede arrojarse hasta 18 m o dispararse con un lanzagranadas hasta 300 m. Genera una esfera de humo de 6 m de radio que deja la zona muy oscura durante 1 minuto; un viento fuerte dispersa el humo.\n\nTipo: Explosivo\nPrecio: 50 po\nPeso: 1 kg",
     "source": "Guía del Dungeon Master 2024"
   },
   {
@@ -2642,7 +2642,7 @@
     "source": "Manual del Jugador 2024"
   },
   {
-    "name": "Incensario de controlar",
+    "name": "Incensario de controlar elementales de aire",
     "category": "Equipo",
     "description": "Puedes emplear una acción de magia mientras balanceas\ncon suavidad este incensario para invocar un elemental\nde aire. El elemental aparece en un espacio sin ocupar\nlo más cerca posible del incensario, entiende tus idiomas,\nobedece tus órdenes y juega su turno inmediatamente\ndespués de ti en tu orden de iniciativa. El elemental desaparecerá tras 1 hora, cuando muera o si lo desconvocas\ncomo acción adicional. El incensario no puede volver\na emplearse de esta manera hasta el siguiente amanecer.\n\nTipo: Objeto maravilloso\nPrecio: —\nPeso: —",
     "source": "Guía del Dungeon Master 2024"
@@ -3614,7 +3614,7 @@
     "source": "Manual del Jugador 2024"
   },
   {
-    "name": "Piedra de controlar",
+    "name": "Piedra de controlar elementales de tierra",
     "category": "Equipo",
     "description": "Si esta piedra de 2,5 kg está tocando el suelo, puedes\nemplear una acción de magia para invocar un elemental\nde tierra. Aparecerá en un espacio sin ocupar de tu elección a 9 m o menos de ti, obedece tus órdenes y juega\nsu turno inmediatamente después de ti en tu orden de\niniciativa. El elemental desaparecerá tras 1 hora, cuando\nmuera o si lo desconvocas como acción adicional. La piedra no puede volver a emplearse de esta manera hasta el\nsiguiente amanecer.\n\nTipo: Objeto maravilloso\nPrecio: —\nPeso: —",
     "source": "Guía del Dungeon Master 2024"
@@ -5184,5 +5184,23 @@
     "printedPage": 226,
     "source": "Guía del Dungeon Master 2024",
     "description": "Algunos objetos mágicos tienen consciencia y personalidad, por estar poseídos por el espíritu de su dueño anterior o por la magia con que fueron creados. La mayoría son armas; los objetos consumibles, como pociones y pergaminos, no son conscientes. El DM controla el objeto y sus propiedades activadas. Si la relación con su portador se deteriora, puede surgir un conflicto.\n\nAtributos: el objeto tiene Inteligencia, Sabiduría y Carisma. El DM elige sus puntuaciones o tira 4d6 para cada una, descarta el dado más bajo y suma los otros tres. También tiene alineamiento, forma de comunicación, sentidos y propósito especial, elegidos o determinados mediante las tablas del manual.\n\nComunicación: puede transmitir emociones, hablar idiomas o comunicarse telepáticamente. Sentidos: puede tener oído y visión estándar a 9, 18 o 36 m, o visión en la oscuridad a 36 m.\n\nConflicto: si el portador actúa contra el alineamiento o propósito del objeto, realiza una salvación de Carisma CD 12 + el modificador de Carisma del objeto. Si falla, el objeto exige que se deshaga de algo que le repugna, que lo entregue, que lo lleve siempre o que persiga sus fines. Si el portador no obedece, el objeto puede impedir la sintonización, suprimir propiedades activadas o intentar controlarlo. Para resistir el control, el portador repite una salvación de Carisma CD 12 + el modificador de Carisma del objeto; si falla, queda hechizado durante 1d12 horas y debe intentar obedecer. Si recibe daño, repite la salvación y, si tiene éxito, termina el efecto. El objeto no puede volver a intentar controlar al portador hasta el siguiente amanecer."
+  },
+  {
+    "name": "Rubí del mago de guerra",
+    "category": "Equipo",
+    "description": "Este rubí puede engarzarse en un arma sencilla o marcial que no tenga ya un objeto mágico engarzado. Para engarzarlo se necesitan 10 minutos. Mientras el rubí esté engarzado, el arma puede utilizarse como canalizador arcano. Para sintonizarte con el rubí debes ser un lanzador de conjuros.\n\nTipo: Objeto maravilloso\nPrecio: —\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Propiedad: Ráfaga",
+    "category": "Reglas de combate",
+    "description": "Como acción, puedes gastar 10 unidades de munición de un arma que tenga la propiedad Ráfaga para disparar sobre un cubo de 3 m de lado situado dentro del alcance normal del arma. Cada criatura en el área debe superar una tirada de salvación de Destreza CD 15 o recibe daño. Tira el daño del arma una sola vez y aplica el mismo resultado a cada criatura que falle la salvación.",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Explosivos",
+    "category": "Equipo",
+    "description": "Los explosivos que no indican precio no suelen estar disponibles para su compra. Si el Dungeon Master permite adquirirlos, se consideran objetos mágicos raros.\n\nDinamita. Puedes atar dos o más barras juntas; hacerlo requiere 1 minuto. Cada barra adicional aumenta el daño de la explosión en 1d6 y su radio en 1,5 m. El daño máximo es 10d6 y el radio máximo es 6 m. También puedes instalar una mecha más larga; hacerlo requiere 1 minuto y permite establecer un retraso, por ejemplo de 1 o 10 minutos.\n\nGranadas y lanzagranadas. Arrojar una granada o utilizar un lanzagranadas para propulsarla requiere una acción. La granada produce su efecto en el punto de impacto.",
+    "source": "Guía del Dungeon Master 2024"
   }
 ]
