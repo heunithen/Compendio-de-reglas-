@@ -5510,5 +5510,13 @@
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
     "pdfPage": 329,
     "printedPage": 328
+  },
+  {
+    "name": "Reliquias — objetos raros",
+    "category": "General",
+    "description": "Tabla de selección aleatoria de objetos mágicos raros del tema Reliquias. Tira 1d100 y consulta el resultado:\n\n01–03: Amuleto de salud.\n04–07: Armadura +1.\n08–09: Cuenco para controlar elementales de agua.\n10–11: Brasero para controlar elementales de fuego.\n12–13: Incensario de controlar elementales de aire.\n14–16: Elixir de salud.\n17–19: Bastón lanzaconjuro (conjuro de nivel 2 o 3).\n20–22: Cuerno de estallido.\n23–25: Cuerno del Valhalla (bronce o plata).\n26–28: Piedra Ioun (reserva o sustento).\n29–31: Maza disruptiva.\n32–34: Maza castigadora.\n35–37: Maza del terror.\n38–40: Collar de plegarias.\n41–43: Periapto de protección contra el veneno.\n44–51: Poción de curación superior.\n52–54: Anillo de influencia animal.\n55–58: Anillo de resistencia.\n59–61: Anillo de almacenamiento de conjuros.\n62–65: Pergamino de protección.\n66–73: Pergamino de conjuro (nivel 4 o 5).\n74–76: Bastón del cautivador.\n77–79: Bastón de curación.\n80–82: Bastón de enjambre de insectos.\n83–85: Bastón de los bosques.\n86–88: Bastón de marchitamiento.\n89–90: Piedra de controlar elementales de tierra.\n91–93: Vara tentacular.\n94–96: Varita de parálisis.\n97–00: Varita del mago de guerra +2.\n\nLa tabla contiene 30 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los resultados se han cotejado con items.json. Las variantes de armadura, bastón lanzaconjuros, cuerno del Valhalla, piedra Ioun, pergamino de conjuro y varita del mago de guerra se vinculan a fichas generales del catálogo. «Periapto de protección contra el veneno» se vincula a «Colgante de inmunidad al veneno». No se encontró una ficha para «Vara tentacular» (Tentacle Rod), que queda identificada como ausencia real; no se ha creado una ficha ni se ha inventado su descripción.",
+    "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
+    "pdfPage": 329,
+    "printedPage": 328
   }
 ]
