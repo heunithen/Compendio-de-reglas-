@@ -3216,8 +3216,8 @@
   {
     "name": "Munición +1, +2 o +3",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: —\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
-    "source": "Manual del Jugador 2024"
+    "description": "Arma (cualquier tipo de munición), poco común (+1), rara (+2) o muy rara (+3). No requiere sintonización.\n\nObtienes un bonificador a las tiradas de ataque y de daño realizadas con esta pieza de munición mágica. El bonificador depende de su rareza: +1, +2 o +3, respectivamente. Una vez que impacta a un objetivo, la munición deja de ser mágica.\n\nEsta munición suele encontrarse o venderse en cantidades de diez o veinte piezas. Diez piezas de esta munición equivalen en valor a una poción de la misma rareza.",
+    "source": "Guía del Dungeon Master 2024"
   },
   {
     "name": "Munición asesina",
