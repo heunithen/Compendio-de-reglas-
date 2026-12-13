@@ -1809,7 +1809,7 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se detectó que rules.json no contenía entradas generales para «Temas de tesoro», monedas ni lingotes comerciales, pese a que el capítulo 7 de la Guía del Dungeon Master 2024 incluye esas secciones antes de las reglas de objetos mágicos.
 - Se añadieron las cuatro categorías de tema (Arcana, Armamentos, Implementos y Reliquias), su composición característica y la tirada 1d4 para asignar un tema cuando no exista uno asociado.
 - Se incorporó la regla de peso de las monedas (50 monedas por libra) y la tabla de lingotes comerciales: plata de 2 y 5 libras, y oro de 5 libras, con sus valores y dimensiones.
-- La auditoría de O64 sigue abierta: faltan cotejar e incorporar las tablas completas de mercancías, gemas y objetos artísticos, así como verificar la cobertura de las tablas de objetos mágicos aleatorios por tema y rareza. No se marca el capítulo de tesoros como completo.
+- En esta fase inicial se detectó la ausencia de las tablas de mercancías, gemas y objetos artísticos. Estas tablas ya se incorporaron posteriormente; véase la continuación de O64 al final de este bloque. La auditoría del capítulo sigue abierta por la verificación pendiente de las tablas de objetos mágicos aleatorios por tema y rareza.
 - Fuentes de contraste: Guía del Dungeon Master 2024, capítulo 7, «Treasure Themes», «Coins» y «Trade Bars»; D&D Beyond, capítulo 7; Roll20 Compendium, «Treasure Themes».
 - Estado: cobertura inicial añadida; auditoría pendiente.
 
