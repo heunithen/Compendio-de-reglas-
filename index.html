@@ -295,6 +295,8 @@ function categoryRecords(id){
 function traitClass(x){return getClassAndLevel(x).className;}
 function traitSubclass(x){return (x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim()||'';}
 function monsterCR(x){return String(x.cr||'').trim().match(/^(\d+\/\d+|\d+(?:\.\d+)?)/)?.[1]||'';}
+function spellLevelLabel(level){return Number(level)===0?'Truco':'Nivel '+level;}
+function spellLevelSort(a,b){if(a==='Truco')return b==='Truco'?0:-1;if(b==='Truco')return 1;return Number(a.replace('Nivel ',''))-Number(b.replace('Nivel ',''));}
 function firstLetter(x){return String(x.name||x.title||'').trim().charAt(0).toLocaleUpperCase('es');}
 function uniqueSorted(values, numeric=false){
  const result=[...new Set(values.filter(Boolean))];
@@ -380,8 +382,9 @@ function buildFilters(list){
   addGroup('subclass','Subclase',uniqueSorted((filtersState.class?traitsForSelection:list.filter(x=>!filtersState.class||traitClass(x)===filtersState.class)).map(traitSubclass)));
   addGroup('traitLevel','Nivel',uniqueSorted(traitsForSelection.map(x=>getClassAndLevel(x).level).filter(v=>v!==null).map(v=>'Nivel '+v),true));
  }else if(category==='spells'){
-  addGroup('level','Nivel',uniqueSorted(list.map(x=>'Nivel '+x.level),true));
+  addGroup('level','Nivel',[...new Set(list.map(x=>spellLevelLabel(x.level)))].sort(spellLevelSort));
   addGroup('spellClass','Clases',uniqueSorted(list.flatMap(x=>x.classes||[])));
+  addGroup('school','Escuela',uniqueSorted(list.map(x=>x.school)));
  }else if(category==='items'){
   addGroup('itemType','Categoría',['Equipo','Armadura','Escudo','Armas']);
  }else if(category==='monsters'){
@@ -405,8 +408,9 @@ function passesFilters(x){
  if(filtersState.class&&traitClass(x)!==filtersState.class)return false;
  if(filtersState.subclass&&traitSubclass(x)!==filtersState.subclass)return false;
  if(filtersState.traitLevel&&('Nivel '+getClassAndLevel(x).level)!==filtersState.traitLevel)return false;
- if(filtersState.level&&('Nivel '+x.level)!==filtersState.level)return false;
+ if(filtersState.level&&spellLevelLabel(x.level)!==filtersState.level)return false;
  if(filtersState.spellClass&&!(x.classes||[]).includes(filtersState.spellClass))return false;
+ if(filtersState.school&&x.school!==filtersState.school)return false;
  if(filtersState.itemType){
   const typeMap={Equipo:'Equipo',Armadura:'Armadura',Escudo:'Escudo',Armas:'Arma'};
   if(x.type!==typeMap[filtersState.itemType])return false;
@@ -504,7 +508,7 @@ function render(){
   }
   if(category==='spells'){
    const facts=[['Lanzamiento',x.castingTime],['Alcance',x.range],['Componentes',x.components],['Duración',x.duration]].filter(v=>v[1]);
-   return '<article class="entry spell-entry"><div class="spell-heading"><span class="spell-level">Nivel '+esc(x.level)+' · '+esc(x.school||'Conjuro')+'</span><h3>'+esc(name)+'</h3></div><div class="spell-facts">'+facts.map(([k,v])=>'<div class="spell-fact"><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="spell-classes">'+esc((x.classes||[]).join(' · '))+' · '+esc(source)+'</div></article>';
+   return '<article class="entry spell-entry"><div class="spell-heading"><span class="spell-level">'+esc(spellLevelLabel(x.level))+' · '+esc(x.school||'Conjuro')+'</span><h3>'+esc(name)+'</h3></div><div class="spell-facts">'+facts.map(([k,v])=>'<div class="spell-fact"><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="spell-classes">'+esc((x.classes||[]).join(' · '))+' · '+esc(source)+'</div></article>';
   }
   if(category==='items'){
    const facts=[['Tipo',x.type],['Precio',x.price],['Peso',x.weight]].filter(v=>v[1]);
@@ -525,6 +529,7 @@ function goHome(){$('resultsView').classList.remove('visible');$('homeView').cla
 const carousel=$('categories');
 const originalCards=[...carousel.querySelectorAll('.category')];
 const cardCount=originalCards.length;
+const carouselDots=[...document.querySelectorAll('.carousel-dots i')];
 const coverPaths={
  general:'plantillas/reglas-generales.webp',
  combat:'plantillas/reglas-combate.webp',
@@ -567,17 +572,18 @@ function measureCarousel(){
 function updateCarousel(){
  if(!carouselCenters.length)measureCarousel();
  const target=carousel.scrollLeft+carousel.clientWidth/2;
- let best=0,dist=Infinity;
- for(let i=0;i<carouselCenters.length;i++){
-  const d=Math.abs(carouselCenters[i]-target);
-  if(d<dist){dist=d;best=i;}
-  else if(carouselCenters[i]>target)break;
+ let low=0,high=carouselCenters.length-1;
+ while(low<high){
+  const mid=(low+high)>>1;
+  if(carouselCenters[mid]<target)low=mid+1;else high=mid;
  }
+ let best=low;
+ if(best>0&&Math.abs(carouselCenters[best-1]-target)<=Math.abs(carouselCenters[best]-target))best--;
  const logicalIndex=(best-cardCount+cardCount*10)%cardCount;
  if(logicalIndex!==activeCarouselIndex){
   activeCarouselIndex=logicalIndex;
   $('cardCounter').textContent=String(logicalIndex+1).padStart(2,'0')+' / '+String(cardCount).padStart(2,'0');
-  document.querySelectorAll('.carousel-dots i').forEach((dot,i)=>dot.classList.toggle('selected',i===logicalIndex));
+  carouselDots.forEach((dot,i)=>dot.classList.toggle('selected',i===logicalIndex));
  }
  if(best<cardCount){
   carousel.scrollLeft+=carouselLoopShift;
