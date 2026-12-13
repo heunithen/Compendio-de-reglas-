@@ -5334,5 +5334,21 @@
     "category": "Reglas generales",
     "description": "Carisma (Engaño) | Engañar a un monstruo que te entienda.\nCarisma (Interpretación) | Entretener a un monstruo.\nCarisma (Intimidación) | Intimidar a un monstruo.\nCarisma (Persuasión) | Persuadir a un monstruo que te entienda.\nSabiduría (Trato con animales) | Convencer poco a poco a una bestia o monstruosidad.",
     "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Temas de tesoro",
+    "category": "General",
+    "pdfPage": 213,
+    "printedPage": 212,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Las preferencias de tesoro de los monstruos se expresan mediante cuatro temas. Sirven para orientar la composición de sus guaridas y tesoros:\n\nArcana: gemas y objetos mágicos de naturaleza sobrenatural o esotérica.\nArmamentos: monedas o lingotes comerciales y objetos mágicos útiles en combate.\nImplementos: monedas, lingotes comerciales o mercancías y objetos mágicos centrados en la utilidad.\nReliquias: objetos artísticos y objetos mágicos de origen o finalidad religiosa.\n\nSi un objeto mágico encontrado como tesoro no está asociado a un tema, se puede determinar al azar con 1d4: 1 Arcana, 2 Armamentos, 3 Implementos y 4 Reliquias. Las tablas de objetos mágicos aleatorios se organizan por estos cuatro temas y por rareza."
+  },
+  {
+    "name": "Monedas y lingotes comerciales",
+    "category": "General",
+    "pdfPage": 213,
+    "printedPage": 212,
+    "source": "Guía del Dungeon Master 2024",
+    "description": "Las monedas son la forma básica de tesoro: piezas de cobre (pc), plata (pp), electro (pe), oro (po) y platino (ppt). Sus valores relativos se indican en el Manual del Jugador. Cincuenta monedas de cualquier tipo pesan 1 libra (0,5 kg aproximadamente).\n\nLos lingotes comerciales son barras de metales preciosos o aleaciones, normalmente plata, que facilitan transportar y contabilizar grandes cantidades de riqueza.\n\nTabla de lingotes comerciales:\nLingote de plata de 2 libras: 10 po; dimensiones 12,5 × 5 × 1,25 cm.\nLingote de plata de 5 libras: 25 po; dimensiones 15 × 5 × 2,5 cm.\nLingote de oro de 5 libras: 250 po; dimensiones 12,5 × 5 × 1,9 cm."
   }
 ]
