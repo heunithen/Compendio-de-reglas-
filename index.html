@@ -249,6 +249,63 @@ footer{border-color:var(--line);color:#877761}
 .monster-entry .monster-stats .stat-section{margin:16px 0 5px;padding:7px 10px;background:#e7d5b9;border-left:3px solid #963c2d;color:#762d24;font-size:11px;letter-spacing:.1em}
 @media(min-width:700px){.monster-entry .monster-stats{font-size:14px;padding:18px 24px 22px}.monster-entry .monster-stats .stat-line{padding:8px 11px}}
 
+
+/* Mejora editorial global: reglas, tablas y fichas */
+.rule-entry{background:#f8f1e4;border-color:#b7a486;box-shadow:0 3px 10px #49351b0c}
+.rule-entry .rule-heading{padding:16px 18px 12px;background:linear-gradient(110deg,#eee1c9,#f8f1e4);border-bottom:2px solid #9a3028}
+.rule-entry .rule-heading .tag{display:inline-block;margin-bottom:4px}
+.rule-entry h3{font-size:clamp(19px,2.2vw,22px);line-height:1.2}
+.rule-entry .detail-body{padding:16px 18px 19px}
+.rule-entry .detail-body p{font-size:14px;line-height:1.72;margin:0 0 12px;color:#382f25}
+.rule-entry .detail-body p:last-child{margin-bottom:0}
+.rule-entry .detail-body h4{margin:18px 0 8px;padding:7px 10px;background:#eadcc5;border-left:3px solid #963c2d;border-bottom:0;border-radius:3px;color:#762d24;font-size:13px}
+.rule-entry .detail-body h5{margin:13px 0 5px;color:#713329;font:700 13px Georgia,serif}
+.rule-entry .detail-body ul,.rule-entry .detail-body ol{margin:7px 0 14px;padding:9px 12px 9px 31px;background:#f1e7d5;border:1px solid #e0d1b5;border-radius:7px}
+.rule-entry .detail-body li{padding:3px 0;font-size:13px;line-height:1.65}
+.rule-entry .detail-body .compact-list{columns:2;column-gap:28px}
+.rule-entry .detail-body .compact-list li{break-inside:avoid}
+.rule-entry .detail-body .text-field{display:flex;gap:6px;padding:7px 9px;background:#f0e5d1;border-left:2px solid #b08a5c;border-radius:3px}
+.rule-entry .detail-body .text-field strong{flex:0 0 auto;color:#762d24}
+.rule-table-wrap{max-width:100%;overflow-x:auto;margin:10px 0 16px;border:1px solid #cbb998;border-radius:8px}
+.rule-table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.5;background:#f8f1e4}
+.rule-table th{background:#e5d3b4;color:#762d24;text-align:left;font-weight:800}
+.rule-table th,.rule-table td{padding:8px 10px;border-bottom:1px solid #dfd0b4;vertical-align:top}
+.rule-table tr:last-child td{border-bottom:0}
+.rule-entry .source{padding:0 18px 13px!important}
+.monster-entry{background:#f7edda;border:1px solid #a98a65;box-shadow:0 5px 15px #49351b12}
+.monster-entry .monster-banner{padding:18px 20px 15px;background:linear-gradient(120deg,#ead8b9,#f3e7d1);border-bottom:3px solid #963c2d}
+.monster-entry .monster-banner h3{font:700 clamp(22px,3vw,27px)/1.12 Georgia,serif;margin:5px 0 7px;color:#30251d}
+.monster-entry .monster-sub{margin:0;color:#6f5037;font-size:12px}
+.monster-cr{display:inline-block;padding:4px 8px;border:1px solid #b99b73;border-radius:5px;background:#f8efdf;color:#762d24;font-weight:800}
+.monster-description{margin:9px 0 0;color:#594a39;font-size:12px;line-height:1.55}
+.monster-entry .monster-stats{padding:14px 20px 18px;color:#352b23;font-size:13px;line-height:1.65}
+.monster-core-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:0 0 10px}
+.monster-core-fact{min-width:0;padding:8px 9px;background:#eadcc5;border:1px solid #d7c3a1;border-radius:6px}
+.monster-core-fact span{display:block;margin-bottom:3px;color:#8a3028;font-size:9px;font-weight:900;letter-spacing:.09em;text-transform:uppercase}
+.monster-core-fact strong{display:block;color:#30271f;font-size:12px;line-height:1.35;overflow-wrap:anywhere}
+.monster-ability-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:0 0 14px}
+.monster-ability{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 3px;background:#f0e4cf;border:1px solid #d6c2a0;border-radius:6px;text-align:center}
+.monster-ability b{color:#8a3028;font-size:10px;letter-spacing:.08em}
+.monster-ability strong{font-size:16px;color:#30271f}
+.monster-ability span{font-size:11px;color:#5b4b39;font-weight:700}
+.monster-ability small{font-size:9px;color:#806d55}
+.monster-entry .monster-stats .stat-section{margin:17px 0 7px;padding:8px 10px;background:#e8d7ba;border-left:4px solid #963c2d;border-radius:3px;color:#762d24;font:800 11px/1.2 system-ui,sans-serif;letter-spacing:.12em}
+.monster-entry .monster-stats .stat-line{padding:8px 10px;margin:0;border-bottom:1px solid #dfd0b4;line-height:1.65;overflow-wrap:anywhere}
+.monster-entry .monster-stats .action-line{display:block;padding:10px;background:#f3e8d5;border-left:2px solid #c4a47b}
+.monster-entry .monster-stats .action-line strong{display:block;margin-bottom:3px;color:#762d24;font:800 13px Georgia,serif}
+.monster-entry .monster-stats .action-line span{display:block;color:#382f25}
+.monster-entry .monster-stats .stat-label{color:#762d24;font-weight:900}
+@media(max-width:600px){
+ .rule-entry .detail-body{padding:13px 14px 16px}
+ .rule-entry .detail-body p{font-size:13px;line-height:1.68}
+ .rule-entry .detail-body .compact-list{columns:1}
+ .rule-table{font-size:11px}
+ .rule-table th,.rule-table td{padding:7px}
+ .monster-entry .monster-banner{padding:15px}
+ .monster-entry .monster-stats{padding:12px 14px 15px;font-size:12px}
+ .monster-core-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .monster-ability-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 </style>
 </head>
 <body>
@@ -444,65 +501,80 @@ function metaFor(x){
  const cl=getClassAndLevel(x),sub=(x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();if(cl.className)bits.push(cl.className);if(sub)bits.push(sub);if(cl.level!==null)bits.push('Nivel '+cl.level);return [...new Set(bits)];
 }
 function normaliseLines(value){
- const raw=String(value||'').replace(/\r/g,'').split('\n');
- const blocks=[];let current='';
- const isList=line=>/^(?:[•●▪◦*-]|\d+[.)])\s+/.test(line);
- const isHeading=line=>/^[A-ZÁÉÍÓÚÜÑ0-9][A-ZÁÉÍÓÚÜÑ0-9 /’'()-]{2,}$/.test(line)&&line.length<70;
- const isField=line=>/^(?:Clase|Subclase|Nivel|Tipo|Precio|Peso|Rareza|Requisito|Lanzamiento|Alcance|Componentes|Duración|Objetivo|Área|Salvación|Daño|Éxito|Fallo|Fracaso|CD|Prueba|Ataque|Defensa)\s*:/i.test(line);
- const flush=()=>{if(current.trim())blocks.push({type:'text',text:current.trim()});current='';};
- for(let line of raw){
-  line=line.trim();
-  if(!line){flush();continue;}
+ const raw=String(value||'').replace(/\r/g,'').split('\n'),blocks=[];let current='';
+ const flush=()=>{if(current.trim()){blocks.push({type:'text',text:current.trim()});current='';}};
+ const isList=s=>/^(?:[•●▪◦*-]|\d+[.)])\s+/.test(s);
+ const isHeading=s=>/^[A-ZÁÉÍÓÚÜÑ0-9][A-ZÁÉÍÓÚÜÑ0-9 /’'()-]{2,}$/.test(s)&&s.length<70;
+ const isField=s=>/^(?:Clase|Subclase|Nivel|Tipo|Precio|Peso|Rareza|Requisito|Lanzamiento|Alcance|Componentes|Duración|Objetivo|Área|Salvación|Daño|Éxito|Fallo|Fracaso|CD|Prueba|Ataque|Defensa|Competencia|Efecto|Coste|Costo|Uso|Usos|Recarga|Resistencia|Inmunidad|Vulnerabilidad|Sentidos|Idiomas|Habilidades|Bonificador)\s*:/i.test(s);
+ const isSubheading=s=>/^[A-ZÁÉÍÓÚÜÑ][^.!?]{2,58}\.$/.test(s);
+ const isTable=s=>s.includes('|')&&s.split('|').filter(x=>x.trim()).length>=2;
+ for(let i=0;i<raw.length;i++){
+  const line=raw[i].trim();if(!line){flush();continue;}
+  if(isTable(line)){flush();const rows=[];while(i<raw.length&&isTable(raw[i].trim())){rows.push(raw[i].trim().split('|').map(v=>v.trim()).filter(Boolean));i++;}i--;blocks.push({type:'table',rows});continue;}
   if(isList(line)){flush();blocks.push({type:'list',text:line.replace(/^(?:[•●▪◦*-]|\d+[.)])\s+/,'').trim(),ordered:/^\d+[.)]/.test(line)});continue;}
   if(isHeading(line)){flush();blocks.push({type:'heading',text:line});continue;}
+  if(isSubheading(line)){flush();blocks.push({type:'subheading',text:line.slice(0,-1)});continue;}
   if(isField(line)){flush();blocks.push({type:'field',text:line});continue;}
-  if(current){
-   if(/[-‐‑]$/.test(current)&&/^[a-záéíóúüñ]/.test(line))current=current.slice(0,-1)+line;
-   else current+=' '+line;
-  }else current=line;
+  if(current){if(/[-‐‑]$/.test(current)&&/^[a-záéíóúüñ]/.test(line))current=current.slice(0,-1)+line;else current+=' '+line;}else current=line;
  }
  flush();
+ for(let i=0;i<blocks.length;){
+  if(blocks[i].type!=='text'||blocks[i].text.length>58||/[.!?:;]$/.test(blocks[i].text)){i++;continue;}
+  let end=i+1;while(end<blocks.length&&blocks[end].type==='text'&&blocks[end].text.length<=58&&!/[.!?:;]$/.test(blocks[end].text))end++;
+  if(end-i>=3){blocks.splice(i,end-i,{type:'loose-list',items:blocks.slice(i,end).map(x=>x.text)});i++;}else i=end;
+ }
  return blocks;
 }
-function inlineRich(value){
- return esc(value);
-}
+function inlineRich(value){return esc(value);}
 function paragraphs(value){
  const blocks=normaliseLines(value);let html='',listType=null;
- const closeList=()=>{if(listType){html+=listType==='ol'?'</ol>':'</ul>';listType=null;}};
- for(const block of blocks){
-  if(block.type==='list'){
-   const wanted=block.ordered?'ol':'ul';if(listType!==wanted){closeList();html+=wanted==='ol'?'<ol>':'<ul>';listType=wanted;}
-   html+='<li>'+inlineRich(block.text)+'</li>';continue;
-  }
-  closeList();
-  if(block.type==='heading')html+='<h4>'+esc(block.text)+'</h4>';
-  else if(block.type==='field'){
-   const m=block.text.match(/^([^:]{1,35}:)\s*(.*)$/);
-   html+='<p class="text-field"><strong>'+esc(m?.[1]||'')+'</strong> '+inlineRich(m?.[2]||block.text)+'</p>';
-  }else html+='<p>'+inlineRich(block.text)+'</p>';
+ const close=()=>{if(listType){html+=listType==='ol'?'</ol>':'</ul>';listType=null;}};
+ for(const b of blocks){
+  if(b.type==='list'){const t=b.ordered?'ol':'ul';if(listType!==t){close();html+=t==='ol'?'<ol>':'<ul>';listType=t;}html+='<li>'+inlineRich(b.text)+'</li>';continue;}
+  close();
+  if(b.type==='loose-list')html+='<ul class="compact-list">'+b.items.map(v=>'<li>'+inlineRich(v)+'</li>').join('')+'</ul>';
+  else if(b.type==='table'){html+='<div class="rule-table-wrap"><table class="rule-table"><tbody>'+b.rows.map((row,i)=>'<tr>'+row.map(cell=>i===0?'<th>'+inlineRich(cell)+'</th>':'<td>'+inlineRich(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';}
+  else if(b.type==='heading')html+='<h4>'+esc(b.text)+'</h4>';
+  else if(b.type==='subheading')html+='<h5>'+esc(b.text)+'</h5>';
+  else if(b.type==='field'){const m=b.text.match(/^([^:]{1,45}:)\s*(.*)$/);html+='<p class="text-field"><strong>'+esc(m?.[1]||'')+'</strong> '+inlineRich(m?.[2]||b.text)+'</p>';}
+  else html+='<p>'+inlineRich(b.text)+'</p>';
  }
- closeList();return html;
+ close();return html;
 }
 function statBlockHTML(value){
- const lines=String(value||'').replace(/\\r/g,'').split('\\n').map(v=>v.trim()).filter(Boolean);
+ const lines=String(value||'').replace(/\r/g,'').split('\n').map(v=>v.trim()).filter(Boolean);
  const sections=new Set(['TRAITS','ACTIONS','BONUS ACTIONS','REACTIONS','LEGENDARY ACTIONS','MYTHIC ACTIONS']);
- const statStart=/^(?:AC\\b|HP\\b|Speed\\b|Initiative\\b|STR\\b|DEX\\b|CON\\b|INT\\b|WIS\\b|CHA\\b|Skills\\b|Senses\\b|Languages\\b|CR\\b|Saving Throws\\b|Damage\\b|Condition\\b)/i;
- const entries=[];let current='';
- const flush=()=>{if(current){entries.push(current);current='';}};
+ const factPattern=/^(?:AC\b|HP\b|Speed\b|Initiative\b|STR\b|DEX\b|CON\b|INT\b|WIS\b|CHA\b|Skills\b|Senses\b|Languages\b|CR\b|Saving Throws\b|Damage\b|Condition\b)/i;
+ const abilityPattern=/^(STR|DEX|CON|INT|WIS|CHA)\s+(-?\d+)\s*\(([^)]+)\)(.*)$/i;
+ const facts=[],abilities=[],entries=[];let section='',current='';
+ const flush=()=>{if(current){entries.push({type:'entry',text:current});current='';}};
  for(const line of lines){
-  if(sections.has(line.toUpperCase())){flush();entries.push('§'+line);continue;}
-  if(!current||statStart.test(line)||/^[A-Z][A-Za-z' -]{1,45}\\.\\s/.test(line)){flush();current=line;}
-  else current+=' '+line;
+  const upper=line.toUpperCase();
+  if(sections.has(upper)){flush();section=upper;entries.push({type:'section',text:upper});continue;}
+  if(!section&&factPattern.test(line)){
+   flush();
+   const parts=line.split(/;\s*(?=(?:AC|HP|Speed|Initiative|STR|DEX|CON|INT|WIS|CHA|Skills|Senses|Languages|CR|Saving Throws|Damage|Condition)\b)/i);
+   parts.forEach(part=>{const a=part.match(abilityPattern);if(a)abilities.push({name:a[1].toUpperCase(),score:a[2],mod:a[3],extra:a[4]});else facts.push(part.trim());});
+   continue;
+  }
+  if(!section&&abilityPattern.test(line)){flush();const a=line.match(abilityPattern);abilities.push({name:a[1].toUpperCase(),score:a[2],mod:a[3],extra:a[4]});continue;}
+  const action=line.match(/^([^.;:]{2,55}\.)\s*(.*)$/);
+  if(section&&action){flush();current=action[1]+' '+action[2];continue;}
+  if(!current)current=line;else current+=' '+line;
  }
  flush();
- return entries.map(line=>{
-  if(line.startsWith('§'))return '<div class="stat-section">'+esc(line.slice(1))+'</div>';
-  const action=line.match(/^([^.;:]{2,55}\\.)\\s*(.*)$/);
-  if(action&&!statStart.test(line))return '<div class="stat-line action-line"><strong>'+esc(action[1])+'</strong> '+inlineRich(action[2])+'</div>';
-  const labelled=esc(line).replace(/\\b(AC|Initiative|HP|Speed|STR|DEX|CON|INT|WIS|CHA|Save|Skills|Senses|Languages|CR|Saving Throws|Damage|Condition)\\b(?=\\s*[:+0-9])/g,'<strong class="stat-label">$1</strong>');
-  return '<div class="stat-line">'+labelled+'</div>';
+ let html='';
+ if(facts.length)html+='<div class="monster-core-grid">'+facts.map(f=>{const m=f.match(/^(AC|HP|Speed|Initiative|CR|Skills|Senses|Languages|Saving Throws)\s*(.*)$/i);return '<div class="monster-core-fact"><span>'+esc(m?m[1]:'Dato')+'</span><strong>'+esc(m?m[2]:f)+'</strong></div>';}).join('')+'</div>';
+ if(abilities.length)html+='<div class="monster-ability-grid">'+abilities.map(a=>'<div class="monster-ability"><b>'+esc(a.name)+'</b><strong>'+esc(a.score)+'</strong><span>'+esc(a.mod)+'</span>'+(a.extra?'<small>'+esc(a.extra)+'</small>':'')+'</div>').join('')+'</div>';
+ html+=entries.map(e=>{
+  if(e.type==='section')return '<h4 class="stat-section">'+esc(e.text)+'</h4>';
+  const a=e.text.match(/^([^.;:]{2,55}\.)\s*(.*)$/);
+  if(a)return '<div class="stat-line action-line"><strong>'+esc(a[1])+'</strong><span>'+inlineRich(a[2])+'</span></div>';
+  const m=e.text.match(/^([^:]{2,35}:)\s*(.*)$/);
+  if(m)return '<div class="stat-line"><strong class="stat-label">'+esc(m[1])+'</strong> '+inlineRich(m[2])+'</div>';
+  return '<div class="stat-line">'+inlineRich(e.text)+'</div>';
  }).join('');
+ return html;
 }
 function render(){
  let list=categoryRecords(category);buildFilters(list);
@@ -522,10 +594,7 @@ function render(){
   const source=[x.source,x.printedPage?'p. '+x.printedPage:null,x.pdfPage?'PDF p. '+x.pdfPage:null].filter(Boolean).join(' · ');
   const meta=metaFor(x).map(v=>'<span>'+esc(v)+'</span>').join('');
   if(category==='monsters'){
-   const stat=String(x.statBlock||'').split('\n');
-   const identity=stat[0]||'';
-   const cr=x.cr||stat.find(v=>/^CR\b/.test(v))||'';
-   return '<article class="entry monster-entry"><div class="monster-banner"><span class="tag">Monstruo · '+esc(x.group||'Bestiario')+'</span><h3>'+esc(name)+'</h3><div class="monster-sub">'+esc(identity)+' · Desafío '+esc(cr)+'</div></div><div class="monster-stats">'+statBlockHTML(x.statBlock)+'</div><div class="source" style="padding:0 16px 12px">'+esc(source)+'</div></article>';
+   return '<article class="entry monster-entry"><div class="monster-banner"><span class="tag">Bestiario · '+esc(x.group||'Monstruo')+'</span><h3>'+esc(name)+'</h3><div class="monster-sub">'+(x.cr?'<span class="monster-cr">Desafío '+esc(x.cr)+'</span>':'')+'</div>'+(x.description?'<p class="monster-description">'+esc(x.description)+'</p>':'')+'</div><div class="monster-stats">'+statBlockHTML(x.statBlock)+'</div><div class="source" style="padding:0 20px 14px">'+esc(source)+'</div></article>';
   }
   if(category==='spells'){
    const facts=[['Lanzamiento',x.castingTime],['Alcance',x.range],['Componentes',x.components],['Duración',x.duration]].filter(v=>v[1]);
