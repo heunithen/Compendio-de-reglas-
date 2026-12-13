@@ -1525,3 +1525,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Hacha berserker: bonificador +1, aumento de puntos de golpe máximos, maldición, desventaja con otras armas y reglas completas de la furia berserk.
 - También se sincronizaron tres fichas cuya descripción de items.json era menos precisa o menos completa que la de rules.json: Amuleto a prueba de detección y localización, Anillo de resistencia y Cubo de invocación.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, entradas “Espada de la respuesta” y “Hacha berserker”.
+
+
+[RESUELTO] O58. Descripciones genéricas en armaduras y escudos mágicos
+- Se recuperaron las descripciones completas de las 23 armaduras y escudos mágicos de la Guía del Dungeon Master 2024.
+- Se reemplazaron las descripciones genéricas de items.json y las referencias de categoría de rules.json por las reglas completas, incluyendo sintonización, propiedades, acciones, resistencias, maldiciones, tablas y excepciones cuando corresponden.
+- Se actualizaron ambas fuentes de cada ficha a “Guía del Dungeon Master 2024” en rules.json.
+- Fichas corregidas: Armadura +1, +2 o +3; Armadura adamantina; Armadura de invulnerabilidad; Armadura de marinero; Armadura de mithral; Armadura de placas de etereidad; Armadura de placas enana; Armadura de quita y pon; Armadura de rescoldos; Armadura de resistencia; Armadura de vulnerabilidad; Armadura demoníaca; Armadura lanzaconjuro; Armadura resplandeciente; Cota de escamas de dragón; Escudo +1, +2 o +3; Escudo animado; Escudo atrapaflechas; Escudo centinela; Escudo de atraer proyectiles; Escudo de caballero; Escudo de guarda contra conjuros; Escudo expresivo.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, entradas de armaduras y escudos mágicos.
