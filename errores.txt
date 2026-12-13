@@ -1750,3 +1750,9 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se incorporaron el tipo «arma (cualquier tipo de munición)», las rarezas por bonificador (+1 poco común, +2 rara y +3 muy rara), la ausencia de requisito de sintonización, el bonificador a las tiradas de ataque y daño, y la pérdida de la propiedad mágica al impactar.
 - Se añadió la información de disponibilidad habitual en lotes de diez o veinte piezas y la equivalencia de valor de diez piezas con una poción de la misma rareza.
 - Ambos catálogos quedaron sincronizados. Fuente oficial: D&D Beyond, Basic Rules 2024, «Magic Items A–Z»; Guía del Dungeon Master 2024.
+
+
+[RESUELTO — O15: VARIANTES DE POCIÓN DE CURACIÓN]
+- Se verificaron los cuatro registros en items.json y rules.json: Poción de curación (2d4 + 2, común), Poción de curación mayor (4d4 + 4, infrecuente), Poción de curación superior (8d4 + 8, rara) y Poción de curación suprema (10d4 + 20, muy rara).
+- Las tres variantes que figuraban como ausentes ya están incorporadas en ambos catálogos y sus efectos y rarezas coinciden con la tabla oficial. No fue necesario modificar los JSON.
+- Fuente de contraste: D&D Beyond, Basic Rules 2024, «Magic Items A–Z», tabla «Potions of Healing».
