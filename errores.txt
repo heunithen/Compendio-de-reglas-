@@ -1517,3 +1517,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Cada ficha incluye velocidad, tripulación, pasajeros, cargamento, CA, PG, umbral de daño y precio. El bote de remos también indica su peso de 50 kg.
 - Se conservaron las unidades métricas de la edición española.
 - Fuente de contraste: documento oficial SRD 5.2.1 en español, tabla “Vehículos acuáticos y aéreos”, sección Equipo. La tabla reproduce las estadísticas del Manual del Jugador 2024. urlSRD 5.2.1 en españolturn836528search16
+
+
+[RESUELTO] O57. Fichas incompletas de Espada de la respuesta y Hacha berserker
+- Se recuperaron las descripciones completas directamente de la Guía del Dungeon Master 2024 y se incorporaron a data/items.json y data/rules.json.
+- Espada de la respuesta: bonificador +3, reacción para contraatacar a una criatura que inflige daño, ventaja en el ataque y el daño del ataque especial ignora inmunidades y resistencias.
+- Hacha berserker: bonificador +1, aumento de puntos de golpe máximos, maldición, desventaja con otras armas y reglas completas de la furia berserk.
+- También se sincronizaron tres fichas cuya descripción de items.json era menos precisa o menos completa que la de rules.json: Amuleto a prueba de detección y localización, Anillo de resistencia y Cubo de invocación.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, entradas “Espada de la respuesta” y “Hacha berserker”.
