@@ -4946,5 +4946,89 @@
     "category": "Equipo",
     "description": "Cuando bebas esta poción, recuperas 10d4 + 20 puntos de golpe. Poción muy rara.\n\nTipo: Poción\nPrecio: —\nPeso: —",
     "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Aceite de Taggit",
+    "category": "Equipo",
+    "description": "Veneno de contacto. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13 o tendrá el estado de envenenada durante 24 horas. Mientras esté envenenada de esta forma, la criatura también tendrá el estado de inconsciente. La criatura se despertará si recibe algún daño.\n\nTipo: Veneno\nPrecio: 400 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Aguijón de Lolth",
+    "category": "Equipo",
+    "description": "Veneno por herida. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13 o tendrá el estado de envenenada durante 1 hora. Si la criatura falla la tirada por 5 o más, también tendrá el estado de inconsciente mientras esté envenenada de esta forma. La criatura se despertará si recibe algún daño o si otra criatura utiliza su acción para despertarla.\n\nTipo: Veneno\nPrecio: 200 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Esencia de éter",
+    "category": "Equipo",
+    "description": "Veneno inhalado. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 15 o tendrá el estado de envenenada durante 8 horas. Mientras esté envenenada de esta forma, la criatura también tendrá el estado de inconsciente. La criatura se despertará si recibe algún daño o si otra criatura utiliza su acción para despertarla.\n\nTipo: Veneno\nPrecio: 300 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Lágrimas de medianoche",
+    "category": "Equipo",
+    "description": "Veneno ingerido. Una criatura que ingiera este veneno no sufrirá ningún efecto hasta que llegue la medianoche. Cualquier efecto que ponga fin al estado de envenenado neutralizará este veneno. Si no se ha neutralizado antes de medianoche, la criatura hace una tirada de salvación de Constitución con CD 17; sufrirá 31 (9d6) de daño de veneno si la falla o la mitad del daño si la supera.\n\nTipo: Veneno\nPrecio: 1500 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Letargo",
+    "category": "Equipo",
+    "description": "Veneno ingerido. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 15 o tendrá el estado de envenenada durante 4d6 horas. Su velocidad se reduce a la mitad mientras esté envenenada de esta forma.\n\nTipo: Veneno\nPrecio: 600 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Malicia",
+    "category": "Equipo",
+    "description": "Veneno inhalado. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 15 o tendrá el estado de envenenada durante 1 hora. Mientras esté envenenada de esta forma, la criatura también tendrá el estado de cegada.\n\nTipo: Veneno\nPrecio: 250 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Moco de carroñero reptante",
+    "category": "Equipo",
+    "description": "Veneno de contacto. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13 o tendrá el estado de envenenada durante 1 minuto. Mientras esté envenenada de esta forma, la criatura también tendrá el estado de paralizada. La criatura repetirá la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto.\n\nTipo: Veneno\nPrecio: 200 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Ponzoña de serpiente",
+    "category": "Equipo",
+    "description": "Veneno por herida. Una criatura que se exponga a este veneno deberá hacer una tirada de salvación de Constitución con CD 11; sufrirá 10 (3d6) de daño de veneno si la falla o la mitad del daño si la supera.\n\nTipo: Veneno\nPrecio: 200 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Sangre de asesino",
+    "category": "Equipo",
+    "description": "Veneno ingerido. Una criatura que se exponga a este veneno hace una tirada de salvación de Constitución con CD 10. Si la falla, la criatura sufrirá 6 (1d12) de daño de veneno y tendrá el estado de envenenada durante 24 horas. Si la supera, solo sufrirá la mitad de ese daño.\n\nTipo: Veneno\nPrecio: 150 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Suero de la verdad",
+    "category": "Equipo",
+    "description": "Veneno ingerido. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 11 o tendrá el estado de envenenada durante 1 hora. La criatura envenenada no podrá mentir de forma voluntaria.\n\nTipo: Veneno\nPrecio: 150 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Tintura pálida",
+    "category": "Equipo",
+    "description": "Veneno ingerido. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 16 o sufrirá 3 (1d6) de daño de veneno y tendrá el estado de envenenada. La criatura envenenada repite la tirada de salvación cada 24 horas; si la falla, recibirá 3 (1d6) de daño de veneno. Mientras la criatura siga envenenada, será imposible curar el daño causado por este veneno. La criatura dejará de estar envenenada cuando supere siete tiradas de salvación contra el veneno.\n\nTipo: Veneno\nPrecio: 250 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Vapores de Othur quemado",
+    "category": "Equipo",
+    "description": "Veneno inhalado. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13; si la falla, sufrirá 10 (3d6) de daño de veneno y deberá repetir la tirada al principio de cada uno de sus turnos. Con cada fallo posterior, sufrirá 3 (1d6) de daño de veneno. Si se supera la tirada de salvación tres veces, el veneno dejará de surtir efecto.\n\nTipo: Veneno\nPrecio: 500 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Veneno de guiverno",
+    "category": "Equipo",
+    "description": "Veneno por herida. Una criatura que se exponga a este veneno hace una tirada de salvación de Constitución con CD 14; sufrirá 24 (7d6) de daño de veneno si la falla o la mitad del daño si la supera.\n\nTipo: Veneno\nPrecio: 1200 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Veneno de gusano púrpura",
+    "category": "Equipo",
+    "description": "Veneno por herida. Una criatura que se exponga a este veneno hace una tirada de salvación de Constitución con CD 21; sufrirá 35 (10d6) de daño de veneno si la falla o la mitad del daño si la supera.\n\nTipo: Veneno\nPrecio: 2000 po\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
   }
 ]
