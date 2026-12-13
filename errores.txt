@@ -350,8 +350,9 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
 - También falta incorporar la información de las propiedades de cargador y ráfaga en el conjunto de reglas de armas.
 - Referencia: Guía del Dungeon Master 2024, capítulo 3, tabla de armas modernas y futuristas.
 
-[REVISADO — SIN ERROR DETECTADO] Explosivos distintos de Bomba
-- Dinamita (barra), Granada de fragmentación, Granada de humo, Lanzagranadas, Pólvora (barril) y Pólvora (cuerno) conservan sus efectos en las fichas y coinciden con el texto del manual.
+[REVISADO — EFECTOS BÁSICOS COINCIDENTES; OMISIONES COMPLEMENTARIAS EN O60] Explosivos distintos de Bomba
+- Las fichas conservan los efectos básicos de Dinamita (barra), Granada de fragmentación, Granada de humo, Lanzagranadas, Pólvora (barril) y Pólvora (cuerno).
+- La revisión ampliada detectó reglas de uso y manipulación que no aparecen en los catálogos; se detallan en O60.
 - No deben confundirse con el error específico de Bomba (O16).
 
 [REVISADO — NO SE CONFIRMA COMO ERROR] O18. Cincuenta y un objetos comunes — descripciones generales
@@ -1576,3 +1577,13 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
   • «Piedra de controlar» debe identificarse como «Piedra de controlar elementales de tierra» (página PDF 305; impresa 304).
 - La comparación también detectó dos diferencias que no son omisiones: «Piedra de la buena fortuna» incluye en el manual el alias «Piedra de la suerte», y «Pociones de curación» es una entrada agrupada que el catálogo desarrolla en cuatro fichas por nivel. No deben contarse como errores.
 - Estado: falta añadir el Rubí del mago de guerra y normalizar los cuatro nombres truncados. No se modificaron data/items.json ni data/rules.json.
+
+
+[CONFIRMADO] O60. Reglas generales y procedimientos de explosivos incompletos
+- Se cotejaron los siete registros de la tabla «Explosivos» del capítulo 3 de la Guía del Dungeon Master 2024. Los siete nombres, precios y pesos están presentes en los catálogos; los efectos básicos de Bomba, Granada de fragmentación, Granada de humo, Lanzagranadas y ambos contenedores de pólvora coinciden con el manual.
+- Dinamita (barra): falta la regla para combinar dos o más barras. Atarlas requiere 1 minuto; cada barra adicional aumenta el daño en 1d6 (máximo 10d6) y el radio de la explosión en 1,5 m (máximo 6 m). También falta la opción de colocar una mecha más larga, que requiere 1 minuto y permite fijar un retraso, por ejemplo de 1 o 10 minutos. La ficha actual solo conserva el efecto de una barra.
+- Granada de fragmentación y Granada de humo: sus fichas explican el alcance y el efecto, pero omiten que arrojar una granada o utilizar un lanzagranadas para propulsarla requiere una acción.
+- Regla general de disponibilidad: falta la indicación de que un explosivo sin precio no se puede comprar normalmente; si el DM permite comprarlo, debe tratarse como un objeto mágico raro.
+- No existe una entrada general «Explosivos» ni una entrada independiente «Granadas y lanzagranadas» en rules.json. Las reglas anteriores deben quedar accesibles como reglas de uso, no depender únicamente de las descripciones resumidas de los objetos.
+- Referencia: Guía del Dungeon Master 2024, capítulo 3, «Armas de fuego y explosivos», páginas PDF 53–54 (impresas 52–53).
+- Estado: omisiones confirmadas; pendientes de corrección en rules.json y de completar la descripción de Dinamita (barra). No se modificaron los catálogos JSON.
