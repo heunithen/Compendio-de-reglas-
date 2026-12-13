@@ -3900,13 +3900,239 @@ Sigilo sombrío. Mientras esté en luz tenue u oscuridad, el mane realiza la acc
 
 
 ============================================================
+100. MASTÍN
+============================================================
+Grupo: Bestia
+Desafío: 1/8 (PX 25; bonificador de competencia +2)
+Página del documento: 368
+Página impresa: 365
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 5 (1d8 + 1)
+Velocidad: 40 pies
+
+FUE 13 (+1); salvación +1
+DES 14 (+2); salvación +2
+CON 12 (+1); salvación +1
+INT 3 (-4); salvación -4
+SAB 12 (+1); salvación +3
+CAR 7 (-2); salvación -2
+Habilidades: Percepción +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: ninguno
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 4 (1d6 + 1) de daño perforante. Si el objetivo es Mediano o más pequeño, queda derribado.
+
+
+============================================================
+101. SIRÉNIDO EXPERTO EN ESCARAMUZAS
+============================================================
+Grupo: Elemental
+Desafío: 1/8 (PX 25; bonificador de competencia +2)
+Página del documento: 212
+Página impresa: 209
+
+ESTADÍSTICAS
+Clase de Armadura: 11;
+Iniciativa: +1 (11)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 10 pies, nadar 40 pies
+
+FUE 10 (+0); salvación +0
+DES 13 (+1); salvación +1
+CON 12 (+1); salvación +1
+INT 11 (+0); salvación +0
+SAB 14 (+2); salvación +2
+CAR 12 (+1); salvación +1
+Sentidos: Percepción pasiva 12
+Idiomas: común, primordial (acuano)
+
+RASGOS
+Anfibio. El sirénido puede respirar tanto aire como agua.
+
+ACCIONES
+Lanza oceánica. Ataque cuerpo a cuerpo o a distancia: +2 al ataque; alcance 5 pies o distancia 20/60 pies. Impacto: 3 (1d6) de daño perforante más 2 (1d4) de daño de frío. Si el objetivo es una criatura, su velocidad se reduce en 10 pies hasta el final de su siguiente turno. Impacte o falle, la lanza regresa mágicamente a la mano del sirénido inmediatamente después de un ataque a distancia.
+
+
+============================================================
+102. SIRÉNIDO DOMINAOLAS
+============================================================
+Grupo: Elemental
+Desafío: 6 (PX 2.300; bonificador de competencia +3)
+Página del documento: 212
+Página impresa: 209
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +4 (14)
+Puntos de golpe: 97 (15d8 + 30)
+Velocidad: 10 pies, nadar 40 pies
+
+FUE 10 (+0); salvación +0
+DES 18 (+4); salvación +7
+CON 14 (+2); salvación +5
+INT 13 (+1); salvación +1
+SAB 19 (+4); salvación +7
+CAR 15 (+2); salvación +5
+Habilidades: Percepción +7
+Resistencias: frío
+Sentidos: Percepción pasiva 17
+Idiomas: común, primordial (acuano)
+
+RASGOS
+Anfibio. El sirénido puede respirar tanto aire como agua.
+
+ACCIONES
+Ataque múltiple. El sirénido realiza dos ataques de Estallido acuático.
+
+Estallido acuático. Ataque cuerpo a cuerpo o a distancia: +7 al ataque; alcance 5 pies o distancia 60 pies. Impacto: 20 (3d10 + 4) de daño de frío. Si el objetivo es Grande o más pequeño, queda derribado.
+
+Lanzamiento de conjuros. El sirénido lanza los siguientes conjuros sin componentes materiales, usando Sabiduría como característica para lanzar conjuros (CD de salvación 15):
+A voluntad: Elementalismo, Luz.
+1/día cada uno: Controlar agua, Crear o destruir agua.
+
+REACCIONES
+RéplicA acuática. Desencadenante: un enemigo que el sirénido pueda ver entra en un espacio a 5 pies o menos de él. Respuesta: el enemigo debe superar una salvación de Fuerza CD 15. Fallo: recibe 14 (4d6) de daño de frío. Si es Grande o más pequeño, el agua conjurada lo empuja hasta 30 pies en línea recta alejándolo del sirénido.
+
+
+============================================================
+103. MERROW
+============================================================
+Grupo: Monstruosidad
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 213
+Página impresa: 210
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 45 (6d10 + 12)
+Velocidad: 10 pies, nadar 40 pies
+
+FUE 18 (+4); salvación +4
+DES 15 (+2); salvación +2
+CON 15 (+2); salvación +2
+INT 8 (-1); salvación -1
+SAB 10 (+0); salvación +0
+CAR 9 (-1); salvación -1
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: abisal, primordial (acuano)
+
+RASGOS
+Anfibio. El merrow puede respirar tanto aire como agua.
+
+ACCIONES
+Ataque múltiple. El merrow realiza dos ataques, en cualquier combinación de Mordisco, Garra o Arpón.
+
+Mordisco. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 6 (1d4 + 4) de daño perforante. El objetivo queda envenenado hasta el final del siguiente turno del merrow.
+
+Garra. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 9 (2d4 + 4) de daño cortante.
+
+Arpón. Ataque cuerpo a cuerpo o a distancia: +6 al ataque; alcance 5 pies o distancia 20/60 pies. Impacto: 11 (2d6 + 4) de daño perforante. Si el objetivo es Grande o más pequeño, el merrow lo arrastra hasta 15 pies en línea recta hacia sí.
+
+
+============================================================
+104. MOMIA
+============================================================
+Grupo: Muerto viviente
+Desafío: 3 (PX 700; bonificador de competencia +2)
+Página del documento: 222
+Página impresa: 219
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: -1 (9)
+Puntos de golpe: 58 (9d8 + 18)
+Velocidad: 20 pies
+
+FUE 16 (+3); salvación +3
+DES 8 (-1); salvación -1
+CON 15 (+2); salvación +2
+INT 6 (-2); salvación -2
+SAB 12 (+1); salvación +3
+CAR 12 (+1); salvación +1
+Vulnerabilidades: fuego
+Inmunidades: necrótico, veneno; encantado, agotamiento,
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: común y otros dos idiomas
+
+ACCIONES
+Ataque múltiple. La momia realiza dos ataques de Puño putrefacto y utiliza Mirada aterradora.
+
+Puño putrefacto. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 8 (1d10 + 3) de daño contundente más 10 (3d6) de daño necrótico. Si el objetivo es una criatura, queda maldito: no puede recuperar puntos de golpe, su máximo de puntos de golpe no vuelve a la normalidad al finalizar un descanso largo y disminuye en 10 (3d6) cada 24 horas. Si este ataque reduce a la criatura a 0 puntos de golpe, muere y se convierte en polvo.
+
+Mirada aterradora. Una criatura que la momia pueda ver a 60 pies o menos debe superar una salvación de Sabiduría CD 11. Fallo: queda asustada hasta el final del siguiente turno de la momia. Éxito: es inmune a la Mirada aterradora de esta momia durante 24 horas.
+
+
+============================================================
+105. SEÑOR DE LAS MOMIAS
+============================================================
+Grupo: Muerto viviente (clérigo)
+Desafío: 15 (PX 13.000, or 15.000 in lair; bonificador de competencia +5)
+Página del documento: 224
+Página impresa: 221
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +10 (20)
+Puntos de golpe: 187 (25d8 + 75)
+Velocidad: 30 pies
+
+FUE 18 (+4); salvación +4
+DES 10 (+0); salvación +0
+CON 17 (+3); salvación +3
+INT 11 (+0); salvación +5
+SAB 19 (+4); salvación +9
+CAR 16 (+3); salvación +3
+Habilidades: Historia +5, Percepción +9, Religión +5
+Vulnerabilidades: fuego
+Inmunidades: necrótico, veneno; encantado, agotamiento,
+Sentidos: visión verdadera 60 pies; Percepción pasiva 19
+Idiomas: común y otros tres idiomas
+
+RASGOS
+Resistencia legendaria (3/día, o 4/día en su guarida). Si el señor de las momias falla una salvación, puede elegir superarla.
+
+Resistencia mágica. Tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Restauración de muerto viviente. Si es destruido, recupera un cuerpo nuevo en 24 horas siempre que su corazón permanezca intacto. Revive con todos sus puntos de golpe y aparece en un espacio desocupado dentro de su guarida. El corazón es un objeto Diminuto con CA 17, 10 puntos de golpe e inmunidad a todo daño excepto el de fuego.
+
+ACCIONES
+Ataque múltiple. El señor de las momias realiza un ataque de Puño putrefacto o Canalizar energía negativa y utiliza Mirada aterradora.
+
+Puño putrefacto. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 15 (2d10 + 4) de daño contundente más 10 (3d6) de daño necrótico. Si el objetivo es una criatura, queda maldito: no puede recuperar puntos de golpe, no obtiene beneficios al finalizar un descanso largo y su máximo de puntos de golpe disminuye en 10 (3d6) cada 24 horas. Si este ataque reduce a la criatura a 0 puntos de golpe, muere y se convierte en polvo.
+
+Canalizar energía negativa. Ataque a distancia: +9 al ataque; distancia 60 pies. Impacto: 25 (6d6 + 4) de daño necrótico.
+
+Mirada aterradora. Una criatura que el señor de las momias pueda ver a 60 pies o menos debe superar una salvación de Sabiduría CD 17. Fallo: recibe 25 (6d6 + 4) de daño psíquico y queda paralizada hasta el final del siguiente turno del señor de las momias.
+
+Lanzamiento de conjuros. El señor de las momias lanza los siguientes conjuros sin componentes materiales, usando Sabiduría como característica para lanzar conjuros (CD de salvación 17, +9 al ataque de conjuro):
+A voluntad: Disipar magia, Taumaturgia.
+1/día cada uno: Animar a los muertos, Daño, Plaga de insectos (versión de nivel 7).
+
+REACCIONES
+Torbellino de arena. Desencadenante: el señor de las momias recibe un impacto de una tirada de ataque. Respuesta: suma 2 a su CA contra ese ataque, lo que puede hacer que falle, y se teletransporta hasta 60 pies a un espacio desocupado que pueda ver. Cada criatura que elija y que pueda ver a 5 pies o menos del espacio de destino queda cegada hasta el final de su siguiente turno.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el señor de las momias puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Mandato aterrador. Lanza el conjuro Orden imperiosa (versión de nivel 2) usando la misma característica para lanzar conjuros. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Mirada. Utiliza Mirada aterradora. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Golpe necrótico. Realiza un ataque de Puño putrefacto o Canalizar energía negativa.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
-- Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
+- Las correspondencias de nombres y las fichas se contrastan con el catálogo español de AideDD para D&D 5.5 (2024).
 - Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
-- Avance: 98 de 503 monstruos incorporados (19,5 %).
-- Se han incorporado las fichas completas del hombre lagarto geomante, hombre lagarto soberano, mago, aprendiz de mago, mamut, mane y mane engendro vaporoso.
-- Las fichas de mephit de magma y magmin ya estaban incorporadas en tandas anteriores; no se duplicaron.
-- Siguiente monstruo pendiente en orden alfabético: Mastiff.
+- Avance: 104 de 503 monstruos incorporados (20,7 %).
+- En esta tanda se añadieron: mastín, sirénido experto en escaramuzas, sirénido dominaolas, merrow, momia y señor de las momias.
+- Siguiente monstruo pendiente en orden alfabético: Myconid Adult.
