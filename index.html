@@ -451,16 +451,16 @@ function itemGroup(type){
  return groups[type]||'Otros';
 }
 function itemRarities(item){
- const opening=String(item.description||'').split(/\\n\\s*\\n/)[0].slice(0,260);
+ const opening=String(item.description||'').split(/\n\s*\n/)[0].slice(0,260);
  const text=normalizeText(opening);
  if(/rareza variable/.test(text))return [];
  const found=[];
- if(/\\bartefacto\\b/.test(text))found.push('Artefacto');
- if(/\\blegendari[oa]s?\\b/.test(text))found.push('Legendario');
- if(/\\bmuy rar[oa]s?\\b/.test(text))found.push('Muy raro');
- if(/\\brar[oa]s?\\b/.test(text))found.push('Raro');
- if(/\\b(?:poco comun|infrecuente)s?\\b/.test(text))found.push('Infrecuente');
- if(/\\bcomun(?:es)?\\b/.test(text)&&!found.includes('Infrecuente'))found.push('Común');
+ if(/\bartefacto\b/.test(text))found.push('Artefacto');
+ if(/\blegendari[oa]s?\b/.test(text))found.push('Legendario');
+ if(/\bmuy rar[oa]s?\b/.test(text))found.push('Muy raro');
+ if(/\brar[oa]s?\b/.test(text))found.push('Raro');
+ if(/\b(?:poco comun|infrecuente)s?\b/.test(text))found.push('Infrecuente');
+ if(/\bcomun(?:es)?\b/.test(text)&&!found.includes('Infrecuente'))found.push('Común');
  return [...new Set(found)];
 }
 function buildFilters(list){
