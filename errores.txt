@@ -937,15 +937,14 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - 49 registros de rules.json contienen 56 tablas en total mediante los marcadores TABLA, COLUMNAS, FILA y FIN DE TABLA.
 - Las 56 tablas tienen cierre y al menos una fila; no se detectaron tablas truncadas en esta comprobación.
 - El problema es de presentación: los marcadores están incrustados en las descripciones. Si se muestran literalmente, la tabla no se lee correctamente. Deben renderizarse como tablas reales o almacenarse en una estructura de datos separada.
-[CONFIRMADO] R10. Sesenta objetos tienen la fuente equivocada en rules.json
-- Se comparó el campo source de los 566 objetos que aparecen en items.json y rules.json.
-- 60 objetos están marcados en items.json como procedentes de la Guía del Dungeon Master, pero en rules.json aparecen como procedentes del Manual del jugador 2024.
-- Registros afectados:
-  Anillo de escudo mental; Arma +1, +2 o +3; Arma adamantina; Arma de advertencia; Arma de plata; Arma feroz; Arma lanzaconjuro; Armadura +1, +2 o +3; Armadura adamantina; Armadura de invulnerabilidad; Armadura de marinero; Armadura de mithral; Armadura de placas de etereidad; Armadura de placas enana; Armadura de quita y pon; Armadura de rescoldos; Armadura de resistencia; Armadura de vulnerabilidad; Armadura demoníaca; Armadura lanzaconjuro; Armadura resplandeciente; Broche escudo; Cota de escamas de dragón; Daga de la ponzoña; Escudo +1, +2 o +3; Escudo animado; Escudo atrapaflechas; Escudo centinela; Escudo de atraer proyectiles; Escudo de caballero; Escudo de guarda contra conjuros; Escudo expresivo; Espada danzarina; Espada de hoja afilada; Espada de Kas; Espada de la respuesta; Espada de la venganza; Espada hiriente; Espada ladrona de vida; Espada solar; Espada tocada por la luna; Espada vorpal; Hacha berserker; Hacha de los señores enanos; Hacha de verdugo; Jabalina del relámpago; Maza castigadora; Maza del terror; Maza disruptiva; Munición +1, +2 o +3; Munición asesina; Munición poderosa; Escopeta; Pistola semiautomática; Revólver; Rifle automático; Rifle de caza; Pistola láser; Rifle de antimateria; Rifle láser.
-- La fuente correcta en rules.json debe ser “Guía del Dungeon Master 2024”, igual que en items.json.
-- El problema afecta a metadatos de procedencia, no al texto de las reglas.
-
-- Verificación independiente: los 60 nombres aparecen en la Guía del Dungeon Master y no aparecen en el Manual del jugador. Por tanto, el campo source de items.json es correcto y el de rules.json es el que debe corregirse.
+[PARCIALMENTE RESUELTO — 37 REGISTROS PENDIENTES] R10. Sesenta objetos tenían la fuente equivocada en rules.json
+- Se compararon los 60 nombres afectados con los campos source actuales de items.json y rules.json.
+- 23 registros ya están corregidos: las 15 armaduras mágicas, la Cota de escamas de dragón y los siete escudos mágicos. Sus fuentes en rules.json ya indican «Guía del Dungeon Master 2024». La corrección de armaduras y escudos se documentó en O58.
+- Siguen mal etiquetados 37 registros. En items.json figuran como «Guía del Dungeon Master» y en rules.json como «Manual del Jugador 2024»:
+  Anillo de escudo mental; Arma +1, +2 o +3; Arma adamantina; Arma de advertencia; Arma de plata; Arma feroz; Arma lanzaconjuro; Broche escudo; Daga de la ponzoña; Espada danzarina; Espada de hoja afilada; Espada de Kas; Espada de la respuesta; Espada de la venganza; Espada hiriente; Espada ladrona de vida; Espada solar; Espada tocada por la luna; Espada vorpal; Hacha berserker; Hacha de los señores enanos; Hacha de verdugo; Jabalina del relámpago; Maza castigadora; Maza del terror; Maza disruptiva; Munición +1, +2 o +3; Munición asesina; Munición poderosa; Escopeta; Pistola semiautomática; Revólver; Rifle automático; Rifle de caza; Pistola láser; Rifle de antimateria; Rifle láser.
+- La fuente correcta para estos 37 registros es «Guía del Dungeon Master 2024».
+- La verificación de los ocho perfiles de armas de fuego confirma que sus fichas mecánicas están presentes; el error que queda en esos registros es de procedencia, independiente de la omisión de la regla «Ráfaga» documentada en O54.
+- El problema afecta a metadatos de procedencia, no al texto de las reglas. No se modificaron los catálogos JSON durante esta revisión.
 [CONFIRMADO] R12. Faltan seis tablas fundamentales del capítulo “Cómo jugar”
 - Las entradas de rules.json contienen definiciones breves, pero no incluyen estas tablas del Manual del jugador:
   • Modificadores por característica: 16 filas, de puntuación 1 a 30.
