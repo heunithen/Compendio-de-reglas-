@@ -1587,3 +1587,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - No existe una entrada general «Explosivos» ni una entrada independiente «Granadas y lanzagranadas» en rules.json. Las reglas anteriores deben quedar accesibles como reglas de uso, no depender únicamente de las descripciones resumidas de los objetos.
 - Referencia: Guía del Dungeon Master 2024, capítulo 3, «Armas de fuego y explosivos», páginas PDF 53–54 (impresas 52–53).
 - Estado: omisiones confirmadas; pendientes de corrección en rules.json y de completar la descripción de Dinamita (barra). No se modificaron los catálogos JSON.
+
+
+[REVISIÓN — SIN NUEVA OMISIÓN DETECTADA] Equipo de asedio del capítulo 3
+- Se cotejaron las diez fichas de equipo de asedio de items.json y rules.json con las entradas del capítulo 3 de la Guía del Dungeon Master 2024.
+- Ariete, Balista, Caldero suspendido, Cañón, Cañón de relámpagos, Fundíbulo, Lanzabarriles, Mangana, Torre de asedio y Vehículo lanzallamas están presentes en ambos catálogos.
+- Se verificaron CA, puntos de golpe, ataques o salvaciones, alcance, daño, acciones necesarias para operar, tripulación y cobertura cuando corresponde. Los textos actuales conservan esos datos; no se confirma una omisión nueva en esta tanda.
+- Vehículo lanzallamas ya está cubierto por O53 y las doce fichas corregidas en la tanda anterior por O51 no generan hallazgos adicionales.
+- Referencia: Guía del Dungeon Master 2024, capítulo 3, «Equipo de asedio», páginas PDF 71–72.
