@@ -3588,6 +3588,74 @@ Cambio de forma. El mimeto adopta la apariencia de un objeto Mediano o Pequeño 
 
 
 ============================================================
+91. LEÓN
+============================================================
+Grupo: Bestia
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 367
+Página impresa: 364
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 22 (4d10)
+Velocidad: 50 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 15 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 3 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +3, Sigilo +4
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+
+RASGOS
+Tácticas de manada. El león tiene ventaja en sus ataques contra una criatura si uno de sus aliados está a 5 pies o menos de ella y no está incapacitado.
+
+Salto con carrera. Tras correr 10 pies, el león puede realizar un salto de longitud de hasta 25 pies.
+
+ACCIONES
+Ataque múltiple. El león realiza dos ataques de desgarro. Puede reemplazar uno de ellos por un rugido.
+
+Desgarro. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño cortante.
+
+Rugido. Una criatura situada a 15 pies o menos debe superar una salvación de Sabiduría CD 11 o queda asustada hasta el comienzo del siguiente turno del león.
+
+============================================================
+92. LAGARTO
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 367
+Página impresa: 364
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 2 (1d4)
+Velocidad: 20 pies, trepar 20 pies.
+
+FUE: 2 (-4); salvación -4
+DES: 11 (+0); salvación +0
+CON: 10 (+0); salvación +0
+INT: 1 (-5); salvación -5
+SAB: 8 (-1); salvación -1
+CAR: 3 (-4); salvación -4
+
+Sentidos: visión en la oscuridad 30 pies; Percepción pasiva 9
+Idiomas: ninguno
+
+RASGOS
+Trepar cual arácnido. El lagarto puede desplazarse por superficies difíciles y techos sin necesidad de realizar pruebas de característica.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño perforante.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
@@ -3601,6 +3669,7 @@ NOTAS DE AUDITORÍA
 - Se han incorporado y contrastado las fichas completas del barlgura, basilisco, behir, berserker, berserker comandante, bestia trémula, bocón barbotante, broza movediza, búho, búho gigante, buitre, buitre gigante, bulette, bulette cachorro, bullywug erudito del pantano y bullywug guerrero.
 - Se han incorporado y contrastado las fichas completas del caballero, kobold guerrero y kraken.
 - Se han incorporado y contrastado las fichas completas del kuo-toa, kuo-toa arcipreste, kuo-toa vigilante, kuo-toa látigo, lamia, larva, lémur y liche.
-- Avance: 89 de 503 monstruos comprobados y traducidos (17,7 %).
-- Se incorporaron las fichas del gul lacédon, mephit de magma, magmin, mantícora, marid, marilith, medusa, mezzoloth y mimeto. Las fichas se redactaron en español a partir de sus datos y referencias de AideDD; no se copió literalmente el texto de la fuente.
-- Siguiente monstruo pendiente en orden alfabético: León (Lion).
+- Avance: 91 de 503 monstruos incorporados (18,1 %).
+- Se incorporaron las fichas del gul lacédon, mephit de magma, magmin, mantícora, marid, marilith, medusa, mezzoloth y mimeto.
+- Se añadieron las fichas del león y el lagarto a partir de sus fichas españolas de AideDD, conservando los valores numéricos del registro original y expresando las capacidades con redacción propia.
+- Siguiente monstruo pendiente en orden alfabético: Lizardfolk Geomancer.
