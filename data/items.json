@@ -2277,7 +2277,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Mientras lleves estos brazales, serás competente con\narcos cortos y largos y obtendrás un bonificador de +2\na las tiradas de daño con estas armas."
+    "description": "Objeto maravilloso, infrecuente (requiere sintonización).\n\nMientras lleves estos brazales, serás competente con arcos cortos y largos y obtendrás un bonificador de +2 a las tiradas de daño con estas armas."
   },
   {
     "name": "Brazales de defensa",
@@ -2829,7 +2829,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "legendaria (requiere sintonización) Recibes un bonificador de +3 a las tiradas de ataque y de daño que hagas con esta arma mágica. Además, el arma ignora la resistencia al daño cortante."
+    "description": "Arma (guja, espadón, espada larga o cimitarra), legendaria (requiere sintonización).\n\nRecibes un bonificador de +3 a las tiradas de ataque y de daño que hagas con esta arma mágica. Además, el arma ignora la resistencia al daño cortante.\n\nCuando utilices esta arma para atacar a una criatura que tenga al menos una cabeza y saques un 20 en el d20 de la tirada de ataque, le cortarás una de sus cabezas. La criatura morirá si no puede sobrevivir sin la cabeza perdida. Una criatura será inmune a este efecto si tiene inmunidad al daño cortante, si no tiene cabeza o no la necesita, o si el DM decide que es demasiado grande como para que esta arma pueda cortarle la cabeza. En ese caso, la criatura recibirá 30 puntos de daño cortante adicionales por el impacto. Si la criatura tiene Resistencia legendaria, podrá gastar un uso diario de ese rasgo para evitar perder la cabeza y recibir en su lugar el daño adicional."
   },
   {
     "name": "Espejo atrapavidas",
@@ -2917,7 +2917,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Mientras tengas sintonización con esta arma mágica,\ntu Fuerza será de 20 salvo que ya sea igual o superior.\n\nEl arma causa 1d8 de daño de trueno adicional a cualquier\ncriatura a la que acierte y 3d8 de daño de trueno adicional a los objetos a los que acierte que no vista o lleve\nnadie.\n\nEl arma tiene las siguientes propiedades adicionales:\nEstallido de trueno. Como acción de magia, puedes\ngolpear el arma contra una superficie dura, lo que producirá un tronido audible a 90 m de distancia. También\ncrearás un cono de 9 m de energía atronadora. Todas las\ncriaturas situadas en el cono deberán superar una tirada\nde salvación de Fuerza con CD 15 o tendrán el estado de\nderribadas. Los objetos no mágicos que nadie vista o lleve\nen el cono recibirán 3d8 de daño de trueno.\n\nTerremoto. Como acción de magia, puedes golpear el\narma contra el suelo para crear una perturbación sísmica\nintensa en un círculo de 15 m de radio centrado en el\npunto del impacto. Las estructuras en contacto con el\nsuelo en esa zona sufrirán 50 de daño contundente, y las\ncriaturas que haya en ella y estén en el suelo deberán\nsuperar una tirada de salvación de Destreza con CD 20\no tendrán el estado de derribadas. Si alguna de esas\ncriaturas se está concentrando, deberá superar una tirada\nde salvación de Constitución con CD 20 o perderá la\nconcentración. Además, puedes hacer que se abra una\ngrieta de 9 m de profundidad y 3 m de ancho en cualquier\npunto del suelo dentro del área. Cualquier criatura que\nesté en un punto en el que se abra la grieta deberá hacer\nuna tirada de salvación de Destreza con CD 20; si la falla,\ncaerá en la grieta, y si la supera, se moverá a la vez que se\nabre el borde de la grieta. Cualquier estructura que esté\nen un punto en el que se abra la grieta se hundirá dentro\nde ella. Una vez utilizada, esta propiedad no puede volver\na usarse hasta el siguiente amanecer."
+    "description": "Arma (garrote grande), muy rara (requiere sintonización).\n\nMientras tengas sintonización con esta arma mágica, tu Fuerza será de 20 salvo que ya sea igual o superior.\n\nEl arma causa 1d8 de daño de trueno adicional a cualquier criatura a la que acierte y 3d8 de daño de trueno adicional a los objetos a los que acierte que no vista o lleve nadie.\n\nEl arma tiene las siguientes propiedades adicionales:\n\nEstallido de trueno. Como acción de magia, puedes golpear el arma contra una superficie dura, lo que producirá un tronido audible a 90 m de distancia. También crearás un cono de 9 m de energía atronadora. Todas las criaturas situadas en el cono deberán superar una tirada de salvación de Fuerza con CD 15 o tendrán el estado de derribadas. Los objetos no mágicos que nadie vista o lleve en el cono recibirán 3d8 de daño de trueno.\n\nTerremoto. Como acción de magia, puedes golpear el arma contra el suelo para crear una perturbación sísmica intensa en un círculo de 15 m de radio centrado en el punto del impacto. Las estructuras en contacto con el suelo en esa zona sufrirán 50 de daño contundente, y las criaturas que haya en ella y estén en el suelo deberán superar una tirada de salvación de Destreza con CD 20 o tendrán el estado de derribadas. Si alguna de esas criaturas se está concentrando, deberá superar una tirada de salvación de Constitución con CD 20 o perderá la concentración. Además, puedes hacer que se abra una grieta de 9 m de profundidad y 3 m de ancho en cualquier punto del suelo dentro del área. Cualquier criatura que esté en un punto en el que se abra la grieta deberá hacer una tirada de salvación de Destreza con CD 20; si la falla, caerá en la grieta, y si la supera, se moverá a la vez que se abre el borde de la grieta. Cualquier estructura que esté en un punto en el que se abra la grieta se hundirá dentro de ella. Una vez utilizada, esta propiedad no puede volver a usarse hasta el siguiente amanecer."
   },
   {
     "name": "Gema de visión",
@@ -3109,7 +3109,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Recibes un bonificador de +2 a las tiradas de ataque\ny de daño que hagas con esta arma mágica.\n\nRobo de vida. El arma tiene 1d8 + 1 cargas. Cuando\nataques a una criatura que tenga menos de 100 puntos de\ngolpe con esta arma y saques un 20 en el d20 al hacer la\ntirada de ataque, la criatura deberá superar una tirada de\nsalvación de Constitución con CD 15 o morirá al instante,\nya que el arma arrancará la fuerza vital de su cuerpo.\n\nLos autómatas y muertos vivientes superarán la tirada\nde salvación automáticamente. El arma pierde 1 carga si\nla criatura muere. Cuando no le queden cargas, el arma\nperderá esta propiedad."
+    "description": "Arma (cualquier espada), muy rara (requiere sintonización).\n\nRecibes un bonificador de +2 a las tiradas de ataque y de daño que hagas con esta arma mágica.\n\nRobo de vida. El arma tiene 1d8 + 1 cargas. Cuando ataques a una criatura que tenga menos de 100 puntos de golpe con esta arma y saques un 20 en el d20 al hacer la tirada de ataque, la criatura deberá superar una tirada de salvación de Constitución con CD 15 o morirá al instante, ya que el arma arrancará la fuerza vital de su cuerpo.\n\nLos autómatas y muertos vivientes superarán la tirada de salvación automáticamente. El arma pierde 1 carga si la criatura muere. Cuando no le queden cargas, el arma perderá esta propiedad."
   },
   {
     "name": "Laúd de acometida atronadora",
@@ -3125,7 +3125,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "rara (requiere sintonización) Mientras sostengas esta arma mágica, puedes emplear una acción adicional y pronunciar una palabra de activación para hacer que el arma se cubra de llamas en la parte usada para herir. Estas llamas emiten luz brillante en un radio de 12 m y luz tenue 12 m más allá. Mientras el arma esté en llamas, causa 2d6 de daño de fuego adicional al acertar. Las llamas permanecen hasta que emplees una acción adicional para pronunciar la palabra de activación de nuevo o hasta que sueltes, guardes o envaines el arma."
+    "description": "Arma (cualquier arma cuerpo a cuerpo), rara (requiere sintonización).\n\nMientras sostengas esta arma mágica, puedes emplear una acción adicional y pronunciar una palabra de activación para hacer que el arma se cubra de llamas en la parte usada para herir. Estas llamas emiten luz brillante en un radio de 12 m y luz tenue 12 m más allá. Mientras el arma esté en llamas, causa 2d6 de daño de fuego adicional al acertar. Las llamas permanecen hasta que emplees una acción adicional para pronunciar la palabra de activación de nuevo o hasta que sueltes, guardes o envaines el arma."
   },
   {
     "name": "Libro de conjuros imperecedero",
@@ -3181,7 +3181,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "legendaria (requiere sintonización) Mientras lleves esta armadura, obtendrás un bonificador de +3 a la clase de armadura, tendrás inmunidad al daño de fuego y conocerás el idioma primordial. Además, puedes estar de pie y andar sobre roca fundida como si fuera terreno firme."
+    "description": "Armadura (cota de malla o camisa de malla), legendaria (requiere sintonización).\n\nMientras lleves esta armadura, obtendrás un bonificador de +3 a la clase de armadura, tendrás inmunidad al daño de fuego y conocerás el idioma primordial. Además, puedes estar de pie y andar sobre roca fundida como si fuera terreno firme."
   },
   {
     "name": "Malla élfica",
@@ -4181,7 +4181,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "legendaria (requiere sintonización por parte de un paladín) Recibes un bonificador de +3 a las tiradas de ataque y de daño que hagas con esta arma mágica. Cuando aciertes a un infernal o muerto viviente con ella, esa criatura recibirá 2d10 de daño radiante adicional. Mientras empuñes el arma desenvainada, esta crea una emanación de 3 m que se origina en ti. Tú y todas las criaturas amistosas contigo dentro de la emanación tendréis ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos. Si tienes 17 o más niveles en la clase paladín, el tamaño de la emanación aumentará a 9 m."
+    "description": "Arma (cualquier arma sencilla o marcial), legendaria (requiere sintonización por parte de un paladín).\n\nRecibes un bonificador de +3 a las tiradas de ataque y de daño que hagas con esta arma mágica. Cuando aciertes a un infernal o muerto viviente con ella, esa criatura recibirá 2d10 de daño radiante adicional.\n\nMientras empuñes el arma desenvainada, esta crea una emanación de 3 m que se origina en ti. Tú y todas las criaturas amistosas contigo dentro de la emanación tendréis ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos. Si tienes 17 o más niveles en la clase paladín, el tamaño de la emanación aumentará a 9 m."
   },
   {
     "name": "Yelmo de entender idiomas",
