@@ -4789,7 +4789,7 @@ ACCIONES ADICIONALES
 Encanto del capitán. Una criatura que pueda ver a 30 pies o menos debe superar una salvación de Sabiduría CD 14. Si falla, queda hechizada hasta el comienzo del siguiente turno del pirata.
 
 REACCIONES
-RéplicA. Desencadenante: el pirata recibe un impacto de un ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: suma 3 a su CA contra ese ataque, lo que puede hacer que falle. Si el ataque falla, realiza un ataque de Estoque contra la criatura que lo desencadenó, si está a su alcance.
+Réplica. Desencadenante: el pirata recibe un impacto de un ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: suma 3 a su CA contra ese ataque, lo que puede hacer que falle. Si el ataque falla, realiza un ataque de Estoque contra la criatura que lo desencadenó, si está a su alcance.
 
 ============================================================
 125. PLESIOSAURIO
@@ -4964,12 +4964,485 @@ Si el gusano recibe 30 puntos de daño o más en un mismo turno de una criatura 
 
 
 ============================================================
+130. QUAGGOTH
+============================================================
+Grupo: Monstruosidad
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 254
+Página impresa: 251
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 45 (6d8 + 18)
+Velocidad: 30 pies, Climb 30 pies
+
+FUE 17 (+3); salvación +3
+DES 12 (+1); salvación +1
+CON 16 (+3); salvación +3
+INT 6 (-2); salvación -2
+SAB 12 (+1); salvación +1
+CAR 7 (-2); salvación -2
+Habilidades: Atletismo +5
+Inmunidades al daño: veneno
+Inmunidades a estados: envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 11
+Idiomas: infracomún
+
+RASGOS
+Furia de sangre. Mientras está maltrecho, tiene ventaja en las tiradas de ataque.
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Garra.
+
+Garra. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño cortante, o 13 (3d6 + 3) si el quaggoth está maltrecho.
+
+============================================================
+131. QUAGGOTH THONOT
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (PX 700; bonificador de competencia +2)
+Página del documento: 254
+Página impresa: 251
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +1 (11)
+Puntos de golpe: 67 (9d8 + 27)
+Velocidad: 30 pies, Climb 30 pies
+
+FUE 17 (+3); salvación +3
+DES 12 (+1); salvación +1
+CON 16 (+3); salvación +3
+INT 6 (-2); salvación -2
+SAB 14 (+2); salvación +2
+CAR 7 (-2); salvación -2
+Habilidades: Atletismo +5
+Inmunidades al daño: veneno
+Inmunidades a estados: envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 12
+Idiomas: infracomún
+
+RASGOS
+Furia de sangre. Mientras está maltrecho, tiene ventaja en las tiradas de ataque.
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Garra.
+
+Garra. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño cortante, o 13 (3d6 + 3) si está maltrecho.
+
+Lanzamiento de conjuros. Lanza conjuros usando Sabiduría como característica para lanzar conjuros. (La lista y los usos se deben confirmar con la ficha completa de esta variante).
+
+============================================================
+132. QUASIT
+============================================================
+Grupo: Infernal (demonio)
+Desafío: 1 (PX 200; bonificador de competencia +2)
+Página del documento: 255
+Página impresa: 252
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 25 (10d4)
+Velocidad: 40 pies
+
+FUE 5 (-3); salvación -3
+DES 17 (+3); salvación +3
+CON 10 (+0); salvación +0
+INT 7 (-2); salvación -2
+SAB 10 (+0); salvación +0
+CAR 10 (+0); salvación +0
+Habilidades: Sigilo +5
+Resistencias al daño: frío, fuego, relámpago
+Inmunidades al daño: veneno
+Inmunidades a estados: envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 10
+Idiomas: abisal, común
+
+RASGOS
+Resistencia mágica. Tiene ventaja en las salvaciones contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Desgarrar. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño cortante y el objetivo queda envenenado hasta el comienzo del siguiente turno del quasit.
+
+Invisibilidad. Se lanza Invisibilidad a sí mismo sin componentes, usando Carisma como característica para lanzar conjuros.
+
+Asustar (1/día). Una criatura a 20 pies o menos debe superar una salvación de Sabiduría CD 10. Si falla, queda asustada. Al final de cada uno de sus turnos repite la salvación y termina el efecto si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+
+Cambio de forma. Adopta la forma de un murciélago (velocidad 10 pies, volar 40 pies), un ciempiés (velocidad 40 pies, trepar 40 pies) o un sapo (velocidad 40 pies, nadar 40 pies), o vuelve a su forma verdadera. Sus estadísticas no cambian, salvo la velocidad. El equipo que lleva o transporta no se transforma.
+
+============================================================
+133. RAKSHASA
+============================================================
+Grupo: Infernal
+Desafío: 13 (PX 10,000; bonificador de competencia +5)
+Página del documento: 256
+Página impresa: 253
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +8 (18)
+Puntos de golpe: 221 (26d8 + 104)
+Velocidad: 40 pies
+
+FUE 14 (+2); salvación +2
+DES 17 (+3); salvación +3
+CON 18 (+4); salvación +4
+INT 13 (+1); salvación +1
+SAB 16 (+3); salvación +3
+CAR 20 (+5); salvación +5
+Habilidades: Engaño +10, Perspicacia +8, Percepción +8
+Vulnerabilidades al daño: s Piercing damage from weapons wielded
+Inmunidades al daño: Charmed, Frightened
+Sentidos: Truesight 60 pies; Percepción pasiva 18
+Idiomas: común, Infernal
+
+RASGOS
+Resistencia mágica superior. Tiene éxito automáticamente en las salvaciones contra conjuros y otros efectos mágicos, y las tiradas de ataque de los conjuros fallan automáticamente contra él. Sin su permiso, ningún conjuro puede observarlo a distancia ni detectar sus pensamientos, tipo de criatura o alineamiento.
+
+Restauración infernal. Si muere fuera de los Nueve Infiernos, su cuerpo se convierte en icor y obtiene inmediatamente un cuerpo nuevo en algún lugar de los Nueve Infiernos, reviviendo con todos sus puntos de golpe.
+
+ACCIONES
+Ataque múltiple. Realiza tres ataques de Toque maldito.
+
+Toque maldito. Ataque cuerpo a cuerpo: +10 al ataque; alcance 5 pies. Impacto: 12 (2d6 + 5) de daño cortante más 19 (3d12) de daño necrótico. Si el objetivo es una criatura, queda maldito. Mientras esté maldito, no obtiene beneficios al terminar descansos cortos o largos.
+
+Orden funesta (recarga 5-6). Cada enemigo en un área de emanación de 30 pies originada en el rakshasa debe realizar una salvación de Sabiduría CD 18. Si falla, recibe 28 (8d6) de daño psíquico y queda asustado e incapacitado hasta el comienzo del siguiente turno del rakshasa.
+
+Lanzamiento de conjuros. Lanza los siguientes conjuros sin componentes materiales, usando Carisma como característica para lanzar conjuros (CD de salvación 18):
+A voluntad: Detectar magia, Detectar pensamientos, Disfrazarse, Mano de mago, Ilusión menor.
+1/día cada uno: Volar, Invisibilidad, Imagen mayor, Desplazamiento entre planos.
+
+============================================================
+134. RATA
+============================================================
+Grupo: Bestia
+Desafío: 0 (PX 10; bonificador de competencia +2)
+Página del documento: 370
+Página impresa: 367
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 1 (1d4 - 1)
+Velocidad: 20 pies, Climb 20 pies
+
+FUE 2 (-4); salvación -4
+DES 11 (+0); salvación +0
+CON 9 (-1); salvación -1
+INT 2 (-4); salvación -4
+SAB 10 (+0); salvación +0
+CAR 4 (-3); salvación -3
+Habilidades: Percepción +2
+Sentidos: visión en la oscuridad 30 pies; Percepción pasiva 12
+Idiomas: ninguno
+
+RASGOS
+Ágil. No provoca ataques de oportunidad cuando sale del alcance de un enemigo.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño perforante.
+
+============================================================
+135. CUERVO
+============================================================
+Grupo: Bestia
+Desafío: 0 (PX 10; bonificador de competencia +2)
+Página del documento: 371
+Página impresa: 368
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 2 (1d4)
+Velocidad: 10 pies, Fly 50 pies
+
+FUE 2 (-4); salvación -4
+DES 14 (+2); salvación +2
+CON 10 (+0); salvación +0
+INT 5 (-3); salvación -3
+SAB 13 (+1); salvación +1
+CAR 6 (-2); salvación -2
+Habilidades: Percepción +3
+Sentidos: Percepción pasiva 13
+Idiomas: ninguno
+
+RASGOS
+Imitación. Puede imitar sonidos sencillos que haya oído, como un susurro o un graznido. Quien escuche puede reconocer que son imitaciones si supera una prueba de Sabiduría (Perspicacia) CD 10.
+
+ACCIONES
+Pico. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 1 de daño perforante.
+
+============================================================
+136. CRÍA DE DRAGÓN ROJO
+============================================================
+Grupo: Dragón
+Desafío: 4 (PX 1,100; bonificador de competencia +2)
+Página del documento: 257
+Página impresa: 254
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +2 (12)
+Puntos de golpe: 75 (10d8 + 30)
+Velocidad: 30 pies, Climb 30 pies, Fly 60 pies
+
+FUE 19 (+4); salvación +4
+DES 10 (+0); salvación +2
+CON 17 (+3); salvación +3
+INT 12 (+1); salvación +1
+SAB 11 (+0); salvación +2
+CAR 15 (+2); salvación +2
+Habilidades: Percepción +4, Sigilo +2
+Inmunidades al daño: fuego
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies;
+Idiomas: dracónico
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 9 (1d10 + 4) de daño cortante más 3 (1d6) de daño de fuego.
+
+Aliento de fuego (recarga 5-6). Cada criatura en un cono de 15 pies debe realizar una salvación de Destreza CD 13. Si falla, recibe 24 (7d6) de daño de fuego; si tiene éxito, recibe la mitad.
+
+============================================================
+137. TIBURÓN DE ARRECIFE
+============================================================
+Grupo: Bestia
+Desafío: 1/2 (PX 100; bonificador de competencia +2)
+Página del documento: 371
+Página impresa: 368
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 22 (4d8 + 4)
+Velocidad: 5 pies, Swim 30 pies
+
+FUE 14 (+2); salvación +2
+DES 15 (+2); salvación +2
+CON 13 (+1); salvación +1
+INT 1 (-5); salvación -5
+SAB 10 (+0); salvación +0
+CAR 4 (-3); salvación -3
+Habilidades: Percepción +2
+Sentidos: visión ciega 30 pies; Percepción pasiva 12
+Idiomas: ninguno
+
+RASGOS
+Tácticas de manada. Tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y ese aliado no está incapacitado.
+
+Respiración acuática. Solo puede respirar bajo el agua.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (2d4 + 2) de daño perforante.
+
+============================================================
+138. REMORHAZ
+============================================================
+Grupo: Monstruosidad
+Desafío: 11 (PX 7,200; bonificador de competencia +4)
+Página del documento: 261
+Página impresa: 258
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +5 (15)
+Puntos de golpe: 195 (17d12 + 85)
+Velocidad: 40 pies, Burrow 30 pies
+
+FUE 24 (+7); salvación +7
+DES 13 (+1); salvación +1
+CON 21 (+5); salvación +5
+INT 4 (-3); salvación -3
+SAB 10 (+0); salvación +0
+CAR 5 (-3); salvación -3
+Inmunidades al daño: frío, fuego
+Sentidos: visión en la oscuridad 60 pies, sentido de las vibraciones 60 pies;
+Idiomas: ninguno
+
+RASGOS
+Aura de calor. Al final de cada uno de sus turnos, cada criatura en un área de emanación de 5 pies originada en el remorhaz recibe 16 (3d10) de daño de fuego.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +11 al ataque; alcance 10 pies. Impacto: 18 (2d10 + 7) de daño perforante más 14 (4d6) de daño de fuego. Si el objetivo es Grande o más pequeño, queda agarrado (CD 17 para escapar) y apresado hasta que termine el agarre.
+
+ACCIONES ADICIONALES
+Tragar. Una criatura Grande o más pequeña agarrada por el remorhaz debe superar una salvación de Fuerza CD 19. Puede tener hasta dos criaturas tragadas a la vez. Si falla, el objetivo es tragado y termina el estado agarrado. La criatura tragada queda cegada y apresada, tiene cobertura total contra ataques y otros efectos del exterior y recibe 10 (3d6) de daño de ácido más 10 (3d6) de daño de fuego al comienzo de cada turno del remorhaz.
+
+Si el remorhaz recibe 30 puntos de daño o más en un mismo turno de una criatura que tenga dentro, debe superar una salvación de Constitución CD 15 al final de ese turno o regurgitar a todas las criaturas tragadas. Cada una cae en un espacio a 5 pies o menos del remorhaz y queda tumbada. Si el remorhaz muere, las criaturas tragadas dejan de estar apresadas y pueden escapar del cadáver utilizando 15 pies de movimiento; salen tumbadas.
+
+============================================================
+139. RINOCERONTE
+============================================================
+Grupo: Bestia
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 371
+Página impresa: 368
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: -1 (9)
+Puntos de golpe: 45 (6d10 + 12)
+Velocidad: 40 pies
+
+FUE 21 (+5); salvación +5
+DES 8 (-1); salvación -1
+CON 15 (+2); salvación +2
+INT 2 (-4); salvación -4
+SAB 12 (+1); salvación +1
+CAR 6 (-2); salvación -2
+Sentidos: Percepción pasiva 11
+Idiomas: ninguno
+
+ACCIONES
+Cornada. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 14 (2d8 + 5) de daño perforante. Si el objetivo es Grande o más pequeño y el rinoceronte se movió al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, recibe 9 (2d8) de daño perforante adicional y queda tumbado.
+
+============================================================
+140. CABALLO DE MONTA
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (PX 50; bonificador de competencia +2)
+Página del documento: 371
+Página impresa: 368
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 13 (2d10 + 2)
+Velocidad: 60 pies
+
+FUE 16 (+3); salvación +3
+DES 13 (+1); salvación +1
+CON 12 (+1); salvación +1
+INT 2 (-4); salvación -4
+SAB 11 (+0); salvación +0
+CAR 7 (-2); salvación -2
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+
+ACCIONES
+Cascos. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño contundente.
+
+============================================================
+141. ROC
+============================================================
+Grupo: Monstruosidad
+Desafío: 11 (PX 7,200; bonificador de competencia +4)
+Página del documento: 264
+Página impresa: 261
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +8 (18)
+Puntos de golpe: 248 (16d20 + 80)
+Velocidad: 20 pies, Fly 120 pies
+
+FUE 28 (+9); salvación +9
+DES 10 (+0); salvación +4
+CON 20 (+5); salvación +5
+INT 3 (-4); salvación -4
+SAB 10 (+0); salvación +4
+CAR 9 (-1); salvación -1
+Habilidades: Percepción +8
+Sentidos: Percepción pasiva 18
+Idiomas: ninguno
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Pico. Puede reemplazar uno de ellos por un ataque de Garras.
+
+Pico. Ataque cuerpo a cuerpo: +13 al ataque; alcance 10 pies. Impacto: 28 (3d12 + 9) de daño perforante.
+
+Garras. Ataque cuerpo a cuerpo: +13 al ataque; alcance 5 pies. Impacto: 23 (4d6 + 9) de daño cortante. Si el objetivo es Enorme o más pequeño, queda agarrado (CD 19 para escapar) por ambas garras y apresado hasta que termine el agarre.
+
+ACCIONES ADICIONALES
+Picado (recarga 5-6). Si tiene una criatura agarrada, vuela hasta la mitad de su velocidad de vuelo sin provocar ataques de oportunidad y suelta a la criatura.
+
+============================================================
+142. LACERO
+============================================================
+Grupo: Aberración
+Desafío: 5 (PX 1,800; bonificador de competencia +3)
+Página del documento: 265
+Página impresa: 262
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +5 (15)
+Puntos de golpe: 93 (11d10 + 33)
+Velocidad: 10 pies, Climb 20 pies
+
+FUE 18 (+4); salvación +4
+DES 8 (-1); salvación -1
+CON 17 (+3); salvación +3
+INT 7 (-2); salvación -2
+SAB 16 (+3); salvación +3
+CAR 6 (-2); salvación -2
+Habilidades: Percepción +6, Sigilo +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 16
+Idiomas: ninguno
+
+RASGOS
+Trepar como araña. Puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar pruebas de característica.
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Tentáculo, utiliza Recoger y realiza dos ataques de Mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 17 (3d8 + 4) de daño perforante.
+
+Tentáculo. Ataque cuerpo a cuerpo: +7 al ataque; alcance 60 pies. Impacto: el objetivo queda agarrado (CD 14 para escapar) por uno de los seis tentáculos y envenenado hasta que termine el agarre.
+
+El tentáculo puede recibir daño y, si es destruido, libera a la criatura que tenía agarrada (CA 20, 10 PG, inmunidad al daño de veneno y psíquico). Dañar el tentáculo no causa daño al lacero y el tentáculo destruido vuelve a crecer al comienzo del siguiente turno del lacero.
+
+Recoger. El lacero arrastra hasta 30 pies en línea recta hacia sí a cada criatura que tenga agarrada.
+
+============================================================
+143. MONSTRUO OXIDANTE
+============================================================
+Grupo: Monstruosidad
+Desafío: 1/2 (PX 100; bonificador de competencia +2)
+Página del documento: 266
+Página impresa: 263
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +1 (11)
+Puntos de golpe: 33 (6d8 + 6)
+Velocidad: 40 pies
+
+FUE 13 (+1); salvación +1
+DES 12 (+1); salvación +1
+CON 13 (+1); salvación +1
+INT 2 (-4); salvación -4
+SAB 13 (+1); salvación +1
+CAR 6 (-2); salvación -2
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: ninguno
+
+RASGOS
+Olfato de hierro. Puede determinar la ubicación exacta de metal ferroso a 30 pies o menos.
+
+ACCIONES
+Ataque múltiple. Realiza un ataque de Mordisco y utiliza Antenas dos veces.
+
+Mordisco. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 5 (1d8 + 1) de daño perforante.
+
+Antenas. Elige un objeto metálico no mágico —armadura o arma— que una criatura lleve o transporte a 5 pies o menos. La criatura que lo lleva debe superar una salvación de Destreza CD 11. Si falla, el objeto recibe una penalización de -1 a la CA que proporciona (si es armadura) o a las tiradas de ataque (si es un arma). La armadura se destruye si la penalización reduce su CA a 10, y el arma se destruye si la penalización alcanza -5. La penalización puede eliminarse lanzando el conjuro Remendar sobre el objeto.
+
+Destruir metal. Toca un objeto metálico no mágico a 5 pies o menos que no esté siendo llevado ni transportado. El contacto destruye un cubo de 1 pie del objeto.
+
+REACCIONES
+Antenas reflejas. Desencadenante: una tirada de ataque impacta al monstruo oxidante. Respuesta: utiliza Antenas.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con el catálogo español de AideDD para D&D 5.5 (2024).
 - Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
-- Avance: 129 de 503 monstruos incorporados (25,6 %).
-- En esta tanda se añadieron: Oso lechuza, Pantera, Pegaso, Araña de fase, Perforador, Pirata, Pirata capitán, Plesiosaurio, Oso polar, Sacerdote, Pseudodragón y Gusano púrpura.
-- Siguiente monstruo pendiente en orden alfabético: Quasit.
+- Avance: 143 de 503 monstruos incorporados (28,4 %).
+- En esta tanda se añadieron: Quaggoth, Quaggoth thonot, Quasit, Rakshasa, Rata, Cuervo, Cría de dragón rojo, Tiburón de arrecife, Remorhaz, Rinoceronte, Caballo de monta, Roc, Lacero y Monstruo oxidante.
+- Siguiente monstruo pendiente en orden alfabético: Sahuagin barón.
