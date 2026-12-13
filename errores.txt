@@ -994,7 +994,7 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - INFLUIR [ACCIÓN] remite a la tabla “Pruebas de influencia”, que relaciona las formas de interacción con las pruebas de característica adecuadas. La tabla no está incluida.
 - Las descripciones de las tres acciones están presentes, pero quedan incompletas al faltar las tablas que indican cómo aplicarlas.
 
-[CONFIRMADO] R20. Faltan las definiciones de las ocho propiedades de maestría con armas
+[RESUELTO] R20. Faltan las definiciones de las ocho propiedades de maestría con armas
 - El Manual del jugador incluye las reglas completas de Hender, Rozar, Mellar, Empujar, Debilitar, Ralentizar, Derribar y Molestar.
 - rules.json asigna una maestría a cada arma, pero no contiene las definiciones de ninguna de estas ocho propiedades.
 - Sin esas definiciones, el nombre que aparece en la ficha de un arma no explica qué efecto produce.
@@ -1005,12 +1005,12 @@ CATÁLOGO DE REGLAS — COBERTURA Y OMISIONES
 - La entrada PRUEBA DE CARACTERÍSTICA de rules.json solo define la prueba y remite al capítulo 1; no incluye esta tabla de ejemplos.
 - La tabla ayuda a decidir qué característica corresponde a una acción y debe incorporarse.
 
-[CONFIRMADO] R22. Falta el procedimiento de “Las pruebas con d20”
+[RESUELTO] R22. Falta el procedimiento de “Las pruebas con d20”
 - La entrada PRUEBA CON D20 solo indica que existen pruebas de característica, tiradas de ataque y tiradas de salvación.
 - No explica el procedimiento general del manual: tirar el d20, añadir los modificadores pertinentes y comparar el resultado con la CD o la CA aplicable.
 - Debe añadirse el procedimiento completo para que la entrada funcione como regla de consulta y no solo como definición.
 
-[CONFIRMADO] R23. La entrada COMPETENCIA no conserva las reglas completas de competencia en habilidades, salvaciones y equipo
+[RESUELTO] R23. La entrada COMPETENCIA no conserva las reglas completas de competencia en habilidades, salvaciones y equipo
 - El Manual del jugador explica cómo se suma el bonificador por competencia a pruebas de habilidad, tiradas de salvación, ataques con armas y pruebas con herramientas.
 - También explica que el DM puede permitir usar una habilidad con una característica distinta de la habitual, y que la competencia en una herramienta junto con la habilidad pertinente puede otorgar ventaja.
 - La entrada COMPETENCIA de rules.json solo contiene una definición breve; no incluye estos procedimientos.
@@ -1648,3 +1648,9 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 [RESUELTO — REGLAS GENERALES DEL MANUAL DEL JUGADOR]
 - Incorporadas entradas independientes para estabilizar a un personaje, combate montado, combate bajo el agua, bonificador por competencia no acumulable, repeticiones de tiradas, ejemplos de pruebas de característica, interacción con objetos, movimiento y posición, y tamaño/espacio de criaturas.
 - Corregida la entrada ROMPER OBJETOS para que conserve el procedimiento del Manual del Jugador 2024.
+
+
+[RESUELTO — REGLAS GENERALES ADICIONALES]
+- Añadidas las reglas completas de las pruebas con d20 y las ocho propiedades de maestría con armas.
+- Ampliada la entrada COMPETENCIA con las reglas de habilidades, salvaciones y equipo.
+- Reconstruida la entrada ROMPER OBJETOS con el procedimiento completo del glosario: CA por material, puntos de golpe, inmunidades y tipos de daño, umbral de daño y ausencia de puntuaciones de característica.
