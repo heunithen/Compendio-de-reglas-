@@ -7278,3 +7278,222 @@ Aliento de sombras (recarga 5–6). Tirada de salvación de Destreza: CD 13, cad
 
 ACCIONES BONUS
 Sigilo sombrío. Mientras está en luz tenue o en oscuridad, el dragón realiza la acción de Esconderse.
+
+============================================================
+192. TARÁNTULA GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 365
+Página impresa: 362
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 40 pies, trepar 40 pies.
+
+FUE: 12 (+1); salvación +1
+DES: 16 (+3); salvación +3
+CON: 13 (+1); salvación +1
+INT: 3 (−4); salvación −4
+SAB: 12 (+1); salvación +1
+CAR: 4 (−3); salvación −3
+
+Habilidades: Percepción +3, Sigilo +7
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+
+RASGOS
+Trepar cual arácnido. La araña puede trepar por superficies difíciles, incluso recorrer techos, sin tener que realizar pruebas de característica.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño perforante más 5 (2d4) de daño de veneno.
+
+============================================================
+193. TARASCA
+============================================================
+Grupo: Monstruosidad (titán)
+Desafío: 30 (155.000 PX; bonificador de competencia +9)
+Página del documento: 308
+Página impresa: 305
+
+ESTADÍSTICAS
+Clase de Armadura: 25
+Iniciativa: +18 (28)
+Puntos de golpe: 697 (34d20 + 340)
+Velocidad: 60 pies, excavar 40 pies, trepar 60 pies.
+
+FUE: 30 (+10); salvación +10
+DES: 11 (+0); salvación +9
+CON: 30 (+10); salvación +10
+INT: 3 (−4); salvación +5
+SAB: 11 (+0); salvación +9
+CAR: 11 (+0); salvación +9
+
+Habilidades: Percepción +9
+Resistencias: contundente, perforante y cortante
+Inmunidades al daño: fuego, veneno
+Inmunidades a estados: hechizado, ensordecido, asustado, paralizado, envenenado
+Sentidos: visión ciega 120 pies; Percepción pasiva 19
+Idiomas: ninguno
+
+RASGOS
+Resistencia legendaria (6/día). Si la tarasca falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Resistencia mágica. La tarasca tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Caparazón reflectante. Si la tarasca es el objetivo de un conjuro Proyectil mágico o de un conjuro que requiera una tirada de ataque a distancia, tira 1d6. Con un resultado de 1 a 5, la tarasca no se ve afectada. Con un 6, no se ve afectada y refleja el conjuro, convirtiendo al lanzador en el objetivo.
+
+Monstruo de asedio. La tarasca inflige el doble de daño a objetos y estructuras.
+
+ACCIONES
+Ataque múltiple. La tarasca realiza un ataque de Mordisco y otros tres ataques con Garra o Cola, en cualquier combinación.
+
+Mordisco. Ataque cuerpo a cuerpo: +19 al ataque; alcance 15 pies. Impacto: 36 (4d12 + 10) de daño perforante y el objetivo queda agarrado (CD 20 para escapar). Hasta que termine el agarre, el objetivo queda apresado y no puede teletransportarse.
+
+Garra. Ataque cuerpo a cuerpo: +19 al ataque; alcance 15 pies. Impacto: 28 (4d8 + 10) de daño cortante.
+
+Cola. Ataque cuerpo a cuerpo: +19 al ataque; alcance 30 pies. Impacto: 23 (3d8 + 10) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, queda derribado.
+
+Bramido atronador (recarga 5–6). Tirada de salvación de Constitución: CD 27, cada criatura y cada objeto que no esté siendo llevado o vestido por una criatura en un cono de 150 pies. Fallo: 78 (12d12) de daño de trueno y el objetivo queda ensordecido y asustado hasta el final de su siguiente turno. Éxito: solo recibe la mitad del daño.
+
+ACCIONES BONUS
+Engullir. Tirada de salvación de Fuerza: CD 27, una criatura Grande o más pequeña agarrada por la tarasca (puede tener hasta seis criaturas engullidas a la vez). Fallo: el objetivo es engullido y termina el estado de agarrado. Una criatura engullida queda cegada y apresada, no puede teletransportarse, tiene cobertura total contra ataques y otros efectos desde fuera de la tarasca y recibe 56 (16d6) de daño de ácido al comienzo de cada turno de la tarasca. Si la tarasca recibe 60 o más de daño en un solo turno de una criatura que esté dentro de ella, debe superar una tirada de salvación de Constitución CD 20 al final de ese turno o regurgitará a todas las criaturas engullidas. Cada una cae en un espacio a 10 pies o menos de la tarasca y queda derribada. Si la tarasca muere, las criaturas engullidas dejan de estar apresadas y pueden escapar del cadáver gastando 20 pies de movimiento; salen derribadas.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3. Inmediatamente después del turno de otra criatura, la tarasca puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Arremetida. La tarasca se mueve hasta la mitad de su velocidad y realiza un ataque de Garra o Cola.
+
+Movimiento estremecedor. La tarasca se mueve hasta su velocidad. Al final de este movimiento, crea una onda sísmica instantánea en una emanación de 60 pies originada en ella. Las criaturas en esa zona pierden la concentración y, si son Medianas o más pequeñas, quedan derribadas. La tarasca no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+============================================================
+194. TEJÓN GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 357
+Página impresa: 354
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +0 (10)
+Puntos de golpe: 15 (2d8 + 6)
+Velocidad: 30 pies, excavar 10 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 10 (+0); salvación +0
+CON: 17 (+3); salvación +3
+INT: 2 (−4); salvación −4
+SAB: 12 (+1); salvación +1
+CAR: 5 (−3); salvación −3
+
+Habilidades: Percepción +3
+Resistencias: veneno
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 6 (2d4 + 1) de daño perforante.
+
+============================================================
+195. THRI-KREEN MERODEADOR
+============================================================
+Grupo: Monstruosidad
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 309
+Página impresa: 306
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 33 (6d8 + 6)
+Velocidad: 40 pies.
+
+FUE: 12 (+1); salvación +1
+DES: 15 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 8 (−1); salvación −1
+SAB: 12 (+1); salvación +1
+CAR: 7 (−2); salvación −2
+
+Habilidades: Percepción +3, Sigilo +4, Supervivencia +3
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: thri-kreen; telepatía 60 pies
+
+ACCIONES
+Ataque múltiple. El thri-kreen realiza dos ataques, en cualquier combinación de Githka o Chatkcha.
+
+Githka. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 5 (1d8 + 1) de daño cortante más 2 (1d4) de daño de veneno.
+
+Chatkcha. Ataque a distancia: +4 al ataque; alcance 30/120 pies. Impacto: 5 (1d6 + 2) de daño cortante.
+
+ACCIONES BONUS
+Salto. El thri-kreen salta hasta 15 pies gastando 5 pies de movimiento.
+
+============================================================
+196. THRI-KREEN PSIÓNICO
+============================================================
+Grupo: Monstruosidad
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 309
+Página impresa: 306
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +6 (16)
+Puntos de golpe: 149 (23d8 + 46)
+Velocidad: 40 pies, volar 20 pies (flotar).
+
+FUE: 18 (+4); salvación +7
+DES: 15 (+2); salvación +5
+CON: 14 (+2); salvación +5
+INT: 19 (+4); salvación +7
+SAB: 12 (+1); salvación +1
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +4, Sigilo +8
+Resistencias: psíquico
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: thri-kreen; telepatía 120 pies
+
+ACCIONES
+Ataque múltiple. El thri-kreen realiza tres ataques de Lanza psiónica.
+
+Lanza psiónica. Ataque cuerpo a cuerpo o a distancia: +7 al ataque; alcance 10 pies o distancia 120 pies. Impacto: 18 (4d6 + 4) de daño psíquico.
+
+Lanzamiento de conjuros. El thri-kreen lanza uno de los siguientes conjuros, sin componentes y utilizando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: mano de mago (la mano es invisible).
+1/día cada uno: detectar pensamientos, enviar, estática sináptica.
+
+============================================================
+197. TIBURÓN CAZADOR
+============================================================
+Grupo: Bestia
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 366
+Página impresa: 363
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 45 (6d10 + 12)
+Velocidad: 5 pies, nadar 40 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 15 (+2); salvación +2
+INT: 1 (−5); salvación −5
+SAB: 10 (+0); salvación +0
+CAR: 4 (−3); salvación −3
+
+Habilidades: Percepción +2
+Sentidos: visión ciega 60 pies; Percepción pasiva 12
+Idiomas: ninguno
+
+RASGOS
+Respiración acuática. El tiburón solo puede respirar bajo el agua.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +6 al ataque (con ventaja si el objetivo no tiene todos sus puntos de golpe); alcance 5 pies. Impacto: 14 (3d6 + 4) de daño perforante.
