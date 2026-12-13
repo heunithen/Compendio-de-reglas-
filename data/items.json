@@ -1805,7 +1805,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "infrecuente (requiere sintonización) Mientras esta arma esté dentro de tu alcance y tengas sintonización con ella, tú y tus aliados a 9 m o menos de ti obtenéis los siguientes beneficios:"
+    "description": "Arma (sencilla o marcial), infrecuente (requiere sintonización). Mientras esta arma esté dentro de tu alcance y tengas sintonización con ella, tú y tus aliados a 9 m o menos de ti obtenéis los siguientes beneficios:\n\nAlarma. El arma despierta mágicamente a cada sujeto que esté durmiendo de forma normal cuando comience un combate. Este beneficio no despierta a los sujetos que duerman a causa de un sueño inducido mediante magia.\n\nPreparación sobrenatural. Todos los sujetos tienen ventaja en sus tiradas de iniciativa."
   },
   {
     "name": "Arma de plata",
@@ -2797,7 +2797,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "estoque o guja), rara (requiere sintonización) Cuando aciertes a una criatura con un ataque usando esta arma mágica, el objetivo recibirá 2d6 de daño necrótico adicional y deberá superar una tirada de salvación de"
+    "description": "Arma (guja, espadón, espada larga, estoque, cimitarra o espada corta), rara (requiere sintonización). Cuando aciertes a una criatura con un ataque usando esta arma mágica, el objetivo recibirá 2d6 de daño necrótico adicional y deberá superar una tirada de salvación de Constitución con CD 15 o no podrá recuperar puntos de golpe durante 1 hora. El objetivo repetirá la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, terminará el efecto sobre sí mismo."
   },
   {
     "name": "Espada ladrona de vida",
@@ -3293,7 +3293,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Esta arma mágica tiene 3 cargas y recupera 1d3 cargas empleadas cada día, al amanecer. Mientras sostienes el arma, puedes emplear una acción de magia y gastar"
+    "description": "Arma (maza), rara (requiere sintonización). Esta arma mágica tiene 3 cargas y recupera 1d3 cargas empleadas cada día, al amanecer. Mientras sostienes el arma, puedes emplear una acción de magia y gastar 1 carga para liberar una oleada de terror. Cada criatura que elijas a 9 m o menos de ti deberá superar una tirada de salvación de Sabiduría con CD 15 o tendrá el estado de asustada durante 1 minuto. Mientras esté asustada de esta forma, la criatura deberá emplear sus turnos intentando alejarse de ti lo máximo posible y no podrá realizar ataques de oportunidad. En su turno, solo podrá realizar la acción de Correr o intentar escapar de un efecto que le impida moverse. Si no tiene ningún lugar al que moverse, podrá realizar la acción de Esquivar. Al final de cada uno de sus turnos, la criatura repetirá la tirada de salvación y, si tiene éxito, terminará el efecto sobre sí misma."
   },
   {
     "name": "Maza disruptiva",
