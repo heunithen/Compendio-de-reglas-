@@ -1201,7 +1201,7 @@
   },
   {
     "name": "Alimento por día",
-    "type": "Vehículo y transporte",
+    "type": "Equipo",
     "price": "5 pc",
     "weight": "5 kg",
     "source": "Manual del jugador",
@@ -1241,7 +1241,7 @@
   },
   {
     "name": "Estabulado por día",
-    "type": "Vehículo y transporte",
+    "type": "Equipo",
     "price": "5 pp",
     "weight": "—",
     "source": "Manual del jugador",
@@ -1249,27 +1249,27 @@
   },
   {
     "name": "De monta",
-    "type": "Vehículo y transporte",
+    "type": "Equipo",
     "price": "10 po",
     "weight": "12,5 kg",
     "source": "Manual del jugador",
-    "description": "Silla y equipo de montar convencional para controlar y transportar cómodamente a un jinete."
+    "description": "Silla de montar convencional para controlar y transportar cómodamente a un jinete."
   },
   {
     "name": "Exótica",
-    "type": "Vehículo y transporte",
+    "type": "Equipo",
     "price": "60 po",
     "weight": "20 kg",
     "source": "Manual del jugador",
-    "description": "Silla de montar adaptada a una criatura poco común o de anatomía distinta a la de un caballo."
+    "description": "Silla de montar adaptada a una criatura poco común o de anatomía distinta a la de un caballo. Es necesaria para montar criaturas acuáticas o voladoras."
   },
   {
-    "name": "Militar",
-    "type": "Vehículo y transporte",
+    "name": "Silla militar",
+    "type": "Equipo",
     "price": "20 po",
     "weight": "15 kg",
     "source": "Manual del jugador",
-    "description": "Silla de montar reforzada, diseñada para ofrecer estabilidad al jinete durante el combate."
+    "description": "Silla de montar reforzada. Mientras la uses, tendrás ventaja en las pruebas de característica que hagas para evitar caer de tu montura."
   },
   {
     "name": "Trineo",
