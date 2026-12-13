@@ -8003,3 +8003,275 @@ Usos de acciones legendarias: 3. Inmediatamente después del turno de otra criat
 Cuerno arrollador. El unicornio se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad y realiza un ataque de Cuerno radiante.
 
 Escudo resplandeciente. El unicornio elige como objetivo a sí mismo o a una criatura que pueda ver a 60 pies o menos. El objetivo obtiene 10 (3d6) puntos de golpe temporales y su CA aumenta en 2 hasta el final del siguiente turno del unicornio. El unicornio no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+============================================================
+212. VAMPIRO
+============================================================
+Grupo: —
+Desafío: 13 (XP 10,000, or 11,500 in lair; PB +5)
+Página del documento: 320
+Página impresa: 317
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +14 (24)
+Puntos de golpe: 195 (23d8 + 92)
+Velocidad: 40 pies, trepar 40 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 18 (+4); salvación +9
+CON: 18 (+4); salvación +9
+INT: 17 (+3); salvación +3
+SAB: 15 (+2); salvación +7
+CAR: 18 (+4); salvación +9
+
+Habilidades: Percepción +7, Sigilo +9
+Resistencias al daño: necrótico
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 17
+Idiomas: común y otros dos idiomas
+Desafío: 13 (10.000 PX, o 11.500 en guarida; bonificador de competencia +5)
+
+RASGOS
+Resistencia legendaria (3/día, o 4/día en guarida). Si el vampiro falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Escape brumoso. Si el vampiro queda reducido a 0 puntos de golpe fuera de su lugar de descanso, utiliza Cambio de forma para convertirse en niebla (sin gastar acción). Si no puede utilizar Cambio de forma, queda destruido.
+Mientras tenga 0 puntos de golpe en forma de niebla, no puede recuperar su forma de vampiro y debe llegar a su lugar de descanso en un plazo de 2 horas o será destruido. Una vez allí, recupera su forma de vampiro y queda paralizado hasta que recupere algún punto de golpe. Recupera 1 punto de golpe después de permanecer allí durante 1 hora.
+
+Trepar como una araña. El vampiro puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar una prueba de característica.
+
+Debilidad vampírica. El vampiro tiene las siguientes debilidades:
+Prohibición. El vampiro no puede entrar en una vivienda sin la invitación de uno de sus ocupantes.
+Agua corriente. El vampiro recibe 20 puntos de daño de ácido si termina su turno en agua corriente.
+Estaca en el corazón. Si un arma que inflige daño perforante atraviesa el corazón del vampiro mientras está incapacitado en su lugar de descanso, queda paralizado hasta que se retire el arma.
+Luz solar. El vampiro recibe 20 puntos de daño radiante si comienza su turno bajo la luz solar. Mientras está bajo la luz solar, tiene desventaja en las tiradas de ataque y pruebas de característica.
+
+ACCIONES
+Ataque múltiple (solo forma de vampiro). El vampiro realiza dos ataques de Golpe sepulcral y utiliza Mordisco.
+
+Golpe sepulcral (solo forma de vampiro). Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 8 (1d8 + 4) de daño contundente más 7 (2d6) de daño necrótico. Si el objetivo es una criatura Grande o más pequeña, queda agarrado (CD 14 para escapar) por una de las dos manos del vampiro.
+
+Mordisco (solo forma de murciélago o vampiro). Tirada de salvación de Constitución: CD 17, una criatura a 5 pies que esté dispuesta o que tenga la condición agarrado, incapacitado o apresado. Fallo: 6 (1d4 + 4) de daño perforante más 13 (3d8) de daño necrótico. El máximo de puntos de golpe del objetivo se reduce en una cantidad igual al daño necrótico recibido, y el vampiro recupera puntos de golpe por esa misma cantidad. Un humanoide reducido a 0 puntos de golpe por este daño y enterrado después se alza al siguiente ocaso como engendro vampírico bajo el control del vampiro.
+
+ACCIONES ADICIONALES
+Encantar (recarga 5-6). El vampiro lanza el conjuro Hechizar persona sin componentes y utiliza Carisma como característica para lanzar conjuros (CD de salvación 17). La duración es de 24 horas. El objetivo hechizado acepta voluntariamente el Mordisco del vampiro, y el daño de este no termina el conjuro. Cuando el conjuro termina, el objetivo no sabe que el vampiro lo había hechizado.
+
+Cambio de forma. Si el vampiro no está bajo la luz solar ni en agua corriente, cambia de forma y se convierte en un murciélago Diminuto (velocidad 5 pies, volar 30 pies), en una nube de niebla Mediana (velocidad 5 pies, volar 20 pies y flotar), o recupera su forma de vampiro. Todo lo que lleva puesto se transforma con él.
+En forma de murciélago, el vampiro no puede hablar. Sus estadísticas de juego, salvo su tamaño y velocidad, no cambian.
+En forma de niebla, el vampiro no puede realizar acciones, hablar ni manipular objetos. No tiene peso y puede entrar en el espacio de un enemigo y detenerse allí. Puede atravesar un espacio por el que pueda pasar el aire, pero no puede atravesar líquidos. Tiene resistencia a todo el daño, excepto al que recibe de la luz solar.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en guarida). Inmediatamente después del turno de otra criatura, el vampiro puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Embelesar. El vampiro lanza el conjuro Orden sin componentes y utiliza Carisma como característica para lanzar conjuros (CD de salvación 17). No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Golpe inmortal. El vampiro se mueve hasta la mitad de su velocidad y realiza un ataque de Golpe sepulcral.
+
+============================================================
+213. ENGENDRO VAMPÍRICO
+============================================================
+Grupo: —
+Desafío: 5 (XP 1,800; PB +3)
+Página del documento: 318
+Página impresa: 315
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +3 (13)
+Puntos de golpe: 90 (12d8 + 36)
+Velocidad: 30 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 16 (+3); salvación +6
+CON: 16 (+3); salvación +3
+INT: 11 (+0); salvación +0
+SAB: 10 (+0); salvación +3
+CAR: 12 (+1); salvación +1
+
+Habilidades: Percepción +3, Sigilo +6
+Resistencias al daño: necrótico
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: común y otro idioma
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Trepar como una araña. El vampiro puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar una prueba de característica.
+
+Debilidad vampírica. El vampiro tiene las siguientes debilidades:
+Prohibición. El vampiro no puede entrar en una vivienda sin la invitación de uno de sus ocupantes.
+Agua corriente. El vampiro recibe 20 puntos de daño de ácido si termina su turno en agua corriente.
+Estaca en el corazón. El vampiro queda destruido si un arma que inflige daño perforante atraviesa su corazón mientras está incapacitado.
+Luz solar. El vampiro recibe 20 puntos de daño radiante si comienza su turno bajo la luz solar. Mientras está bajo la luz solar, tiene desventaja en las tiradas de ataque y pruebas de característica.
+
+ACCIONES
+Ataque múltiple. El vampiro realiza dos ataques de Garra y utiliza Mordisco.
+
+Garra. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 8 (2d4 + 3) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, queda agarrado (CD 13 para escapar) por una de las dos garras.
+
+Mordisco. Tirada de salvación de Constitución: CD 14, una criatura a 5 pies que esté dispuesta o que tenga la condición agarrado, incapacitado o apresado. Fallo: 5 (1d4 + 3) de daño perforante más 10 (3d6) de daño necrótico. El máximo de puntos de golpe del objetivo se reduce en una cantidad igual al daño necrótico recibido, y el vampiro recupera puntos de golpe por esa misma cantidad.
+
+ACCIONES ADICIONALES
+Agilidad inmortal. El vampiro realiza la acción Correr o Destrabarse.
+
+============================================================
+214. MARCHITA ENREDADERA
+============================================================
+Grupo: —
+Desafío: 1/2 (XP 100; PB +2)
+Página del documento: 47
+Página impresa: 44
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: -1 (9)
+Puntos de golpe: 19 (3d8 + 6)
+Velocidad: 20 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 8 (-1); salvación -1
+CON: 14 (+2); salvación +2
+INT: 5 (-3); salvación -3
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Habilidades: Sigilo +1
+Inmunidades a estados: ensordecido
+Sentidos: sentido ciego 60 pies; Percepción pasiva 10
+Idiomas: común
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Enredadera constrictora. Ataque cuerpo a cuerpo: +4 al ataque; alcance 10 pies. Impacto: 6 (1d8 + 2) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, queda agarrado (CD 12 para escapar). Mientras el agarre no termine, el objetivo recibe 4 (1d8) de daño contundente al comienzo de cada uno de sus turnos, y la marchita no puede realizar ataques de Enredadera constrictora.
+
+Plantas enmarañadoras (recarga 5-6). La marchita lanza el conjuro Enmarañar, utilizando Constitución como característica para lanzar conjuros (CD de salvación 12).
+
+============================================================
+215. HONGO VIOLETA
+============================================================
+Grupo: —
+Desafío: 1/4 (XP 50; PB +2)
+Página del documento: 129
+Página impresa: 126
+
+ESTADÍSTICAS
+Clase de Armadura: 5
+Iniciativa: -5 (5)
+Puntos de golpe: 18 (4d8)
+Velocidad: 5 pies.
+
+FUE: 3 (-4); salvación -4
+DES: 1 (-5); salvación -5
+CON: 10 (+0); salvación +0
+INT: 1 (-5); salvación -5
+SAB: 3 (-4); salvación -4
+CAR: 1 (-5); salvación -5
+
+Inmunidades a estados: cegado, hechizado, ensordecido, asustado
+Sentidos: sentido ciego 30 pies; Percepción pasiva 6
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El hongo realiza dos ataques de Toque putrefacto.
+
+Toque putrefacto. Ataque cuerpo a cuerpo: +2 al ataque; alcance 10 pies. Impacto: 4 (1d8) de daño necrótico.
+
+============================================================
+216. VROCK
+============================================================
+Grupo: —
+Desafío: 6 (XP 2,300; PB +3)
+Página del documento: 322
+Página impresa: 319
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 152 (16d10 + 64)
+Velocidad: 40 pies, volar 60 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 15 (+2); salvación +5
+CON: 18 (+4); salvación +4
+INT: 8 (-1); salvación -1
+SAB: 13 (+1); salvación +4
+CAR: 8 (-1); salvación +2
+
+Resistencias al daño: frío, fuego, relámpago
+Inmunidades al daño: veneno
+Inmunidades a estados: envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 11
+Idiomas: abisal; telepatía 120 pies
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+RASGOS
+Restauración demoníaca. Si el vrock muere fuera del Abismo, su cuerpo se disuelve en icor y obtiene instantáneamente un cuerpo nuevo, resucitando con todos sus puntos de golpe en algún lugar del Abismo.
+
+Resistencia mágica. El vrock tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El vrock realiza dos ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño perforante más 10 (3d6) de daño de veneno.
+
+Esporas (recarga 6). Tirada de salvación de Constitución: CD 15, cada criatura en un aura de 20 pies que se origina en el vrock. Fallo: el objetivo queda envenenado y repite la tirada de salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Mientras está envenenado, el objetivo recibe 5 (1d10) de daño de veneno al comienzo de cada uno de sus turnos. Vaciar un frasco de agua bendita sobre el objetivo termina el efecto antes de tiempo.
+
+Chillido aturdidor (1/día). Tirada de salvación de Constitución: CD 15, cada criatura en un aura de 20 pies que se origina en el vrock (los demonios tienen éxito automáticamente). Fallo: 10 (3d6) de daño de trueno y el objetivo queda aturdido hasta el final del siguiente turno del vrock.
+
+============================================================
+217. CABALLO DE GUERRA
+============================================================
+Grupo: —
+Desafío: 1/2 (XP 100; PB +2)
+Página del documento: 376
+Página impresa: 373
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 19 (3d10 + 3)
+Velocidad: 60 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 12 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +3
+CAR: 7 (-2); salvación -2
+
+Sentidos: Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Cascos. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 9 (2d4 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña y el caballo se movió al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, el objetivo recibe 5 (2d4) de daño contundente adicional y queda tumbado.
+
+============================================================
+218. ESQUELETO DE CABALLO DE GUERRA
+============================================================
+Grupo: —
+Desafío: 1/2 (XP 100; PB +2)
+Página del documento: 285
+Página impresa: 282
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 22 (3d10 + 6)
+Velocidad: 60 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 12 (+1); salvación +1
+CON: 15 (+2); salvación +2
+INT: 2 (-4); salvación -4
+SAB: 8 (-1); salvación -1
+CAR: 5 (-3); salvación -3
+
+Vulnerabilidades al daño: contundente
+Inmunidades al daño: veneno
+Inmunidades a estados: agotamiento, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Cascos. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 7 (1d6 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña y el esqueleto se movió al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, el objetivo queda tumbado.
