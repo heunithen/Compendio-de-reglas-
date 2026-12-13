@@ -600,7 +600,7 @@ window.addEventListener('resize',()=>{
 },{passive:true});
 requestAnimationFrame(()=>{
  measureCarousel();
- carousel.scrollLeft+=carouselCenters[cardCount]-carouselCenters[0]-(carousel.clientWidth/2-carouselCenters[0]);
+ carousel.scrollLeft=carouselCenters[cardCount]-carousel.clientWidth/2;
  scheduleCarouselUpdate();
  loadCardCovers();
 });
