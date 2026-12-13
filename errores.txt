@@ -1509,3 +1509,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Venenos añadidos: Aceite de Taggit, Aguijón de Lolth, Esencia de éter, Lágrimas de medianoche, Letargo, Malicia, Moco de carroñero reptante, Ponzoña de serpiente, Sangre de asesino, Suero de la verdad, Tintura pálida, Vapores de Othur quemado, Veneno de guiverno y Veneno de gusano púrpura.
 - Fuente: Guía del Dungeon Master 2024, capítulo 3, “Venenos de ejemplo”, páginas PDF 103–104 (impresas 102–103).
 - Los venenos de ejemplo se añadieron como fichas de equipo consumible de tipo Veneno. No se modificó la ficha preexistente de Veneno básico del Manual del jugador.
+
+
+[RESUELTO] O56. Vehículos acuáticos y aéreos ausentes
+- Se añadieron los siete vehículos de la tabla del Manual del Jugador 2024 a data/items.json y data/rules.json.
+- Vehículos: Aeronave, Barcaza, Bote de remos, Drakkar, Galera, Navío de guerra y Velero.
+- Cada ficha incluye velocidad, tripulación, pasajeros, cargamento, CA, PG, umbral de daño y precio. El bote de remos también indica su peso de 50 kg.
+- Se conservaron las unidades métricas de la edición española.
+- Fuente de contraste: documento oficial SRD 5.2.1 en español, tabla “Vehículos acuáticos y aéreos”, sección Equipo. La tabla reproduce las estadísticas del Manual del Jugador 2024. urlSRD 5.2.1 en españolturn836528search16
