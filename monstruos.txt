@@ -7033,7 +7033,7 @@ CAR: 20 (+5); salvación +5
 
 Resistencias: contundente, perforante y cortante
 Inmunidades al daño: necrótico, veneno y psíquico
-Inmunidades a estados: asustado, aturdido, hechizado, incapacitado? NO; ensordecido, exhausto, paralizado, petrificado, envenenado, derribado
+Inmunidades a estados: hechizado, ensordecido, agotamiento, asustado, paralizado, petrificado, envenenado, derribado y aturdido
 Sentidos: visión verdadera 120 pies; Percepción pasiva 13
 Idiomas: ninguno
 
