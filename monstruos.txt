@@ -6213,13 +6213,297 @@ Consumir vida. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 
 
 
 ============================================================
+165. SAPO GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1 (XP 200; PB +2)
+Página del documento: 363
+Página impresa: 360
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 39 (6d10 + 6)
+Velocidad: 30 pies, nado 30 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 13 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El sapo puede respirar aire y agua.
+
+Salto sin carrera. El salto de longitud del sapo puede alcanzar 20 pies y el salto de altura 10 pies, con o sin carrerilla.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante más 5 (2d4) de daño de veneno. Si el objetivo es una criatura Mediana o más pequeña, queda agarrada (CD 12 para escapar).
+
+Engullir. El sapo engulle a un objetivo Mediano o más pequeño al que esté agarrando. Mientras esté engullido, el objetivo deja de estar agarrado, pero queda cegado y apresado, y tiene cobertura completa contra ataques y otros efectos externos. Además, recibe 10 (3d6) de daño de ácido al final de cada turno del sapo. El sapo solo puede tener un objetivo engullido a la vez y no puede usar Mordisco mientras lo tenga engullido. Si el sapo muere, la criatura deja de estar apresada y puede escapar del cadáver gastando 5 pies de movimiento; sale derribada.
+
+============================================================
+166. BATIDOR
+============================================================
+Grupo: Humanoide
+Desafío: 1/2 (XP 100; PB +2)
+Página del documento: 273
+Página impresa: 270
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 16 (3d8 + 3)
+Velocidad: 30 pies.
+
+FUE: 11 (+0); salvación +0
+DES: 14 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 11 (+0); salvación +0
+SAB: 13 (+1); salvación +1
+CAR: 11 (+0); salvación +0
+
+Habilidades: Naturaleza +4, Percepción +5, Sigilo +6, Supervivencia +5
+Equipamiento: armadura de cuero, arco largo, espada corta
+Sentidos: Percepción pasiva 15
+Idiomas: común y otro idioma
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El batidor realiza dos ataques con su espada corta o su arco largo, en cualquier combinación.
+
+Espada corta. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante.
+
+Arco largo. Ataque a distancia: +4 al ataque; alcance 150/600 pies. Impacto: 6 (1d8 + 2) de daño perforante.
+
+============================================================
+167. BATIDOR CAPITÁN
+============================================================
+Grupo: Humanoide
+Desafío: 3 (XP 700; PB +2)
+Página del documento: 273
+Página impresa: 270
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +5 (15)
+Puntos de golpe: 66 (12d8 + 12)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 11 (+0); salvación +0
+DES: 16 (+3); salvación +5
+CON: 12 (+1); salvación +1
+INT: 14 (+2); salvación +4
+SAB: 15 (+2); salvación +2
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +6, Sigilo +7, Supervivencia +6
+Equipamiento: arco largo, espada corta, armadura de cuero tachonado
+Sentidos: Percepción pasiva 16
+Idiomas: común y otro idioma
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El batidor realiza dos ataques con su espada corta o su arco largo, en cualquier combinación.
+
+Espada corta. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño perforante más 10 (3d6) de daño perforante si el ataque se realizó con ventaja.
+
+Arco largo. Ataque a distancia: +5 al ataque; alcance 150/600 pies. Impacto: 7 (1d8 + 3) de daño perforante más 10 (3d6) de daño perforante si el ataque se realizó con ventaja.
+
+ACCIONES BONUS
+Apuntar. El batidor tiene ventaja en la siguiente tirada de ataque que realice durante el turno actual.
+
+REACCIONES
+Esquiva asombrosa. Desencadenante: una tirada de ataque impacta al batidor. Respuesta: el batidor reduce a la mitad el daño recibido de ese ataque, redondeando hacia abajo.
+
+============================================================
+168. RENACUAJO SLAAD
+============================================================
+Grupo: Aberración
+Desafío: 1/8 (XP 25; PB +2)
+Página del documento: 287
+Página impresa: 284
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 7 (3d4)
+Velocidad: 30 pies, excavar 10 pies.
+
+FUE: 7 (-2); salvación -2
+DES: 15 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 3 (-4); salvación -4
+SAB: 5 (-3); salvación -3
+CAR: 3 (-4); salvación -4
+
+Habilidades: Sigilo +4
+Resistencias: ácido, frío, fuego, relámpago, trueno
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 7
+Idiomas: entiende slaad, pero no puede hablar
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+RASGOS
+Resistencia mágica. El slaad tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante.
+
+============================================================
+169. ESFINGE DEL CONOCIMIENTO
+============================================================
+Grupo: Celestial
+Desafío: 11 (XP 7,200, or 8,400 in lair; PB +4)
+Página del documento: 296
+Página impresa: 293
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +10 (20)
+Puntos de golpe: 170 (20d10 + 60)
+Velocidad: 40 pies, vuelo 60 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 15 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 18 (+4); salvación +4
+SAB: 18 (+4); salvación +4
+CAR: 18 (+4); salvación +4
+
+Habilidades: Arcanos +12, Historia +12, Percepción +8, Religión +12
+Resistencias: necrótico, radiante
+Inmunidades: psíquico; hechizado, asustado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 18
+Idiomas: celestial, común
+Desafío: 11 (7.200 PX, o 8.400 en la guarida; bonificador de competencia +4)
+
+RASGOS
+Inescrutable. La magia no puede observar a la esfinge a distancia ni detectar sus pensamientos sin su permiso. Las pruebas de Sabiduría (Perspicacia) para determinar sus intenciones o sinceridad se realizan con desventaja.
+
+Resistencia legendaria (3/día, o 4/día en la guarida). Si la esfinge falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. La esfinge realiza tres ataques con sus garras.
+
+Garra. Ataque cuerpo a cuerpo: +8 al ataque; alcance 5 pies. Impacto: 14 (3d6 + 4) de daño cortante.
+
+Rugido desgarramentes (recarga 5–6). Salvación de Sabiduría CD 16; cada enemigo en una emanación de 300 pies originada en la esfinge. Fallo: 35 (10d6) de daño psíquico y el objetivo queda incapacitado hasta el comienzo del siguiente turno de la esfinge.
+
+Lanzamiento de conjuros. La esfinge lanza uno de los siguientes conjuros sin componentes materiales, utilizando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 16):
+A voluntad: detectar magia, identificar, mano de mago, ilusión menor, prestidigitación.
+1/día cada uno: disipar magia, conocer las leyendas, localizar objeto, desplazamiento entre planos, levantar maldición, don de lenguas.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en la guarida). Inmediatamente después del turno de otra criatura, la esfinge puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos al principio de cada uno de sus turnos.
+
+Merodeo arcano. La esfinge se teletransporta hasta 30 pies a un espacio desocupado que pueda ver y realiza un ataque con sus garras.
+
+Peso de los años. Salvación de Constitución CD 16; una criatura que la esfinge pueda ver a 120 pies o menos. Fallo: el objetivo gana 1 nivel de cansancio. Mientras tenga al menos un nivel de cansancio, parece 3d10 años más viejo. Tanto si tiene éxito como si falla, la esfinge no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+============================================================
+170. ESFINGE DEL VALOR
+============================================================
+Grupo: Celestial
+Desafío: 17 (XP 18,000, or 20,000 in lair; PB +6)
+Página del documento: 297
+Página impresa: 294
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +12 (22)
+Puntos de golpe: 199 (19d10 + 95)
+Velocidad: 40 pies, vuelo 60 pies.
+
+FUE: 22 (+6); salvación +6
+DES: 10 (+0); salvación +6
+CON: 20 (+5); salvación +11
+INT: 16 (+3); salvación +9
+SAB: 23 (+6); salvación +12
+CAR: 18 (+4); salvación +4
+
+Habilidades: Arcanos +9, Percepción +12, Religión +15
+Resistencias: necrótico, radiante
+Inmunidades: psíquico; hechizado, asustado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 22
+Idiomas: celestial, común
+Desafío: 17 (18.000 PX, o 20.000 en la guarida; bonificador de competencia +6)
+
+RASGOS
+Inescrutable. La magia no puede observar a la esfinge a distancia ni detectar sus pensamientos sin su permiso. Las pruebas de Sabiduría (Perspicacia) para determinar sus intenciones o sinceridad se realizan con desventaja.
+
+Resistencia legendaria (3/día, o 4/día en la guarida). Si la esfinge falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. La esfinge realiza dos ataques con sus garras y utiliza Rugido.
+
+Garra. Ataque cuerpo a cuerpo: +12 al ataque; alcance 5 pies. Impacto: 20 (4d6 + 6) de daño cortante.
+
+Rugido (3/día). La esfinge emite un rugido mágico. Cada vez que ruge, el efecto es distinto; la secuencia se reinicia cuando termina un descanso largo.
+Primer rugido. Salvación de Sabiduría CD 20; cada enemigo en una emanación de 500 pies originada en la esfinge. Fallo: el objetivo queda asustado durante 1 minuto.
+Segundo rugido. Salvación de Sabiduría CD 20; cada enemigo en una emanación de 500 pies originada en la esfinge. Fallo: el objetivo queda paralizado y repite la salvación al final de cada uno de sus turnos; si tiene éxito, termina el efecto. Después de 1 minuto, tiene éxito automáticamente.
+Tercer rugido. Salvación de Constitución CD 20; cada enemigo en una emanación de 500 pies originada en la esfinge. Fallo: 44 (8d10) de daño de trueno y el objetivo queda derribado. Éxito: mitad del daño.
+
+Lanzamiento de conjuros. La esfinge lanza uno de los siguientes conjuros sin componentes materiales, utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 20):
+A voluntad: detectar el bien y el mal, taumaturgia.
+1/día cada uno: detectar magia, disipar magia, restablecimiento mayor, festín de héroes, zona de la verdad.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en la guarida). Inmediatamente después del turno de otra criatura, la esfinge puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos al principio de cada uno de sus turnos.
+
+Merodeo arcano. La esfinge se teletransporta hasta 30 pies a un espacio desocupado que pueda ver y realiza un ataque con sus garras.
+
+Peso de los años. Salvación de Constitución CD 16; una criatura que la esfinge pueda ver a 120 pies o menos. Fallo: el objetivo gana 1 nivel de cansancio. Mientras tenga al menos un nivel de cansancio, parece 3d10 años más viejo. Tanto si tiene éxito como si falla, la esfinge no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+============================================================
+171. ESFINGE DE LAS MARAVILLAS
+============================================================
+Grupo: Celestial
+Desafío: 1 (XP 200; PB +2)
+Página del documento: 294
+Página impresa: 291
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 24 (7d4 + 7)
+Velocidad: 20 pies, vuelo 40 pies.
+
+FUE: 6 (-2); salvación -2
+DES: 17 (+3); salvación +3
+CON: 13 (+1); salvación +1
+INT: 15 (+2); salvación +2
+SAB: 12 (+1); salvación +1
+CAR: 11 (+0); salvación +0
+
+Habilidades: Arcanos +4, Religión +4, Sigilo +5
+Resistencias: necrótico, psíquico, radiante
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: celestial, común
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Resistencia mágica. La esfinge tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Desgarro. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño cortante más 7 (2d6) de daño radiante.
+
+REACCIONES
+Arranque de ingenio (2/día). Desencadenante: la esfinge u otra criatura a 30 pies o menos realiza una prueba de característica o una tirada de salvación. Respuesta: la esfinge suma 2 a la tirada.
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con el catálogo español de AideDD para D&D 5.5 (2024).
 - Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
-- Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
-- Avance: 164 de 503 monstruos incorporados (32,6 %).
+- Salamandra maestra infernal y varios monstruos de la serie de sectarios tienen página española, pero algunas fichas individuales solo muestran nombres de acciones sin sus descripciones completas; permanecen pendientes y no se cuentan en el avance.
+- Espantapájaros y Saga de los mares también permanecen pendientes de incorporación.
+- Avance: 171 de 503 monstruos incorporados (34,0 %).
 - En una tanda anterior se añadieron: Quaggoth, Quaggoth thonot, Quasit, Rakshasa, Rata, Cuervo, Cría de dragón rojo, Tiburón de arrecife, Remorhaz, Rinoceronte, Caballo de monta, Roc, Lacero y Monstruo oxidante.
-- En esta tanda se incorporaron: tigre dientes de sable, sahuagin barón, sahuagin sacerdote, sahuagin guerrero, salamandra, salamandra serpiente de fuego, sátiro, sátiro gran vividor, escorpión, caballito de mar, sombra, demonio de las sombras, dragón sombrío, guardián escudo, hongo chillón, dragón de plata cría, esqueleto, mephit de humo, solar, espectador y espectro.
-- Siguiente monstruo pendiente en orden alfabético: Salamandra maestra infernal (Salamander Inferno Master); AideDD muestra la ficha en inglés y francés, pero no una ficha española.
+- En esta tanda se incorporaron: sapo gigante, batidor, batidor capitán, renacuajo slaad, esfinge del conocimiento, esfinge del valor y esfinge de las maravillas.
+- Siguiente bloque de pendientes revisado: Salamandra maestra infernal, sectarios aberrante/de la muerte/elemental/fanático/hierofante/infernal, espantapájaros, saga de los mares, esfinge de los secretos y otros monstruos aún no incorporados.
