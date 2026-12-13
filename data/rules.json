@@ -5518,5 +5518,13 @@
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
     "pdfPage": 329,
     "printedPage": 328
+  },
+  {
+    "name": "Reliquias — objetos muy raros",
+    "category": "General",
+    "description": "Tabla de selección aleatoria de objetos mágicos muy raros del tema Reliquias. Tira 1d100 y consulta el resultado:\n\n01–05: Armadura +2.\n06–10: Vela de invocación.\n11–15: Caldero de renacimiento.\n16–20: Bastón lanzaconjuro (conjuro de nivel 4 o 5).\n21–25: Cuerno del Valhalla (bronce).\n26–30: Piedra Ioun (perspicacia).\n31–35: Manual de la salud corporal.\n36–43: Poción de curación suprema.\n44–50: Poción de vitalidad.\n51–55: Vara de la alerta.\n56–65: Pergamino de conjuro (nivel 6, 7 u 8).\n66–70: Tablero espiritual.\n71–75: Bastón de fuego.\n76–80: Bastón de escarcha.\n81–85: Bastón de impacto.\n86–90: Bastón de truenos y relámpagos.\n91–95: Tomo de entendimiento.\n96–00: Varita del mago de guerra +3.\n\nLa tabla contiene 18 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los resultados se han cotejado con items.json. Las variantes de armadura, bastón lanzaconjuro, cuerno del Valhalla, piedra Ioun, pergamino de conjuro y varita del mago de guerra se vinculan a fichas generales del catálogo. No se encontró ficha para «Tablero espiritual» (Spirit Board), que queda identificado como ausencia real; no se ha creado una ficha ni se ha inventado su descripción.",
+    "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
+    "pdfPage": 329,
+    "printedPage": 328
   }
 ]
