@@ -1884,3 +1884,10 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La tabla cubre los valores 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - Restan tres tablas de Armamentos, cinco de Implementos y cinco de Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Armaments Tables»; Roll20 Compendium, «Armaments Tables».
+
+[RESUELTO PARCIALMENTE — O64: ARMAMENTOS, OBJETOS RAROS]
+- Se incorporó en rules.json la tabla completa «Armamentos — objetos raros», con sus 36 intervalos 1d100 (01–00), contrastados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Armaments Tables».
+- Cruce con items.json (592 fichas): los 36 resultados tienen correspondencia en el catálogo. Las variantes se vinculan a fichas generales existentes: munición y armas con bonificador, armadura y escudo con bonificador, armadura/arma lanzaconjuros por nivel, cinturón y poción de fuerza de gigante por tipo, cuerno del Valhalla por material, piedra Ioun y vendas de poder sin armas. No se detectaron ausencias reales.
+- La tabla cubre los valores 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- Restan dos tablas de Armamentos, cinco de Implementos y cinco de Reliquias. O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Armaments Tables»; Roll20 Compendium, «Armaments Tables».
