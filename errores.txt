@@ -1595,3 +1595,20 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se verificaron CA, puntos de golpe, ataques o salvaciones, alcance, daño, acciones necesarias para operar, tripulación y cobertura cuando corresponde. Los textos actuales conservan esos datos; no se confirma una omisión nueva en esta tanda.
 - Vehículo lanzallamas ya está cubierto por O53 y las doce fichas corregidas en la tanda anterior por O51 no generan hallazgos adicionales.
 - Referencia: Guía del Dungeon Master 2024, capítulo 3, «Equipo de asedio», páginas PDF 71–72.
+
+
+[CONFIRMADO] O61. Faltan reglas generales para el uso, gestión y fabricación de objetos mágicos
+- Se cotejó el bloque «Objetos mágicos» del capítulo 7 de la Guía del Dungeon Master 2024 con las 782 entradas de data/rules.json. Las fichas individuales de objetos están en el catálogo, pero faltan reglas generales importantes que afectan a su uso y gestión.
+- No se encontraron entradas para estas reglas y tablas del manual:
+  • Categorías de objetos mágicos: reglas generales para anillos, armaduras, armas, bastones, objetos maravillosos, pergaminos, pociones, varas y varitas.
+  • Reglas adicionales de sintonización: requisitos de clase y de lanzador de conjuros, objetos creados para criaturas concretas, anatomía inusual y objetos emparejados.
+  • Reglas de pergaminos y pociones: uso de pergaminos, activación por lectura, consumición; beber o administrar una poción requiere una acción adicional; mezcla de pociones y tabla «Miscibilidad de pociones» (1d100).
+  • Rareza y valor de objetos mágicos: tabla de valores (común 100 po, infrecuente 400 po, raro 4000 po, muy raro 40 000 po, legendario 200 000 po, artefacto incalculable) y regla de reducción a la mitad para consumibles, con la excepción indicada para pergaminos de conjuro.
+  • Reglas adicionales de activación: acción de magia como forma habitual de activación, palabras de activación y objetos consumibles.
+  • Reglas sobre maldiciones y resistencia: las maldiciones no suelen revelarse mediante identificación; no se puede terminar voluntariamente la sintonización mientras persista la maldición; resistencia al daño de la mayoría de objetos mágicos e inmunidad de los artefactos, salvo métodos especiales de destrucción.
+  • Fabricación de objetos mágicos: competencia en Conocimiento arcano, herramientas necesarias por categoría, preparación de conjuros, tiempo y coste según rareza, jornada de 8 horas, ayudantes y disponibilidad de materias primas.
+  • Gestión de tesoros mágicos: tabla de objetos concedidos según nivel, criterios de distribución, exceso de objetos en aventuras y tabla de rareza aleatoria según nivel del grupo.
+  • Reglas para lanzar conjuros desde objetos, cargas y recarga al siguiente amanecer.
+- Se verificó también que no existen entradas generales para «Objetos mágicos», «Fabricar objetos mágicos», «Miscibilidad de pociones», «Tiempo y precio de fabricación de objetos mágicos» ni «Rareza y valor de objetos mágicos». Los resultados encontrados para «cargas» y «siguiente amanecer» corresponden a descripciones de objetos individuales, no a las reglas generales.
+- Referencia: Guía del Dungeon Master 2024, capítulo 7, páginas PDF 217–222 (impresas 216–221).
+- Estado: omisión estructural confirmada en rules.json. Pendiente de incorporar las reglas generales y tablas; no se modificaron los JSON.
