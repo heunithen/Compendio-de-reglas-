@@ -1082,19 +1082,19 @@
   {
     "name": "Caballo de guerra",
     "category": "Equipo",
-    "description": "Caballo robusto y entrenado para soportar el combate, transportar a un jinete equipado y mantener la calma ante el peligro.\n\nTipo: Montura\nPrecio: 400 po\nPeso: —",
+    "description": "Caballo robusto y entrenado para soportar el combate, transportar a un jinete equipado y mantener la calma ante el peligro.\n\nCapacidad de carga: 270 kg.\n\nTipo: Montura\nPrecio: 400 po\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Caballo de monta",
     "category": "Equipo",
-    "description": "Caballo criado y entrenado para transportar jinetes durante los desplazamientos.\n\nTipo: Montura\nPrecio: 75 po\nPeso: —",
+    "description": "Caballo criado y entrenado para transportar jinetes durante los desplazamientos.\n\nCapacidad de carga: 240 kg.\n\nTipo: Montura\nPrecio: 75 po\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Caballo de tiro",
     "category": "Equipo",
-    "description": "Caballo fuerte utilizado para arrastrar vehículos y cargas pesadas.\n\nTipo: Montura\nPrecio: 50 po\nPeso: —",
+    "description": "Caballo fuerte utilizado para arrastrar vehículos y cargas pesadas.\n\nCapacidad de carga: 270 kg.\n\nTipo: Montura\nPrecio: 50 po\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -1134,7 +1134,7 @@
   {
     "name": "Camello",
     "category": "Equipo",
-    "description": "Animal de monta y carga adaptado a recorrer largas distancias en regiones áridas.\n\nTipo: Montura\nPrecio: 50 po\nPeso: —",
+    "description": "Animal de monta y carga adaptado a recorrer largas distancias en regiones áridas.\n\nCapacidad de carga: 225 kg.\n\nTipo: Montura\nPrecio: 50 po\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -1908,7 +1908,7 @@
   {
     "name": "Elefante",
     "category": "Equipo",
-    "description": "Animal enorme y poderoso que puede transportar criaturas y cargas, además de servir como montura imponente.\n\nTipo: Montura\nPrecio: 200 po\nPeso: —",
+    "description": "Animal enorme y poderoso que puede transportar criaturas y cargas, además de servir como montura imponente.\n\nCapacidad de carga: 660 kg.\n\nTipo: Montura\nPrecio: 200 po\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -3098,7 +3098,7 @@
   {
     "name": "Mastín",
     "category": "Equipo",
-    "description": "Perro grande y robusto, capaz de acompañar a sus dueños, vigilar y proteger.\n\nTipo: Montura\nPrecio: 25 po\nPeso: —",
+    "description": "Perro grande y robusto, capaz de acompañar a sus dueños, vigilar y proteger.\n\nCapacidad de carga: 97,5 kg.\n\nTipo: Montura\nPrecio: 25 po\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -3204,7 +3204,7 @@
   {
     "name": "Mula",
     "category": "Equipo",
-    "description": "Animal resistente de carga, adecuado para transportar equipo por caminos difíciles.\n\nTipo: Montura\nPrecio: 8 po\nPeso: —",
+    "description": "Animal resistente de carga, adecuado para transportar equipo por caminos difíciles.\n\nCapacidad de carga: 210 kg.\n\nTipo: Montura\nPrecio: 8 po\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -3860,7 +3860,7 @@
   {
     "name": "Poni",
     "category": "Equipo",
-    "description": "Caballo pequeño que puede servir como montura para criaturas de tamaño apropiado o como animal de carga.\n\nTipo: Montura\nPrecio: 30 po\nPeso: —",
+    "description": "Caballo pequeño que puede servir como montura para criaturas de tamaño apropiado o como animal de carga.\n\nCapacidad de carga: 112,5 kg.\n\nTipo: Montura\nPrecio: 30 po\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -5202,5 +5202,11 @@
     "category": "Equipo",
     "description": "Los explosivos que no indican precio no suelen estar disponibles para su compra. Si el Dungeon Master permite adquirirlos, se consideran objetos mágicos raros.\n\nDinamita. Puedes atar dos o más barras juntas; hacerlo requiere 1 minuto. Cada barra adicional aumenta el daño de la explosión en 1d6 y su radio en 1,5 m. El daño máximo es 10d6 y el radio máximo es 6 m. También puedes instalar una mecha más larga; hacerlo requiere 1 minuto y permite establecer un retraso, por ejemplo de 1 o 10 minutos.\n\nGranadas y lanzagranadas. Arrojar una granada o utilizar un lanzagranadas para propulsarla requiere una acción. La granada produce su efecto en el punto de impacto.",
     "source": "Guía del Dungeon Master 2024"
+  },
+  {
+    "name": "Capacidad de carga, animales de tiro y bardas",
+    "category": "Equipo",
+    "description": "Capacidad de carga. La capacidad de carga de una criatura es el peso que puede transportar. Un animal de tiro puede arrastrar un peso total de hasta cinco veces su capacidad de carga, incluido el peso del vehículo. Si varios animales tiran del mismo vehículo, se suman sus capacidades.\n\nBardas. La armadura diseñada para un animal cuesta cuatro veces lo que cuesta una armadura equivalente para humanoides y pesa el doble.",
+    "source": "Manual del Jugador 2024"
   }
 ]
