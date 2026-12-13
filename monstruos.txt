@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 89 de 503 monstruos comprobados y traducidos (17,7 %).
+Avance: 91 de 503 monstruos incorporados (18,1 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
