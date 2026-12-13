@@ -268,6 +268,7 @@ function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function getClassAndLevel(x){const d=x.description||'';const cm=d.match(/Clase:\s*([^\n]+)/i),lm=d.match(/Nivel:\s*(\d+)/i);return {className:cm?.[1]?.trim()||'',level:lm?Number(lm[1]):null};}
 function categoryRecords(id){
  if(id==='all')return Object.entries(catalogs).flatMap(([key,arr])=>arr.map(x=>({...x,_section:key})));
+ if(id==='combat')return (catalogs.general||[]).filter(x=>x.category==='Reglas de combate').map(x=>({...x,_section:'general'}));
  return (catalogs[id]||[]).map(x=>({...x,_section:id}));
 }
 function traitClass(x){return getClassAndLevel(x).className;}
@@ -288,7 +289,7 @@ function buildFilters(list){
  if(category==='general'){
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
   addGroup('ruleType','Tipo',['Reglas generales','Reglas de combate']);
- }else if(category==='combat){
+ }else if(category==='combat'){
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
  }else if(category==='traits'){
   addGroup('class','Clase',uniqueSorted(list.map(traitClass)));
