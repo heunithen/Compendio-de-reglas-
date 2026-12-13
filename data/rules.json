@@ -2112,7 +2112,7 @@
   {
     "name": "Espada de la respuesta",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: —\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
+    "description": "Arma (espada larga), legendaria (requiere sintonización)\n\nArma (espada larga), legendaria (requiere sintonización)\nRecibes un bonificador de +3 a las tiradas de ataque y de\ndaño que hagas con esta espada. Además, mientras la\nempuñes, puedes usar una reacción para hacer un ataque\ncuerpo a cuerpo con ella contra cualquier criatura dentro\nde tu alcance que te inflija daño. Tienes ventaja en esa\ntirada de ataque y cualquier daño realizado con este\nataque especial ignora las inmunidades o resistencias\n\nque pudiera tener el objetivo a ese tipo de daño.\n\nTipo: Arma\nPrecio: —\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2468,7 +2468,7 @@
   {
     "name": "Hacha berserker",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: —\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
+    "description": "Arma (alabarda, hacha a dos manos o hacha de guerra), rara (requiere sintonización)\n\nRecibes un bonificador de +1 a las tiradas de ataque y de\n\ndaño que hagas con esta arma mágica. Además, mientras\n\ntengas sintonización con ella, tus puntos de golpe máximos aumentan en 1 por cada nivel que hayas alcanzado.\nMaldición. Esta arma está maldita y, al sintonizarte\n\ncon ella, te afectará la maldición. Mientras sufras la maldición, no querrás deshacerte voluntariamente del arma\n\ny la mantendrás siempre a tu alcance. También tendrás\n\ndesventaja en las tiradas de ataque con otras armas.\n\nSiempre que otra criatura te haga daño, si tienes el\narma en tu posesión, deberás superar una tirada de salvación de Sabiduría con CD 15 o sucumbirás a una furia\nberserk. Este estado termina cuando comiences tu turno\ny no haya criaturas que puedas ver u oír a 18 m o menos\nde ti.\n\nMientras estés bajo los efectos de la furia berserk,\nconsiderarás a la criatura más cercana a ti que puedas\nver u oír como tu enemigo. Si hay varias criaturas posibles, elige una al azar. Durante cada uno de tus turnos,\ndebes acercarte todo lo posible a la criatura y emplear\nla acción de atacar contra ella. Si no puedes acercarte lo\nsuficiente a la criatura como para atacarla con el arma,\ntu turno termina cuando hayas gastado todo tu movimiento disponible. Si la criatura muere o dejas de verla\nu oírla, la siguiente criatura más cercana que puedas\nver u oír será tu nuevo objetivo.\n\nTipo: Arma\nPrecio: —\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
