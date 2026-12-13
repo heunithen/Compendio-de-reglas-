@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 15 de 503 monstruos comprobados y traducidos (3,0 %).
+Avance: 14 de 503 monstruos comprobados y traducidos (2,8 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -725,8 +725,8 @@ NOTAS DE AUDITORÍA
 - Las correspondencias de los nombres se contrastan con el catálogo español de AideDD, que muestra el nombre español junto al nombre inglés.
 - Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
-- Aberrant Cultist se identifica en AideDD como «Sectario aberrante».
+- Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
 - Se han incorporado las fichas completas de los dragones negro, azul, de oropel y de bronce adultos.
 - Se han incorporado las fichas completas de los dragones de cobre, oro, verde, rojo, plata y blanco adultos.
-- Avance: 15 de 503 monstruos comprobados y traducidos (3,0 %).
-- Siguiente monstruo pendiente en orden alfabético: el siguiente monstruo del catálogo después de Adult White Dragon. 
+- Avance: 14 de 503 monstruos comprobados y traducidos (2,8 %).
+- Siguiente monstruo pendiente en orden alfabético: Air Elemental (elemental de aire). 
