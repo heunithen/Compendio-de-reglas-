@@ -1070,10 +1070,11 @@ REVISIÓN ADICIONAL DE DESCRIPCIONES CORTAS
 - No se añaden esos registros al inventario de errores. La Poción de resistencia conserva las diez filas de su tabla.
 - Esta comprobación no cierra la revisión de las 106 descripciones pendientes de clasificación de O26.
 
-[PENDIENTE DE VERIFICACIÓN SEMÁNTICA] Amuleto a prueba de detección y localización
-- items.json resume el efecto como protección frente a efectos mágicos que intenten localizar o percibir al portador a distancia.
-- rules.json lo formula de forma más concreta: impide ser objetivo de conjuros de adivinación y ser percibido mediante sensores mágicos de escudriñamiento, salvo que el portador lo permita.
-- Las formulaciones no son equivalentes palabra por palabra y pueden diferir en alcance. No se clasifica todavía como error confirmado; requiere cotejo de la ficha original del DMG antes de decidir si debe sustituirse la descripción.
+[REVISADO — SIN ERROR] Amuleto a prueba de detección y localización
+- Se cotejó la ficha con la entrada oficial de la Guía del Dungeon Master 2024 y con el texto del SRD 5.2.1 en español.
+- Los dos catálogos contienen la misma regla: mientras se lleva puesto el amuleto, el portador no puede ser objetivo de conjuros de adivinación ni ser percibido mediante sensores mágicos de escudriñamiento, salvo que lo permita.
+- La descripción de items.json no es una paráfrasis más amplia: coincide con el texto normativo. rules.json solo añade los metadatos de tipo, precio y peso.
+- Se descarta la sospecha de diferencia mecánica. No requiere corrección.
 
 [REVISADO — SIN ERROR] Poción de invisibilidad mejorada — texto base
 - La entrada de rules.json incluye la invisibilidad durante 1 hora, pero no la condición de que el efecto no termina al atacar, infligir daño o lanzar un conjuro.
