@@ -5526,5 +5526,13 @@
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
     "pdfPage": 329,
     "printedPage": 328
+  },
+  {
+    "name": "Reliquias — objetos legendarios",
+    "category": "General",
+    "description": "Tabla de selección aleatoria de objetos mágicos legendarios del tema Reliquias. Tira 1d100 y consulta el resultado:\n\n01–08: Armadura de invulnerabilidad.\n09–18: Armadura +3.\n19–27: Bastón lanzaconjuro (conjuro de nivel 6, 7 u 8).\n28–36: Vengadora sagrada.\n37–45: Cuerno del Valhalla (hierro).\n46–54: Vara de la resurrección.\n55–63: Escarabajo protector.\n64–72: Pergamino de invocar titán.\n73–80: Pergamino de conjuro (nivel 9).\n81–90: Talismán del bien puro.\n91–00: Talismán del mal definitivo.\n\nLa tabla contiene 11 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Los resultados se han cotejado con items.json. Las variantes de Armadura +3, Bastón lanzaconjuro y Pergamino de conjuro se vinculan a fichas generales del catálogo. Los demás resultados tienen ficha identificable, incluidos Vengadora sagrada, Cuerno del Valhalla, Vara de la resurrección, Escarabajo protector, Pergamino de invocar titán y ambos talismanes. No se detectaron ausencias reales; no se crearon fichas nuevas ni se modificaron descripciones individuales.",
+    "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
+    "pdfPage": 329,
+    "printedPage": 328
   }
 ]
