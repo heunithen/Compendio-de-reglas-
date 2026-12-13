@@ -5422,5 +5422,13 @@
     "printedPage": 327,
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Armaments Tables»",
     "description": "Tabla de selección aleatoria de objetos mágicos comunes del tema Armamentos. Tira 1d100 y consulta el resultado:\n\n01–10: Armadura resplandeciente.\n11–20: Armadura de quita y pon.\n21–30: Yelmo temible.\n31–40: Espada tocada por la luna.\n41–50: Escudo expresivo.\n51–60: Arma de plata.\n61–70: Armadura de rescoldos.\n71–80: Garra silvana.\n81–90: Cayado del veterano.\n91–00: Munición poderosa.\n\nLa tabla contiene 10 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos."
+  },
+  {
+    "name": "Armamentos — objetos infrecuentes",
+    "category": "General",
+    "pdfPage": 328,
+    "printedPage": 327,
+    "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Armaments Tables»",
+    "description": "Tabla de selección aleatoria de objetos mágicos infrecuentes del tema Armamentos. Tira 1d100 y consulta el resultado:\n\n01–04: Armadura adamantina.\n05–08: Arma adamantina.\n09–13: Munición +1.\n14–18: Brazales de arquería.\n19–23: Armadura lanzaconjuro (truco o conjuro de nivel 1).\n24–28: Arma lanzaconjuro (truco o conjuro de nivel 1).\n29–33: Guanteletes de fuerza de ogro.\n34–38: Jabalina del relámpago.\n39–43: Armadura de marinero.\n44–48: Armadura de mithral.\n49–53: Poción de fuerza de gigante (colina).\n54–58: Poción de pugilismo.\n59–62: Carcaj de Ehlonna.\n63–66: Silla de monta del caballero.\n67–71: Escudo centinela.\n72–76: Escudo +1.\n77–81: Espada de la venganza.\n82–85: Tridente de comandar peces.\n86–90: Arma +1.\n91–95: Arma de advertencia.\n96–00: Vendas de poder sin armas +1.\n\nLa tabla contiene 21 intervalos y cubre todos los resultados del 1 al 100 sin huecos ni solapamientos. Las variantes de munición, armadura lanzaconjuros, arma lanzaconjuros, poción de fuerza de gigante, escudo, arma y vendas de poder sin armas se vinculan a las fichas generales correspondientes de items.json; la tabla conserva la variante o bonificador concreto."
   }
 ]
