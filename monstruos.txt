@@ -3656,27 +3656,6 @@ Mordisco. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de da
 
 
 ============================================================
-NOTAS DE AUDITORÍA
-============================================================
-- Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
-- Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
-- Las distancias se expresan en pies para mantener la unidad del catálogo original.
-- Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
-- Se han incorporado y contrastado las fichas completas del elemental de aire, el alosaurio, los diez primeros dragones ancianos, el señor de los animales, cuatro autómatas animados y el ankheg.
-- Se han incorporado y contrastado las fichas completas del anquilosaurio, el simio, el arcanaloth y la archisaga.
-- Se han incorporado y contrastado las fichas completas del archelon, archimago, arcipreste, asesino, arbusto despertado y árbol despertado.
-- Se han incorporado y contrastado las fichas completas del pico de hacha, azer piromante, azer centinela, babuino, tejón, balor, bandido, bandido capitán, bandido señor del crimen, embaucador bandido y banshee.
-- Se han incorporado y contrastado las fichas completas del barlgura, basilisco, behir, berserker, berserker comandante, bestia trémula, bocón barbotante, broza movediza, búho, búho gigante, buitre, buitre gigante, bulette, bulette cachorro, bullywug erudito del pantano y bullywug guerrero.
-- Se han incorporado y contrastado las fichas completas del caballero, kobold guerrero y kraken.
-- Se han incorporado y contrastado las fichas completas del kuo-toa, kuo-toa arcipreste, kuo-toa vigilante, kuo-toa látigo, lamia, larva, lémur y liche.
-- Avance: 91 de 503 monstruos incorporados (18,1 %).
-- Se incorporaron las fichas del gul lacédon, mephit de magma, magmin, mantícora, marid, marilith, medusa, mezzoloth y mimeto.
-- Se añadieron las fichas del león y el lagarto a partir de sus fichas españolas de AideDD, conservando los valores numéricos del registro original y expresando las capacidades con redacción propia.
-- Siguiente monstruo pendiente en orden alfabético: Mastiff.
-
-
-
-============================================================
 93. HOMBRE LAGARTO GEOMANTE
 ============================================================
 Grupo: Elemental
@@ -3686,16 +3665,16 @@ Página impresa: 197
 
 ESTADÍSTICAS
 Clase de Armadura: 13 Initiative +0 (10)
-
+Iniciativa: +0 (10)
 Puntos de golpe: 33 (6d8 + 6)
 Velocidad: 30 pies, excavar 20 pies, nadar 30 pies
 
-FUE 15 (+2); Save +2
-DES 10 (+0); Save +0
-CON 13 (+1); Save +1
-INT 10 (+0); Save +0
-SAB 15 (+2); Save +2
-CAR 8 (-1); Save -1
+FUE 15 (+2); salvación +2
+DES 10 (+0); salvación +0
+CON 13 (+1); salvación +1
+INT 10 (+0); salvación +0
+SAB 15 (+2); salvación +2
+CAR 8 (-1); salvación -1
 Habilidades: Nature +2, Perception +4, Stealth +4
 Sentidos: Percepción pasiva 14
 Idiomas: dracónico, primordial (terráneo)
@@ -3703,12 +3682,13 @@ Idiomas: dracónico, primordial (terráneo)
 ACCIONES
 Ataque múltiple. El hombre lagarto realiza dos ataques de Estallido de tierra.
 
-Estallido de tierra. Ataque cuerpo a cuerpo o a distancia: +4, alcance 5 ft. or distancia 60 ft. Impacto: 9 (2d6 + 2) daño contundente.
+Estallido de tierra. Ataque cuerpo a cuerpo o a distancia: +4 al ataque; alcance 5 pies o distancia 60 pies. Impacto: 9 (2d6 + 2) de daño contundente.
 
-Lluvia de piedras (recarga 5–6). Salvación de Constitución: CD 12, cada criatura in a 20-foot-radius, 40-foot-high Cylinder centered on a point the lizardfolk can see a60 feet. Fallo: 15 (6d4) daño contundente, and el objetivo queda derribado. Éxito: solo la mitad del daño.
+Lluvia de piedras (recarga 5–6). Cada criatura en un cilindro de 20 pies de radio y 40 pies de altura, centrado en un punto que el hombre lagarto pueda ver a 60 pies o menos, debe realizar una salvación de Constitución CD 12. Fallo: 15 (6d4) de daño contundente y queda derribada. Éxito: recibe la mitad del daño.
 
-Lanzamiento de conjuros. El hombre lagarto lanza uno de los siguientes conjuros, sin componentes materiales y usando Sabiduría como característica para lanzar conjuros (spell save CD 12): A voluntad: Elementalismo 1/día cada uno: Fundirse con la piedra, Hablar con las plantas, Crecimiento espinoso
-
+Lanzamiento de conjuros. El hombre lagarto lanza los siguientes conjuros sin componentes materiales, usando Sabiduría como característica para lanzar conjuros (CD de salvación 12):
+A voluntad: Elementalismo.
+1/día cada uno: Fundirse con la piedra, Hablar con las plantas, Crecimiento espinoso.
 
 
 ============================================================
@@ -3721,31 +3701,30 @@ Página impresa: 197
 
 ESTADÍSTICAS
 Clase de Armadura: 15 Initiative +1 (11)
-
+Iniciativa: +1 (11)
 Puntos de golpe: 78 (12d8 + 24)
 Velocidad: 30 pies, excavar 20 pies, nadar 30 pies
 
-FUE 17 (+3); Save +3
-DES 12 (+1); Save +1
-CON 15 (+2); Save +4
-INT 11 (+0); Save +0
-SAB 11 (+0); Save +2
-CAR 15 (+2); Save +2
+FUE 17 (+3); salvación +3
+DES 12 (+1); salvación +1
+CON 15 (+2); salvación +4
+INT 11 (+0); salvación +0
+SAB 11 (+0); salvación +2
+CAR 15 (+2); salvación +2
 Habilidades: Perception +4, Stealth +5
 Inmunidades: asustado
-Sentidos: visión en la oscuridad 60 ft.; Percepción pasiva 14
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
 Idiomas: dracónico, primordial (terráneo)
 
 ACCIONES
-Ataque múltiple. The lizardfolk makes one Bite attack and one Earthen Maul attack.
+Ataque múltiple. El hombre lagarto realiza un ataque de Mordisco y uno de Mazo terrenal.
 
-Mordisco. Ataque cuerpo a cuerpo: +5, alcance 5 ft. Impacto: 8 (1d10 + 3) daño perforante. If the target is a creature that isn’t a Construct or an Undead, the lizardfolk gains puntos de golpe temporales equal to the damage dealt.
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 8 (1d10 + 3) de daño perforante. Si el objetivo es una criatura que no sea un constructo ni un muerto viviente, el hombre lagarto obtiene puntos de golpe temporales iguales al daño infligido.
 
-Mazo terrenal. Ataque cuerpo a cuerpo: +5, alcance 5 ft. Impacto: 10 (2d6 + 3) daño contundente. If el objetivo es una criatura Mediana o más pequeña, queda derribado.
+Mazo terrenal. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño contundente. Si el objetivo es Mediano o más pequeño, queda derribado.
 
 ACCIONES BONUS
-Carga. El hombre lagarto se desplaza en línea recta hasta su velocidad o velocidad de nado hacia un enemigo que pueda ver.
-
+Carga. El hombre lagarto se desplaza en línea recta hacia un enemigo que pueda ver, hasta una distancia igual a su velocidad o velocidad de nado.
 
 
 ============================================================
@@ -3758,34 +3737,35 @@ Página impresa: 199
 
 ESTADÍSTICAS
 Clase de Armadura: 15 Initiative +2 (12)
-
+Iniciativa: +2 (12)
 Puntos de golpe: 81 (18d8)
 Velocidad: 30 pies
 
-FUE 9 (-1); Save -1
-DES 14 (+2); Save +2
-CON 11 (+0); Save +0
-INT 17 (+3); Save +6
-SAB 12 (+1); Save +4
-CAR 11 (+0); Save +0
+FUE 9 (-1); salvación -1
+DES 14 (+2); salvación +2
+CON 11 (+0); salvación +0
+INT 17 (+3); salvación +6
+SAB 12 (+1); salvación +4
+CAR 11 (+0); salvación +0
 Habilidades: Arcana +6, History +6, Perception +4
-Equipo: Wand
 Sentidos: Percepción pasiva 14
 Idiomas: común y otros tres idiomas
 
 ACCIONES
 Ataque múltiple. El mago realiza tres ataques de Estallido arcano.
 
-Estallido arcano. Ataque cuerpo a cuerpo o a distancia: +6, alcance 5 ft. or distancia 120 ft. Impacto: 16 (3d8 + 3) daño de fuerza.
+Estallido arcano. Ataque cuerpo a cuerpo o a distancia: +6 al ataque; alcance 5 pies o distancia 120 pies. Impacto: 16 (3d8 + 3) de daño de fuerza.
 
-Lanzamiento de conjuros. El mago lanza uno de los siguientes conjuros, usando Inteligencia como característica para lanzar conjuros (spell save CD 14): A voluntad: Detectar magia, Luz, Armadura de mago (included in AC), Mano de mago, Prestidigitación 2/día cada uno: Bola de fuego (level 4 version), Invisibilidad 1/día cada uno: Cono de frío, Volar
+Lanzamiento de conjuros. El mago lanza los siguientes conjuros usando Inteligencia como característica para lanzar conjuros (CD de salvación 14):
+A voluntad: Detectar magia, Luz, Armadura de mago (incluida en la CA), Mano de mago, Prestidigitación.
+2/día cada uno: Bola de fuego (versión de nivel 4), Invisibilidad.
+1/día cada uno: Cono de frío, Volar.
 
 ACCIONES BONUS
-Paso brumoso (3/Day). The mage casts Paso brumoso, using the same spellcasting ability as Spellcasting.
+Paso brumoso (3/día). El mago lanza el conjuro Paso brumoso usando la misma característica para lanzar conjuros.
 
 REACCIONES
-Magia protectora (3/Day). The mage casts Contrahechizo or Escudo in response to the spell’s trigger, using the same spellcasting ability as Spellcasting.
-
+Magia protectora (3/día). Cuando se activa el desencadenante de un conjuro, el mago lanza Contrahechizo o Escudo usando la misma característica para lanzar conjuros.
 
 
 ============================================================
@@ -3798,26 +3778,27 @@ Página impresa: 198
 
 ESTADÍSTICAS
 Clase de Armadura: 15 Initiative +2 (12)
-
+Iniciativa: +2 (12)
 Puntos de golpe: 49 (9d8 + 9)
 Velocidad: 30 pies
 
-FUE 8 (-1); Save -1
-DES 14 (+2); Save +2
-CON 12 (+1); Save +1
-INT 16 (+3); Save +5
-SAB 13 (+1); Save +3
-CAR 10 (+0); Save +0
+FUE 8 (-1); salvación -1
+DES 14 (+2); salvación +2
+CON 12 (+1); salvación +1
+INT 16 (+3); salvación +5
+SAB 13 (+1); salvación +3
+CAR 10 (+0); salvación +0
 Habilidades: Arcana +5, Perception +3
-Equipo: Component Pouch
+Equipo: Bolsa de componentes
 Sentidos: Percepción pasiva 13
 Idiomas: común y otro idioma
 
 ACCIONES
-Estallido arcano. Ataque cuerpo a cuerpo o a distancia: +5, alcance 5 ft. or distancia 120 ft. Impacto: 14 (2d10 + 3) daño de fuerza.
+Estallido arcano. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o distancia 120 pies. Impacto: 14 (2d10 + 3) de daño de fuerza.
 
-Lanzamiento de conjuros. El mago lanza uno de los siguientes conjuros, usando Inteligencia como característica para lanzar conjuros (spell save CD 13, +5 al ataque de conjuro): A voluntad: Mano de mago, Prestidigitación 1/día cada uno: Disfrazarse, Cuchillo de hielo, Armadura de mago (included in AC), Onda atronadora
-
+Lanzamiento de conjuros. El mago lanza los siguientes conjuros usando Inteligencia como característica para lanzar conjuros (CD de salvación 13, +5 al ataque de conjuro):
+A voluntad: Mano de mago, Prestidigitación.
+1/día cada uno: Disfrazarse, Cuchillo de hielo, Armadura de mago (incluida en la CA), Onda atronadora.
 
 
 ============================================================
@@ -3830,26 +3811,26 @@ Página impresa: 365
 
 ESTADÍSTICAS
 Clase de Armadura: 13 Initiative +2 (12)
-
+Iniciativa: +2 (12)
 Puntos de golpe: 126 (11d12 + 55)
 Velocidad: 50 pies
 
-FUE 24 (+7); Save +10
-DES 9 (-1); Save -1
-CON 21 (+5); Save +8
-INT 3 (-4); Save -4
-SAB 11 (+0); Save +0
-CAR 6 (-2); Save -2
+FUE 24 (+7); salvación +10
+DES 9 (-1); salvación -1
+CON 21 (+5); salvación +8
+INT 3 (-4); salvación -4
+SAB 11 (+0); salvación +0
+CAR 6 (-2); salvación -2
 Sentidos: Percepción pasiva 10
 Idiomas: ninguno
 
 ACCIONES
 Ataque múltiple. El mamut realiza dos ataques de Cornada.
 
-Cornada. Ataque cuerpo a cuerpo: +10, alcance 10 ft. Impacto: 18 (2d10 +7) daño perforante. If the target is a Huge or smaller creature and the mammoth moved 20+ feet straight toward it immediately before the hit, el objetivo queda derribado. Bonus ACTIONS
+Cornada. Ataque cuerpo a cuerpo: +10 al ataque; alcance 10 pies. Impacto: 18 (2d10 + 7) de daño perforante. Si el objetivo es Enorme o más pequeño y el mamut se desplazó al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, queda derribado.
 
-Pisotear. Salvación de Destreza: CD 18, one creature a5 feet that has the Prone condition. Fallo: 29 (4d10 + 7) daño contundente. Éxito: la mitad del daño.
-
+ACCIONES BONUS
+Pisotear. Una criatura derribada a 5 pies o menos debe realizar una salvación de Destreza CD 18. Fallo: recibe 29 (4d10 + 7) de daño contundente. Éxito: recibe la mitad del daño.
 
 
 ============================================================
@@ -3862,24 +3843,23 @@ Página impresa: 201
 
 ESTADÍSTICAS
 Clase de Armadura: 9 Initiative -1 (9)
-
+Iniciativa: -1 (9)
 Puntos de golpe: 9 (2d6 + 2)
 Velocidad: 20 pies
 
-FUE 10 (+0); Save +0
-DES 9 (-1); Save -1
-CON 13 (+1); Save +1
-INT 3 (-4); Save -4
-SAB 8 (-1); Save -1
-CAR 4 (-3); Save -3
+FUE 10 (+0); salvación +0
+DES 9 (-1); salvación -1
+CON 13 (+1); salvación +1
+INT 3 (-4); salvación -4
+SAB 8 (-1); salvación -1
+CAR 4 (-3); salvación -3
 Resistencias: frío, fuego, relámpago
-Inmunidades: veneno; encantado, asustado, envenenado
-Sentidos: visión en la oscuridad 60 ft.; Percepción pasiva 9
-Idiomas: comprende abisal, pero no puede hablar
+Inmunidades: veneno; encantado, asustado, venenoed
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: Understands Abyssal but can’t speak
 
 ACCIONES
-Garra. Ataque cuerpo a cuerpo: +2, alcance 5 ft. Impacto: 5 (2d4) daño cortante.
-
+Garra. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 5 (2d4) de daño cortante.
 
 
 ============================================================
@@ -3892,29 +3872,41 @@ Página impresa: 201
 
 ESTADÍSTICAS
 Clase de Armadura: 13 Initiative +1 (11)
-
+Iniciativa: +1 (11)
 Puntos de golpe: 19 (3d8 + 6)
 Velocidad: 30 pies
 
-FUE 14 (+2); Save +2
-DES 12 (+1); Save +1
-CON 15 (+2); Save +2
-INT 5 (-3); Save -3
-SAB 8 (-1); Save -1
-CAR 3 (-4); Save -4
+FUE 14 (+2); salvación +2
+DES 12 (+1); salvación +1
+CON 15 (+2); salvación +2
+INT 5 (-3); salvación -3
+SAB 8 (-1); salvación -1
+CAR 3 (-4); salvación -4
 Resistencias: frío, fuego, relámpago
 Inmunidades: veneno; encantado, agotamiento, asustado,
-Sentidos: visión en la oscuridad 60 ft.; Percepción pasiva 9
-Idiomas: comprende abisal, pero no puede hablar
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: Understands Abyssal but can’t speak
 
 RASGOS
 Contorsionista. El mane puede atravesar espacios de apenas 1 pulgada sin gastar movimiento adicional.
 
-Vapores nauseabundos. Salvación de Constitución: CD 12, cada criatura in a 5-foot Emanation originating from the manes at the end of the manes’s turn. Fallo: el objetivo queda incapacitado hasta el final de su siguiente turno. Éxito: The target is immune to this manes’s Sickening Vapors for 24 hours.
+Vapores nauseabundos. Al final de su turno, cada criatura situada en una emanación de 5 pies originada en el mane debe superar una salvación de Constitución CD 12. Fallo: queda incapacitada hasta el final de su siguiente turno. Éxito: es inmune a los Vapores nauseabundos de este mane durante 24 horas.
 
 ACCIONES
-Garra. Ataque cuerpo a cuerpo: +4, alcance 5 ft. Impacto: 5 (1d6 + 2) daño cortante plus 5 (2d4) daño necrótico.
+Garra. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño cortante más 5 (2d4) de daño necrótico.
 
 ACCIONES BONUS
-Sigilo sombrío. While in Dim Luz or Darkness, the manes takes the Hide action.
-- Se añadieron 7 fichas nuevas: HOMBRE LAGARTO GEOMANTE, HOMBRE LAGARTO SOBERANO, MAGO, APRENDIZ DE MAGO, MAMUT, MANE, MANE ENGENDRO VAPOROSO. Las fichas se contrastaron con AideDD y se redactaron en español conservando los datos mecánicos del catálogo original.
+Sigilo sombrío. Mientras esté en luz tenue u oscuridad, el mane realiza la acción Esconderse.
+
+
+============================================================
+NOTAS DE AUDITORÍA
+============================================================
+- Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
+- Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
+- Las distancias se expresan en pies para mantener la unidad del catálogo original.
+- Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
+- Avance: 98 de 503 monstruos incorporados (19,5 %).
+- Se han incorporado las fichas completas del hombre lagarto geomante, hombre lagarto soberano, mago, aprendiz de mago, mamut, mane y mane engendro vaporoso.
+- Las fichas de mephit de magma y magmin ya estaban incorporadas en tandas anteriores; no se duplicaron.
+- Siguiente monstruo pendiente en orden alfabético: Mastiff.
