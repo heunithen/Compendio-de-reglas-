@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 42 de 503 monstruos comprobados y traducidos (8,3 %).
+Avance: 53 de 503 monstruos comprobados y traducidos (10,5 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -1806,6 +1806,407 @@ Golpe. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 14 (3d6 +
 
 
 ============================================================
+44. PICO DE HACHA
+============================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 27
+Página impresa: 24
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 19 (3d10 + 3)
+Velocidad: 50 pies.
+
+FUE: 14 (+2); salvación +2
+DES: 12 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 2 (−4); salvación −4
+SAB: 10 (+0); salvación +0
+CAR: 5 (−3); salvación −3
+
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Pico. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño cortante.
+
+
+============================================================
+45. AZER PIROMANTE
+============================================================
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 28
+Página impresa: 25
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +2 (12)
+Puntos de golpe: 97 (13d8 + 39)
+Velocidad: 30 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 14 (+2); salvación +2
+CON: 16 (+3); salvación +6
+INT: 12 (+1); salvación +1
+SAB: 18 (+4); salvación +7
+CAR: 13 (+1); salvación +1
+
+Habilidades: Arcanos +4, Percepción +7
+Inmunidades: fuego, veneno; envenenado
+Sentidos: Percepción pasiva 17
+Idiomas: Primordial (ígneo)
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+RASGOS
+Aura de fuego. Al final de cada turno del azer, cada criatura que este elija dentro de una emanación de 5 pies originada en él recibe 11 (2d10) de daño de fuego, a menos que el azer esté incapacitado.
+
+Iluminación. El azer emite luz brillante en un radio de 10 pies y luz tenue 10 pies más allá.
+
+ACCIONES
+Ataque múltiple. El azer realiza dos ataques de Estallido de llamas.
+
+Estallido de llamas. Ataque cuerpo a cuerpo o a distancia: +7 al ataque; alcance 5 pies o alcance a distancia 120 pies. Impacto: 15 (2d10 + 4) de daño de fuego.
+
+Lanzamiento de conjuros. El azer lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: elementalismo, mano de mago.
+1/día: bola de fuego.
+
+REACCIONES
+Reprensión infernal (2/día). El azer lanza reprensión infernal en respuesta al desencadenante de ese conjuro, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+
+============================================================
+46. AZER CENTINELA
+============================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 28
+Página impresa: 25
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +1 (11)
+Puntos de golpe: 39 (6d8 + 12)
+Velocidad: 30 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 12 (+1); salvación +1
+CON: 15 (+2); salvación +4
+INT: 12 (+1); salvación +1
+SAB: 13 (+1); salvación +1
+CAR: 10 (+0); salvación +0
+
+Inmunidades: fuego, veneno; envenenado
+Sentidos: Percepción pasiva 11
+Idiomas: Primordial (ígneo)
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Aura de fuego. Al final de cada turno del azer, cada criatura que este elija dentro de una emanación de 5 pies originada en él recibe 5 (1d10) de daño de fuego, a menos que el azer esté incapacitado.
+
+Iluminación. El azer emite luz brillante en un radio de 10 pies y luz tenue 10 pies más allá.
+
+ACCIONES
+Martillo ardiente. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 8 (1d10 + 3) de daño contundente más 3 (1d6) de daño de fuego.
+
+
+============================================================
+47. BABUINO
+============================================================
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 352
+Página impresa: 349
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 3 (1d6)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 8 (−1); salvación −1
+DES: 14 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 4 (−3); salvación −3
+SAB: 12 (+1); salvación +1
+CAR: 6 (−2); salvación −2
+
+Sentidos: Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Tácticas de manada. El babuino tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y no está incapacitado.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +1 al ataque; alcance 5 pies. Impacto: 1 (1d4 − 1) de daño perforante.
+
+
+============================================================
+48. TEJÓN
+============================================================
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 352
+Página impresa: 349
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +0 (10)
+Puntos de golpe: 5 (1d4 + 3)
+Velocidad: 20 pies, excavar 5 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 11 (+0); salvación +0
+CON: 16 (+3); salvación +3
+INT: 2 (−4); salvación −4
+SAB: 12 (+1); salvación +1
+CAR: 5 (−3); salvación −3
+
+Habilidades: Percepción +3
+Resistencias: veneno
+Sentidos: visión en la oscuridad 30 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño perforante.
+
+
+============================================================
+49. BALOR
+============================================================
+Desafío: 19 (22.000 PX; bonificador de competencia +6)
+Página del documento: 29
+Página impresa: 26
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +14 (24)
+Puntos de golpe: 287 (23d12 + 138)
+Velocidad: 40 pies, volar 80 pies.
+
+FUE: 26 (+8); salvación +8
+DES: 15 (+2); salvación +2
+CON: 22 (+6); salvación +12
+INT: 20 (+5); salvación +5
+SAB: 16 (+3); salvación +9
+CAR: 22 (+6); salvación +6
+
+Habilidades: Percepción +9
+Resistencias: frío, relámpago
+Inmunidades: fuego, veneno; hechizado, asustado, envenenado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 19
+Idiomas: abisal; telepatía 120 pies
+Desafío: 19 (22.000 PX; bonificador de competencia +6)
+
+RASGOS
+Estertores mortales. El balor explota cuando muere. Tirada de salvación de Destreza: CD 20, cada criatura en una emanación de 30 pies originada en el balor. Fallo: 31 (9d6) de daño de fuego más 31 (9d6) de daño de fuerza. Éxito: la mitad del daño. Tanto si tiene éxito como si falla, si el balor muere fuera del Abismo, obtiene instantáneamente un cuerpo nuevo y revive con todos sus puntos de golpe en algún lugar del Abismo.
+
+Aura de fuego. Al final de cada turno del balor, cada criatura en una emanación de 5 pies originada en él recibe 13 (3d8) de daño de fuego.
+
+Resistencia legendaria (3/día). Si el balor falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Resistencia mágica. El balor tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El balor realiza un ataque con su Látigo de llamas y un ataque con su Hoja de relámpago.
+
+Látigo de llamas. Ataque cuerpo a cuerpo: +14 al ataque; alcance 30 pies. Impacto: 18 (3d6 + 8) de daño de fuerza más 17 (5d6) de daño de fuego. Si el objetivo es una criatura Enorme o más pequeña, el balor lo atrae hasta 25 pies en línea recta hacia sí y el objetivo queda derribado.
+
+Hoja de relámpago. Ataque cuerpo a cuerpo: +14 al ataque; alcance 10 pies. Impacto: 21 (3d8 + 8) de daño de fuerza más 22 (4d10) de daño de relámpago, y el objetivo no puede realizar reacciones hasta el comienzo del siguiente turno del balor.
+
+ACCIONES ADICIONALES
+Teletransporte. El balor se teletransporta a sí mismo o a un demonio voluntario a 10 pies o menos de él hasta 60 pies, a un espacio desocupado que pueda ver.
+
+
+============================================================
+50. BANDIDO
+============================================================
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 30
+Página impresa: 27
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +1 (11)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 30 pies.
+
+FUE: 11 (+0); salvación +0
+DES: 12 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Equipo: armadura de cuero, ballesta ligera, cimitarra
+Sentidos: Percepción pasiva 10
+Idiomas: común, jerga de ladrones
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+ACCIONES
+Cimitarra. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 4 (1d6 + 1) de daño cortante.
+
+Ballesta ligera. Ataque a distancia: +3 al ataque; alcance 80/320 pies. Impacto: 5 (1d8 + 1) de daño perforante.
+
+
+============================================================
+51. BANDIDO CAPITÁN
+============================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 30
+Página impresa: 27
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +3 (13)
+Puntos de golpe: 52 (8d8 + 16)
+Velocidad: 30 pies.
+
+FUE: 15 (+2); salvación +4
+DES: 16 (+3); salvación +5
+CON: 14 (+2); salvación +2
+INT: 14 (+2); salvación +2
+SAB: 11 (+0); salvación +2
+CAR: 14 (+2); salvación +2
+
+Habilidades: Atletismo +4, Engaño +4
+Equipo: pistola, cimitarra, armadura de cuero tachonado
+Sentidos: Percepción pasiva 10
+Idiomas: común, jerga de ladrones
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El bandido realiza dos ataques con su cimitarra o su pistola, en cualquier combinación.
+
+Cimitarra. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño cortante.
+
+Pistola. Ataque a distancia: +5 al ataque; alcance 30/90 pies. Impacto: 8 (1d10 + 3) de daño perforante.
+
+REACCIONES
+Parada. Desencadenante: el bandido recibe un impacto de un ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: el bandido suma 2 a su CA contra ese ataque, lo que podría hacer que falle.
+
+
+============================================================
+52. BANDIDO SEÑOR DEL CRIMEN
+============================================================
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+Página del documento: 31
+Página impresa: 28
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +9 (19)
+Puntos de golpe: 169 (26d8 + 52)
+Velocidad: 30 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 20 (+5); salvación +9
+CON: 14 (+2); salvación +6
+INT: 18 (+4); salvación +4
+SAB: 14 (+2); salvación +2
+CAR: 15 (+2); salvación +2
+
+Habilidades: Acrobacias +9, Percepción +10, Sigilo +13
+Equipo: dos pistolas, cimitarra, armadura de cuero tachonado
+Sentidos: Percepción pasiva 20
+Idiomas: común, jerga de ladrones
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+
+RASGOS
+Evasión. Si el bandido está sujeto a un efecto que le permita realizar una tirada de salvación de Destreza para recibir solo la mitad del daño, no recibe daño si tiene éxito y solo recibe la mitad si falla. No puede utilizar este rasgo si está incapacitado.
+
+ACCIONES
+Ataque múltiple. El bandido realiza tres ataques con su cimitarra o sus pistolas, en cualquier combinación.
+
+Cimitarra. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 12 (2d6 + 5) de daño cortante más 14 (4d6) de daño de veneno.
+
+Pistola. Ataque a distancia: +9 al ataque; alcance 30/90 pies. Impacto: 10 (1d10 + 5) de daño perforante más 14 (4d6) de daño de veneno.
+
+ACCIONES ADICIONALES
+Puntería mortal. El bandido obtiene ventaja en la siguiente tirada de ataque que realice durante el turno actual. Si ese ataque impacta, el objetivo recibe 28 (8d6) de daño de veneno adicional.
+
+
+============================================================
+53. EMBAUCADOR BANDIDO
+============================================================
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+Página del documento: 31
+Página impresa: 28
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +6 (16)
+Puntos de golpe: 130 (20d8 + 40)
+Velocidad: 30 pies.
+
+FUE: 8 (−1); salvación −1
+DES: 16 (+3); salvación +6
+CON: 14 (+2); salvación +2
+INT: 17 (+3); salvación +6
+SAB: 12 (+1); salvación +1
+CAR: 16 (+3); salvación +3
+
+Habilidades: Acrobacias +6, Percepción +4, Sigilo +9
+Equipo: seis dagas, varita
+Sentidos: Percepción pasiva 14
+Idiomas: común, jerga de ladrones
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El bandido realiza tres ataques con daga.
+
+Daga. Ataque cuerpo a cuerpo o a distancia: +6 al ataque; alcance 5 pies o alcance a distancia 20/60 pies. Impacto: 8 (2d4 + 3) de daño perforante más 10 (3d6) de daño de veneno.
+
+Destello cegador (recarga 4–6). Tirada de salvación de Constitución: CD 14, cada criatura en una esfera de 10 pies de radio centrada en un punto que el bandido pueda ver a 120 pies o menos. Fallo: 13 (3d6 + 3) de daño radiante y el objetivo queda cegado hasta el comienzo del siguiente turno del bandido. Éxito: solo recibe la mitad del daño.
+
+Lanzamiento de conjuros. El bandido lanza uno de los siguientes conjuros, utilizando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 14):
+A voluntad: disfrazarse, mano de mago, ilusión menor.
+1/día cada uno: inmovilizar persona (versión de nivel 4), armadura de mago (incluida en la CA), imagen mayor.
+
+
+============================================================
+54. BANSHEE
+============================================================
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 32
+Página impresa: 29
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 54 (12d8)
+Velocidad: 5 pies, volar 40 pies (levitar).
+
+FUE: 1 (−5); salvación −5
+DES: 14 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 12 (+1); salvación +1
+SAB: 11 (+0); salvación +2
+CAR: 17 (+3); salvación +3
+
+Resistencias: ácido, contundente, fuego, relámpago, perforante, cortante, trueno
+Inmunidades: frío, necrótico, veneno; hechizado, cansancio, asustado, agarrado, paralizado, petrificado, envenenado, derribado, apresado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: común, élfico
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+RASGOS
+Detectar vida. La banshee percibe mágicamente la dirección de las criaturas situadas a 1 milla o menos que no sean autómatas ni muertos vivientes.
+
+Movimiento incorpóreo. La banshee puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si termina su turno dentro de un objeto.
+
+ACCIONES
+Ataque múltiple. La banshee realiza dos ataques de Toque corruptor y utiliza Aterrorizar.
+
+Toque corruptor. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño necrótico.
+
+Aterrorizar. Tirada de salvación de Sabiduría: CD 13, una criatura que la banshee pueda ver a 60 pies o menos y que pueda verla. Fallo: el objetivo queda asustado hasta el comienzo del siguiente turno de la banshee. Éxito: el objetivo es inmune a la Apariencia aterradora de esta banshee durante 24 horas.
+
+Lamento mortal (1/día). La banshee emite un lamento fúnebre si no está bajo la luz del sol. Tirada de salvación de Constitución: CD 13, cada criatura a 30 pies o menos que pueda oír el lamento y que no sea un autómata ni un muerto viviente. Fallo: si el objetivo tiene 25 puntos de golpe o menos, sus puntos de golpe se reducen a 0. De lo contrario, recibe 10 (3d6) de daño psíquico.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
@@ -1816,4 +2217,6 @@ NOTAS DE AUDITORÍA
 - Se han incorporado y contrastado las fichas completas del anquilosaurio, el simio, el arcanaloth y la archisaga.
 - Se han incorporado y contrastado las fichas completas del archelon, archimago, arcipreste, asesino, arbusto despertado y árbol despertado.
 - Avance: 42 de 503 monstruos comprobados y traducidos (8,3 %).
-- Siguiente monstruo pendiente en orden alfabético: Axe Beak (pico de hacha).
+- Se han incorporado y contrastado las fichas completas del pico de hacha, azer piromante, azer centinela, babuino, tejón, balor, bandido, bandido capitán, bandido señor del crimen, embaucador bandido y banshee.
+- Avance: 53 de 503 monstruos comprobados y traducidos (10,5 %).
+- Siguiente monstruo pendiente en orden alfabético: Barlgura.
