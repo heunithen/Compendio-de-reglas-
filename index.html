@@ -328,6 +328,14 @@ function openFilterModal(key,label,options,trigger){
   option.textContent=text;
   option.addEventListener('click',()=>{
    if(clear)delete filtersState[key];else filtersState[key]=value;
+   if(category==='traits'&&(key==='class'||key==='subclass')&&filtersState.traitLevel){
+    const records=categoryRecords(category).filter(x=>
+     (!filtersState.class||traitClass(x)===filtersState.class)&&
+     (!filtersState.subclass||traitSubclass(x)===filtersState.subclass)
+    );
+    const availableLevels=records.map(x=>getClassAndLevel(x).level).filter(v=>v!==null).map(v=>'Nivel '+v);
+    if(!availableLevels.includes(filtersState.traitLevel))delete filtersState.traitLevel;
+   }
    if(category==='traits'&&key==='class'&&filtersState.subclass){
     const records=categoryRecords(category);
     if(!records.some(x=>traitClass(x)===value&&traitSubclass(x)===filtersState.subclass))delete filtersState.subclass;
@@ -366,9 +374,11 @@ function buildFilters(list){
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
  }else if(category==='traits'){
   addGroup('class','Clase',uniqueSorted(list.map(traitClass)));
-  const traitsForSubclass=filtersState.class?list.filter(x=>traitClass(x)===filtersState.class):list;
-  addGroup('subclass','Subclase',uniqueSorted(traitsForSubclass.map(traitSubclass)));
-  addGroup('traitLevel','Nivel',uniqueSorted(list.map(x=>getClassAndLevel(x).level).filter(v=>v!==null).map(v=>'Nivel '+v),true));
+  let traitsForSelection=list;
+  if(filtersState.class)traitsForSelection=traitsForSelection.filter(x=>traitClass(x)===filtersState.class);
+  if(filtersState.subclass)traitsForSelection=traitsForSelection.filter(x=>traitSubclass(x)===filtersState.subclass);
+  addGroup('subclass','Subclase',uniqueSorted((filtersState.class?traitsForSelection:list.filter(x=>!filtersState.class||traitClass(x)===filtersState.class)).map(traitSubclass)));
+  addGroup('traitLevel','Nivel',uniqueSorted(traitsForSelection.map(x=>getClassAndLevel(x).level).filter(v=>v!==null).map(v=>'Nivel '+v),true));
  }else if(category==='spells'){
   addGroup('level','Nivel',uniqueSorted(list.map(x=>'Nivel '+x.level),true));
   addGroup('spellClass','Clases',uniqueSorted(list.flatMap(x=>x.classes||[])));
