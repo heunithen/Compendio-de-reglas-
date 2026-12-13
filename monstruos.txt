@@ -2918,6 +2918,323 @@ Tinta tóxica. Tirada de salvación de Constitución: CD 23, cada criatura en un
 
 
 ============================================================
+74. KUO-TOA
+============================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 192
+Página impresa: 189
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +0 (10)
+Puntos de golpe: 18 (4d8)
+Velocidad: 30 pies, nadar 30 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 10 (+0); salvación +0
+CON: 11 (+0); salvación +0
+INT: 11 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 8 (−1); salvación −1
+
+Habilidades: Percepción +4
+Equipo: lanza
+Sentidos: visión en la oscuridad 120 pies, visión verdadera 30 pies; Percepción pasiva 14
+Idiomas: infracomún
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El kuo-toa puede respirar aire y agua.
+
+Sensibilidad a la luz solar. Mientras esté bajo la luz del sol, el kuo-toa tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Lanza. Ataque cuerpo a cuerpo o a distancia: +3 al ataque; alcance 5 pies o distancia 20/60 pies. Impacto: 5 (1d8 + 1) de daño perforante.
+
+Red pegajosa (1/día). Tirada de salvación de Destreza: CD 10, una criatura Grande o más pequeña que el kuo-toa pueda ver a 15 pies o menos. Fallo: el objetivo queda apresado hasta que se destruya la red (CA 10; 5 PG; inmunidad al daño contundente, de veneno y psíquico). Una criatura puede utilizar una acción para realizar una prueba de Fuerza (Atletismo) CD 10 y liberarse a sí misma o a otra criatura atrapada en una red a 5 pies o menos; si tiene éxito, destruye la red.
+
+REACCIONES
+Escudo pegajoso. Detonante: una criatura falla contra el kuo-toa una tirada de ataque cuerpo a cuerpo con un arma. Respuesta: tirada de salvación de Fuerza CD 11 de la criatura que activó el detonante. Fallo: el arma del ataque se queda pegada al escudo del kuo-toa. Si el objetivo no suelta el arma, queda agarrado mientras esta permanezca pegada (CD 11 para escapar). Mientras esté pegada, el arma no puede utilizarse. El objetivo puede utilizar una acción para realizar una prueba de Fuerza (Atletismo) CD 11 y liberar el arma si tiene éxito.
+
+
+============================================================
+75. KUO-TOA ARCIPRESTE
+============================================================
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 194
+Página impresa: 191
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 105 (14d8 + 42)
+Velocidad: 30 pies, nadar 30 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 14 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 13 (+1); salvación +1
+SAB: 16 (+3); salvación +3
+CAR: 14 (+2); salvación +2
+
+Habilidades: Percepción +9, Religión +4
+Sentidos: visión en la oscuridad 120 pies, visión verdadera 30 pies; Percepción pasiva 19
+Idiomas: infracomún
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+RASGOS
+Anfibio. El kuo-toa puede respirar aire y agua.
+
+Sensibilidad a la luz solar. Mientras esté bajo la luz del sol, el kuo-toa tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Ataque múltiple. El kuo-toa realiza tres ataques con su Cetro extraño.
+
+Cetro extraño. Ataque cuerpo a cuerpo o a distancia: +6 al ataque; alcance 5 pies o distancia 120 pies. Impacto: 20 (5d6 + 3) de daño de relámpago.
+
+Lanzamiento de conjuros. El kuo-toa lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 14):
+A voluntad: detectar magia, taumaturgia.
+1/día cada uno: ola destructora, adivinación, inmovilizar monstruo (versión de nivel 6), escudriñar, lenguas.
+
+ACCIONES ADICIONALES
+Escudo de fe (2/día). El kuo-toa lanza escudo de fe utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+
+============================================================
+76. KUO-TOA VIGILANTE
+============================================================
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 193
+Página impresa: 190
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +0 (10)
+Puntos de golpe: 65 (10d8 + 20)
+Velocidad: 30 pies, nadar 30 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 10 (+0); salvación +0
+CON: 14 (+2); salvación +2
+INT: 12 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +6, Religión +3
+Sentidos: visión en la oscuridad 120 pies, visión verdadera 30 pies; Percepción pasiva 16
+Idiomas: infracomún
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El kuo-toa puede respirar aire y agua.
+
+Sensibilidad a la luz solar. Mientras esté bajo la luz del sol, el kuo-toa tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Ataque múltiple. El kuo-toa realiza dos ataques con su Látigo óseo.
+
+Látigo óseo. Ataque cuerpo a cuerpo: +5 al ataque; alcance 10 pies. Impacto: 6 (1d6 + 3) de daño cortante más 7 (2d6) de daño de relámpago, y el objetivo no puede realizar ataques de oportunidad hasta el principio del siguiente turno del kuo-toa.
+
+
+============================================================
+77. KUO-TOA LÁTIGO
+============================================================
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 193
+Página impresa: 190
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +0 (10)
+Puntos de golpe: 45 (7d8 + 14)
+Velocidad: 30 pies, nadar 30 pies.
+
+FUE: 14 (+2); salvación +2
+DES: 10 (+0); salvación +0
+CON: 14 (+2); salvación +2
+INT: 12 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +6, Religión +3
+Sentidos: visión en la oscuridad 120 pies, visión verdadera 30 pies; Percepción pasiva 16
+Idiomas: infracomún
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El kuo-toa puede respirar aire y agua.
+
+Sensibilidad a la luz solar. Mientras esté bajo la luz del sol, el kuo-toa tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Bastón tenaza. Ataque cuerpo a cuerpo: +4 al ataque; alcance 10 pies. Impacto: 9 (2d6 + 2) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, queda agarrado (CD 12 para escapar). Mientras dure el agarre, el kuo-toa no puede realizar ataques con el Bastón tenaza.
+
+Conjurar pegote viscoso. Ataque a distancia: +4 al ataque; distancia 60 pies. Impacto: 9 (3d4 + 2) de daño de ácido.
+
+ACCIONES ADICIONALES
+Escudo de fe (2/día). El kuo-toa lanza escudo de fe utilizando Sabiduría como característica para lanzar conjuros.
+
+
+============================================================
+78. LAMIA
+============================================================
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 195
+Página impresa: 192
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 97 (13d10 + 26)
+Velocidad: 40 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 13 (+1); salvación +1
+CON: 15 (+2); salvación +2
+INT: 14 (+2); salvación +2
+SAB: 15 (+2); salvación +2
+CAR: 16 (+3); salvación +3
+
+Habilidades: Engaño +7, Perspicacia +4, Sigilo +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: abisal, común
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. La lamia realiza dos ataques con sus Garras. Puede sustituir un ataque por el uso de Toque corruptor.
+
+Garras. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño cortante más 7 (2d6) de daño psíquico.
+
+Toque corruptor. Tirada de salvación de Sabiduría: CD 13, una criatura que la lamia pueda ver a 5 pies o menos. Fallo: 13 (3d8) de daño psíquico y el objetivo queda maldito durante 1 hora. Hasta que termine la maldición, el objetivo tiene los estados de hechizado y envenenado.
+
+Lanzamiento de conjuros. La lamia lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza Carisma como característica para lanzar conjuros (CD de salvación de conjuros 13):
+A voluntad: disfrazarse (puede adoptar la apariencia de un bípedo Grande o Mediano), ilusión menor.
+1/día cada uno: geas, imagen mayor, escudriñar.
+
+ACCIONES ADICIONALES
+Salto. La lamia salta hasta 30 pies gastando 10 pies de movimiento.
+
+
+============================================================
+79. LARVA
+============================================================
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 196
+Página impresa: 193
+
+ESTADÍSTICAS
+Clase de Armadura: 9
+Iniciativa: −1 (9)
+Puntos de golpe: 9 (2d8)
+Velocidad: 20 pies.
+
+FUE: 9 (−1); salvación −1
+DES: 9 (−1); salvación −1
+CON: 10 (+0); salvación +0
+INT: 6 (−2); salvación −2
+SAB: 10 (+0); salvación +0
+CAR: 2 (−4); salvación −4
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: entiende común y otro idioma, pero no puede hablar
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +1 al ataque; alcance 5 pies. Impacto: 1 (1d4 − 1) de daño necrótico.
+
+
+============================================================
+80. LÉMUR
+============================================================
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 197
+Página impresa: 194
+
+ESTADÍSTICAS
+Clase de Armadura: 9
+Iniciativa: −3 (7)
+Puntos de golpe: 9 (2d8)
+Velocidad: 20 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 5 (−3); salvación −3
+CON: 11 (+0); salvación +0
+INT: 1 (−5); salvación −5
+SAB: 11 (+0); salvación +0
+CAR: 3 (−4); salvación −4
+
+Resistencias: frío
+Inmunidades: fuego, veneno; hechizado, asustado, envenenado
+Sentidos: visión en la oscuridad 120 pies (no afectada por la oscuridad mágica); Percepción pasiva 10
+Idiomas: entiende infernal, pero no puede hablar
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Recuperación infernal. Si el lémur muere en los Nueve Infiernos, revive con todos sus puntos de golpe en 1d10 días, salvo que lo mate una criatura bajo los efectos del conjuro bendición o que sus restos sean rociados con agua bendita.
+
+ACCIONES
+Baba repulsiva. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 2 (1d4) de daño de veneno.
+
+
+============================================================
+81. LICHE
+============================================================
+Desafío: 21 (33.000 PX, o 41.000 en la guarida; bonificador de competencia +7)
+Página del documento: 199
+Página impresa: 196
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +17 (27)
+Puntos de golpe: 315 (42d8 + 126)
+Velocidad: 30 pies.
+
+FUE: 11 (+0); salvación +0
+DES: 16 (+3); salvación +10
+CON: 16 (+3); salvación +10
+INT: 21 (+5); salvación +12
+SAB: 14 (+2); salvación +9
+CAR: 16 (+3); salvación +3
+
+Habilidades: Conocimiento arcano +19, Historia +12, Perspicacia +9, Percepción +9
+Resistencias: frío, relámpago
+Inmunidades: necrótico, veneno; hechizado, cansancio, asustado, paralizado, envenenado
+Equipo: saquito de componentes
+Sentidos: visión verdadera 120 pies; Percepción pasiva 19
+Idiomas: todos
+Desafío: 21 (33.000 PX, o 41.000 en la guarida; bonificador de competencia +7)
+
+RASGOS
+Resistencia legendaria (4/día, o 5/día en la guarida). Si el liche falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Recipiente espiritual. Si es destruido, el liche se recompone en 1d10 días si tiene un recipiente espiritual, y revive con todos sus puntos de golpe. El nuevo cuerpo aparece en un espacio desocupado dentro de la guarida del liche.
+
+ACCIONES
+Ataque múltiple. El liche realiza tres ataques con Estallido sobrenatural o Toque paralizante, en cualquier combinación.
+
+Estallido sobrenatural. Ataque cuerpo a cuerpo o a distancia: +12 al ataque; alcance 5 pies o distancia 120 pies. Impacto: 31 (4d12 + 5) de daño de fuerza.
+
+Toque paralizante. Ataque cuerpo a cuerpo: +12 al ataque; alcance 5 pies. Impacto: 15 (3d6 + 5) de daño de frío, y el objetivo queda paralizado hasta el principio del siguiente turno del liche.
+
+Lanzamiento de conjuros. El liche lanza uno de los siguientes conjuros utilizando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 20):
+A voluntad: detectar magia, detectar pensamientos, disipar magia, bola de fuego (versión de nivel 5), invisibilidad, relámpago (versión de nivel 5), mano de mago, prestidigitación.
+2/día cada uno: animar a los muertos, puerta dimensional, desplazamiento entre planos.
+1/día cada uno: relámpago en cadena, dedo de la muerte, palabra de poder: matar, escudriñar.
+
+REACCIONES
+Magia protectora. El liche lanza contrahechizo o escudo en respuesta al detonante del conjuro correspondiente, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en la guarida). Inmediatamente después del turno de otra criatura, el liche puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al principio de cada uno de sus turnos.
+
+Teletransporte letal. El liche se teletransporta hasta 60 pies a un espacio desocupado que pueda ver. Cada criatura a 10 pies o menos del espacio que abandonó recibe 11 (2d10) de daño necrótico.
+
+Perturbar la vida. Tirada de salvación de Constitución: CD 20, cada criatura que no sea un muerto viviente en una emanación de 20 pies originada en el liche. Fallo: 31 (9d6) de daño necrótico. Éxito: la mitad del daño. Tanto si se falla como si se tiene éxito, el liche no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+Mirada aterradora. El liche lanza terror utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros. No puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
@@ -2930,5 +3247,7 @@ NOTAS DE AUDITORÍA
 - Se han incorporado y contrastado las fichas completas del pico de hacha, azer piromante, azer centinela, babuino, tejón, balor, bandido, bandido capitán, bandido señor del crimen, embaucador bandido y banshee.
 - Se han incorporado y contrastado las fichas completas del barlgura, basilisco, behir, berserker, berserker comandante, bestia trémula, bocón barbotante, broza movediza, búho, búho gigante, buitre, buitre gigante, bulette, bulette cachorro, bullywug erudito del pantano y bullywug guerrero.
 - Se han incorporado y contrastado las fichas completas del caballero, kobold guerrero y kraken.
-- Avance: 72 de 503 monstruos comprobados y traducidos (14,3 %).
-- Siguiente monstruo pendiente en orden alfabético: Kuo-toa.
+- Se han incorporado y contrastado las fichas completas del kuo-toa, kuo-toa arcipreste, kuo-toa vigilante, kuo-toa látigo, lamia, larva, lémur y liche.
+- El ghoul lacédon (Lacedon Ghoul) sigue pendiente: no se ha localizado una ficha española individual verificable.
+- Avance: 80 de 503 monstruos comprobados y traducidos (15,9 %).
+- Siguiente monstruo pendiente en orden alfabético: Ghoul lacédon (Lacedon Ghoul).
