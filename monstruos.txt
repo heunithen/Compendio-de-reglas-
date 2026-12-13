@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 14 de 503 monstruos comprobados y traducidos (2,8 %).
+Avance: 16 de 503 monstruos comprobados y traducidos (3,2 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -720,13 +720,77 @@ Estallido helador. Tirada de salvación de Constitución: CD 14, cada criatura e
 Presencia aterradora. El dragón lanza terror, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 14). No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
 
 ============================================================
+16. ELEMENTAL DE AIRE
+============================================================
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 16
+Página impresa: 13
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +5 (15)
+Puntos de golpe: 90 (12d10 + 24)
+Velocidad: 10 pies, vuelo 90 pies (levitar).
+
+FUE: 14 (+2); salvación +2
+DES: 20 (+5); salvación +5
+CON: 14 (+2); salvación +2
+INT: 6 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 6 (-2); salvación -2
+
+Resistencias: contundente, relámpago, perforante, cortante
+Inmunidades: veneno, trueno; agotamiento, agarrado, paralizado, petrificado, envenenado, derribado, apresado, inconsciente
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: primordial (aurano)
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Forma de aire. El elemental puede entrar en el espacio de una criatura y detenerse allí. Puede moverse a través de un espacio de solo 1 pulgada de ancho sin gastar movimiento adicional.
+
+ACCIONES
+Ataque múltiple. El elemental realiza dos ataques de Golpe atronador.
+
+Golpe atronador. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 14 (2d8 + 5) de daño de trueno.
+
+Torbellino (recarga 4–6). Tirada de salvación de Fuerza: CD 13, una criatura Mediana o más pequeña que esté en el espacio del elemental. Fallo: 24 (4d10 + 2) de daño de trueno y el objetivo es empujado hasta 20 pies en línea recta alejándose del elemental y queda derribado. Éxito: solo recibe la mitad del daño.
+
+============================================================
+17. ALOSaurio
+============================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 351
+Página impresa: 348
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 51 (6d10 + 18)
+Velocidad: 60 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 13 (+1); salvación +1
+CON: 17 (+3); salvación +3
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 5 (-3); salvación -3
+
+Habilidades: Percepción +5
+Sentidos: Percepción pasiva 15
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ACCIONES
+Garras. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 8 (1d8 + 4) de daño cortante. Si el objetivo es una criatura Grande o más pequeña y el alosaurio se mueve al menos 30 pies en línea recta hacia ella justo antes del impacto, el objetivo queda derribado y el alosaurio puede realizar un ataque de Mordisco contra él.
+
+Mordisco. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 15 (2d10 + 4) de daño perforante.
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
-- Las correspondencias de los nombres se contrastan con el catálogo español de AideDD, que muestra el nombre español junto al nombre inglés.
+- Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
 - Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
-- Se han incorporado las fichas completas de los dragones negro, azul, de oropel y de bronce adultos.
-- Se han incorporado las fichas completas de los dragones de cobre, oro, verde, rojo, plata y blanco adultos.
-- Avance: 14 de 503 monstruos comprobados y traducidos (2,8 %).
-- Siguiente monstruo pendiente en orden alfabético: Air Elemental (elemental de aire). 
+- Se han incorporado y contrastado las fichas completas del elemental de aire y el alosaurio.
+- Avance: 16 de 503 monstruos comprobados y traducidos (3,2 %).
+- Siguiente monstruo pendiente en orden alfabético: Ancient Black Dragon (dragón negro anciano).
