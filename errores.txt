@@ -1597,7 +1597,7 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Referencia: Guía del Dungeon Master 2024, capítulo 3, «Equipo de asedio», páginas PDF 71–72.
 
 
-[CONFIRMADO] O61. Faltan reglas generales para el uso, gestión y fabricación de objetos mágicos
+[RESUELTO — REGLAS GENERALES INCORPORADAS] O61. Faltan reglas generales para el uso, gestión y fabricación de objetos mágicos
 - Se cotejó el bloque «Objetos mágicos» del capítulo 7 de la Guía del Dungeon Master 2024 con las 782 entradas de data/rules.json. Las fichas individuales de objetos están en el catálogo, pero faltan reglas generales importantes que afectan a su uso y gestión.
 - No se encontraron entradas para estas reglas y tablas del manual:
   • Categorías de objetos mágicos: reglas generales para anillos, armaduras, armas, bastones, objetos maravillosos, pergaminos, pociones, varas y varitas.
@@ -1612,3 +1612,7 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se verificó también que no existen entradas generales para «Objetos mágicos», «Fabricar objetos mágicos», «Miscibilidad de pociones», «Tiempo y precio de fabricación de objetos mágicos» ni «Rareza y valor de objetos mágicos». Los resultados encontrados para «cargas» y «siguiente amanecer» corresponden a descripciones de objetos individuales, no a las reglas generales.
 - Referencia: Guía del Dungeon Master 2024, capítulo 7, páginas PDF 217–222 (impresas 216–221).
 - Estado: omisión estructural confirmada en rules.json. Pendiente de incorporar las reglas generales y tablas; no se modificaron los JSON.
+
+- Corrección realizada: se añadieron 14 entradas a data/rules.json: Categorías de objetos mágicos, Miscibilidad de pociones, Sintonización: requisitos y casos especiales, Rareza y valor de objetos mágicos, Objetos mágicos concedidos según el nivel, Rareza aleatoria de objetos mágicos, Activar objetos mágicos, Conjuros lanzados desde objetos mágicos, Cargas y recarga de objetos mágicos, Objetos mágicos malditos y resistencia, Fabricar objetos mágicos, Rasgos especiales de objetos mágicos, Artefactos y Objetos mágicos conscientes.
+- Las reglas incorporadas incluyen las tablas de miscibilidad, rareza/valor, concesión por nivel, rareza aleatoria y costes/tiempos de fabricación. Los detalles de propiedades aleatorias de artefactos y las tablas completas de rasgos especiales y objetos conscientes quedan para una revisión específica posterior; esta ampliación registra sus reglas marco, no reproduce todas esas tablas.
+- Commit de data/rules.json: 434fd40aa18d6b79d91630d820f86b276e09fc46.
