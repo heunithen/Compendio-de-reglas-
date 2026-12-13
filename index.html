@@ -368,6 +368,7 @@ function buildFilters(list){
   addGroup('class','Clase',uniqueSorted(list.map(traitClass)));
   const traitsForSubclass=filtersState.class?list.filter(x=>traitClass(x)===filtersState.class):list;
   addGroup('subclass','Subclase',uniqueSorted(traitsForSubclass.map(traitSubclass)));
+  addGroup('traitLevel','Nivel',uniqueSorted(list.map(x=>getClassAndLevel(x).level).filter(v=>v!==null).map(v=>'Nivel '+v),true));
  }else if(category==='spells'){
   addGroup('level','Nivel',uniqueSorted(list.map(x=>'Nivel '+x.level),true));
   addGroup('spellClass','Clases',uniqueSorted(list.flatMap(x=>x.classes||[])));
@@ -393,6 +394,7 @@ function passesFilters(x){
  if(filtersState.ruleType&&x.category!==filtersState.ruleType)return false;
  if(filtersState.class&&traitClass(x)!==filtersState.class)return false;
  if(filtersState.subclass&&traitSubclass(x)!==filtersState.subclass)return false;
+ if(filtersState.traitLevel&&('Nivel '+getClassAndLevel(x).level)!==filtersState.traitLevel)return false;
  if(filtersState.level&&('Nivel '+x.level)!==filtersState.level)return false;
  if(filtersState.spellClass&&!(x.classes||[]).includes(filtersState.spellClass))return false;
  if(filtersState.itemType){
