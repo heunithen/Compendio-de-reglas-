@@ -1814,7 +1814,6 @@ NOTAS DE AUDITORÍA
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
 - Se han incorporado y contrastado las fichas completas del elemental de aire, el alosaurio, los diez primeros dragones ancianos, el señor de los animales, cuatro autómatas animados y el ankheg.
 - Se han incorporado y contrastado las fichas completas del anquilosaurio, el simio, el arcanaloth y la archisaga.
-- Avance: 36 de 503 monstruos comprobados y traducidos (7,2 %).
 - Se han incorporado y contrastado las fichas completas del archelon, archimago, arcipreste, asesino, arbusto despertado y árbol despertado.
 - Avance: 42 de 503 monstruos comprobados y traducidos (8,3 %).
 - Siguiente monstruo pendiente en orden alfabético: Axe Beak (pico de hacha).
