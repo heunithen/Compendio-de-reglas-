@@ -1,0 +1,88 @@
+COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
+Repositorio: heunithen/Compendio-de-reglas-
+Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
+Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
+Avance: 2 de 503 monstruos comprobados y traducidos (0,4 %).
+
+============================================================
+1. AARAKOCRA AEROMANTE
+============================================================
+Grupo: Aarakocra
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 13
+Página impresa: 10
+
+DESCRIPCIÓN
+Los aeromantes aarakocra controlan los vientos mágicos de las tormentas interminables del Plano Elemental del Aire.
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +3 (13)
+Puntos de golpe: 66 (12d8 + 12)
+Velocidad: 20 pies, vuelo 50 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 16 (+3); salvación +5
+CON: 12 (+1); salvación +1
+INT: 13 (+1); salvación +1
+SAB: 17 (+3); salvación +5
+CAR: 12 (+1); salvación +1
+
+Habilidades: Arcanos +3, Naturaleza +5, Percepción +7
+Sentidos: Percepción pasiva 17
+Idiomas: Aarakocra, Primordial (aurano)
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El aarakocra realiza dos ataques con el bastón del viento y puede utilizar lanzamiento de conjuros para lanzar ráfaga de viento.
+
+Bastón del viento. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o alcance a distancia 120 pies. Impacto: 7 (1d8 + 3) de daño contundente más 11 (2d10) de daño de relámpago.
+
+Lanzamiento de conjuros. El aarakocra lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 13):
+A voluntad: elementalismo, ráfaga de viento, mano de mago, mensaje.
+1/día: relámpago.
+
+REACCIONES
+Caída de pluma (1/día). El aarakocra lanza caída de pluma en respuesta al desencadenante de ese conjuro, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+============================================================
+2. AARAKOCRA EXPERTO EN ESCARAMUZAS
+============================================================
+Grupo: Aarakocra
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 13
+Página impresa: 10
+
+DESCRIPCIÓN
+Los aarakocra expertos en escaramuzas son hábiles combatiendo contra enemigos voladores entre las nubes. A menudo atacan desde arriba a las amenazas terrestres mediante acometidas en picado.
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 20 pies, vuelo 50 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 14 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 11 (+0); salvación +0
+SAB: 12 (+1); salvación +1
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +5
+Sentidos: Percepción pasiva 15
+Idiomas: Aarakocra, Primordial (aurano)
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Garras. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño cortante, o 9 (3d4 + 2) de daño cortante si el aarakocra se movió 30 pies o más en línea recta hacia el objetivo inmediatamente antes del impacto.
+
+Jabalina del viento. Ataque cuerpo a cuerpo o a distancia: +4 al ataque; alcance 5 pies o alcance a distancia 30/120 pies. Impacto: 5 (1d6 + 2) de daño perforante más 2 (1d4) de daño de trueno. Impacte o falle: la jabalina regresa mágicamente a la mano del aarakocra inmediatamente después de un ataque a distancia.
+
+============================================================
+NOTAS DE AUDITORÍA
+============================================================
+- Los dos primeros registros del catálogo tienen correspondencia en el listado español de AideDD.
+- Se han conservado los valores numéricos y las expresiones de dados del archivo original.
+- Las traducciones de términos de juego se han normalizado al español.
+- Los siguientes registros se incorporarán después de contrastar su identidad y su ficha. No se considerará completado un monstruo cuya traducción o correspondencia no esté verificada.
