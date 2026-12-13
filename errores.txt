@@ -1693,3 +1693,9 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - O48, Aceite escurridizo: la descripción actual ya incluye el uso alternativo de verter el aceite sobre el suelo, cubrir un cuadrado de 3 m de lado y duplicar el efecto de grasa durante 8 horas.
 - O49: Bastón de los magos, Bastón de poder, Bastón de truenos y relámpagos, Bolsa de judías y Bolsa devoradora ya contienen en ambos catálogos las propiedades, tablas, procedimientos y reglas que se habían señalado como omitidos.
 - Se verificó la correspondencia de las seis fichas entre items.json y rules.json. No se realizaron cambios en los catálogos en esta revisión porque las correcciones ya estaban incorporadas.
+
+
+[RESUELTO — REVISIÓN DE ESTADO DE O33 Y O38]
+- O33: se cotejaron los 35 objetos enumerados con sus fichas actuales en items.json y rules.json. Las 35 descripciones de items.json coinciden íntegramente con el contenido mecánico de rules.json; este último solo añade al final los campos de tipo, precio y peso. No quedan omisiones de O33.
+- O38: se cotejaron los 18 objetos enumerados con ambos catálogos. Las 18 descripciones de items.json coinciden íntegramente con el contenido mecánico de rules.json, tras excluir los metadatos finales de tipo, precio y peso. No quedan omisiones de O38.
+- No se modificaron los catálogos JSON porque las descripciones completas ya estaban incorporadas. Se actualiza el estado de los hallazgos para evitar que vuelvan a tratarse como pendientes.
