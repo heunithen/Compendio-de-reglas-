@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 36 de 503 monstruos comprobados y traducidos (7,2 %).
+Avance: 42 de 503 monstruos comprobados y traducidos (8,3 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -1583,6 +1583,229 @@ Magia maliciosa. La bruja utiliza Lanzamiento de conjuros para lanzar puerta dim
 
 
 ============================================================
+38. ARCHELON
+============================================================
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 352
+Página impresa: 349
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +3 (13)
+Puntos de golpe: 90 (12d12 + 12)
+Velocidad: 20 pies, nadar 80 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 16 (+3); salvación +3
+CON: 13 (+1); salvación +1
+INT: 4 (−3); salvación −3
+SAB: 14 (+2); salvación +2
+CAR: 6 (−2); salvación −2
+
+Habilidades: Sigilo +5
+Sentidos: Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El archelon puede respirar aire y agua.
+
+ACCIONES
+Ataque múltiple. El archelon realiza dos ataques de mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 14 (3d6 + 4) de daño perforante.
+
+
+============================================================
+39. ARCHIMAGO
+============================================================
+Desafío: 12 (8.000 PX; bonificador de competencia +4)
+Página del documento: 202
+Página impresa: 199
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +7 (17)
+Puntos de golpe: 170 (31d8 + 31)
+Velocidad: 30 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 14 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 20 (+5); salvación +9
+SAB: 15 (+2); salvación +6
+CAR: 16 (+3); salvación +3
+
+Habilidades: Arcanos +13, Historia +9, Percepción +6
+Inmunidades: psíquico; hechizado (con mente en blanco)
+Equipo: varita
+Sentidos: Percepción pasiva 16
+Idiomas: común y otros cinco idiomas
+Desafío: 12 (8.000 PX; bonificador de competencia +4)
+
+RASGOS
+Resistencia mágica. El archimago tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El archimago realiza cuatro ataques de Estallido arcano.
+
+Estallido arcano. Ataque cuerpo a cuerpo o a distancia: +9 al ataque; alcance 5 pies o alcance a distancia 150 pies. Impacto: 27 (4d10 + 5) de daño de fuerza.
+
+Lanzamiento de conjuros. El archimago lanza uno de los siguientes conjuros, utilizando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 17):
+A voluntad: detectar magia, detectar pensamientos, disfrazarse, invisibilidad, luz, armadura de mago (incluida en la CA), mano de mago, prestidigitación.
+2/día cada uno: volar, relámpago (versión de nivel 7).
+1/día cada uno: cono de frío (versión de nivel 9), mente en blanco (lanzado antes del combate), escudriñar, teletransporte.
+
+ACCIONES ADICIONALES
+Paso brumoso (3/día). El mago lanza paso brumoso, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+REACCIONES
+Magia protectora (3/día). El archimago lanza contraconjuro o escudo en respuesta al desencadenante del conjuro, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+
+============================================================
+40. ARCIPRESTE
+============================================================
+Desafío: 12 (8.400 PX; bonificador de competencia +4)
+Página del documento: 251
+Página impresa: 248
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +5 (15)
+Puntos de golpe: 240 (32d8 + 96)
+Velocidad: 30 pies.
+
+FUE: 16 (+3); salvación +7
+DES: 12 (+1); salvación +1
+CON: 17 (+3); salvación +7
+INT: 14 (+2); salvación +6
+SAB: 21 (+5); salvación +9
+CAR: 14 (+2); salvación +2
+
+Habilidades: Perspicacia +9, Medicina +9, Percepción +9, Religión +10
+Equipo: cota de malla, símbolo sagrado
+Sentidos: Percepción pasiva 19
+Idiomas: común y otros dos idiomas
+Desafío: 12 (8.400 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El arcipreste realiza tres ataques de Estallido radiante.
+
+Estallido radiante. Ataque cuerpo a cuerpo o a distancia: +9 al ataque; alcance 5 pies o alcance a distancia 60 pies. Impacto: 27 (4d10 + 5) de daño radiante.
+
+Palabra sagrada (recarga 4–6). Tirada de salvación de Sabiduría: CD 17, cada enemigo en una emanación de 20 pies originada en el arcipreste. Fallo: 21 (6d6) de daño radiante y el objetivo queda aturdido hasta el final del siguiente turno del arcipreste. Éxito: solo recibe la mitad del daño.
+
+Lanzamiento de conjuros. El arcipreste lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 17):
+A voluntad: luz, taumaturgia.
+1/día cada uno: golpe flamígero (versión de nivel 6), restablecimiento mayor, alzar a los muertos, zona de la verdad.
+
+ACCIONES ADICIONALES
+Auxilio divino (3/día). El sacerdote lanza bendición, disipar magia, palabra de curación o restablecimiento menor, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+
+============================================================
+41. ASESINO
+============================================================
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 25
+Página impresa: 22
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +10 (20)
+Puntos de golpe: 97 (15d8 + 30)
+Velocidad: 30 pies.
+
+FUE: 11 (+0); salvación +0
+DES: 18 (+4); salvación +7
+CON: 14 (+2); salvación +2
+INT: 16 (+3); salvación +6
+SAB: 11 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Acrobacias +7, Percepción +6, Sigilo +10
+Resistencias: veneno
+Equipo: ballesta ligera, espada corta, armadura de cuero tachonado
+Sentidos: Percepción pasiva 16
+Idiomas: común, jerga de ladrones
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+RASGOS
+Evasión. Si el asesino está sujeto a un efecto que le permita realizar una tirada de salvación de Destreza para recibir solo la mitad del daño, no recibe daño si tiene éxito y solo recibe la mitad si falla. No puede utilizar este rasgo si está incapacitado.
+
+ACCIONES
+Ataque múltiple. El asesino realiza tres ataques con la espada corta o la ballesta ligera, en cualquier combinación.
+
+Espada corta. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 7 (1d6 + 4) de daño perforante más 17 (5d6) de daño de veneno, y el objetivo queda envenenado hasta el comienzo del siguiente turno del asesino.
+
+Ballesta ligera. Ataque a distancia: +7 al ataque; alcance 80/320 pies. Impacto: 8 (1d8 + 4) de daño perforante más 21 (6d6) de daño de veneno.
+
+ACCIONES ADICIONALES
+Acción astuta. El asesino realiza la acción de correr, destrabarse o esconderse.
+
+
+============================================================
+42. ARBUSTO DESPERTADO
+============================================================
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 26
+Página impresa: 23
+
+ESTADÍSTICAS
+Clase de Armadura: 9
+Iniciativa: −1 (9)
+Puntos de golpe: 10 (3d6)
+Velocidad: 20 pies.
+
+FUE: 3 (−4); salvación −4
+DES: 8 (−1); salvación −1
+CON: 11 (+0); salvación +0
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 6 (−2); salvación −2
+
+Vulnerabilidades: fuego
+Resistencias: perforante
+Sentidos: Percepción pasiva 10
+Idiomas: común y otro idioma
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+ACCIONES
+Desgarrar. Ataque cuerpo a cuerpo: +1 al ataque; alcance 5 pies. Impacto: 1 de daño cortante.
+
+
+============================================================
+43. ÁRBOL DESPERTADO
+============================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 26
+Página impresa: 23
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: −2 (8)
+Puntos de golpe: 59 (7d12 + 14)
+Velocidad: 20 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 6 (−2); salvación −2
+CON: 15 (+2); salvación +2
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 7 (−2); salvación −2
+
+Vulnerabilidades: fuego
+Resistencias: contundente, perforante
+Sentidos: Percepción pasiva 10
+Idiomas: común y otro idioma
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ACCIONES
+Golpe. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 14 (3d6 + 4) de daño contundente.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
@@ -1592,4 +1815,6 @@ NOTAS DE AUDITORÍA
 - Se han incorporado y contrastado las fichas completas del elemental de aire, el alosaurio, los diez primeros dragones ancianos, el señor de los animales, cuatro autómatas animados y el ankheg.
 - Se han incorporado y contrastado las fichas completas del anquilosaurio, el simio, el arcanaloth y la archisaga.
 - Avance: 36 de 503 monstruos comprobados y traducidos (7,2 %).
-- Siguiente monstruo pendiente en orden alfabético: Archelon.
+- Se han incorporado y contrastado las fichas completas del archelon, archimago, arcipreste, asesino, arbusto despertado y árbol despertado.
+- Avance: 42 de 503 monstruos comprobados y traducidos (8,3 %).
+- Siguiente monstruo pendiente en orden alfabético: Axe Beak (pico de hacha).
