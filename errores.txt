@@ -1899,3 +1899,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La tabla cubre los valores 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - Restan una tabla de Armamentos, cinco de Implementos y cinco de Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Armaments Tables»; Roll20 Compendium, «Armaments Tables».
+
+
+[RESUELTO PARCIALMENTE — O64: ARMAMENTOS, OBJETOS LEGENDARIOS]
+- Se incorporó en rules.json la tabla «Armamentos — objetos legendarios», con sus 18 intervalos 1d100 (01–00), cotejados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Armaments Tables».
+- La tabla cubre los valores 01–00 sin huecos ni solapamientos. Los resultados de armadura, cinturón y poción de fuerza de gigante, objetos lanzaconjuros, cuerno del Valhalla y armas con nombre tienen correspondencia en items.json o se vinculan a fichas generales.
+- Se detectaron tres ausencias reales en items.json: Cadena efreeti (Efreeti Chain), Martillo de las tormentas (Hammer of Thunderbolts) y Hoja de la suerte (Luck Blade). Se mantienen identificados en la tabla; no se inventaron fichas ni descripciones.
+- Con esta incorporación quedan completadas las cinco tablas de Armamentos. Restan las cinco tablas de Implementos y las cinco de Reliquias. O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Armaments Tables»; Roll20 Compendium, «Armaments Tables».
