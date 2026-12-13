@@ -3995,7 +3995,7 @@ A voluntad: Elementalismo, Luz.
 1/día cada uno: Controlar agua, Crear o destruir agua.
 
 REACCIONES
-RéplicA acuática. Desencadenante: un enemigo que el sirénido pueda ver entra en un espacio a 5 pies o menos de él. Respuesta: el enemigo debe superar una salvación de Fuerza CD 15. Fallo: recibe 14 (4d6) de daño de frío. Si es Grande o más pequeño, el agua conjurada lo empuja hasta 30 pies en línea recta alejándolo del sirénido.
+Réplica acuática. Desencadenante: un enemigo que el sirénido pueda ver entra en un espacio a 5 pies o menos de él. Respuesta: el enemigo debe superar una salvación de Fuerza CD 15. Fallo: recibe 14 (4d6) de daño de frío. Si es Grande o más pequeño, el agua conjurada lo empuja hasta 30 pies en línea recta alejándolo del sirénido.
 
 
 ============================================================
