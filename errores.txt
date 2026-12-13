@@ -19,46 +19,46 @@ CONJUROS — HALLAZGOS
 - El valor del catálogo, Conjuración, coincide con el Manual del Jugador 2024 y con la ficha oficial del conjuro.
 - No requiere corrección.
 
-[CONFIRMADO] 2. Conjurar elemental — incremento de daño incorrecto
+[RESUELTO] 2. Conjurar elemental — incremento de daño incorrecto
 - Campo: description.
 - Valor actual: “El daño aumenta en 2d8 por cada nivel por encima de 5”.
 - Valor correcto: “El daño aumenta en 1d8 por cada nivel por encima de 5”.
 - Referencia: Errata oficial del Player’s Handbook 2024, capítulo 7, Conjure Elemental.
 - Fuente: https://media.dndbeyond.com/compendium-images/errata/PHB-24/PHB-2024_v1.pdf
 
-[CONFIRMADO] 3. Conjurar feérico — incremento de daño incorrecto
+[RESUELTO] 3. Conjurar feérico — incremento de daño incorrecto
 - Campo: description.
 - Valor actual: “El daño aumenta en 2d12 por cada nivel por encima de 6”.
 - Valor correcto: “El daño aumenta en 1d12 por cada nivel por encima de 6”.
 - Referencia: Errata oficial del Player’s Handbook 2024, capítulo 7, Conjure Fey.
 - Fuente: https://media.dndbeyond.com/compendium-images/errata/PHB-24/PHB-2024_v1.pdf
 
-[CONFIRMADO] 4. Conjurar elementales menores — incremento de daño incorrecto
+[RESUELTO] 4. Conjurar elementales menores — incremento de daño incorrecto
 - Campo: description.
 - Valor actual: “El daño aumenta en 2d8 por cada nivel por encima de 4”.
 - Valor correcto: “El daño aumenta en 1d8 por cada nivel por encima de 4”.
 - Referencia: Errata oficial del Player’s Handbook 2024, capítulo 7, Conjure Minor Elementals.
 - Fuente: https://media.dndbeyond.com/compendium-images/errata/PHB-24/PHB-2024_v1.pdf
 
-[CONFIRMADO] 5. Dominar bestia — residuo de extracción
+[RESUELTO] 5. Dominar bestia — residuo de extracción
 - Campo: description.
 - Problema: termina con el texto ajeno “CAPÍTULO 7”.
 - Acción posterior: retirar únicamente el marcador, conservando el texto del conjuro.
 - Referencia: Manual del Jugador 2024, capítulo 7.
 
-[CONFIRMADO] 6. Rayo de hechicería — residuo de extracción
+[RESUELTO] 6. Rayo de hechicería — residuo de extracción
 - Campo: description.
 - Problema: termina con el texto ajeno “CAPÍTULO 7”.
 - Acción posterior: retirar únicamente el marcador, conservando el texto del conjuro.
 - Referencia: Manual del Jugador 2024, capítulo 7.
 
-[CONFIRMADO] 7. Orbe cromático — residuo de extracción
+[RESUELTO] 7. Orbe cromático — residuo de extracción
 - Campo: description.
 - Problema: aparece “CAPÍTULO 7” incrustado entre el primer párrafo y el resto de la descripción.
 - Acción posterior: retirar únicamente el marcador y conservar la separación correcta de párrafos.
 - Referencia: Manual del Jugador 2024, capítulo 7.
 
-[CONFIRMADO] 8. Zona de la verdad — contenido de otro catálogo mezclado
+[RESUELTO] 8. Zona de la verdad — contenido de otro catálogo mezclado
 - Campo: description.
 - Problema: después de la descripción del conjuro se ha añadido contenido ajeno que comienza con “APÉNDICE B / PERFILES DE CRIATURAS” y contiene perfiles de monstruos y entradas del glosario.
 - Acción posterior: reconstruir la descripción usando exclusivamente el texto del conjuro en el Manual del Jugador.
@@ -189,7 +189,7 @@ Se da por terminada la revisión del catálogo de conjuros en esta etapa:
 - Las descripciones se compararon con el texto del manual: las únicas diferencias relevantes son los tres marcadores de página/capítulo y el bloque ajeno añadido a Zona de la verdad, todos registrados arriba.
 - Se comprobaron las erratas oficiales aplicables a los conjuros revisados.
 
-Errores únicos confirmados pendientes de corrección: 7.
+Errores únicos confirmados pendientes de corrección: 0. Los siete hallazgos iniciales del catálogo de conjuros fueron corregidos en data/spells.json.
 No se modificó data/spells.json.
 
 ============================================================
@@ -1616,3 +1616,10 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Corrección realizada: se añadieron 14 entradas a data/rules.json: Categorías de objetos mágicos, Miscibilidad de pociones, Sintonización: requisitos y casos especiales, Rareza y valor de objetos mágicos, Objetos mágicos concedidos según el nivel, Rareza aleatoria de objetos mágicos, Activar objetos mágicos, Conjuros lanzados desde objetos mágicos, Cargas y recarga de objetos mágicos, Objetos mágicos malditos y resistencia, Fabricar objetos mágicos, Rasgos especiales de objetos mágicos, Artefactos y Objetos mágicos conscientes.
 - Las reglas incorporadas incluyen las tablas de miscibilidad, rareza/valor, concesión por nivel, rareza aleatoria y costes/tiempos de fabricación. Los detalles de propiedades aleatorias de artefactos y las tablas completas de rasgos especiales y objetos conscientes quedan para una revisión específica posterior; esta ampliación registra sus reglas marco, no reproduce todas esas tablas.
 - Commit de data/rules.json: 434fd40aa18d6b79d91630d820f86b276e09fc46.
+
+
+[RESUELTO — CONJUROS]
+- Corregidos los incrementos de daño de Conjurar elemental (1d8), Conjurar feérico (1d12) y Conjurar elementales menores (1d8), conforme a la errata oficial del Manual del Jugador 2024.
+- Retirados los residuos «CAPÍTULO 7» de Dominar bestia, Rayo de hechicería y Orbe cromático.
+- Reconstruida la descripción de Zona de la verdad eliminando el bloque ajeno del Apéndice B; se conserva íntegro el efecto del conjuro.
+- Se validó que data/spells.json mantiene 391 registros y JSON válido.
