@@ -4670,5 +4670,61 @@
     "weight": "—",
     "source": "Guía del Dungeon Master",
     "description": "Veneno por herida. Una criatura que se exponga a este veneno hace una tirada de salvación de Constitución con CD 21; sufrirá 35 (10d6) de daño de veneno si la falla o la mitad del daño si la supera."
+  },
+  {
+    "name": "Aeronave",
+    "type": "Vehículo y transporte",
+    "price": "40 000 po",
+    "weight": "—",
+    "source": "Manual del jugador",
+    "description": "Velocidad: 12 km/h. Tripulación: 10. Pasajeros: 20. Cargamento: 1 toneladas. Clase de armadura: 13. Puntos de golpe: 300. Umbral de daño: —."
+  },
+  {
+    "name": "Barcaza",
+    "type": "Vehículo y transporte",
+    "price": "3000 po",
+    "weight": "—",
+    "source": "Manual del jugador",
+    "description": "Velocidad: 1,5 km/h. Tripulación: 1. Pasajeros: 6. Cargamento: 1/2 toneladas. Clase de armadura: 15. Puntos de golpe: 100. Umbral de daño: 10."
+  },
+  {
+    "name": "Bote de remos",
+    "type": "Vehículo y transporte",
+    "price": "50 po",
+    "weight": "50 kg",
+    "source": "Manual del jugador",
+    "description": "Velocidad: 2,4 km/h. Tripulación: 1. Pasajeros: 3. Cargamento: — toneladas. Clase de armadura: 11. Puntos de golpe: 50. Umbral de daño: —. Puede cargarse y pesa 50 kg."
+  },
+  {
+    "name": "Drakkar",
+    "type": "Vehículo y transporte",
+    "price": "10 000 po",
+    "weight": "—",
+    "source": "Manual del jugador",
+    "description": "Velocidad: 4,5 km/h. Tripulación: 40. Pasajeros: 150. Cargamento: 10 toneladas. Clase de armadura: 15. Puntos de golpe: 300. Umbral de daño: 15."
+  },
+  {
+    "name": "Galera",
+    "type": "Vehículo y transporte",
+    "price": "30 000 po",
+    "weight": "—",
+    "source": "Manual del jugador",
+    "description": "Velocidad: 6 km/h. Tripulación: 80. Pasajeros: —. Cargamento: 150 toneladas. Clase de armadura: 15. Puntos de golpe: 500. Umbral de daño: 20."
+  },
+  {
+    "name": "Navío de guerra",
+    "type": "Vehículo y transporte",
+    "price": "25 000 po",
+    "weight": "—",
+    "source": "Manual del jugador",
+    "description": "Velocidad: 4 km/h. Tripulación: 60. Pasajeros: 60. Cargamento: 200 toneladas. Clase de armadura: 15. Puntos de golpe: 500. Umbral de daño: 20."
+  },
+  {
+    "name": "Velero",
+    "type": "Vehículo y transporte",
+    "price": "10 000 po",
+    "weight": "—",
+    "source": "Manual del jugador",
+    "description": "Velocidad: 3 km/h. Tripulación: 20. Pasajeros: 20. Cargamento: 100 toneladas. Clase de armadura: 15. Puntos de golpe: 300. Umbral de daño: 15."
   }
 ]
