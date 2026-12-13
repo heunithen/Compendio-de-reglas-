@@ -156,7 +156,7 @@
   {
     "name": "Alimento por día",
     "category": "Equipo",
-    "description": "Ración de alimento para mantener a una montura o animal durante un día.\n\nTipo: Vehículo y transporte\nPrecio: 5 pc\nPeso: 5 kg",
+    "description": "Ración de alimento para mantener a una montura o animal durante un día.\n\nTipo: Equipo\nPrecio: 5 pc\nPeso: 5 kg",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -1760,7 +1760,7 @@
   {
     "name": "De monta",
     "category": "Equipo",
-    "description": "Silla y equipo de montar convencional para controlar y transportar cómodamente a un jinete.\n\nTipo: Vehículo y transporte\nPrecio: 10 po\nPeso: 12,5 kg",
+    "description": "Silla de montar convencional para controlar y transportar cómodamente a un jinete.\n\nTipo: Equipo\nPrecio: 10 po\nPeso: 12,5 kg",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2200,7 +2200,7 @@
   {
     "name": "Estabulado por día",
     "category": "Equipo",
-    "description": "Servicio diario de alojamiento, cuidado y alimentación de una montura en un establo.\n\nTipo: Vehículo y transporte\nPrecio: 5 pp\nPeso: —",
+    "description": "Servicio diario de alojamiento, cuidado y alimentación de una montura en un establo.\n\nTipo: Equipo\nPrecio: 5 pp\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2246,7 +2246,7 @@
   {
     "name": "Exótica",
     "category": "Equipo",
-    "description": "Silla de montar adaptada a una criatura poco común o de anatomía distinta a la de un caballo.\n\nTipo: Vehículo y transporte\nPrecio: 60 po\nPeso: 20 kg",
+    "description": "Silla de montar adaptada a una criatura poco común o de anatomía distinta a la de un caballo. Es necesaria para montar criaturas acuáticas o voladoras.\n\nTipo: Equipo\nPrecio: 60 po\nPeso: 20 kg",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -3156,9 +3156,9 @@
     "source": "Manual del Jugador 2024"
   },
   {
-    "name": "Militar",
+    "name": "Silla militar",
     "category": "Equipo",
-    "description": "Silla de montar reforzada, diseñada para ofrecer estabilidad al jinete durante el combate.\n\nTipo: Vehículo y transporte\nPrecio: 20 po\nPeso: 15 kg",
+    "description": "Silla de montar reforzada. Mientras la uses, tendrás ventaja en las pruebas de característica que hagas para evitar caer de tu montura.\n\nTipo: Equipo\nPrecio: 20 po\nPeso: 15 kg",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -3752,7 +3752,7 @@
   {
     "name": "Poción de invisibilidad mejorada",
     "category": "Equipo",
-    "description": "El frasco de esta poción parece vacío, pero, al mismo\ntiempo, da la impresión de contener líquido. Cuando\nbebas esta poción, obtendrás el estado de invisible\ndurante 1 hora.\n\nTipo: Poción\nPrecio: —\nPeso: —",
+    "description": "El frasco de esta poción parece vacío, pero, al mismo tiempo, da la impresión de contener líquido. Cuando bebas esta poción, obtendrás el estado de invisible durante 1 hora. El efecto no termina antes de tiempo si haces una tirada de ataque, causas daño o lanzas un conjuro.\n\nTipo: Poción\nPrecio: —\nPeso: —",
     "source": "Guía del Dungeon Master 2024"
   },
   {
@@ -4921,6 +4921,12 @@
     "name": "Yesquero",
     "category": "Equipo",
     "description": "Conjunto de pedernal, acero y material inflamable que permite encender fuego mediante chispas.\n\nTipo: Equipo\nPrecio: 5 pp\nPeso: 0,5 kg",
+    "source": "Manual del Jugador 2024"
+  },
+  {
+    "name": "Cubo",
+    "category": "Equipo",
+    "description": "Recipiente rígido con asa que sirve para transportar líquidos, tierra y otros materiales. Tiene una capacidad de 15 l.\n\nTipo: Equipo\nPrecio: 5 pc\nPeso: 1 kg",
     "source": "Manual del Jugador 2024"
   }
 ]
