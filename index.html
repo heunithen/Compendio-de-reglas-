@@ -387,10 +387,10 @@ function buildFilters(list){
  const addGroup=(key,label,options)=>groups.push({key,label,options});
  if(category==='general'){
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
-  addGroup('ruleType','Tipo',['General','Reglas generales']);
+  addGroup('ruleType','Tema',['General','Reglas generales']);
  }else if(category==='combat'){
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
-  addGroup('ruleType','Tipo',uniqueSorted(list.map(x=>x.category)));
+  addGroup('ruleType','Tema',['Reglas de combate','Estados','Acciones','Peligros']);
  }else if(category==='traits'){
   addGroup('class','Clase',uniqueSorted(list.map(traitClass)));
   let traitsForSelection=list;
@@ -421,7 +421,10 @@ function buildFilters(list){
 function passesFilters(x){
  if(!Object.keys(filtersState).length)return true;
  if(filtersState.letter&&firstLetter(x)!==filtersState.letter)return false;
- if(filtersState.ruleType&&x.category!==filtersState.ruleType)return false;
+ if(filtersState.ruleType){
+  const ruleTypeMap={Estados:'Estado',Acciones:'Acción',Peligros:'Peligro'};
+  if(x.category!==(ruleTypeMap[filtersState.ruleType]||filtersState.ruleType))return false;
+ }
  if(filtersState.class&&traitClass(x)!==filtersState.class)return false;
  if(filtersState.subclass&&traitSubclass(x)!==filtersState.subclass)return false;
  if(filtersState.traitLevel&&('Nivel '+getClassAndLevel(x).level)!==filtersState.traitLevel)return false;
