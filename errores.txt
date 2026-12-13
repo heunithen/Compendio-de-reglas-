@@ -1386,3 +1386,12 @@ OBSERVACIÓN SOBRE EL INVENTARIO O26
 - La reconstrucción del conjunto de candidatos detecta doce nombres ausentes de la lista; sin embargo, ocho nombres que sí aparecen en la lista no forman parte del conjunto calculado mediante el criterio de longitud usado en esta comprobación. Por tanto, no es correcto resolver la discrepancia agregando simplemente cuatro nombres.
 - Los doce candidatos se cotejaron individualmente en O52. Seis presentan omisiones mecánicas nuevas; los otros seis no justifican un nuevo error mecánico.
 - Se mantiene el inventario histórico de O26 sin sustituir nombres ni alterar los registros anteriores. La cifra 106 debe entenderse como recuento declarado, no como lista verificada de 106 elementos distintos.
+
+
+[REVISIÓN ESTRUCTURAL] Cruce general de los 373 objetos de la Guía del Dungeon Master
+- Se comprobaron los nombres de los 373 registros de items.json contra los 757 registros de rules.json.
+- Los 373 nombres tienen al menos una coincidencia en rules.json. No se encontraron nombres duplicados ni descripciones vacías en los registros de items.json.
+- Se detectó una diferencia de procedencia en 60 coincidencias: items.json las identifica como “Guía del Dungeon Master”, mientras que la coincidencia de rules.json está etiquetada como “Manual del Jugador 2024” y contiene una descripción genérica de tipo, precio y peso, en lugar de la descripción específica del objeto.
+- Los 60 casos corresponden principalmente a armas, armaduras y escudos mágicos. En items.json sí se conserva la descripción específica de esos objetos.
+- No se declara todavía que los 60 casos sean errores de contenido: debe comprobarse si rules.json pretende guardar una ficha completa duplicada o si solo funciona como referencia a la categoría de equipo. Se deja pendiente la validación de este comportamiento antes de corregir.
+- Esta comprobación no modifica items.json ni rules.json.
