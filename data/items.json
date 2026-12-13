@@ -4734,5 +4734,37 @@
     "weight": "—",
     "source": "Guía del Dungeon Master",
     "description": "Este rubí puede engarzarse en un arma sencilla o marcial que no tenga ya un objeto mágico engarzado. Para engarzarlo se necesitan 10 minutos. Mientras el rubí esté engarzado, el arma puede utilizarse como canalizador arcano. Para sintonizarte con el rubí debes ser un lanzador de conjuros."
+  },
+  {
+    "name": "Varita de conducción",
+    "type": "Varita",
+    "price": "—",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Esta varita tiene 3 cargas. Mientras la sostengas, puedes emplear una acción de magia y gastar 1 carga para crear música orquestal mientras la agitas. La música puede oírse hasta a 36 m de distancia y termina cuando dejas de agitar la varita.\n\nRecuperar cargas. La varita recupera todas las cargas empleadas cada día, al amanecer. Si gastas la última carga, tira 1d20. Si el resultado es 1, suena una triste nota de tuba y la varita se deshace en polvo y queda destruida."
+  },
+  {
+    "name": "Cadena efreeti",
+    "type": "Armadura",
+    "price": "—",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Armadura (cota de malla o camisa de malla), legendaria (requiere sintonización). Mientras lleves puesta esta armadura, obtienes un bonificador de +3 a la clase de armadura y tienes inmunidad al daño de fuego. Además, conoces primordial y puedes permanecer de pie y desplazarte sobre roca fundida como si fuera terreno sólido."
+  },
+  {
+    "name": "Hoja de la suerte",
+    "type": "Arma",
+    "price": "—",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Arma (guja, espadón, espada larga, estoque, cimitarra, hoz o espada corta), legendaria (requiere sintonización). Obtienes un bonificador de +1 a las tiradas de ataque y de daño que hagas con esta arma mágica. Mientras la lleves contigo, también obtienes un bonificador de +1 a las tiradas de salvación.\n\nSuerte. Si llevas esta arma contigo y no tienes el estado de incapacitado, puedes recurrir a su suerte (sin acción) para repetir una prueba de d20 que hayas fallado. Debes utilizar el segundo resultado. Una vez utilizada, esta propiedad no puede volver a emplearse hasta el siguiente amanecer.\n\nDeseo. La hoja tiene 1d3 cargas. Mientras la sostengas, puedes gastar 1 carga para lanzar deseo. Una vez utilizada, esta propiedad no puede volver a emplearse hasta el siguiente amanecer. La hoja pierde esta propiedad cuando se queda sin cargas."
+  },
+  {
+    "name": "Flautas de terror",
+    "type": "Objeto maravilloso",
+    "price": "—",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Estas flautas tienen 3 cargas y recuperan 1d3 cargas empleadas cada día, al amanecer. Puedes emplear una acción de magia para tocarlas y gastar 1 carga con el fin de crear una melodía inquietante y fascinante. Cada criatura que elijas a 9 m o menos de ti deberá superar una tirada de salvación de Sabiduría con CD 15 o tendrá el estado de asustada durante 1 minuto. Una criatura que falle la tirada repetirá la salvación al final de cada uno de sus turnos y terminará el efecto sobre sí misma si tiene éxito. Una criatura que supere la tirada será inmune al efecto de estas flautas durante 24 horas."
   }
 ]
