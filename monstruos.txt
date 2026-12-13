@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 69 de 503 monstruos comprobados y traducidos (13,7 %).
+Avance: 89 de 503 monstruos comprobados y traducidos (17,7 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -3234,6 +3234,359 @@ Perturbar la vida. Tirada de salvación de Constitución: CD 20, cada criatura q
 Mirada aterradora. El liche lanza terror utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros. No puede volver a realizar esta acción hasta el principio de su siguiente turno.
 
 
+
+============================================================
+82. GUL LACEDÓN
+============================================================
+Grupo: Muerto viviente
+Página del documento: 135
+Página impresa: 132
+
+DESCRIPCIÓN
+Un gul acuático de piel flácida. Puede surgir de los restos de piratas codiciosos, náufragos que murieron de hambre o individuos que acabaron ahogados.
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 22 (5d8)
+Velocidad: 30 pies, nado 30 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 15 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 7 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 6 (-2); salvación -2
+
+Resistencias: frío
+Inmunidades: veneno; hechizado, cansancio, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: común
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El gul realiza dos ataques de mordisco gélido.
+
+Mordisco gélido. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 9 (2d6 + 2) de daño de frío. La velocidad del objetivo se reduce en 5 pies hasta el comienzo del siguiente turno del gul.
+
+Garra. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño cortante. Si el objetivo no es un muerto viviente ni un elfo, debe superar una salvación de Constitución CD 10 o queda paralizado hasta el final de su siguiente turno.
+
+ACCIONES BONUS
+Arremetida acuática. Mientras está sumergido, el gul se desplaza hasta la mitad de su velocidad de nado sin provocar ataques de oportunidad.
+
+============================================================
+83. MEPHIT DE MAGMA
+============================================================
+Grupo: Elemental
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 210
+Página impresa: 207
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 18 (4d6 + 4)
+Velocidad: 30 pies, vuelo 30 pies.
+
+FUE: 8 (-1); salvación -1
+DES: 12 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 7 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Sigilo +3
+Vulnerabilidades: frío
+Inmunidades: fuego, veneno; cansancio, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: primordial (ígneo, terrano)
+
+RASGOS
+Estallido mortal. Al morir, el mephit explota. Cada criatura en una emanación de 5 pies debe realizar una salvación de Destreza CD 11. Si falla, recibe 7 (2d6) de daño de fuego; si tiene éxito, recibe la mitad.
+
+ACCIONES
+Garra. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 3 (1d4 + 1) de daño cortante más 3 (1d6) de daño de fuego.
+
+Aliento de fuego (recarga 6). Cada criatura en un cono de 15 pies debe realizar una salvación de Destreza CD 11. Si falla, recibe 7 (2d6) de daño de fuego; si tiene éxito, recibe la mitad.
+
+============================================================
+84. MAGMIN
+============================================================
+Grupo: Elemental
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 203
+Página impresa: 200
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 13 (3d6 + 3)
+Velocidad: 30 pies.
+
+FUE: 7 (-2); salvación -2
+DES: 15 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 8 (-1); salvación -1
+SAB: 11 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Inmunidades: fuego
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: primordial (ígneo)
+
+RASGOS
+Estallido mortal. Cuando muere, el magmin explota. Cada criatura en una emanación de 10 pies debe realizar una salvación de Destreza CD 11. Si falla, recibe 7 (2d6) de daño de fuego; si tiene éxito, recibe la mitad.
+
+ACCIONES
+Toque. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (2d4 + 2) de daño de fuego. Si alcanza a una criatura o a un objeto inflamable que nadie lleve puesto o transporte, este comienza a arder.
+
+ACCIONES BONUS
+Iluminación ardiente. El magmin enciende o apaga sus llamas. Mientras arde, ilumina con luz brillante un radio de 10 pies y con luz tenue otros 10 pies.
+
+============================================================
+85. MANTÍCORA
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 205
+Página impresa: 202
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +3 (13)
+Puntos de golpe: 68 (8d10 + 24)
+Velocidad: 30 pies, vuelo 50 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 16 (+3); salvación +3
+CON: 17 (+3); salvación +3
+INT: 7 (-2); salvación -2
+SAB: 12 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: común
+
+ACCIONES
+Ataque múltiple. La mantícora realiza tres ataques, combinando libremente desgarros y púas de cola.
+
+Desgarro. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño cortante.
+
+Púas de cola. Ataque a distancia: +5 al ataque; alcance 100/200 pies. Impacto: 7 (1d8 + 3) de daño perforante.
+
+============================================================
+86. MARID
+============================================================
+Grupo: Elemental (genio)
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+Página del documento: 206
+Página impresa: 203
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +5 (15)
+Puntos de golpe: 229 (17d10 + 136)
+Velocidad: 30 pies, vuelo 60 pies, nado 90 pies.
+
+FUE: 22 (+6); salvación +6
+DES: 12 (+1); salvación +5
+CON: 26 (+8); salvación +8
+INT: 18 (+4); salvación +4
+SAB: 17 (+3); salvación +3
+CAR: 18 (+4); salvación +8
+
+Resistencias: ácido, frío, relámpago
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 13
+Idiomas: primordial (acuano)
+
+RASGOS
+Anfibio. Puede respirar tanto aire como agua.
+
+Restauración elemental. Si muere fuera del Plano Elemental del Agua, su cuerpo se disuelve en salmuera. En 1d4 días obtiene un cuerpo nuevo y revive con todos sus puntos de golpe en algún lugar de ese plano.
+
+Deseos. Tiene un 30 % de posibilidades de conocer el conjuro deseo. Si lo conoce, solo puede lanzarlo para conceder el deseo de una criatura que no sea un genio y que se lo comunique de forma comprensible. Lanzarlo de esta manera no le provoca el desgaste habitual. Tras lanzarlo tres veces, no puede volver a hacerlo durante 365 días.
+
+ACCIONES
+Ataque múltiple. El marid realiza tres ataques de latigazo acuático.
+
+Latigazo acuático. Ataque cuerpo a cuerpo: +10 al ataque; alcance 15 pies. Impacto: 15 (2d8 + 6) de daño cortante más 9 (2d8) de daño de frío.
+
+Lanzamiento de conjuros. El marid lanza conjuros sin componentes materiales y utiliza Carisma (CD de salvación 16):
+A voluntad: crear o destruir agua, detectar el bien y el mal, detectar magia, purificar comida y bebida.
+1/día cada uno: controlar agua, forma gaseosa, invisibilidad, desplazamiento entre planos, lenguas.
+
+Chorro de agua. Cada criatura en una línea de 60 pies de largo y 10 pies de ancho realiza una salvación de Destreza CD 18. Si falla, recibe 31 (9d6) de daño de frío. Si es Enorme o más pequeña, también es empujada hasta 20 pies y queda derribada. Si tiene éxito, recibe la mitad del daño.
+
+ACCIONES BONUS
+Velo brumoso (recarga 5–6). El marid lanza nube de niebla utilizando la misma característica de lanzamiento de conjuros.
+
+============================================================
+87. MARILITH
+============================================================
+Grupo: Infernal (demonio)
+Desafío: 16 (15.000 PX; bonificador de competencia +5)
+Página del documento: 207
+Página impresa: 204
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +10 (20)
+Puntos de golpe: 220 (21d10 + 105)
+Velocidad: 40 pies, trepar 40 pies.
+
+FUE: 18 (+4); salvación +9
+DES: 20 (+5); salvación +5
+CON: 20 (+5); salvación +10
+INT: 18 (+4); salvación +4
+SAB: 16 (+3); salvación +8
+CAR: 20 (+5); salvación +10
+
+Habilidades: Percepción +8
+Resistencias: frío, fuego, relámpago
+Inmunidades: veneno; envenenado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 18
+Idiomas: abisal; telepatía 120 pies
+
+RASGOS
+Restauración demoníaca. Si muere fuera del Abismo, su cuerpo se disuelve en icor y aparece de inmediato con un cuerpo nuevo y todos sus puntos de golpe en algún lugar del Abismo.
+
+Resistencia mágica. Tiene ventaja en las salvaciones contra conjuros y otros efectos mágicos.
+
+Reactiva. Puede realizar una reacción en cada turno del combate.
+
+ACCIONES
+Ataque múltiple. La marilith realiza seis ataques con hoja del pacto y utiliza constricción.
+
+Hoja del pacto. Ataque cuerpo a cuerpo: +10 al ataque; alcance 5 pies. Impacto: 10 (1d10 + 5) de daño cortante más 7 (2d6) de daño necrótico.
+
+Constricción. Una criatura Mediana o más pequeña que pueda ver a 5 pies debe superar una salvación de Fuerza CD 17. Si falla, recibe 15 (2d10 + 4) de daño contundente, queda agarrada (CD 14 para escapar) y también apresada mientras dure el agarre.
+
+ACCIONES BONUS
+Teletransporte (recarga 5–6). La marilith se teletransporta hasta 120 pies a un espacio desocupado que pueda ver.
+
+REACCIONES
+Parada. Cuando recibe un impacto de un ataque cuerpo a cuerpo mientras sostiene un arma, suma +5 a su CA contra ese ataque, lo que puede convertirlo en un fallo.
+
+============================================================
+88. MEDUSA
+============================================================
+Grupo: Monstruosidad
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 208
+Página impresa: 205
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +6 (16)
+Puntos de golpe: 127 (17d8 + 51)
+Velocidad: 30 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 17 (+3); salvación +3
+CON: 16 (+3); salvación +3
+INT: 12 (+1); salvación +1
+SAB: 13 (+1); salvación +4
+CAR: 15 (+2); salvación +2
+
+Habilidades: Engaño +5, Percepción +4, Sigilo +6
+Sentidos: visión en la oscuridad 150 pies; Percepción pasiva 14
+Idiomas: común y otro idioma
+
+ACCIONES
+Ataque múltiple. La medusa realiza dos ataques de garra y uno de pelo de serpientes, o tres ataques de rayo venenoso.
+
+Garra. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante.
+
+Pelo de serpientes. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño perforante más 14 (4d6) de daño de veneno.
+
+Rayo venenoso. Ataque a distancia: +5 al ataque; alcance 150 pies. Impacto: 11 (2d8 + 2) de daño de veneno.
+
+ACCIONES BONUS
+Mirada petrificadora (recarga 5–6). Cada criatura en un cono de 30 pies debe realizar una salvación de Constitución CD 13. Si la medusa ve su reflejo dentro del cono, también debe realizar la salvación. En el primer fallo, el objetivo queda apresado y repite la salvación al final de su siguiente turno si sigue en ese estado; si la supera, termina el efecto. En el segundo fallo, queda petrificado en lugar de apresado.
+
+============================================================
+89. MEZZOLOTH
+============================================================
+Grupo: Infernal (yugoloth)
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 214
+Página impresa: 211
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +3 (13)
+Puntos de golpe: 75 (10d8 + 30)
+Velocidad: 40 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 11 (+0); salvación +0
+CON: 16 (+3); salvación +3
+INT: 7 (-2); salvación -2
+SAB: 14 (+2); salvación +2
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +5
+Resistencias: frío, fuego, relámpago
+Inmunidades: ácido, veneno; envenenado
+Sentidos: visión ciega 60 pies, visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: abisal, infernal; telepatía 60 pies
+
+RASGOS
+Restauración infernal. Si muere fuera de Gehenna, su cuerpo se disuelve en icor y aparece instantáneamente con todos sus puntos de golpe en un cuerpo nuevo en algún lugar de Gehenna.
+
+Resistencia mágica. Tiene ventaja en las salvaciones contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El mezzoloth realiza dos ataques, combinando garras y tridente voluble.
+
+Garras. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 9 (2d4 + 4) de daño cortante. Si el objetivo es Grande o más pequeño, queda agarrado (CD 14 para escapar) por dos de las cuatro garras y apresado mientras dure el agarre.
+
+Tridente voluble. Ataque cuerpo a cuerpo o a distancia: +7 al ataque; alcance 5 pies o distancia 20/60 pies. Impacto: 8 (1d8 + 4) de daño perforante más 10 (3d6) de daño de fuerza. Impacte o falle, si fue un ataque a distancia, el tridente regresa mágicamente a una de sus garras.
+
+Lanzamiento de conjuros. El mezzoloth lanza conjuros sin componentes materiales y utiliza Sabiduría (CD de salvación 13):
+1/día cada uno: nube aniquiladora, oscuridad, disipar magia.
+
+ACCIONES BONUS
+Teletransporte (recarga 5–6). El mezzoloth se teletransporta hasta 60 pies a un espacio desocupado que pueda ver. También puede transportar a una criatura que tenga agarrada y dejarla en un espacio desocupado a 5 pies o menos del destino.
+
+============================================================
+90. MIMETO
+============================================================
+Grupo: Monstruosidad
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 215
+Página impresa: 212
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +3 (13)
+Puntos de golpe: 58 (9d8 + 18)
+Velocidad: 20 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 12 (+1); salvación +1
+CON: 15 (+2); salvación +2
+INT: 5 (-3); salvación -3
+SAB: 13 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Sigilo +5
+Inmunidades: ácido; derribado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: ninguno
+
+RASGOS
+Adhesivo (solo en forma de objeto). El mimeto se pega a cualquier cosa que lo toque. Una criatura Enorme o más pequeña que quede adherida pasa a estar agarrada (CD 13 para escapar). Las pruebas para liberarse se realizan con desventaja.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque, con ventaja si el objetivo está agarrado por el mimeto; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante, o 12 (2d8 + 3) si el objetivo está agarrado, más 4 (1d8) de daño de ácido.
+
+Pseudópodo. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño contundente más 4 (1d8) de daño de ácido. Si el objetivo es Grande o más pequeño, queda agarrado (CD 13 para escapar); las pruebas para liberarse se realizan con desventaja.
+
+ACCIONES BONUS
+Cambio de forma. El mimeto adopta la apariencia de un objeto Mediano o Pequeño sin alterar sus estadísticas, o recupera su forma de masa informe. El equipo que lleve consigo no cambia de forma.
+
+
 ============================================================
 NOTAS DE AUDITORÍA
 ============================================================
@@ -3248,6 +3601,6 @@ NOTAS DE AUDITORÍA
 - Se han incorporado y contrastado las fichas completas del barlgura, basilisco, behir, berserker, berserker comandante, bestia trémula, bocón barbotante, broza movediza, búho, búho gigante, buitre, buitre gigante, bulette, bulette cachorro, bullywug erudito del pantano y bullywug guerrero.
 - Se han incorporado y contrastado las fichas completas del caballero, kobold guerrero y kraken.
 - Se han incorporado y contrastado las fichas completas del kuo-toa, kuo-toa arcipreste, kuo-toa vigilante, kuo-toa látigo, lamia, larva, lémur y liche.
-- El ghoul lacédon (Lacedon Ghoul) sigue pendiente: no se ha localizado una ficha española individual verificable.
-- Avance: 80 de 503 monstruos comprobados y traducidos (15,9 %).
-- Siguiente monstruo pendiente en orden alfabético: Ghoul lacédon (Lacedon Ghoul).
+- Avance: 89 de 503 monstruos comprobados y traducidos (17,7 %).
+- Se incorporaron las fichas del gul lacédon, mephit de magma, magmin, mantícora, marid, marilith, medusa, mezzoloth y mimeto. Las fichas se redactaron en español a partir de sus datos y referencias de AideDD; no se copió literalmente el texto de la fuente.
+- Siguiente monstruo pendiente en orden alfabético: León (Lion).
