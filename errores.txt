@@ -1858,3 +1858,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - No se detectaron ausencias reales de objetos en esta tabla. No se crearon fichas individuales ni se modificaron descripciones de objetos.
 - Queda pendiente la tabla legendaria de Arcana y las quince tablas de Armamentos, Implementos y Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Arcana Tables»; Roll20 Compendium, «Arcana Tables».
+
+
+[RESUELTO PARCIALMENTE — O64: ARCANA, OBJETOS LEGENDARIOS]
+- Se incorporó en rules.json la tabla «Arcana — objetos legendarios», con sus 26 intervalos 1d100 (01–00). Se cotejaron los resultados y rangos con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Arcana Tables».
+- Cruce con items.json (592 fichas): los resultados tienen correspondencia en el catálogo. Las variantes de bolas de cristal, bastón lanzaconjuro, piedra Ioun, poción de fuerza de gigante, anillo de comandar elementales y pergamino de conjuro se vinculan a fichas generales o variantes ya existentes.
+- No se detectaron ausencias reales de objetos en esta tabla. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- Con esta incorporación quedan completadas las cinco tablas de Arcana. Restan las cinco tablas de Armamentos, las cinco de Implementos y las cinco de Reliquias. O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Arcana Tables»; Roll20 Compendium, «Arcana Tables».
