@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 53 de 503 monstruos comprobados y traducidos (10,5 %).
+Avance: 69 de 503 monstruos comprobados y traducidos (13,7 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -2207,6 +2207,592 @@ Lamento mortal (1/día). La banshee emite un lamento fúnebre si no está bajo l
 
 
 ============================================================
+55. BARLGURA
+============================================================
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 34
+Página impresa: 31
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 85 (10d10 + 30)
+Velocidad: 40 pies, trepar 40 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 15 (+2); salvación +5
+CON: 16 (+3); salvación +6
+INT: 7 (−2); salvación −2
+SAB: 14 (+2); salvación +2
+CAR: 9 (−1); salvación −1
+
+Habilidades: Percepción +5, Sigilo +5
+Resistencias: frío, fuego, relámpago
+Inmunidades: veneno; envenenado
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 15
+Idiomas: abisal; telepatía 120 pies
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Restauración demoníaca. Si el barlgura muere fuera del Abismo, su cuerpo se disuelve en icor y obtiene instantáneamente un cuerpo nuevo; revive con todos sus puntos de golpe en algún lugar del Abismo.
+
+ACCIONES
+Ataque múltiple. El barlgura realiza un ataque de Mordisco atormentador y dos ataques de Apalizar.
+
+Mordisco atormentador. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 11 (2d6 + 4) de daño perforante más 13 (2d12) de daño psíquico.
+
+Apalizar. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 9 (1d10 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
+
+Lanzamiento de conjuros. El barlgura lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 13):
+2/día cada uno: disfrazarse, invisibilidad (solo sobre sí mismo).
+1/día cada uno: enmarañar, asesino fantasmal (versión de nivel 6).
+
+ACCIONES ADICIONALES
+Salto. El barlgura salta hasta 40 pies gastando 10 pies de movimiento.
+
+
+============================================================
+56. BASILISCO
+============================================================
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 35
+Página impresa: 32
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: −1 (9)
+Puntos de golpe: 52 (8d8 + 16)
+Velocidad: 20 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 8 (−1); salvación −1
+CON: 15 (+2); salvación +2
+INT: 2 (−4); salvación −4
+SAB: 8 (−1); salvación −1
+CAR: 7 (−2); salvación −2
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: ninguno
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño perforante más 7 (2d6) de daño de veneno.
+
+ACCIONES ADICIONALES
+Mirada petrificadora (recarga 4–6). Tirada de salvación de Constitución: CD 12, cada criatura en un cono de 30 pies. Si el basilisco ve su reflejo en algún punto del cono, debe realizar esta tirada de salvación. Primer fallo: el objetivo queda apresado y repite la tirada al final de su siguiente turno si continúa apresado; si tiene éxito, el efecto termina. Segundo fallo: el objetivo queda petrificado en lugar de apresado.
+
+
+============================================================
+57. BEHIR
+============================================================
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+Página del documento: 37
+Página impresa: 34
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +3 (13)
+Puntos de golpe: 168 (16d12 + 64)
+Velocidad: 50 pies, trepar 50 pies.
+
+FUE: 23 (+6); salvación +6
+DES: 16 (+3); salvación +3
+CON: 18 (+4); salvación +4
+INT: 7 (−2); salvación −2
+SAB: 14 (+2); salvación +2
+CAR: 12 (+1); salvación +1
+
+Habilidades: Percepción +6, Sigilo +7
+Inmunidades: relámpago
+Sentidos: visión en la oscuridad 90 pies; Percepción pasiva 16
+Idiomas: dracónico
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El behir realiza un ataque de Mordisco y utiliza Constreñir.
+
+Mordisco. Ataque cuerpo a cuerpo: +10 al ataque; alcance 10 pies. Impacto: 19 (2d12 + 6) de daño perforante más 11 (2d10) de daño de relámpago.
+
+Constreñir. Tirada de salvación de Fuerza: CD 18, una criatura Grande o más pequeña que el behir pueda ver a 5 pies o menos. Fallo: 28 (5d8 + 6) de daño contundente. El objetivo queda agarrado (CD 16 para escapar) y apresado hasta que termine el agarre.
+
+Aliento de relámpago (recarga 5–6). Tirada de salvación de Destreza: CD 16, cada criatura en una línea de 90 pies de largo y 5 pies de ancho. Fallo: 66 (12d10) de daño de relámpago. Éxito: la mitad del daño.
+
+ACCIONES ADICIONALES
+Engullir. Tirada de salvación de Destreza: CD 18, una criatura Grande o más pequeña agarrada por el behir (el behir solo puede tener una criatura engullida a la vez). Fallo: el behir engulle al objetivo, que deja de estar agarrado. Mientras esté engullida, la criatura queda cegada y apresada, tiene cobertura total contra ataques y otros efectos del exterior del behir, y recibe 21 (6d6) de daño de ácido al comienzo de cada turno del behir.
+Si el behir recibe 30 o más puntos de daño en un solo turno de la criatura engullida, debe superar una tirada de salvación de Constitución CD 14 al final de ese turno o regurgitará a la criatura, que caerá en un espacio a 10 pies o menos del behir y quedará derribada. Si el behir muere, la criatura engullida deja de estar apresada y puede escapar del cadáver gastando 15 pies de movimiento; sale derribada.
+
+
+============================================================
+58. BERSERKER
+============================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 40
+Página impresa: 37
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 67 (9d8 + 27)
+Velocidad: 30 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 12 (+1); salvación +1
+CON: 17 (+3); salvación +3
+INT: 9 (−1); salvación −1
+SAB: 11 (+0); salvación +0
+CAR: 9 (−1); salvación −1
+
+Equipo: hacha a dos manos, armadura de pieles
+Sentidos: Percepción pasiva 10
+Idiomas: común
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Frenesí de herido. Mientras esté maltrecho, el berserker tiene ventaja en las tiradas de ataque y las tiradas de salvación.
+
+ACCIONES
+Hacha a dos manos. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 9 (1d12 + 3) de daño cortante.
+
+
+============================================================
+59. BERSERKER COMANDANTE
+============================================================
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 40
+Página impresa: 37
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +5 (15)
+Puntos de golpe: 136 (16d8 + 64)
+Velocidad: 40 pies.
+
+FUE: 19 (+4); salvación +7
+DES: 14 (+2); salvación +2
+CON: 19 (+4); salvación +7
+INT: 10 (+0); salvación +0
+SAB: 14 (+2); salvación +2
+CAR: 9 (−1); salvación −1
+
+Habilidades: Atletismo +7, Percepción +5
+Inmunidades: hechizado, asustado
+Equipo: hacha a dos manos, seis jabalinas
+Sentidos: Percepción pasiva 15
+Idiomas: común
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+RASGOS
+Frenesí de herido. Mientras esté maltrecho, el berserker tiene ventaja en las tiradas de ataque y las tiradas de salvación.
+
+ACCIONES
+Ataque múltiple. El berserker realiza tres ataques con su hacha a dos manos o sus jabalinas, en cualquier combinación.
+
+Hacha a dos manos. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 10 (1d12 + 4) de daño cortante más 10 (3d6) de daño de trueno al objetivo o a otra criatura a 5 pies o menos del objetivo.
+
+Jabalina. Ataque cuerpo a cuerpo o a distancia: +7 al ataque; alcance 5 pies o alcance a distancia 30/120 pies. Impacto: 18 (4d6 + 4) de daño perforante, y la velocidad del objetivo se reduce en 5 pies hasta el comienzo del siguiente turno del berserker.
+
+ACCIONES ADICIONALES
+Arremetida frenética. Cada aliado a 30 pies o menos del berserker puede utilizar una reacción para moverse hasta la mitad de su velocidad sin provocar ataques de oportunidad. El berserker también puede moverse hasta la mitad de su velocidad sin provocar ataques de oportunidad.
+
+
+============================================================
+60. BESTIA TRÉMULA
+============================================================
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 101
+Página impresa: 98
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +4 (14)
+Puntos de golpe: 76 (9d10 + 27)
+Velocidad: 40 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 15 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 6 (−2); salvación −2
+SAB: 12 (+1); salvación +1
+CAR: 8 (−1); salvación −1
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: entiende silvano, pero no puede hablar
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Evasión. Si la bestia trémula está sujeta a un efecto que le permita realizar una tirada de salvación para recibir solo la mitad del daño, no recibe daño si tiene éxito y solo recibe la mitad si falla. No puede utilizar este rasgo si está incapacitada.
+
+Desplazamiento. Las tiradas de ataque contra la bestia trémula tienen desventaja, porque proyecta una ilusión que hace que parezca estar cerca de su ubicación real. Este rasgo queda suprimido mientras esté incapacitada.
+
+ACCIONES
+Ataque múltiple. La bestia trémula realiza un ataque de Desgarro y un ataque de Tentáculo.
+
+Desgarro. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 9 (1d10 + 4) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
+
+Tentáculo. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño perforante.
+
+
+============================================================
+61. BOCÓN BARBOTANTE
+============================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 136
+Página impresa: 133
+
+ESTADÍSTICAS
+Clase de Armadura: 9
+Iniciativa: −1 (9)
+Puntos de golpe: 52 (7d8 + 21)
+Velocidad: 20 pies, nadar 20 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 8 (−1); salvación −1
+CON: 16 (+3); salvación +3
+INT: 3 (−4); salvación −4
+SAB: 10 (+0); salvación +0
+CAR: 6 (−2); salvación −2
+
+Inmunidades: derribado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Suelo aberrante. El suelo en una emanación de 10 pies originada en el bocón barbotante es terreno difícil.
+
+Barbotar. El bocón barbotante balbucea incoherencias mientras no esté incapacitado. Tirada de salvación de Sabiduría: CD 10, cualquier criatura que comience su turno a 20 pies o menos del bocón mientras este balbucea. Fallo: el objetivo tira 1d8 para determinar lo que hace durante ese turno:
+1–4: el objetivo no hace nada.
+5–6: el objetivo no realiza ninguna acción ni acción adicional y utiliza todo su movimiento para desplazarse en una dirección aleatoria.
+7–8: el objetivo realiza un ataque cuerpo a cuerpo contra una criatura determinada al azar dentro de su alcance, o no hace nada si no puede realizar ese ataque.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 7 (2d6) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, queda derribada. El objetivo muere si este ataque reduce sus puntos de golpe a 0. Después, el bocón absorbe su cuerpo y deja atrás solo su equipo.
+
+Baba cegadora (recarga 5–6). Tirada de salvación de Destreza: CD 10, cada criatura en una esfera de 10 pies de radio centrada en un punto a 30 pies o menos. Fallo: 7 (2d6) de daño radiante y el objetivo queda cegado hasta el final del siguiente turno del bocón.
+
+
+============================================================
+62. BROZA MOVEDIZA
+============================================================
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 279
+Página impresa: 276
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: −1 (9)
+Puntos de golpe: 110 (13d10 + 39)
+Velocidad: 30 pies, nadar 20 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 8 (−1); salvación −1
+CON: 16 (+3); salvación +3
+INT: 5 (−3); salvación −3
+SAB: 10 (+0); salvación +0
+CAR: 5 (−3); salvación −3
+
+Habilidades: Sigilo +3
+Resistencias: frío, fuego
+Inmunidades: relámpago; ensordecido, cansancio
+Sentidos: visión ciega 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Absorción de relámpago. Siempre que la broza movediza reciba daño de relámpago, recupera una cantidad de puntos de golpe igual al daño de relámpago infligido.
+
+ACCIONES
+Ataque múltiple. La broza movediza realiza tres ataques de Zarcillo cargado. Puede sustituir uno de ellos por el uso de Absorber.
+
+Zarcillo cargado. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 7 (1d6 + 4) de daño contundente más 5 (2d4) de daño de relámpago. Si el objetivo es una criatura Mediana o más pequeña, la broza movediza lo atrae 5 pies en línea recta hacia sí.
+
+Absorber. Tirada de salvación de Fuerza: CD 15, una criatura Mediana o más pequeña a 5 pies o menos. Fallo: el objetivo es arrastrado al espacio de la broza movediza y queda agarrado (CD 14 para escapar). Hasta que termine el agarre, queda cegado y apresado, y recibe 10 (3d6) de daño de relámpago al comienzo de cada uno de sus turnos. Cuando la broza movediza se mueve, el objetivo agarrado se mueve con ella sin que esto le cueste movimiento adicional. La broza movediza solo puede tener agarrada a una criatura a la vez mediante esta acción.
+
+
+============================================================
+63. BÚHO
+============================================================
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 369
+Página impresa: 366
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 1 (1d4 − 1)
+Velocidad: 5 pies, volar 60 pies.
+
+FUE: 3 (−4); salvación −4
+DES: 13 (+1); salvación +1
+CON: 8 (−1); salvación −1
+INT: 2 (−4); salvación −4
+SAB: 12 (+1); salvación +1
+CAR: 7 (−2); salvación −2
+
+Habilidades: Percepción +5, Sigilo +5
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 15
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Vuelo rasante. El búho no provoca ataques de oportunidad cuando vuela para salir del alcance de un enemigo.
+
+ACCIONES
+Garras. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 1 de daño cortante.
+
+
+============================================================
+64. BÚHO GIGANTE
+============================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 361
+Página impresa: 358
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 19 (3d10 + 3)
+Velocidad: 5 pies, volar 60 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 15 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 10 (+0); salvación +0
+SAB: 14 (+2); salvación +4
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +6, Sigilo +6
+Resistencias: necrótico, radiante
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 16
+Idiomas: celestial; entiende común, élfico y silvano, pero no puede hablarlos
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Vuelo rasante. El búho gigante no provoca ataques de oportunidad cuando vuela para salir del alcance de un enemigo.
+
+ACCIONES
+Garras. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (1d10 + 2) de daño cortante.
+
+Lanzamiento de conjuros. El búho lanza uno de los siguientes conjuros, sin necesitar componentes y utilizando Sabiduría como característica para lanzar conjuros:
+A voluntad: detectar el bien y el mal, detectar magia.
+1/día: clarividencia.
+
+
+============================================================
+65. BUITRE
+============================================================
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 375
+Página impresa: 372
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 5 (1d8 + 1)
+Velocidad: 10 pies, volar 50 pies.
+
+FUE: 7 (−2); salvación −2
+DES: 10 (+0); salvación +0
+CON: 13 (+1); salvación +1
+INT: 2 (−4); salvación −4
+SAB: 12 (+1); salvación +1
+CAR: 4 (−3); salvación −3
+
+Habilidades: Percepción +3
+Sentidos: Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Tácticas de manada. El buitre tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y no está incapacitado.
+
+ACCIONES
+Pico. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 2 (1d4) de daño perforante.
+
+
+============================================================
+66. BUITRE GIGANTE
+============================================================
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 364
+Página impresa: 361
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 25 (3d10 + 9)
+Velocidad: 10 pies, volar 60 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 10 (+0); salvación +0
+CON: 16 (+3); salvación +3
+INT: 6 (−2); salvación −2
+SAB: 12 (+1); salvación +1
+CAR: 7 (−2); salvación −2
+
+Habilidades: Percepción +3
+Resistencias: necrótico
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: entiende común, pero no puede hablar
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Tácticas de manada. El buitre gigante tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y no está incapacitado.
+
+ACCIONES
+Desgarrar. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 9 (2d6 + 2) de daño perforante, y el objetivo queda envenenado hasta el final de su siguiente turno.
+
+
+============================================================
+67. BULETTE
+============================================================
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 66
+Página impresa: 63
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +0 (10)
+Puntos de golpe: 94 (9d10 + 45)
+Velocidad: 40 pies, excavar 40 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 11 (+0); salvación +0
+CON: 21 (+5); salvación +5
+INT: 2 (−4); salvación −4
+SAB: 10 (+0); salvación +0
+CAR: 5 (−3); salvación −3
+
+Habilidades: Percepción +6
+Sentidos: visión en la oscuridad 60 pies, sentido de las vibraciones 120 pies; Percepción pasiva 16
+Idiomas: ninguno
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. La bulette realiza dos ataques de Mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 17 (2d12 + 4) de daño perforante.
+
+Salto mortal. La bulette gasta 5 pies de movimiento para saltar a un espacio a 15 pies o menos que contenga una o más criaturas Grandes o más pequeñas. Tirada de salvación de Destreza: CD 15, cada criatura en el espacio de destino de la bulette. Fallo: 19 (3d12) de daño contundente y el objetivo queda derribado. Éxito: la mitad del daño y el objetivo es empujado 5 pies en línea recta alejándose de la bulette.
+
+ACCIONES ADICIONALES
+Salto. La bulette salta hasta 30 pies gastando 10 pies de movimiento.
+
+
+============================================================
+68. BULETTE CACHORRO
+============================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 66
+Página impresa: 63
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: −1 (9)
+Puntos de golpe: 45 (6d8 + 18)
+Velocidad: 30 pies, excavar 20 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 8 (−1); salvación −1
+CON: 17 (+3); salvación +3
+INT: 2 (−4); salvación −4
+SAB: 10 (+0); salvación +0
+CAR: 4 (−3); salvación −3
+
+Habilidades: Percepción +4
+Sentidos: visión en la oscuridad 30 pies, sentido de las vibraciones 60 pies; Percepción pasiva 14
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 14 (2d10 + 3) de daño perforante.
+
+ACCIONES ADICIONALES
+Salto. La bulette salta hasta 30 pies gastando 10 pies de movimiento.
+
+
+============================================================
+69. BULLYWUG ERUDITO DEL PANTANO
+============================================================
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 67
+Página impresa: 64
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +3 (13)
+Puntos de golpe: 52 (8d8 + 16)
+Velocidad: 30 pies, nadar 30 pies.
+
+FUE: 8 (−1); salvación −1
+DES: 16 (+3); salvación +3
+CON: 14 (+2); salvación +4
+INT: 10 (+0); salvación +0
+SAB: 16 (+3); salvación +5
+CAR: 12 (+1); salvación +1
+
+Habilidades: Naturaleza +4, Sigilo +5
+Equipo: bolsa de componentes
+Sentidos: Percepción pasiva 13
+Idiomas: bullywug, común, silvano
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El bullywug puede respirar aire y agua.
+
+Hablar con ranas y sapos. El bullywug puede comunicar conceptos sencillos a ranas y sapos cuando habla en bullywug.
+
+ACCIONES
+Ataque múltiple. El bullywug realiza dos ataques con su Bastón del pantano. Puede sustituir cualquier ataque por el uso de Lanzamiento de conjuros para lanzar rayo enfermizo.
+
+Bastón del pantano. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño contundente más 10 (3d6) de daño de veneno.
+
+Lanzamiento de conjuros. El bullywug lanza uno de los siguientes conjuros, utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 13, +5 al ataque con conjuros):
+A voluntad: luces danzantes, druidismo, rayo enfermizo.
+1/día cada uno: hablar con las plantas, esfera vitriólica.
+
+ACCIONES ADICIONALES
+Salto. El bullywug salta hasta 30 pies gastando 10 pies de movimiento.
+
+
+============================================================
+70. BULLYWUG GUERRERO
+============================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 67
+Página impresa: 64
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 30 pies, nadar 30 pies.
+
+FUE: 12 (+1); salvación +1
+DES: 14 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 7 (−2); salvación −2
+SAB: 10 (+0); salvación +0
+CAR: 7 (−2); salvación −2
+
+Habilidades: Sigilo +4
+Sentidos: Percepción pasiva 10
+Idiomas: bullywug, común
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El bullywug puede respirar aire y agua.
+
+Hablar con ranas y sapos. El bullywug puede comunicar conceptos sencillos a ranas y sapos cuando habla en bullywug.
+
+ACCIONES
+Estoque quitinoso. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño perforante más 2 (1d4) de daño de veneno.
+
+ACCIONES ADICIONALES
+Salto. El bullywug salta hasta 30 pies gastando 10 pies de movimiento.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
@@ -2218,4 +2804,6 @@ NOTAS DE AUDITORÍA
 - Se han incorporado y contrastado las fichas completas del archelon, archimago, arcipreste, asesino, arbusto despertado y árbol despertado.
 - Se han incorporado y contrastado las fichas completas del pico de hacha, azer piromante, azer centinela, babuino, tejón, balor, bandido, bandido capitán, bandido señor del crimen, embaucador bandido y banshee.
 - Avance: 53 de 503 monstruos comprobados y traducidos (10,5 %).
-- Siguiente monstruo pendiente en orden alfabético: Barlgura.
+- Se han incorporado y contrastado las fichas completas del barlgura, basilisco, behir, berserker, berserker comandante, bestia trémula, bocón barbotante, broza movediza, búho, búho gigante, buitre, buitre gigante, bulette, bulette cachorro, bullywug erudito del pantano y bullywug guerrero.
+- Avance: 69 de 503 monstruos comprobados y traducidos (13,7 %).
+- Siguiente monstruo pendiente en orden alfabético: Caballero (Knight).
