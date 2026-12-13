@@ -4567,12 +4567,409 @@ Golpe de tentáculo. Cada criatura agarrada por el otyugh debe realizar una salv
 
 
 ============================================================
+118. OSO LECHUZA
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (PX 700; bonificador de competencia +2)
+Página del documento: 237
+Página impresa: 234
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 59 (7d10 + 21)
+Velocidad: 40 pies, Climb 40 pies
+
+FUE 20 (+5); salvación +5
+DES 12 (+1); salvación +1
+CON 17 (+3); salvación +3
+INT 3 (-4); salvación -4
+SAB 12 (+1); salvación +1
+CAR 7 (-2); salvación -2
+Habilidades: Percepción +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: ninguno
+
+Ataque múltiple. Realiza dos ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 14 (2d8 + 5) de daño cortante.
+
+============================================================
+119. PANTERA
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (PX 50; bonificador de competencia +2)
+Página del documento: 369
+Página impresa: 366
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 13 (3d8)
+Velocidad: 50 pies, Climb 40 pies
+
+FUE 14 (+2); salvación +2
+DES 16 (+3); salvación +3
+CON 10 (+0); salvación +0
+INT 3 (-4); salvación -4
+SAB 14 (+2); salvación +2
+CAR 7 (-2); salvación -2
+Habilidades: Percepción +4, Sigilo +7
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: ninguno
+
+ACCIONES
+Desgarrar. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño cortante.
+
+ACCIONES ADICIONALES
+Escapada ágil. Realiza la acción Destrabarse o Esconderse.
+
+============================================================
+120. PEGASO
+============================================================
+Grupo: Celestial
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 238
+Página impresa: 235
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 59 (7d10 + 21)
+Velocidad: 60 pies, Fly 90 pies
+
+FUE 18 (+4); salvación +4
+DES 15 (+2); salvación +4
+CON 16 (+3); salvación +5
+INT 10 (+0); salvación +0
+SAB 15 (+2); salvación +4
+CAR 13 (+1); salvación +3
+Habilidades: Percepción +6
+Sentidos: Percepción pasiva 16
+Idiomas: Understands Celestial, Common, Elvish,
+
+ACCIONES
+Cascos. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 7 (1d6 + 4) de daño contundente más 5 (2d4) de daño radiante.
+
+============================================================
+121. ARAÑA DE FASE
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (PX 700; bonificador de competencia +2)
+Página del documento: 242
+Página impresa: 239
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +3 (13)
+Puntos de golpe: 45 (7d10 + 7)
+Velocidad: 30 pies, Climb 30 pies
+
+FUE 15 (+2); salvación +2
+DES 16 (+3); salvación +3
+CON 12 (+1); salvación +1
+INT 6 (-2); salvación -2
+SAB 10 (+0); salvación +0
+CAR 6 (-2); salvación -2
+Habilidades: Sigilo +7
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+
+RASGOS
+Vista etérea. Puede ver hasta 60 pies dentro del Plano Etéreo mientras está en el Plano Material, y viceversa.
+
+Trepar como araña. Puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar pruebas de característica.
+
+Caminante de telarañas. Ignora las restricciones de movimiento causadas por telarañas y conoce la ubicación de cualquier criatura que esté en contacto con la misma telaraña.
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 8 (1d10 + 3) de daño perforante más 9 (2d8) de daño de veneno. Si este daño reduce al objetivo a 0 puntos de golpe, queda estable y envenenado durante 1 hora. Mientras esté envenenado, también queda paralizado.
+
+ACCIONES ADICIONALES
+Salto etéreo. Se teletransporta del Plano Material al Plano Etéreo o viceversa.
+
+============================================================
+122. PERFORADOR
+============================================================
+Grupo: Aberración
+Desafío: 1/2 (PX 100; bonificador de competencia +2)
+Página del documento: 243
+Página impresa: 240
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +3 (13)
+Puntos de golpe: 22 (3d8 + 9)
+Velocidad: 5 pies, Climb 15 pies
+
+FUE 13 (+1); salvación +1
+DES 13 (+1); salvación +1
+CON 16 (+3); salvación +3
+INT 1 (-5); salvación -5
+SAB 7 (-2); salvación -2
+CAR 3 (-4); salvación -4
+Habilidades: Sigilo +5
+Sentidos: visión ciega 30 pies, visión en la oscuridad 60 ft.;
+Idiomas: ninguno
+
+RASGOS
+Trepar como araña. Puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar pruebas de característica.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 5 (1d8 + 1) de daño perforante.
+
+Caída. El perforador se deja caer. Una criatura situada directamente debajo debe realizar una salvación de Destreza CD 11. Si falla, recibe 10 (3d6) de daño perforante. Tanto si tiene éxito como si falla, el perforador reduce en 20 cualquier daño que reciba por la caída.
+
+============================================================
+123. PIRATA
+============================================================
+Grupo: Humanoide
+Desafío: 1 (PX 200; bonificador de competencia +2)
+Página del documento: 244
+Página impresa: 241
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +5 (15)
+Puntos de golpe: 33 (6d8 + 6)
+Velocidad: 30 pies
+
+FUE 10 (+0); salvación +0
+DES 16 (+3); salvación +5
+CON 12 (+1); salvación +1
+INT 8 (-1); salvación -1
+SAB 12 (+1); salvación +1
+CAR 14 (+2); salvación +4
+Equipo: 6 dagas, armadura de cuero
+Sentidos: Percepción pasiva 11
+Idiomas: común y otro idioma
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Daga. Puede reemplazar uno de ellos por un uso de Brío cautivador.
+
+Daga. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o distancia 20/60 pies. Impacto: 5 (1d4 + 3) de daño perforante.
+
+Brío cautivador. Una criatura que pueda ver a 30 pies o menos debe superar una salvación de Sabiduría CD 12. Si falla, queda hechizada hasta el comienzo del siguiente turno del pirata.
+
+============================================================
+124. PIRATA CAPITÁN
+============================================================
+Grupo: Humanoide
+Desafío: 6 (PX 2.300; bonificador de competencia +3)
+Página del documento: 245
+Página impresa: 242
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +7 (17)
+Puntos de golpe: 84 (13d8 + 26)
+Velocidad: 30 pies
+
+FUE 10 (+0); salvación +3
+DES 18 (+4); salvación +7
+CON 14 (+2); salvación +2
+INT 10 (+0); salvación +0
+SAB 14 (+2); salvación +5
+CAR 17 (+3); salvación +6
+Habilidades: Acrobacias +7, Percepción +5
+Equipo: pistola, estoque
+Sentidos: Percepción pasiva 15
+Idiomas: común y otro idioma
+
+ACCIONES
+Ataque múltiple. Realiza tres ataques con Estoque o Pistola, en cualquier combinación.
+
+Estoque. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño perforante. Además, el pirata tiene ventaja en la siguiente tirada de ataque que realice antes del final de este turno.
+
+Pistola. Ataque a distancia: +7 al ataque; distancia 30/90 pies. Impacto: 15 (2d10 + 4) de daño perforante.
+
+ACCIONES ADICIONALES
+Encanto del capitán. Una criatura que pueda ver a 30 pies o menos debe superar una salvación de Sabiduría CD 14. Si falla, queda hechizada hasta el comienzo del siguiente turno del pirata.
+
+REACCIONES
+RéplicA. Desencadenante: el pirata recibe un impacto de un ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: suma 3 a su CA contra ese ataque, lo que puede hacer que falle. Si el ataque falla, realiza un ataque de Estoque contra la criatura que lo desencadenó, si está a su alcance.
+
+============================================================
+125. PLESIOSAURIO
+============================================================
+Grupo: Bestia (dinosaurio)
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 369
+Página impresa: 366
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 68 (8d10 + 24)
+Velocidad: 20 pies, Swim 40 pies
+
+FUE 18 (+4); salvación +4
+DES 15 (+2); salvación +2
+CON 16 (+3); salvación +3
+INT 2 (-4); salvación -4
+SAB 12 (+1); salvación +1
+CAR 5 (-3); salvación -3
+Habilidades: Percepción +3, Sigilo +4
+Sentidos: Percepción pasiva 13
+Idiomas: ninguno
+
+RASGOS
+Contener la respiración. Puede contener la respiración durante 1 hora.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño perforante.
+
+============================================================
+126. OSO POLAR
+============================================================
+Grupo: Bestia
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 370
+Página impresa: 367
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 42 (5d10 + 15)
+Velocidad: 40 pies, Swim 40 pies
+
+FUE 20 (+5); salvación +5
+DES 14 (+2); salvación +2
+CON 16 (+3); salvación +3
+INT 2 (-4); salvación -4
+SAB 13 (+1); salvación +1
+CAR 7 (-2); salvación -2
+Habilidades: Percepción +5, Sigilo +4
+Resistencias al daño: frío
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: ninguno
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 9 (1d8 + 5) de daño cortante.
+
+============================================================
+127. SACERDOTE
+============================================================
+Grupo: Humanoide (clérigo)
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 251
+Página impresa: 248
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +0 (10)
+Puntos de golpe: 38 (7d8 + 7)
+Velocidad: 30 pies
+
+FUE 16 (+3); salvación +3
+DES 10 (+0); salvación +0
+CON 12 (+1); salvación +1
+INT 13 (+1); salvación +1
+SAB 16 (+3); salvación +3
+CAR 13 (+1); salvación +1
+Habilidades: Medicine +7, Percepción +5, Religion +5
+Equipo: camisote de malla, símbolo sagrado, maza
+Sentidos: Percepción pasiva 15
+Idiomas: común y otro idioma
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques con Maza o Llama radiante, en cualquier combinación.
+
+Maza. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño contundente más 5 (2d4) de daño radiante.
+
+Llama radiante. Ataque a distancia: +5 al ataque; distancia 60 pies. Impacto: 11 (2d10) de daño radiante.
+
+Lanzamiento de conjuros. Lanza los siguientes conjuros usando Sabiduría como característica para lanzar conjuros:
+A voluntad: Luz, Taumaturgia.
+1/día: Guardianes espirituales.
+
+ACCIONES ADICIONALES
+Ayuda divina (3/día). Lanza Bendición, Disipar magia, Palabra de curación o Restauración menor, usando la misma característica para lanzar conjuros.
+
+============================================================
+128. PSEUDODRAGÓN
+============================================================
+Grupo: Dragón
+Desafío: 1/4 (PX 50; bonificador de competencia +2)
+Página del documento: 252
+Página impresa: 249
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 10 (3d4 + 3)
+Velocidad: 15 pies, Fly 60 pies
+
+FUE 6 (-2); salvación -2
+DES 15 (+2); salvación +2
+CON 13 (+1); salvación +1
+INT 10 (+0); salvación +0
+SAB 12 (+1); salvación +1
+CAR 10 (+0); salvación +0
+Habilidades: Percepción +5, Sigilo +4
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 ft.;
+Idiomas: Understands Common and Draconic but
+
+RASGOS
+Resistencia mágica. Tiene ventaja en las salvaciones contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. Realiza dos ataques de Mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño perforante.
+
+Aguijón. Una criatura que pueda ver a 5 pies o menos debe superar una salvación de Constitución CD 12. Si falla, recibe 5 (2d4) de daño de veneno y queda envenenada durante 1 hora. Mientras esté envenenada, también queda inconsciente hasta que reciba daño o una criatura a 5 pies o menos utilice una acción para despertarla.
+
+============================================================
+129. GUSANO PÚRPURA
+============================================================
+Grupo: Monstruosidad
+Desafío: 15 (PX 13.000; bonificador de competencia +5)
+Página del documento: 253
+Página impresa: 250
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +3 (13)
+Puntos de golpe: 247 (15d20 + 90)
+Velocidad: 50 pies, Burrow 50 pies
+
+FUE 28 (+9); salvación +9
+DES 7 (-2); salvación -2
+CON 22 (+6); salvación +11
+INT 1 (-5); salvación -5
+SAB 8 (-1); salvación +4
+CAR 4 (-3); salvación -3
+Sentidos: visión ciega 30 pies, sentido de las vibraciones 60 ft.;
+Idiomas: ninguno
+
+RASGOS
+Excavador. Puede excavar a través de roca sólida a la mitad de su velocidad de excavación y deja tras de sí un túnel de 10 pies de diámetro.
+
+ACCIONES
+Ataque múltiple. Realiza un ataque de Mordisco y un ataque de Aguijón caudal.
+
+Mordisco. Ataque cuerpo a cuerpo: +14 al ataque; alcance 10 pies. Impacto: 22 (3d8 + 9) de daño perforante. Si el objetivo es Grande o más pequeño, queda agarrado (CD 19 para escapar) y apresado hasta que termine el agarre.
+
+Aguijón caudal. Ataque cuerpo a cuerpo: +14 al ataque; alcance 10 pies. Impacto: 16 (2d6 + 9) de daño perforante más 35 (10d6) de daño de veneno.
+
+ACCIONES ADICIONALES
+Tragar. Una criatura Grande o más pequeña agarrada por el gusano debe superar una salvación de Fuerza CD 19. El gusano puede tener hasta tres criaturas tragadas a la vez. Si falla, el objetivo es tragado y termina el estado agarrado. La criatura tragada queda cegada y apresada, tiene cobertura total contra ataques y otros efectos del exterior y recibe 17 (5d6) de daño de ácido al comienzo de cada turno del gusano.
+
+Si el gusano recibe 30 puntos de daño o más en un mismo turno de una criatura que tenga dentro, debe superar una salvación de Constitución CD 21 al final de ese turno o regurgitar a todas las criaturas tragadas. Cada una cae en un espacio a 5 pies o menos del gusano y queda tumbada. Si el gusano muere, las criaturas tragadas dejan de estar apresadas y pueden escapar del cadáver utilizando 20 pies de movimiento; salen tumbadas.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con el catálogo español de AideDD para D&D 5.5 (2024).
 - Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
-- Avance: 117 de 503 monstruos incorporados (23,3 %).
-- En esta tanda se añadieron: Nycaloth, Ogrillón, Ogro, Ogro zombi, Oni y Otyugh.
-- Siguiente monstruo pendiente en orden alfabético: Owlbear.
+- Avance: 129 de 503 monstruos incorporados (25,6 %).
+- En esta tanda se añadieron: Oso lechuza, Pantera, Pegaso, Araña de fase, Perforador, Pirata, Pirata capitán, Plesiosaurio, Oso polar, Sacerdote, Pseudodragón y Gusano púrpura.
+- Siguiente monstruo pendiente en orden alfabético: Quasit.
