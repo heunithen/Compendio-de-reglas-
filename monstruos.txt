@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 91 de 503 monstruos incorporados (18,1 %).
+Avance: 164 de 503 monstruos incorporados (32,6 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -5441,6 +5441,777 @@ REACCIONES
 Antenas reflejas. Desencadenante: una tirada de ataque impacta al monstruo oxidante. Respuesta: utiliza Antenas.
 
 
+
+============================================================
+144. TIGRE DIENTES DE SABLE
+============================================================
+Página del documento: 372
+Página impresa: 369
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 52 (7d10 + 14)
+Velocidad: 40 pies.
+
+FUE: 18 (+4); salvación +6
+DES: 17 (+3); salvación +5
+CON: 15 (+2); salvación +2
+INT: 3 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +5, Sigilo +7
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Salto con carrera. Si el tigre comienza el salto después de correr 10 pies en línea recta, puede realizar un salto de longitud de hasta 25 pies.
+
+ACCIONES
+Ataque múltiple. El tigre realiza dos ataques de desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 11 (2d6 + 4) de daño cortante.
+
+ACCIONES BONUS
+Escape ágil. El tigre realiza la acción de destrabarse o esconderse.
+
+============================================================
+145. SAHUAGIN BARÓN
+============================================================
+Página del documento: 268
+Página impresa: 265
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +5 (15)
+Puntos de golpe: 76 (9d10 + 27)
+Velocidad: 30 pies, nado 50 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 15 (+2); salvación +5
+CON: 16 (+3); salvación +6
+INT: 14 (+2); salvación +2
+SAB: 13 (+1); salvación +4
+CAR: 17 (+3); salvación +3
+
+Habilidades: Percepción +7
+Resistencias: ácido, frío
+Equipo: coraza, tridente
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 17
+Idiomas: sahuagin
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Frenesí sangriento. El sahuagin tiene ventaja en las tiradas de ataque contra cualquier criatura que no tenga todos sus puntos de golpe.
+
+Anfibio limitado. El sahuagin puede respirar aire y agua, pero debe sumergirse al menos una vez cada 4 horas para no asfixiarse fuera del agua.
+
+Telepatía con tiburones. El sahuagin puede controlar mágicamente a los tiburones que se encuentren a 120 pies o menos de él mediante una telepatía especial.
+
+ACCIONES
+Ataque múltiple. El sahuagin realiza tres ataques con el tridente.
+
+Tridente. Ataque cuerpo a cuerpo o a distancia: +7 al ataque; alcance 5 pies o distancia 20/60 pies. Impacto: 13 (2d8 + 4) de daño perforante.
+
+REACCIONES
+Sangre infernal. Desencadenante: el sahuagin recibe daño perforante o cortante. Respuesta: cada criatura que elija el sahuagin en una emanación de 5 pies originada en él debe superar una salvación de Constitución CD 14. Fallo: 10 (3d6) de daño de ácido y el objetivo queda maldito hasta que termine un descanso corto o largo. Mientras esté maldito, no puede beneficiarse del estado invisible, su velocidad se reduce en 10 pies y todos los infernales que se encuentren a 120 pies o menos pueden percibir su ubicación, aunque haya obstáculos entre ellos.
+
+============================================================
+146. SAHUAGIN SACERDOTE
+============================================================
+Página del documento: 268
+Página impresa: 265
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +0 (10)
+Puntos de golpe: 38 (7d8 + 7)
+Velocidad: 30 pies, nado 40 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 11 (+0); salvación +0
+CON: 12 (+1); salvación +1
+INT: 12 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 13 (+1); salvación +1
+
+Habilidades: Percepción +6, Religión +3
+Resistencias: ácido, frío
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 16
+Idiomas: sahuagin
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Frenesí sangriento. El sahuagin tiene ventaja en las tiradas de ataque contra cualquier criatura que no tenga todos sus puntos de golpe.
+
+Anfibio limitado. El sahuagin puede respirar aire y agua, pero debe sumergirse al menos una vez cada 4 horas para no asfixiarse fuera del agua.
+
+Telepatía con tiburones. El sahuagin puede controlar mágicamente a los tiburones que se encuentren a 120 pies o menos de él mediante una telepatía especial.
+
+ACCIONES
+Ataque múltiple. El sahuagin realiza dos ataques de mandíbula espectral.
+
+Mandíbula espectral. Ataque cuerpo a cuerpo o a distancia: +4 al ataque; alcance 5 pies o distancia 120 pies. Impacto: 11 (2d8 + 2) de daño de fuerza.
+
+Lanzamiento de conjuros. El sahuagin lanza uno de los siguientes conjuros sin componentes materiales, utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 12):
+A voluntad: taumaturgia.
+2/día cada uno: inmovilizar persona, lenguas.
+
+ACCIONES BONUS
+Ayuda infernal (2/día). El sahuagin lanza bendecir o palabra de curación utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+============================================================
+147. SAHUAGIN GUERRERO
+============================================================
+Página del documento: 267
+Página impresa: 264
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +0 (10)
+Puntos de golpe: 22 (4d8 + 4)
+Velocidad: 30 pies, nado 40 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 11 (+0); salvación +0
+CON: 12 (+1); salvación +1
+INT: 12 (+1); salvación +1
+SAB: 13 (+1); salvación +1
+CAR: 9 (-1); salvación -1
+
+Habilidades: Percepción +5
+Resistencias: ácido, frío
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 15
+Idiomas: sahuagin
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Frenesí sangriento. El sahuagin tiene ventaja en las tiradas de ataque contra cualquier criatura que no tenga todos sus puntos de golpe.
+
+Anfibio limitado. El sahuagin puede respirar aire y agua, pero debe sumergirse al menos una vez cada 4 horas para no asfixiarse fuera del agua.
+
+Telepatía con tiburones. El sahuagin puede controlar mágicamente a los tiburones que se encuentren a 120 pies o menos de él mediante una telepatía especial.
+
+ACCIONES
+Ataque múltiple. El sahuagin realiza dos ataques de garra.
+
+Garra. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 4 (1d6 + 1) de daño cortante.
+
+ACCIONES BONUS
+Carga acuática. El sahuagin nada en línea recta hacia un enemigo que pueda ver, hasta su velocidad de nado.
+
+============================================================
+148. SALAMANDRA
+============================================================
+Página del documento: 270
+Página impresa: 267
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 90 (12d10 + 24)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 15 (+2); salvación +2
+INT: 11 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 12 (+1); salvación +1
+
+Vulnerabilidades: frío
+Inmunidades: fuego
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: primordial (ígneo)
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Aura de fuego. Al final de cada uno de sus turnos, cada criatura que elija la salamandra en una emanación de 5 pies originada en ella recibe 7 (2d6) de daño de fuego.
+
+ACCIONES
+Ataque múltiple. La salamandra realiza dos ataques de lanza de llamas. Puede sustituir uno de esos ataques por constreñir.
+
+Lanza de llamas. Ataque cuerpo a cuerpo o a distancia: +7 al ataque; alcance 5 pies o distancia 20/60 pies. Impacto: 13 (2d8 + 4) de daño perforante más 7 (2d6) de daño de fuego. Impacte o falle, la lanza regresa mágicamente a la mano de la salamandra inmediatamente después de un ataque a distancia.
+
+Constreñir. Una criatura Grande o más pequeña que la salamandra pueda ver a 10 pies o menos debe superar una salvación de Fuerza CD 15. Fallo: 11 (2d6 + 4) de daño contundente más 7 (2d6) de daño de fuego. El objetivo queda agarrado (CD 14 para escapar) y apresado hasta que termine el agarre.
+
+============================================================
+149. SALAMANDRA SERPIENTE DE FUEGO
+============================================================
+Página del documento: 269
+Página impresa: 266
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 27 (6d8)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 12 (+1); salvación +1
+DES: 14 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 7 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 8 (-1); salvación -1
+
+Vulnerabilidades: frío
+Inmunidades: fuego
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: entiende primordial, pero no puede hablar
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Aura de fuego. Al final de cada uno de sus turnos, cada criatura que elija la salamandra serpiente de fuego en una emanación de 5 pies originada en ella recibe 3 (1d6) de daño de fuego.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño perforante más 3 (1d6) de daño de fuego.
+
+============================================================
+150. SÁTIRO
+============================================================
+Página del documento: 271
+Página impresa: 268
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 31 (7d8)
+Velocidad: 40 pies.
+
+FUE: 12 (+1); salvación +1
+DES: 16 (+3); salvación +3
+CON: 11 (+0); salvación +0
+INT: 12 (+1); salvación +1
+SAB: 10 (+0); salvación +0
+CAR: 14 (+2); salvación +2
+
+Habilidades: Percepción +2, Interpretación +6, Sigilo +5
+Sentidos: Percepción pasiva 12
+Idiomas: común, élfico, silvano
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Resistencia mágica. El sátiro tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Cascos. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño contundente. Si el objetivo es Mediano o más pequeño, el sátiro lo empuja hasta 10 pies en línea recta alejándolo de sí.
+
+Burla. Una criatura que el sátiro pueda ver a 90 pies o menos debe superar una salvación de Sabiduría CD 12. Fallo: 5 (1d6 + 2) de daño psíquico.
+
+============================================================
+151. SÁTIRO GRAN VIVIDOR
+============================================================
+Página del documento: 271
+Página impresa: 268
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +7 (17)
+Puntos de golpe: 82 (15d8 + 15)
+Velocidad: 40 pies.
+
+FUE: 12 (+1); salvación +1
+DES: 18 (+4); salvación +7
+CON: 12 (+1); salvación +1
+INT: 12 (+1); salvación +1
+SAB: 14 (+2); salvación +5
+CAR: 17 (+3); salvación +3
+
+Habilidades: Acrobacias +7, Percepción +5, Interpretación +9
+Sentidos: Percepción pasiva 15
+Idiomas: común, élfico, silvano
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+RASGOS
+Resistencia mágica. El sátiro tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El sátiro realiza tres ataques de cabriola.
+
+Cabriola. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño contundente y el objetivo queda hechizado hasta el comienzo del siguiente turno del sátiro.
+
+Melodía feérica (recarga 4–6). El sátiro invoca una melodía encantadora o aterradora. Cada enemigo en una emanación de 60 pies originada en el sátiro debe superar una salvación de Sabiduría CD 14. Si falla, queda sometido a uno de los siguientes efectos:
+Encantadora. El objetivo queda hechizado durante 1 minuto. Mientras esté hechizado, también queda incapacitado y utiliza todo su movimiento para bailar en el sitio. El efecto termina si recibe daño.
+Aterradora. El objetivo recibe 10 (2d6 + 3) de daño psíquico y queda asustado durante 1 minuto. Si termina su turno fuera de la línea de visión del sátiro, el estado termina.
+
+============================================================
+152. ESCORPIÓN
+============================================================
+Página del documento: 372
+Página impresa: 369
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +0 (10)
+Puntos de golpe: 1 (1d4 - 1)
+Velocidad: 10 pies.
+
+FUE: 2 (-4); salvación -4
+DES: 11 (+0); salvación +0
+CON: 8 (-1); salvación -1
+INT: 1 (-5); salvación -5
+SAB: 8 (-1); salvación -1
+CAR: 2 (-4); salvación -4
+
+Sentidos: visión ciega 10 pies; Percepción pasiva 9
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+ACCIONES
+Aguijón. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño perforante más 3 (1d6) de daño de veneno.
+
+============================================================
+153. CABALLITO DE MAR
+============================================================
+Página del documento: 372
+Página impresa: 369
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +1 (11)
+Puntos de golpe: 1 (1d4 - 1)
+Velocidad: 5 pies, nado 20 pies.
+
+FUE: 1 (-5); salvación -5
+DES: 12 (+1); salvación +1
+CON: 8 (-1); salvación -1
+INT: 1 (-5); salvación -5
+SAB: 10 (+0); salvación +0
+CAR: 2 (-4); salvación -4
+
+Habilidades: Percepción +2, Sigilo +5
+Sentidos: Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 0 (0 PX; bonificador de competencia +2)
+
+RASGOS
+Respirar bajo el agua. El caballito de mar solo puede respirar bajo el agua.
+
+ACCIONES
+Carrera burbujeante. Mientras está bajo el agua, el caballito de mar se mueve hasta su velocidad de nado sin provocar ataques de oportunidad.
+
+============================================================
+154. SOMBRA
+============================================================
+Página del documento: 275
+Página impresa: 272
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 27 (5d8 + 5)
+Velocidad: 40 pies.
+
+FUE: 6 (-2); salvación -2
+DES: 14 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 6 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 8 (-1); salvación -1
+
+Habilidades: Sigilo +6
+Vulnerabilidades: radiante
+Resistencias: ácido, frío, fuego, relámpago, trueno
+Inmunidades: necrótico, veneno; cansancio, asustado, agarrado, paralizado, petrificado, envenenado, derribado, apresado, inconsciente
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Amorfa. La sombra puede moverse por espacios de apenas 1 pulgada de ancho sin gastar movimiento adicional.
+
+Debilidad a la luz solar. Mientras está bajo la luz del sol, la sombra tiene desventaja en las pruebas de d20.
+
+ACCIONES
+Zarpazo debilitador. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño necrótico y la puntuación de Fuerza del objetivo se reduce en 1d4. El objetivo muere si su Fuerza llega a 0. Si un humanoide muere por este ataque, una sombra surge de su cadáver 1d4 horas después.
+
+ACCIONES BONUS
+Sigilo sombrío. Mientras está en luz tenue u oscuridad, la sombra realiza la acción de esconderse.
+
+============================================================
+155. DEMONIO DE LAS SOMBRAS
+============================================================
+Página del documento: 276
+Página impresa: 273
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +3 (13)
+Puntos de golpe: 66 (12d8 + 12)
+Velocidad: 30 pies, vuelo 30 pies (levitar).
+
+FUE: 1 (-5); salvación -5
+DES: 17 (+3); salvación +5
+CON: 12 (+1); salvación +1
+INT: 14 (+2); salvación +2
+SAB: 13 (+1); salvación +1
+CAR: 14 (+2); salvación +4
+
+Habilidades: Sigilo +7
+Vulnerabilidades: radiante
+Resistencias: ácido, contundente, frío, fuego, relámpago, perforante, cortante, trueno
+Inmunidades: necrótico, veneno; cansancio, agarrado, paralizado, petrificado, envenenado, derribado, apresado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 11
+Idiomas: abisal; telepatía 120 pies
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+RASGOS
+Restauración demoníaca. Si el demonio muere fuera del Abismo, su cuerpo se disuelve en icor y obtiene instantáneamente un cuerpo nuevo, reviviendo con todos sus puntos de golpe en algún lugar del Abismo.
+
+Movimiento incorpóreo. El demonio puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si termina su turno dentro de un objeto.
+
+Sensibilidad a la luz. Mientras está bajo luz brillante, el demonio tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Garra umbría. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 16 (3d8 + 3) de daño psíquico.
+
+ACCIONES BONUS
+Sigilo sombrío. Mientras está en luz tenue u oscuridad, el demonio realiza la acción de esconderse.
+
+============================================================
+156. DRAGÓN SOMBRÍO
+============================================================
+Página del documento: 278
+Página impresa: 275
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +14 (24)
+Puntos de golpe: 189 (18d12 + 72)
+Velocidad: 40 pies, trepar 40 pies, vuelo 80 pies.
+
+FUE: 21 (+5); salvación +5
+DES: 19 (+4); salvación +9
+CON: 18 (+4); salvación +4
+INT: 14 (+2); salvación +2
+SAB: 12 (+1); salvación +6
+CAR: 18 (+4); salvación +4
+
+Habilidades: Percepción +11, Sigilo +14
+Resistencias: consulta Sombra viviente
+Inmunidades: necrótico
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 21
+Idiomas: común, dracónico
+Desafío: 13 (10.000 PX, o 11.500 PX en su guarida; bonificador de competencia +5)
+
+RASGOS
+Resistencia legendaria (3/día, o 4/día en su guarida). Si el dragón falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Sombra viviente. Mientras está en luz tenue u oscuridad, el dragón tiene resistencia al daño que no sea de fuerza, psíquico o radiante.
+
+Sensibilidad a la luz solar. Mientras está bajo la luz del sol, el dragón tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +10 al ataque; alcance 10 pies. Impacto: 12 (2d6 + 5) de daño cortante más 3 (1d6) de daño necrótico.
+
+Aliento de sombras (recarga 5–6). Cada criatura en un cono de 60 pies debe realizar una salvación de Destreza CD 17. Fallo: 35 (10d6) de daño necrótico. Éxito: la mitad del daño. Si un humanoide queda reducido a 0 puntos de golpe por este daño, muere y una sombra surge de su cadáver. La sombra está bajo el control del dragón, comparte su iniciativa y actúa inmediatamente después de él.
+
+ACCIONES BONUS
+Sigilo sombrío. Mientras está en luz tenue u oscuridad, el dragón realiza la acción de esconderse.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el dragón puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al principio de cada uno de sus turnos.
+
+Abalanzarse. El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de desgarro.
+
+Velo de sombra. El dragón utiliza Sigilo sombrío y una criatura que pueda ver a 10 pies o menos recibe 10 (3d6) de daño necrótico. No puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+============================================================
+157. GUARDIÁN ESCUDO
+============================================================
+Página del documento: 280
+Página impresa: 277
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: -1 (9)
+Puntos de golpe: 142 (15d10 + 60)
+Velocidad: 30 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 8 (-1); salvación -1
+CON: 18 (+4); salvación +4
+INT: 7 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Inmunidades: veneno; hechizado, cansancio, asustado, paralizado, petrificado, envenenado
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: entiende órdenes en cualquier idioma, pero no puede hablar
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+
+RASGOS
+Almacenar conjuros. Un lanzador de conjuros que lleve el amuleto del guardián puede hacer que este almacene un conjuro de nivel 4 o inferior. Para ello, debe lanzar el conjuro sobre el guardián mientras se encuentre a 5 pies o menos. El conjuro no produce efecto y queda almacenado en el guardián. Si se almacena otro conjuro, el anterior se pierde. El guardián puede lanzar el conjuro almacenado con los parámetros elegidos por el lanzador original, sin componentes y usando la aptitud mágica de dicho lanzador. Después, el conjuro almacenado se pierde.
+
+Regeneración. El guardián recupera 10 puntos de golpe al principio de cada uno de sus turnos si tiene al menos 1 punto de golpe.
+
+Vínculo. El guardián está vinculado mágicamente a un amuleto. Mientras ambos estén en el mismo plano de existencia, quien lleve el amuleto puede llamarlo telepáticamente y el guardián conoce la distancia y dirección hasta el amuleto. Si el guardián está a 60 pies o menos de quien lleva el amuleto, la mitad del daño que reciba esa criatura (redondeado hacia arriba) se transfiere al guardián.
+
+ACCIONES
+Ataque múltiple. El guardián realiza dos ataques de puñetazo.
+
+Puñetazo. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño contundente más 7 (2d6) de daño de fuerza.
+
+REACCIONES
+Protección. Desencadenante: una tirada de ataque impacta a quien lleva el amuleto del guardián mientras está a 5 pies o menos de él. Respuesta: el portador obtiene un bonificador de +5 a la CA hasta el principio del siguiente turno del guardián, incluido contra el ataque desencadenante, lo que puede hacer que falle.
+
+============================================================
+158. HONGO CHILLÓN
+============================================================
+Página del documento: 128
+Página impresa: 125
+
+ESTADÍSTICAS
+Clase de Armadura: 5
+Iniciativa: -5 (5)
+Puntos de golpe: 13 (3d8)
+Velocidad: 5 pies.
+
+FUE: 1 (-5); salvación -5
+DES: 1 (-5); salvación -5
+CON: 10 (+0); salvación +0
+INT: 1 (-5); salvación -5
+SAB: 3 (-4); salvación -4
+CAR: 1 (-5); salvación -5
+
+Inmunidades: cegado, hechizado, ensordecido, asustado
+Sentidos: visión ciega 30 pies; Percepción pasiva 6
+Idiomas: ninguno
+Desafío: 0 (0 PX; bonificador de competencia +2)
+
+REACCIONES
+Chillido. Desencadenante: una criatura o una fuente de luz brillante se acerca a 30 pies o menos del hongo. Respuesta: el hongo emite un chillido audible a 300 pies de distancia durante 1 minuto o hasta que muere.
+
+============================================================
+159. DRAGÓN DE PLATA CRÍA
+============================================================
+Página del documento: 281
+Página impresa: 278
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +2 (12)
+Puntos de golpe: 45 (6d8 + 18)
+Velocidad: 30 pies, vuelo 60 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 10 (+0); salvación +2
+CON: 17 (+3); salvación +3
+INT: 12 (+1); salvación +1
+SAB: 11 (+0); salvación +2
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +4, Sigilo +2
+Inmunidades: frío
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: dracónico
+Desafío: 2 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El dragón realiza dos ataques de desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 9 (1d10 + 4) de daño perforante.
+
+Aliento gélido (recarga 5–6). Cada criatura en un cono de 15 pies debe realizar una salvación de Constitución CD 13. Fallo: 18 (4d8) de daño de frío. Éxito: la mitad del daño.
+
+Aliento paralizante. Cada criatura en un cono de 15 pies debe realizar una salvación de Constitución CD 13. Primer fallo: el objetivo queda incapacitado hasta el final de su siguiente turno, cuando repite la salvación. Segundo fallo: el objetivo queda paralizado y repite la salvación al final de cada uno de sus turnos, terminando el efecto si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+
+============================================================
+160. ESQUELETO
+============================================================
+Página del documento: 285
+Página impresa: 282
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +3 (13)
+Puntos de golpe: 13 (2d8 + 4)
+Velocidad: 30 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 16 (+3); salvación +3
+CON: 15 (+2); salvación +2
+INT: 6 (-2); salvación -2
+SAB: 8 (-1); salvación -1
+CAR: 5 (-3); salvación -3
+
+Vulnerabilidades: contundente
+Inmunidades: veneno; cansancio, envenenado
+Equipo: arco corto, espada corta
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: entiende común y otro idioma, pero no puede hablar
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Espada corta. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño perforante.
+
+Arco corto. Ataque a distancia: +5 al ataque; distancia 80/320 pies. Impacto: 6 (1d6 + 3) de daño perforante.
+
+============================================================
+161. MEPHIT DE HUMO
+============================================================
+Página del documento: 211
+Página impresa: 208
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 13 (3d6 + 3)
+Velocidad: 30 pies, vuelo 30 pies.
+
+FUE: 6 (-2); salvación -2
+DES: 14 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +2, Sigilo +4
+Inmunidades: fuego, veneno; cansancio, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: primordial (aurano, ígneo)
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Estallido mortal. Cuando el mephit muere, explota. Cada criatura en una emanación de 5 pies originada en él debe superar una salvación de Constitución CD 11. Si falla, queda envenenada hasta el final de su siguiente turno.
+
+ACCIONES
+Garra. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño cortante.
+
+Aliento de ascuas (recarga 6). Una criatura que el mephit pueda ver a 15 pies o menos debe superar una salvación de Destreza CD 11 o queda cegada hasta el final del siguiente turno del mephit.
+
+============================================================
+162. SOLAR
+============================================================
+Página del documento: 291
+Página impresa: 288
+
+ESTADÍSTICAS
+Clase de Armadura: 21
+Iniciativa: +20 (30)
+Puntos de golpe: 297 (22d10 + 176)
+Velocidad: 50 pies, vuelo 150 pies (levitar).
+
+FUE: 26 (+8); salvación +8
+DES: 22 (+6); salvación +6
+CON: 26 (+8); salvación +8
+INT: 25 (+7); salvación +7
+SAB: 25 (+7); salvación +7
+CAR: 30 (+10); salvación +10
+
+Habilidades: Percepción +14
+Inmunidades: veneno, radiante; hechizado, cansancio, asustado, envenenado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 24
+Idiomas: todos; telepatía 120 pies
+Desafío: 21 (33.000 PX; bonificador de competencia +7)
+
+RASGOS
+Conocimiento divino. El solar sabe si escucha una mentira.
+
+Restauración exaltada. Si el solar muere fuera del Monte Celestia, su cuerpo desaparece y obtiene instantáneamente un cuerpo nuevo, reviviendo con todos sus puntos de golpe en algún lugar del Monte Celestia.
+
+Resistencia legendaria (4/día). Si el solar falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Resistencia mágica. El solar tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El solar realiza dos ataques de espada voladora. Puede sustituir uno de ellos por un uso de arco asesino.
+
+Espada voladora. Ataque cuerpo a cuerpo o a distancia: +15 al ataque; alcance 10 pies o distancia 120 pies. Impacto: 22 (4d6 + 8) de daño cortante más 36 (8d8) de daño radiante. Impacte o falle, la espada regresa mágicamente a la mano del solar o queda levitando a 5 pies o menos de él inmediatamente después de un ataque a distancia.
+
+Arco asesino. Una criatura que el solar pueda ver a 600 pies o menos debe superar una salvación de Destreza CD 21. Fallo: si tiene 100 puntos de golpe o menos, muere. De lo contrario, recibe 24 (4d8 + 6) de daño perforante más 36 (8d8) de daño radiante.
+
+Lanzamiento de conjuros. El solar lanza uno de los siguientes conjuros sin componentes materiales, utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 25):
+A voluntad: detectar el bien y el mal.
+1/día cada uno: comunión, controlar el clima, disipar el bien y el mal, resurrección.
+
+ACCIONES BONUS
+Ayuda divina (3/día). El solar lanza curar heridas (versión de nivel 2), restablecimiento menor o levantar maldición utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3. Inmediatamente después del turno de otra criatura, el solar puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al principio de cada uno de sus turnos.
+
+Mirada cegadora. Una criatura que el solar pueda ver a 120 pies o menos debe superar una salvación de Constitución CD 25 o queda cegada durante 1 minuto. Tenga éxito o falle, el solar no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+Teletransporte radiante. El solar se teletransporta hasta 60 pies a un espacio desocupado que pueda ver. Cada criatura en una emanación de 10 pies originada en el solar en el espacio de destino debe superar una salvación de Destreza CD 25. Fallo: 11 (2d10) de daño radiante. Éxito: la mitad del daño.
+
+============================================================
+163. ESPECTADOR
+============================================================
+Página del documento: 292
+Página impresa: 289
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 45 (7d8 + 14)
+Velocidad: 5 pies, vuelo 30 pies (levitar).
+
+FUE: 8 (-1); salvación -1
+DES: 14 (+2); salvación +2
+CON: 14 (+2); salvación +2
+INT: 13 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +6
+Inmunidades: cansancio, derribado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 16
+Idiomas: habla de las profundidades, infracomún; telepatía 120 pies
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El espectador utiliza dos veces Rayos oculares.
+
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante.
+
+Rayos oculares. El espectador dispara al azar uno de los siguientes rayos mágicos contra un objetivo que pueda ver a 90 pies o menos. Tira 1d4; repite la tirada si el espectador ya utilizó ese rayo durante este turno:
+1. Rayo de confusión. El objetivo debe superar una salvación de Sabiduría CD 12. Fallo: 5 (2d4) de daño psíquico y no puede realizar reacciones hasta el final de su siguiente turno. En su siguiente turno no puede moverse y utiliza su acción para realizar un ataque cuerpo a cuerpo o a distancia contra una criatura determinada al azar que esté dentro del alcance. Si no puede atacar, no hace nada durante ese turno.
+2. Rayo paralizante. El objetivo debe superar una salvación de Constitución CD 12 o queda paralizado. Repite la salvación al final de cada uno de sus turnos; si tiene éxito, termina el efecto. Después de 1 minuto, tiene éxito automáticamente.
+3. Rayo de miedo. El objetivo debe superar una salvación de Sabiduría CD 12. Fallo: 5 (2d4) de daño psíquico y queda asustado hasta el final de su siguiente turno.
+4. Rayo hiriente. El objetivo debe superar una salvación de Constitución CD 12. Fallo: 16 (3d10) de daño necrótico. Éxito: la mitad del daño.
+
+REACCIONES
+Reflejar conjuro. Desencadenante: el espectador supera una tirada de salvación contra un conjuro o la tirada de ataque de un conjuro falla contra él. Respuesta: una criatura que el espectador pueda ver a 120 pies o menos debe superar una salvación de Destreza CD 12. Fallo: 10 (3d6) de daño de fuerza.
+
+============================================================
+164. ESPECTRO
+============================================================
+Página del documento: 293
+Página impresa: 290
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 22 (5d8)
+Velocidad: 30 pies, vuelo 50 pies (levitar).
+
+FUE: 1 (-5); salvación -5
+DES: 14 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 11 (+0); salvación +0
+
+Resistencias: ácido, contundente, frío, fuego, relámpago, perforante, cortante, trueno
+Inmunidades: necrótico, veneno; hechizado, cansancio, agarrado, paralizado, petrificado, envenenado, derribado, apresado, inconsciente
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: entiende común y otro idioma, pero no puede hablar
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Movimiento incorpóreo. El espectro puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si termina su turno dentro de un objeto.
+
+Sensibilidad a la luz solar. Mientras está bajo la luz del sol, el espectro tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Consumir vida. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (2d6) de daño necrótico. Si el objetivo es una criatura, sus puntos de golpe máximos se reducen en una cantidad igual al daño recibido.
+
+
 ============================================================
 NOTAS DE AUDITORÍA
 ============================================================
@@ -5448,6 +6219,7 @@ NOTAS DE AUDITORÍA
 - Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
-- Avance: 143 de 503 monstruos incorporados (28,4 %).
-- En esta tanda se añadieron: Quaggoth, Quaggoth thonot, Quasit, Rakshasa, Rata, Cuervo, Cría de dragón rojo, Tiburón de arrecife, Remorhaz, Rinoceronte, Caballo de monta, Roc, Lacero y Monstruo oxidante.
-- Siguiente monstruo pendiente en orden alfabético: Sahuagin barón.
+- Avance: 164 de 503 monstruos incorporados (32,6 %).
+- En una tanda anterior se añadieron: Quaggoth, Quaggoth thonot, Quasit, Rakshasa, Rata, Cuervo, Cría de dragón rojo, Tiburón de arrecife, Remorhaz, Rinoceronte, Caballo de monta, Roc, Lacero y Monstruo oxidante.
+- En esta tanda se incorporaron: tigre dientes de sable, sahuagin barón, sahuagin sacerdote, sahuagin guerrero, salamandra, salamandra serpiente de fuego, sátiro, sátiro gran vividor, escorpión, caballito de mar, sombra, demonio de las sombras, dragón sombrío, guardián escudo, hongo chillón, dragón de plata cría, esqueleto, mephit de humo, solar, espectador y espectro.
+- Siguiente monstruo pendiente en orden alfabético: Salamandra maestra infernal (Salamander Inferno Master); AideDD muestra la ficha en inglés y francés, pero no una ficha española.
