@@ -122,7 +122,7 @@
   {
     "name": "Alabarda",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 20 po\nPeso: 3 kg\nDaño: 1d10 cortante\nPropiedades: Pesada, alcance, a dos manos\nMaestría: Cercenar",
+    "description": "Tipo: Arma\nPrecio: 20 po\nPeso: 3 kg\nDaño: 1d10 cortante\nPropiedades: Pesada, Gran alcance, a dos manos\nMaestría: Hender",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -408,7 +408,7 @@
   {
     "name": "Arco corto",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 25 po\nPeso: 1 kg\nDaño: 1d6 perforante\nPropiedades: Munición (24/96 m), a dos manos\nMaestría: Vexar",
+    "description": "Tipo: Arma\nPrecio: 25 po\nPeso: 1 kg\nDaño: 1d6 perforante\nPropiedades: Munición (24/96 m; flecha), a dos manos\nMaestría: Molestar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -426,7 +426,7 @@
   {
     "name": "Arco largo",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 50 po\nPeso: 1 kg\nDaño: 1d8 perforante\nPropiedades: Munición (45/180 m), pesada, a dos manos\nMaestría: Lenta",
+    "description": "Tipo: Arma\nPrecio: 50 po\nPeso: 1 kg\nDaño: 1d8 perforante\nPropiedades: Munición (45/180 m; flecha), pesada, a dos manos\nMaestría: Ralentizar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -498,8 +498,8 @@
   {
     "name": "Arma lanzaconjuro",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: —\nPeso: —\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.",
-    "source": "Manual del Jugador 2024"
+    "description": "Arma (cualquier arma sencilla o marcial), rareza variable (requiere sintonización).\n\nEste arma contiene un conjuro de nivel 8 o inferior, determinado cuando se crea. El conjuro debe pertenecer a una de estas escuelas de magia: Conjuración, Adivinación, Evocación, Nigromancia o Transmutación.\n\nEl arma tiene 6 cargas y recupera 1d6 cargas gastadas cada día al amanecer. Mientras la empuñes, puedes gastar 1 carga para lanzar el conjuro vinculado.\n\nEl nivel del conjuro vinculado determina la CD de la tirada de salvación, el bonificador de ataque del conjuro y la rareza del arma, según la tabla siguiente.\n\nEl nivel del conjuro vinculado al arma determina la CD de la tirada de salvación y el bonificador de ataque del conjuro, además de la rareza del arma, como se indica en la tabla a continuación.\n\nArma lanzaconjuro\nNivel del conjuro | Rareza | CD de salvación | Bonificador de ataque\n• Truco | Infrecuente | 13 | +5\n• 1 | Infrecuente | 13 | +5\n• 2 | Rara | 13 | +5\n• 3 | Rara | 15 | +7\n• 4 | Muy rara | 15 | +7\n• 5 | Muy rara | 17 | +9\n• 6 | Legendaria | 17 | +9\n• 7 | Legendaria | 18 | +10\n• 8 | Legendaria | 18 | +10\n\nTipo: Arma\nPrecio: —\nPeso: —",
+    "source": "Guía del Dungeon Master 2024"
   },
   {
     "name": "Armadura +1, +2 o +3",
@@ -724,19 +724,19 @@
   {
     "name": "Ballesta de mano",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 75 po\nPeso: 1,5 kg\nDaño: 1d6 perforante\nPropiedades: Munición (9/36 m), ligera, recarga\nMaestría: Vexar",
+    "description": "Tipo: Arma\nPrecio: 75 po\nPeso: 1,5 kg\nDaño: 1d6 perforante\nPropiedades: Munición (9/36 m; virote), ligera, recarga\nMaestría: Molestar",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Ballesta ligera",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 25 po\nPeso: 2,5 kg\nDaño: 1d8 perforante\nPropiedades: Munición (24/96 m), recarga, a dos manos\nMaestría: Lenta",
+    "description": "Tipo: Arma\nPrecio: 25 po\nPeso: 2,5 kg\nDaño: 1d8 perforante\nPropiedades: Munición (24/96 m; virote), recarga, a dos manos\nMaestría: Ralentizar",
     "source": "Manual del Jugador 2024"
   },
   {
     "name": "Ballesta pesada",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 50 po\nPeso: 9 kg\nDaño: 1d10 perforante\nPropiedades: Munición (30/120 m), pesada, recarga, a dos manos\nMaestría: Empujar",
+    "description": "Tipo: Arma\nPrecio: 50 po\nPeso: 9 kg\nDaño: 1d10 perforante\nPropiedades: Munición (30/120 m; virote), pesada, recarga, a dos manos\nMaestría: Empujar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -1352,7 +1352,7 @@
   {
     "name": "Cerbatana",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 10 po\nPeso: 0,5 kg\nDaño: 1 perforante\nPropiedades: Munición (7,5/30 m), recarga\nMaestría: Vexar",
+    "description": "Tipo: Arma\nPrecio: 10 po\nPeso: 0,5 kg\nDaño: 1 perforante\nPropiedades: Munición (7,5/30 m; dardo), recarga\nMaestría: Molestar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -1402,7 +1402,7 @@
   {
     "name": "Cimitarra",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 25 po\nPeso: 1,5 kg\nDaño: 1d6 cortante\nPropiedades: Sutil, ligera\nMaestría: Ágil",
+    "description": "Tipo: Arma\nPrecio: 25 po\nPeso: 1,5 kg\nDaño: 1d6 cortante\nPropiedades: Sutil, ligera\nMaestría: Mellar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -1734,7 +1734,7 @@
   {
     "name": "Daga",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 2 po\nPeso: 0,5 kg\nDaño: 1d4 perforante\nPropiedades: Sutil, ligera, arrojadiza (6/18 m)\nMaestría: Ágil",
+    "description": "Tipo: Arma\nPrecio: 2 po\nPeso: 0,5 kg\nDaño: 1d4 perforante\nPropiedades: Sutil, ligera, arrojadiza (6/18 m)\nMaestría: Mellar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -1754,7 +1754,7 @@
   {
     "name": "Dardo",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 5 pc\nPeso: 125 g\nDaño: 1d4 perforante\nPropiedades: Sutil, arrojadiza (6/18 m)\nMaestría: Vexar",
+    "description": "Tipo: Arma\nPrecio: 5 pc\nPeso: 125 g\nDaño: 1d4 perforante\nPropiedades: Sutil, arrojadiza (6/18 m)\nMaestría: Molestar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2088,7 +2088,7 @@
   {
     "name": "Espada corta",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 10 po\nPeso: 1 kg\nDaño: 1d6 perforante\nPropiedades: Sutil, ligera\nMaestría: Vexar",
+    "description": "Tipo: Arma\nPrecio: 10 po\nPeso: 1 kg\nDaño: 1d6 perforante\nPropiedades: Sutil, ligera\nMaestría: Molestar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2220,7 +2220,7 @@
   {
     "name": "Estoque",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 25 po\nPeso: 1 kg\nDaño: 1d8 perforante\nPropiedades: Sutil\nMaestría: Vexar",
+    "description": "Tipo: Arma\nPrecio: 25 po\nPeso: 1 kg\nDaño: 1d8 perforante\nPropiedades: Sutil\nMaestría: Molestar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2358,7 +2358,7 @@
   {
     "name": "Garrote",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 1 pp\nPeso: 1 kg\nDaño: 1d4 contundente\nPropiedades: Ligera\nMaestría: Lenta",
+    "description": "Tipo: Arma\nPrecio: 1 pp\nPeso: 1 kg\nDaño: 1d4 contundente\nPropiedades: Ligera\nMaestría: Ralentizar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2448,7 +2448,7 @@
   {
     "name": "Guja",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 20 po\nPeso: 3 kg\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.\nDaño: 1d10 cortante\nPropiedades: Pesada, alcance, a dos manos\nMaestría: Rozar",
+    "description": "Tipo: Arma\nPrecio: 20 po\nPeso: 3 kg\nConsulta las propiedades y el perfil de daño específico en las reglas de armas.\nDaño: 1d10 cortante\nPropiedades: Pesada, Gran alcance, a dos manos\nMaestría: Rozar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2462,7 +2462,7 @@
   {
     "name": "Hacha a dos manos",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 30 po\nPeso: 3,5 kg\nDaño: 1d12 cortante\nPropiedades: Pesada, a dos manos\nMaestría: Cercenar",
+    "description": "Tipo: Arma\nPrecio: 30 po\nPeso: 3,5 kg\nDaño: 1d12 cortante\nPropiedades: Pesada, a dos manos\nMaestría: Hender",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2486,7 +2486,7 @@
   {
     "name": "Hacha de mano",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 5 po\nPeso: 1 kg\nDaño: 1d6 cortante\nPropiedades: Ligera, arrojadiza (6/18 m)\nMaestría: Vexar",
+    "description": "Tipo: Arma\nPrecio: 5 po\nPeso: 1 kg\nDaño: 1d6 cortante\nPropiedades: Ligera, arrojadiza (6/18 m)\nMaestría: Molestar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2608,7 +2608,7 @@
   {
     "name": "Honda",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 1 pp\nPeso: —\nDaño: 1d4 contundente\nPropiedades: Munición (9/36 m)\nMaestría: Lenta",
+    "description": "Tipo: Arma\nPrecio: 1 pp\nPeso: —\nDaño: 1d4 contundente\nPropiedades: Munición (9/36 m; proyectil)\nMaestría: Ralentizar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2622,7 +2622,7 @@
   {
     "name": "Hoz",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 1 po\nPeso: 1 kg\nDaño: 1d4 cortante\nPropiedades: Ligera\nMaestría: Ágil",
+    "description": "Tipo: Arma\nPrecio: 1 po\nPeso: 1 kg\nDaño: 1d4 cortante\nPropiedades: Ligera\nMaestría: Mellar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2738,7 +2738,7 @@
   {
     "name": "Jabalina",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 5 pp\nPeso: 1 kg\nDaño: 1d6 perforante\nPropiedades: Arrojadiza (9/36 m)\nMaestría: Lenta",
+    "description": "Tipo: Arma\nPrecio: 5 pp\nPeso: 1 kg\nDaño: 1d6 perforante\nPropiedades: Arrojadiza (9/36 m)\nMaestría: Ralentizar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2786,7 +2786,7 @@
   {
     "name": "Lanza de caballería",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 10 po\nPeso: 3 kg\nDaño: 1d10 perforante\nPropiedades: Pesada, alcance, a dos manos (salvo montado)\nMaestría: Derribar",
+    "description": "Tipo: Arma\nPrecio: 10 po\nPeso: 3 kg\nDaño: 1d10 perforante\nPropiedades: Pesada, Gran alcance, a dos manos (salvo montado)\nMaestría: Derribar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -2804,7 +2804,7 @@
   {
     "name": "Látigo",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 2 po\nPeso: 1,5 kg\nDaño: 1d4 cortante\nPropiedades: Sutil, alcance\nMaestría: Lenta",
+    "description": "Tipo: Arma\nPrecio: 2 po\nPeso: 1,5 kg\nDaño: 1d4 cortante\nPropiedades: Sutil, Gran alcance\nMaestría: Ralentizar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -3092,7 +3092,7 @@
   {
     "name": "Martillo ligero",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 2 po\nPeso: 1 kg\nDaño: 1d4 contundente\nPropiedades: Ligera, arrojadiza (6/18 m)\nMaestría: Ágil",
+    "description": "Tipo: Arma\nPrecio: 2 po\nPeso: 1 kg\nDaño: 1d4 contundente\nPropiedades: Ligera, arrojadiza (6/18 m)\nMaestría: Mellar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -3190,7 +3190,7 @@
   {
     "name": "Mosquete",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 500 po\nPeso: 5 kg\nDaño: 1d12 perforante\nPropiedades: Munición (12/36 m), recarga, a dos manos\nMaestría: Lenta",
+    "description": "Tipo: Arma\nPrecio: 500 po\nPeso: 5 kg\nDaño: 1d12 perforante\nPropiedades: Munición (12/36 m; bala), recarga, a dos manos\nMaestría: Ralentizar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -3604,7 +3604,7 @@
   {
     "name": "Pica",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 5 po\nPeso: 9 kg\nDaño: 1d10 perforante\nPropiedades: Pesada, alcance, a dos manos\nMaestría: Empujar",
+    "description": "Tipo: Arma\nPrecio: 5 po\nPeso: 9 kg\nDaño: 1d10 perforante\nPropiedades: Pesada, Gran alcance, a dos manos\nMaestría: Empujar",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -3646,7 +3646,7 @@
   {
     "name": "Pistola",
     "category": "Armas",
-    "description": "Tipo: Arma\nPrecio: 250 po\nPeso: 1,5 kg\nDaño: 1d10 perforante\nPropiedades: Munición (9/27 m), recarga\nMaestría: Vexar",
+    "description": "Tipo: Arma\nPrecio: 250 po\nPeso: 1,5 kg\nDaño: 1d10 perforante\nPropiedades: Munición (9/27 m; bala), recarga\nMaestría: Molestar",
     "source": "Manual del Jugador 2024"
   },
   {
