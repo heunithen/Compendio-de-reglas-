@@ -483,16 +483,26 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE OBJETOS
 HALLAZGOS ADICIONALES DE OBJETOS
 --------------------------------
 
-[CONFIRMADO] O35. Faltan siete vehículos acuáticos y aéreos de la tabla del Manual del jugador
+[RESUELTO] O35. Faltaban siete vehículos acuáticos y aéreos de la tabla del Manual del jugador
 - La tabla “Vehículos acuáticos y aéreos” incluye: Aeronave, Barcaza, Bote de remos, Drakkar, Galera, Navío de guerra y Velero.
 - Ninguno de estos siete vehículos tiene una ficha equivalente en items.json ni en rules.json. El Bote plegable mágico no sustituye al Bote de remos.
 - Faltan sus velocidades, tripulación, pasajeros, capacidad de carga, CA, PG, umbral de daño y precio.
 - También faltan las reglas generales de velocidad según viento y corriente, tripulación mínima, pasajeros y reparación de vehículos, relacionadas con la omisión R8.
-[CONFIRMADO] O36. Tabla de monturas incompleta
-- Las ocho monturas de la tabla del Manual del jugador sí tienen ficha en items.json, incluida “Poni”; se descarta la sospecha inicial de que faltara esa montura.
-- Las fichas de Caballo de guerra, Caballo de monta, Caballo de tiro, Camello, Elefante, Mastín, Mula y Poni no conservan la capacidad de carga indicada en la tabla.
-- Falta además la regla de Barda: la armadura para monturas cuesta cuatro veces el precio de la armadura equivalente y pesa el doble.
-- Deben incorporarse las capacidades de carga y la regla de Barda.
+[CONFIRMADO — PENDIENTE DE CORRECCIÓN] O36. Tabla de monturas incompleta
+- Se revisaron las ocho fichas actuales de items.json y rules.json. Todas existen, pero ninguna incluye la capacidad de carga de la tabla «Monturas y otros animales» del Manual del Jugador 2024.
+- Capacidades correctas según el SRD 5.2.1 en español:
+  • Caballo de guerra: 270 kg.
+  • Caballo de monta: 240 kg.
+  • Caballo de tiro: 270 kg.
+  • Camello: 225 kg.
+  • Elefante: 660 kg.
+  • Mastín: 97,5 kg.
+  • Mula: 210 kg.
+  • Poni: 112,5 kg.
+- También faltan en rules.json las reglas generales de «Monturas y carga»: un animal que tira de un carruaje, carreta, carro, trineo o vagoneta puede transportar hasta cinco veces su capacidad de carga base, incluido el peso del vehículo; si varios animales tiran del mismo vehículo, se suman sus capacidades.
+- Falta la regla de «Barda»: cualquier tipo de armadura de la tabla de armaduras puede comprarse como barda; cuesta cuatro veces el precio normal y pesa el doble.
+- La regla de sillas ya está incorporada: «Silla militar» concede ventaja en las pruebas para permanecer montado y «Exótica» es necesaria para montar criaturas acuáticas o voladoras. Esta parte de O36 queda resuelta.
+- Fuente de contraste: Manual del Jugador 2024, capítulo 6, «Monturas y vehículos», y SRD 5.2.1 en español, sección «Monturas y vehículos».
 [CONFIRMADO] O37. Cubo — falta la ficha correspondiente en rules.json
 - items.json contiene el objeto Cubo (Equipo, 5 pc, 1 kg), procedente del Manual del jugador.
 - No existe una entrada con ese nombre en rules.json, aunque los otros 566 objetos sí tienen correspondencia.
