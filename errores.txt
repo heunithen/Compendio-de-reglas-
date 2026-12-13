@@ -1866,3 +1866,6 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - No se detectaron ausencias reales de objetos en esta tabla. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - Con esta incorporación quedan completadas las cinco tablas de Arcana. Restan las cinco tablas de Armamentos, las cinco de Implementos y las cinco de Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Arcana Tables»; Roll20 Compendium, «Arcana Tables».
+
+[ACLARACIÓN DE CRUCE — O64: ARCANA, OBJETOS LEGENDARIOS]
+- En la revisión final del cruce se normalizó «Ring of Spell Turning» como «Anillo de retorno de conjuros», nombre que figura en items.json. Los 26 intervalos de la tabla tienen correspondencia con el catálogo, incluidas las variantes representadas por fichas generales.
