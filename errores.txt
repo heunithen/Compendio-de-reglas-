@@ -1795,3 +1795,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Las tres entradas siguen en la categoría General y conservan sus referencias de capítulo/página y fuente. No se modificó items.json porque este hallazgo afecta a reglas generales, no a fichas individuales.
 - Contraste: Guía del Dungeon Master 2024, capítulo 7, páginas PDF 223–228; D&D Beyond, sección «Sentient Magic Items»; Roll20 Compendium, sección «Artifact Properties».
 - Estado: resuelto. Las doce tablas ya son consultables desde rules.json.
+
+
+[RESUELTO — O63: MISCIBILIDAD DE POCIONES Y SEGUIMIENTO DE OBJETOS CONCEDIDOS]
+- «Categorías de objetos mágicos»: se incorporó la regla de mezclar dos o más pociones y la tabla completa de miscibilidad 1d100, incluidos los resultados extremos de explosión mágica y efecto permanente.
+- «Objetos mágicos concedidos según el nivel»: se añadieron la lista de deseos de los jugadores, el procedimiento del registro de objetos mágicos cuando se agotan las casillas del tramo actual y la referencia a los objetos iniciales para personajes que comienzan por encima del nivel 1, con las opciones de elección del DM o de los jugadores.
+- No se modificaron items.json: las omisiones corresponden a reglas generales de adjudicación y uso, no a fichas de objetos individuales.
+- Fuente de contraste: D&D Beyond, Basic Rules 2024, «Magic Items», apartados «Potion Miscibility», «Magic Item Tracker» y «Magic Items for Starting Characters»; Guía del Dungeon Master 2024, capítulo 7.
+- Estado: resuelto en rules.json.
