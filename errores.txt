@@ -1907,3 +1907,12 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se detectaron tres ausencias reales en items.json: Cadena efreeti (Efreeti Chain), Martillo de las tormentas (Hammer of Thunderbolts) y Hoja de la suerte (Luck Blade). Se mantienen identificados en la tabla; no se inventaron fichas ni descripciones.
 - Con esta incorporación quedan completadas las cinco tablas de Armamentos. Restan las cinco tablas de Implementos y las cinco de Reliquias. O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Armaments Tables»; Roll20 Compendium, «Armaments Tables».
+
+
+[RESUELTO PARCIALMENTE — O64: IMPLEMENTOS, OBJETOS COMUNES]
+- Se incorporó en rules.json la tabla completa «Implementos — objetos comunes», con sus 34 intervalos 1d100 (01–00), contrastados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Implements Tables».
+- Se normalizaron las denominaciones españolas contra items.json cuando existía una ficha equivalente: entre otras, Botas de pista falsa, Vela de la profundidad, Dado del embustero, Capa de muchas modas, Trompetilla de escucha, Instrumento de transcripción, Poción de trepar, Poción de entendimiento, Prótesis de extremidad y Bastón de llamada de ave.
+- Se detectaron dos resultados sin ficha individual identificable en items.json: Ersatz Eye (registrado en la tabla como «Ojo de reemplazo») y Wand of Conducting. Se conservan identificados; no se inventaron fichas ni descripciones.
+- La tabla cubre los resultados 01–00 sin huecos ni solapamientos. No se modificaron fichas individuales de items.json.
+- Restan cuatro tablas de Implementos y cinco de Reliquias. O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Implements Tables»; Roll20 Compendium, «Implements Tables».
