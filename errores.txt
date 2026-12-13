@@ -1686,3 +1686,10 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Collar de plegarias: se añadió la clasificación «objeto maravilloso raro (requiere sintonización por parte de un clérigo, druida o paladín)» a items.json y rules.json.
 - Las dos fichas quedaron sincronizadas entre ambos catálogos.
 - Fuentes de contraste: Guía del Dungeon Master 2024, capítulo 7; D&D Beyond, Basic Rules 2024, «Magic Items A–Z».
+
+
+[RESUELTO — REVISIÓN DE ESTADO DE O48 Y O49]
+- Se volvieron a cotejar las fichas actuales de items.json y rules.json.
+- O48, Aceite escurridizo: la descripción actual ya incluye el uso alternativo de verter el aceite sobre el suelo, cubrir un cuadrado de 3 m de lado y duplicar el efecto de grasa durante 8 horas.
+- O49: Bastón de los magos, Bastón de poder, Bastón de truenos y relámpagos, Bolsa de judías y Bolsa devoradora ya contienen en ambos catálogos las propiedades, tablas, procedimientos y reglas que se habían señalado como omitidos.
+- Se verificó la correspondencia de las seis fichas entre items.json y rules.json. No se realizaron cambios en los catálogos en esta revisión porque las correcciones ya estaban incorporadas.
