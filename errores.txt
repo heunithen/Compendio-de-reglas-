@@ -1965,3 +1965,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - Restan tres tablas de Reliquias (raras, muy raras y legendarias). O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Relics Tables»; Roll20 Compendium, «Relics Tables».
+
+[RESUELTO PARCIALMENTE — O64: RELIQUIAS, OBJETOS RAROS]
+- Se incorporó en rules.json la tabla completa «Reliquias — objetos raros», con sus 30 intervalos 1d100 (01–00), cotejados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Relics Tables».
+- Cruce con items.json (592 fichas): 29 resultados tienen correspondencia directa o mediante fichas generales. Se vinculan a fichas generales las variantes de Armadura +1, Bastón lanzaconjuros, Cuerno del Valhalla, Piedra Ioun, Pergamino de conjuro y Varita del mago de guerra. «Periapto de protección contra el veneno» se vincula a «Colgante de inmunidad al veneno» por su efecto de inmunidad al veneno.
+- Se detectó una ausencia real: «Vara tentacular» (Tentacle Rod), sin ficha identificable en items.json. Se conserva en la tabla sin inventar una ficha ni una descripción.
+- La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- Restan dos tablas de Reliquias (objetos muy raros y legendarios). O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Relics Tables»; Roll20 Compendium, «Relics Tables».
