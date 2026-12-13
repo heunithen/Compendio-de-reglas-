@@ -1,16 +1,16 @@
 AUDITORÍA DE ERRORES — COMPENDIO DE REGLAS
 ===========================================
 
-Estado: auditoría en curso. No se han modificado los catálogos JSON.
+Estado: auditoría y corrección en curso. Se han aplicado correcciones parciales en los catálogos de objetos.
 
 Avance de revisión
 - Conjuros: 391 registros revisados; 7 hallazgos únicos confirmados.
-- Objetos: 567 registros revisados; se han registrado descripciones truncadas, propiedades omitidas, datos mal asignados y faltantes.
+- Objetos: 570 registros actuales (567 originales y 3 variantes de poción añadidas); se han corregido parcialmente descripciones y fichas incompletas.
 - Monstruos: 503 registros revisados; 24 correcciones de erratas oficiales y observaciones estructurales.
 - Rasgos: 417 registros revisados; 1 tabla incompleta confirmada.
 - Reglas: 757 registros revisados; omisiones de reglas y tablas, y problemas de metadatos.
 
-Este archivo distingue errores confirmados, omisiones de cobertura, problemas de extracción y puntos pendientes. Los JSON no se han corregido todavía.
+Este archivo distingue errores confirmados, omisiones de cobertura, problemas de extracción y puntos pendientes. Los JSON se están corrigiendo por tandas; consulta el apartado de correcciones aplicadas.
 
 CONJUROS — HALLAZGOS
 
@@ -199,9 +199,9 @@ CATÁLOGO DE OBJETOS — AUDITORÍA EN CURSO
 Alcance de esta etapa
 ---------------------
 Archivo: data/items.json
-Registros: 567
-Fuentes declaradas: 194 del Manual del jugador y 373 de la Guía del Dungeon Master.
-No se han modificado los JSON.
+Registros originales: 567; registros actuales: 570 tras añadir tres variantes de poción.
+Fuentes originales: 194 del Manual del jugador y 373 de la Guía del Dungeon Master.
+Se han modificado data/items.json y data/rules.json; las correcciones están resumidas al final de este archivo.
 
 [CONFIRMADO] O1. Poción de veneno — descripción de otro objeto
 - La descripción actual comienza con “POCIÓN DE VITALIDAD” y reproduce el efecto de esa poción.
@@ -267,7 +267,7 @@ Pendiente en el catálogo de objetos
 - Verificar los cortes adicionales que no se pueden confirmar solo por la terminación del texto, especialmente las fichas con tablas.
 - Revisar nombres, tipos, rarezas, requisitos de sintonización, cargas, CD, duración, alcance, daños, propiedades y condiciones.
 - Cotejar los objetos del Manual del jugador con sus tablas de equipo y los de la Guía del Dungeon Master con las descripciones completas de tesoros.
-- No corregir items.json ni rules.json hasta cerrar el inventario de errores.
+- Las correcciones se están aplicando por tandas usando rules.json como referencia cuando conserva la ficha completa. Los casos sin una fuente completa siguen pendientes.
 
 COMPROBACIONES ADICIONALES DE OBJETOS
 ------------------------------------
@@ -475,7 +475,7 @@ CONTROL ESTRUCTURAL DEL CATÁLOGO DE OBJETOS
 - Los precios y pesos coinciden entre ambos catálogos en los 566 registros que comparten nombre.
 - Los perfiles de armas y armaduras básicas fueron contrastados con las tablas del Manual del jugador. Se encontraron discrepancias de maestría, munición y “Gran alcance” ya registradas en O19–O21.
 - El inventario de objetos sigue abierto por las 106 fichas con descripciones más cortas que rules.json y pendientes de clasificación individual (O26), además de los errores confirmados registrados en O1–O34.
-- No se ha modificado data/items.json ni data/rules.json.
+- Esta auditoría ya cuenta con una primera tanda de correcciones; véase “CORRECCIONES APLICADAS”.
 
 ============================================================
 
@@ -1446,3 +1446,31 @@ OBSERVACIÓN SOBRE EL INVENTARIO O26
 - El documento no incluye correcciones para objetos mágicos ni para los objetos de equipo de asedio revisados en esta auditoría.
 - Esta consulta no sustituye el cotejo con el texto del manual y no permite descartar errores de transcripción del catálogo.
 - Fuente oficial: https://media.dndbeyond.com/compendium-images/errata/DMG-24/DMG-24_v1.pdf
+
+
+============================================================
+CORRECCIONES APLICADAS — PRIMERA TANDA
+============================================================
+
+Se actualizaron data/items.json y data/rules.json mediante commits directos al repositorio.
+
+- Se restauraron o corrigieron las descripciones de 159 fichas existentes, usando las descripciones completas de rules.json cuando el texto de items.json era un fragmento verificable.
+- Se corrigieron las seis pociones con descripciones intercambiadas: heroísmo, respirar bajo el agua, trepar, velocidad, veneno y vitalidad.
+- Se corrigió Poción de longevidad y se completó el efecto de Poción de curación.
+- Se completó Poción de invisibilidad mejorada en ambos catálogos: la invisibilidad dura 1 hora y no termina por atacar, infligir daño o lanzar conjuros.
+- Se añadieron Poción de curación mayor, superior y suprema en ambos catálogos, con sus cantidades de curación.
+- Se restauraron las reglas completas de Hoja lunar, Ojo y mano de Vecna, Anillo de almacenamiento de conjuros, Botella de Ifrit, Collar de plegarias, Pergamino de protección, Varita del terror y otros objetos señalados en O1–O43.
+- Se completaron propiedades, tablas y procedimientos en numerosas fichas truncadas, incluidos objetos mágicos, vehículos de asedio y equipo.
+- Se corrigió la clasificación de Alimento por día, Estabulado por día y las tres sillas de montar. “Militar” pasó a llamarse “Silla militar”; las sillas militar y exótica ahora incluyen sus condiciones de uso.
+- Se añadió a rules.json la ficha de equipo Cubo, con capacidad de 15 l.
+- Los catálogos mantienen nombres únicos: 570 fichas en items.json y 761 entradas en rules.json.
+
+PENDIENTES TRAS ESTA TANDA
+--------------------------
+La comparación automática todavía detecta diferencias o fichas que no se pudieron restaurar de forma segura:
+- Armaduras y escudos mágicos: las reglas completas no están disponibles en rules.json; falta recuperarlas de la Guía del Dungeon Master.
+- Espada de la respuesta y Hacha berserker: rules.json no conserva las fichas mágicas completas; deben reconstruirse desde el manual.
+- Armas de fuego: faltan perfiles completos de varias armas en ambos catálogos.
+- Vehículos acuáticos y aéreos y los catorce venenos de ejemplo: siguen ausentes.
+- Faltan por resolver otros casos puntuales de descripciones, nombres, rarezas, categorías y datos mecánicos.
+- La auditoría de objetos no está cerrada. Antes de cerrarla habrá que revisar las fichas pendientes y comprobar que las correcciones aplicadas no hayan introducido duplicados ni inconsistencias.
