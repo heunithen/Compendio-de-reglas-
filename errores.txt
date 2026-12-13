@@ -1812,3 +1812,8 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La auditoría de O64 sigue abierta: faltan cotejar e incorporar las tablas completas de mercancías, gemas y objetos artísticos, así como verificar la cobertura de las tablas de objetos mágicos aleatorios por tema y rareza. No se marca el capítulo de tesoros como completo.
 - Fuentes de contraste: Guía del Dungeon Master 2024, capítulo 7, «Treasure Themes», «Coins» y «Trade Bars»; D&D Beyond, capítulo 7; Roll20 Compendium, «Treasure Themes».
 - Estado: cobertura inicial añadida; auditoría pendiente.
+
+
+- Continuación de O64: se incorporaron en rules.json las tablas completas de mercancías comerciales, gemas (seis rangos de valor: 10, 50, 100, 500, 1.000 y 5.000 po) y objetos artísticos (cinco rangos: 25, 250, 750, 2.500 y 7.500 po). Se conservaron las tiradas y los resultados de cada tabla.
+- Contraste de tablas: Guía del Dungeon Master 2024, capítulo 7; Roll20 Compendium, «Gemstones», «Art Objects» y «Trade Goods».
+- O64 continúa abierto únicamente para la verificación de las tablas aleatorias de objetos mágicos por tema y rareza y la revisión de su cobertura frente a items.json.
