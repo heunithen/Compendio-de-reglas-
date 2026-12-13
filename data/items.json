@@ -4341,7 +4341,7 @@
     "price": "—",
     "weight": "3,5 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Arma de fuego moderna que dispara una carga de perdigones o un proyectil a corta distancia."
+    "description": "Arma de fuego moderna que dispara una carga de perdigones o un proyectil a corta distancia.\n\nPerfil de arma: 2d8 perforante. Propiedades: A dos manos; cargador (2 disparos); munición (alcance 9/27; bala). Maestría: Empujar. Peso: 3,5 kg."
   },
   {
     "name": "Pistola semiautomática",
@@ -4349,7 +4349,7 @@
     "price": "—",
     "weight": "1,5 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Arma de fuego moderna de una mano que dispara un cartucho por cada presión del gatillo y recarga automáticamente la siguiente bala."
+    "description": "Arma de fuego moderna de una mano que dispara un cartucho por cada presión del gatillo y recarga automáticamente la siguiente bala.\n\nPerfil de arma: 2d6 perforante. Propiedades: Cargador (15 disparos); munición (alcance 15/45; bala). Maestría: Molestar. Peso: 1,5 kg."
   },
   {
     "name": "Revólver",
@@ -4357,7 +4357,7 @@
     "price": "—",
     "weight": "1,5 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Arma de fuego de una mano que utiliza un cilindro giratorio con varias cámaras para alojar la munición."
+    "description": "Arma de fuego de una mano que utiliza un cilindro giratorio con varias cámaras para alojar la munición.\n\nPerfil de arma: 2d8 perforante. Propiedades: Cargador (6 disparos); munición (alcance 12/36; bala). Maestría: Debilitar. Peso: 1,5 kg."
   },
   {
     "name": "Rifle automático",
@@ -4365,7 +4365,7 @@
     "price": "—",
     "weight": "4 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Arma de fuego larga capaz de disparar en modo automático, consumiendo varias unidades de munición en una ráfaga."
+    "description": "Arma de fuego larga capaz de disparar en modo automático, consumiendo varias unidades de munición en una ráfaga.\n\nPerfil de arma: 2d8 perforante. Propiedades: A dos manos; cargador (30 disparos); munición (alcance 24/72; bala); ráfaga. Maestría: Ralentizar. Peso: 4 kg."
   },
   {
     "name": "Rifle de caza",
@@ -4373,7 +4373,7 @@
     "price": "—",
     "weight": "4 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Arma de fuego larga diseñada para realizar disparos precisos a distancia."
+    "description": "Arma de fuego larga diseñada para realizar disparos precisos a distancia.\n\nPerfil de arma: 2d10 perforante. Propiedades: A dos manos; cargador (5 disparos); munición (alcance 24/72; bala). Maestría: Ralentizar. Peso: 4 kg."
   },
   {
     "name": "Pistola láser",
@@ -4381,7 +4381,7 @@
     "price": "—",
     "weight": "1 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Arma futurista de una mano que dispara un haz concentrado de energía."
+    "description": "Arma futurista de una mano que dispara un haz concentrado de energía.\n\nPerfil de arma: 3d6 radiante. Propiedades: Cargador (50 disparos); munición (alcance 12/36; célula de energía). Maestría: Molestar. Peso: 1 kg."
   },
   {
     "name": "Rifle de antimateria",
@@ -4389,7 +4389,7 @@
     "price": "—",
     "weight": "5 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Arma futurista de largo alcance que dispara un proyectil energético de enorme potencia."
+    "description": "Arma futurista de largo alcance que dispara un proyectil energético de enorme potencia.\n\nPerfil de arma: 6d8 necrótico. Propiedades: A dos manos; cargador (2 disparos); munición (alcance 36/108; célula de energía). Maestría: Debilitar. Peso: 5 kg."
   },
   {
     "name": "Rifle láser",
@@ -4397,7 +4397,7 @@
     "price": "—",
     "weight": "3,5 kg",
     "source": "Guía del Dungeon Master",
-    "description": "Arma futurista larga que dispara haces concentrados de energía."
+    "description": "Arma futurista larga que dispara haces concentrados de energía.\n\nPerfil de arma: 3d8 radiante. Propiedades: A dos manos; cargador (30 disparos); munición (alcance 30/90; célula de energía). Maestría: Ralentizar. Peso: 3,5 kg."
   },
   {
     "name": "Bomba",
@@ -4533,7 +4533,7 @@
     "price": "—",
     "weight": "—",
     "source": "Guía del Dungeon Master",
-    "description": "Clase de armadura: 19 Puntos de golpe: 100 Lanzallamas. Tirada de salvación de Destreza: CD 15, todas las criaturas en una línea de 18 m de largo y 1,5 m de ancho. Fallo: 14 (4d6) de daño de fuego y la criatura comenzará a arder. Éxito: solo la mitad del daño."
+    "description": "Clase de armadura: 19 Puntos de golpe: 100 Lanzallamas. Tirada de salvación de Destreza: CD 15, todas las criaturas en una línea de 18 m de largo y 1,5 m de ancho. Fallo: 14 (4d6) de daño de fuego y la criatura comenzará a arder. Éxito: solo la mitad del daño.\n\nEste vehículo de hierro funciona con magia y tiene una torreta lanzallamas instalada en lo alto. En él caben hasta dos criaturas Medianas, que acceden a través de una trampilla de hierro en la parte inferior. Unas estrechas aspilleras en la parte delantera, los laterales y la parte trasera del vehículo permiten que sus ocupantes vean lo que hay fuera. Una criatura en el vehículo tiene cobertura tres cuartos contra ataques y otros efectos que procedan del exterior. El vehículo está diseñado para dos tripulantes: un conductor y un artillero. El conductor puede emplear la acción de utilizar para mover y virar el vehículo, que tiene una velocidad de 9 m y se maneja con palancas y pedales, mientras que el artillero puede usar la acción de lanzallamas para apuntar y disparar."
   },
   {
     "name": "Poción de curación mayor",
