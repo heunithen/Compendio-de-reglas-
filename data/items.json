@@ -4558,5 +4558,117 @@
     "weight": "—",
     "source": "Guía del Dungeon Master",
     "description": "Cuando bebas esta poción, recuperas 10d4 + 20 puntos de golpe. Poción muy rara."
+  },
+  {
+    "name": "Aceite de Taggit",
+    "type": "Veneno",
+    "price": "400 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno de contacto. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13 o tendrá el estado de envenenada durante 24 horas. Mientras esté envenenada de esta forma, la criatura también tendrá el estado de inconsciente. La criatura se despertará si recibe algún daño."
+  },
+  {
+    "name": "Aguijón de Lolth",
+    "type": "Veneno",
+    "price": "200 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno por herida. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13 o tendrá el estado de envenenada durante 1 hora. Si la criatura falla la tirada por 5 o más, también tendrá el estado de inconsciente mientras esté envenenada de esta forma. La criatura se despertará si recibe algún daño o si otra criatura utiliza su acción para despertarla."
+  },
+  {
+    "name": "Esencia de éter",
+    "type": "Veneno",
+    "price": "300 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno inhalado. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 15 o tendrá el estado de envenenada durante 8 horas. Mientras esté envenenada de esta forma, la criatura también tendrá el estado de inconsciente. La criatura se despertará si recibe algún daño o si otra criatura utiliza su acción para despertarla."
+  },
+  {
+    "name": "Lágrimas de medianoche",
+    "type": "Veneno",
+    "price": "1500 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno ingerido. Una criatura que ingiera este veneno no sufrirá ningún efecto hasta que llegue la medianoche. Cualquier efecto que ponga fin al estado de envenenado neutralizará este veneno. Si no se ha neutralizado antes de medianoche, la criatura hace una tirada de salvación de Constitución con CD 17; sufrirá 31 (9d6) de daño de veneno si la falla o la mitad del daño si la supera."
+  },
+  {
+    "name": "Letargo",
+    "type": "Veneno",
+    "price": "600 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno ingerido. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 15 o tendrá el estado de envenenada durante 4d6 horas. Su velocidad se reduce a la mitad mientras esté envenenada de esta forma."
+  },
+  {
+    "name": "Malicia",
+    "type": "Veneno",
+    "price": "250 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno inhalado. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 15 o tendrá el estado de envenenada durante 1 hora. Mientras esté envenenada de esta forma, la criatura también tendrá el estado de cegada."
+  },
+  {
+    "name": "Moco de carroñero reptante",
+    "type": "Veneno",
+    "price": "200 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno de contacto. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13 o tendrá el estado de envenenada durante 1 minuto. Mientras esté envenenada de esta forma, la criatura también tendrá el estado de paralizada. La criatura repetirá la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto."
+  },
+  {
+    "name": "Ponzoña de serpiente",
+    "type": "Veneno",
+    "price": "200 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno por herida. Una criatura que se exponga a este veneno deberá hacer una tirada de salvación de Constitución con CD 11; sufrirá 10 (3d6) de daño de veneno si la falla o la mitad del daño si la supera."
+  },
+  {
+    "name": "Sangre de asesino",
+    "type": "Veneno",
+    "price": "150 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno ingerido. Una criatura que se exponga a este veneno hace una tirada de salvación de Constitución con CD 10. Si la falla, la criatura sufrirá 6 (1d12) de daño de veneno y tendrá el estado de envenenada durante 24 horas. Si la supera, solo sufrirá la mitad de ese daño."
+  },
+  {
+    "name": "Suero de la verdad",
+    "type": "Veneno",
+    "price": "150 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno ingerido. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 11 o tendrá el estado de envenenada durante 1 hora. La criatura envenenada no podrá mentir de forma voluntaria."
+  },
+  {
+    "name": "Tintura pálida",
+    "type": "Veneno",
+    "price": "250 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno ingerido. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 16 o sufrirá 3 (1d6) de daño de veneno y tendrá el estado de envenenada. La criatura envenenada repite la tirada de salvación cada 24 horas; si la falla, recibirá 3 (1d6) de daño de veneno. Mientras la criatura siga envenenada, será imposible curar el daño causado por este veneno. La criatura dejará de estar envenenada cuando supere siete tiradas de salvación contra el veneno."
+  },
+  {
+    "name": "Vapores de Othur quemado",
+    "type": "Veneno",
+    "price": "500 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno inhalado. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13; si la falla, sufrirá 10 (3d6) de daño de veneno y deberá repetir la tirada al principio de cada uno de sus turnos. Con cada fallo posterior, sufrirá 3 (1d6) de daño de veneno. Si se supera la tirada de salvación tres veces, el veneno dejará de surtir efecto."
+  },
+  {
+    "name": "Veneno de guiverno",
+    "type": "Veneno",
+    "price": "1200 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno por herida. Una criatura que se exponga a este veneno hace una tirada de salvación de Constitución con CD 14; sufrirá 24 (7d6) de daño de veneno si la falla o la mitad del daño si la supera."
+  },
+  {
+    "name": "Veneno de gusano púrpura",
+    "type": "Veneno",
+    "price": "2000 po",
+    "weight": "—",
+    "source": "Guía del Dungeon Master",
+    "description": "Veneno por herida. Una criatura que se exponga a este veneno hace una tirada de salvación de Constitución con CD 21; sufrirá 35 (10d6) de daño de veneno si la falla o la mitad del daño si la supera."
   }
 ]
