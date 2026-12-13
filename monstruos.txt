@@ -6782,3 +6782,278 @@ NOTAS DE AUDITORÍA
 - En una tanda anterior se añadieron: Quaggoth, Quaggoth thonot, Quasit, Rakshasa, Rata, Cuervo, Cría de dragón rojo, Tiburón de arrecife, Remorhaz, Rinoceronte, Caballo de monta, Roc, Lacero y Monstruo oxidante.
 - En esta tanda se incorporaron: salamandra maestra infernal, sectario fanático, espantapájaros, saga de los mares, esfinge de los secretos, diablo espinoso y naga espiritual.
 - Pendientes inmediatos revisados: sectarios aberrante, de la muerte, elemental, hierofante e infernal; otras fichas del catálogo aún deben cotejarse en orden alfabético.
+
+============================================================
+179. SECTARIO
+============================================================
+Grupo: Humanoide
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 87
+Página impresa: 84
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +1 (11)
+Puntos de golpe: 9 (2d8)
+Velocidad: 30 pies.
+
+FUE: 11 (+0); salvación +0
+DES: 12 (+1); salvación +1
+CON: 10 (+0); salvación +0
+INT: 10 (+0); salvación +0
+SAB: 11 (+0); salvación +2
+CAR: 10 (+0); salvación +0
+
+Habilidades: Engaño +2, Religión +2
+Equipamiento: armadura de cuero, hoz
+Sentidos: Percepción pasiva 10
+Idiomas: común
+
+ACCIONES
+Hoz ritual. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 3 (1d4 + 1) de daño cortante más 1 de daño necrótico.
+
+
+============================================================
+180. SECTARIO DE LA MUERTE
+============================================================
+Grupo: Humanoide
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 89
+Página impresa: 86
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +4 (14)
+Puntos de golpe: 127 (15d8 + 60)
+Velocidad: 30 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 12 (+1); salvación +1
+CON: 18 (+4); salvación +7
+INT: 12 (+1); salvación +1
+SAB: 16 (+3); salvación +6
+CAR: 14 (+2); salvación +2
+
+Habilidades: Perspicacia +6, Percepción +6, Religión +4
+Equipamiento: armadura de bandas
+Sentidos: Percepción pasiva 16
+Idiomas: común
+
+ACCIONES
+Ataque múltiple. El sectario realiza tres ataques, en cualquier combinación de Guadaña aterradora o Rayo mortal.
+
+Guadaña aterradora. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 9 (1d10 + 4) de daño cortante más 11 (2d10) de daño necrótico, y el objetivo no puede recuperar puntos de golpe hasta el final de su siguiente turno.
+
+Rayo mortal. Ataque a distancia: +6 al ataque; alcance 120 pies. Impacto: 22 (4d10) de daño necrótico.
+
+Lanzamiento de conjuros. El sectario lanza uno de los siguientes conjuros, utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 14):
+A voluntad: hablar con los muertos, taumaturgia.
+
+ACCIONES BONUS
+Lamento espiritual (recarga 5–6). Tirada de salvación de Sabiduría: CD 14, cada criatura en una emanación de 20 pies originada en el sectario. Fallo: 14 (4d6) de daño psíquico y la criatura queda asustada hasta el final de su siguiente turno. Éxito: solo recibe la mitad del daño.
+
+
+============================================================
+181. SECTARIO ELEMENTAL
+============================================================
+Grupo: Humanoide
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 90
+Página impresa: 87
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +4 (14)
+Puntos de golpe: 135 (18d8 + 54)
+Velocidad: 30 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 12 (+1); salvación +1
+CON: 16 (+3); salvación +6
+INT: 14 (+2); salvación +2
+SAB: 18 (+4); salvación +7
+CAR: 12 (+1); salvación +1
+
+Habilidades: Arcanos +5, Percepción +7, Religión +5
+Equipamiento: cota de malla
+Sentidos: Percepción pasiva 17
+Idiomas: común, primordial
+
+ACCIONES
+Ataque múltiple. El sectario realiza tres ataques, en cualquier combinación de Mangual elemental o Garra elemental.
+
+Mangual elemental. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 25 (6d6 + 4) de daño de un tipo elegido por el sectario: ácido, frío, fuego, relámpago o trueno.
+
+Garra elemental. Ataque a distancia: +7 al ataque; alcance 120 pies. Impacto: 22 (4d10) de daño de un tipo elegido por el sectario: ácido, frío, fuego, relámpago o trueno. Si el objetivo es una criatura Mediana o más pequeña, el sectario lo mueve hasta 10 pies en línea recta hacia sí mismo o alejándolo de sí mismo.
+
+Lanzamiento de conjuros. El sectario lanza uno de los siguientes conjuros, utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: elementalismo, mano de mago.
+
+REACCIONES
+Absorción elemental (1/día). Desencadenante: el sectario recibe daño de ácido, frío, fuego, relámpago o trueno. Respuesta: el sectario obtiene resistencia a esa instancia de daño y gana 10 puntos de golpe temporales.
+
+
+============================================================
+182. SECTARIO HIEROFANTE
+============================================================
+Grupo: Humanoide
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 88
+Página impresa: 85
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +8 (18)
+Puntos de golpe: 144 (17d8 + 68)
+Velocidad: 30 pies.
+
+FUE: 14 (+2); salvación +2
+DES: 18 (+4); salvación +4
+CON: 18 (+4); salvación +4
+INT: 13 (+1); salvación +1
+SAB: 16 (+3); salvación +7
+CAR: 20 (+5); salvación +9
+
+Habilidades: Percepción +7, Persuasión +9, Religión +5
+Equipamiento: coraza, símbolo sagrado
+Sentidos: Percepción pasiva 17
+Idiomas: celestial, común
+
+ACCIONES
+Ataque múltiple. El sectario realiza tres ataques, en cualquier combinación de Cuchilla de pacto o Rayo radiante.
+
+Cuchilla de pacto. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 12 (2d6 + 5) de daño cortante más 18 (4d8) de daño radiante.
+
+Rayo radiante. Ataque a distancia: +9 al ataque; alcance 120 pies. Impacto: 31 (4d12 + 5) de daño radiante.
+
+Lanzamiento de conjuros. El sectario lanza uno de los siguientes conjuros, utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 17):
+A voluntad: taumaturgia.
+1/día cada uno: Tormenta de resplandor de Jallarzi (versión de nivel 7), sugestión en masa.
+
+
+============================================================
+183. SECTARIO INFERNAL
+============================================================
+Grupo: Humanoide
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 90
+Página impresa: 87
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +5 (15)
+Puntos de golpe: 127 (17d8 + 51)
+Velocidad: 30 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 15 (+2); salvación +2
+CON: 16 (+3); salvación +6
+INT: 12 (+1); salvación +1
+SAB: 18 (+4); salvación +7
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +7, Religión +4
+Equipamiento: coraza
+Sentidos: visión en la oscuridad 90 pies (no impedida por la oscuridad mágica); Percepción pasiva 17
+Idiomas: abisal, común, infernal
+
+ACCIONES
+Ataque múltiple. El sectario realiza tres ataques con Hacha de pacto.
+
+Hacha de pacto. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 10 (1d12 + 4) de daño cortante más 13 (3d8) de daño de fuego.
+
+Lanzamiento de conjuros. El sectario lanza uno de los siguientes conjuros, utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 15, +7 al ataque con conjuros):
+A voluntad: rayo abrasador (versión de nivel 5), taumaturgia.
+2/día: bola de fuego (versión de nivel 6).
+
+REACCIONES
+Reprensión infernal. El sectario lanza el conjuro reprensión infernal en respuesta al desencadenante de ese conjuro, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+
+============================================================
+184. SEMIDRAGÓN
+============================================================
+Grupo: Dragón
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 166
+Página impresa: 163
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +5 (15)
+Puntos de golpe: 105 (14d8 + 42)
+Velocidad: 40 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 14 (+2); salvación +5
+CON: 16 (+3); salvación +3
+INT: 10 (+0); salvación +0
+SAB: 15 (+2); salvación +5
+CAR: 14 (+2); salvación +2
+
+Habilidades: Atletismo +7, Percepción +5, Sigilo +5
+Resistencias: tipo de daño elegido para el rasgo Origen dracónico
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: común, dracónico
+
+RASGOS
+Origen dracónico. El semidragón está relacionado con un tipo de dragón asociado a uno de los siguientes tipos de daño, a elección del DM: ácido, frío, fuego, relámpago o veneno. Esta elección afecta a otros aspectos del bloque de estadísticas.
+
+ACCIONES
+Ataque múltiple. El semidragón realiza dos ataques de Garra.
+
+Garra. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 6 (1d4 + 4) de daño cortante más 7 (2d6) de daño del tipo elegido para el rasgo Origen dracónico.
+
+Aliento de dragón (recarga 5–6). Tirada de salvación de Destreza: CD 14, cada criatura en un cono de 30 pies. Fallo: 28 (8d6) de daño del tipo elegido para el rasgo Origen dracónico. Éxito: la mitad del daño.
+
+ACCIONES BONUS
+Salto. El semidragón salta hasta 30 pies gastando 10 pies de movimiento.
+
+
+============================================================
+185. SEMILICH
+============================================================
+Grupo: Muerto viviente
+Desafío: 18 (20.000 PX, o 22.000 en su guarida; bonificador de competencia +6)
+Página del documento: 99
+Página impresa: 96
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +17 (27)
+Puntos de golpe: 180 (72d4)
+Velocidad: 5 pies, volar 30 pies (flotar).
+
+FUE: 1 (−5); salvación −5
+DES: 20 (+5); salvación +11
+CON: 10 (+0); salvación +6
+INT: 20 (+5); salvación +11
+SAB: 17 (+3); salvación +9
+CAR: 20 (+5); salvación +5
+
+Resistencias: contundente, perforante y cortante
+Inmunidades al daño: necrótico, veneno y psíquico
+Inmunidades a estados: asustado, aturdido, hechizado, incapacitado? NO; ensordecido, exhausto, paralizado, petrificado, envenenado, derribado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 13
+Idiomas: ninguno
+
+RASGOS
+Resistencia legendaria (3/día, o 4/día en su guarida). Si el semilich falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Restauración de muerto viviente. Si el semilich es destruido, se reforma y recupera todos sus puntos de golpe en 1d10 días, a menos que se lance un conjuro de deseo sobre sus restos.
+
+ACCIONES
+Ataque múltiple. El semilich realiza tres ataques de Estallido necrótico.
+
+Estallido necrótico. Ataque cuerpo a cuerpo o a distancia: +11 al ataque; alcance 5 pies o distancia 120 pies. Impacto: 24 (7d6) de daño necrótico.
+
+Aullido (recarga 5–6). Tirada de salvación de Constitución: CD 19, cada criatura en una emanación de 30 pies originada en el semilich. Fallo: 70 (20d6) de daño psíquico. Tanto si falla como si tiene éxito, el objetivo queda asustado hasta el comienzo del siguiente turno del semilich.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el semilich puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Drenar energía. Tirada de salvación de Constitución: CD 19, una criatura que el semilich pueda ver a 120 pies o menos. Fallo: el máximo de puntos de golpe del objetivo se reduce en 14 (4d6). Tanto si falla como si tiene éxito, el semilich no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Vuelo de polvo sepulcral. El semilich vuela hasta su velocidad de vuelo y desprende polvo sepulcral. Cada criatura que se encuentre a 5 pies del semilich mientras se mueve es objetivo una vez del siguiente efecto. Tirada de salvación de Constitución: CD 19. Fallo: el objetivo queda cegado hasta el final del siguiente turno del semilich. Tanto si falla como si tiene éxito, el semilich no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Necrosis. El semilich realiza un ataque de Estallido necrótico.
