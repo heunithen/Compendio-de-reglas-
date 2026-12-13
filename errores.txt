@@ -1803,3 +1803,12 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - No se modificaron items.json: las omisiones corresponden a reglas generales de adjudicación y uso, no a fichas de objetos individuales.
 - Fuente de contraste: D&D Beyond, Basic Rules 2024, «Magic Items», apartados «Potion Miscibility», «Magic Item Tracker» y «Magic Items for Starting Characters»; Guía del Dungeon Master 2024, capítulo 7.
 - Estado: resuelto en rules.json.
+
+
+[PARCIALMENTE RESUELTO — O64: COBERTURA DE TESOROS NO MÁGICOS Y TEMAS DE TESORO]
+- Se detectó que rules.json no contenía entradas generales para «Temas de tesoro», monedas ni lingotes comerciales, pese a que el capítulo 7 de la Guía del Dungeon Master 2024 incluye esas secciones antes de las reglas de objetos mágicos.
+- Se añadieron las cuatro categorías de tema (Arcana, Armamentos, Implementos y Reliquias), su composición característica y la tirada 1d4 para asignar un tema cuando no exista uno asociado.
+- Se incorporó la regla de peso de las monedas (50 monedas por libra) y la tabla de lingotes comerciales: plata de 2 y 5 libras, y oro de 5 libras, con sus valores y dimensiones.
+- La auditoría de O64 sigue abierta: faltan cotejar e incorporar las tablas completas de mercancías, gemas y objetos artísticos, así como verificar la cobertura de las tablas de objetos mágicos aleatorios por tema y rareza. No se marca el capítulo de tesoros como completo.
+- Fuentes de contraste: Guía del Dungeon Master 2024, capítulo 7, «Treasure Themes», «Coins» y «Trade Bars»; D&D Beyond, capítulo 7; Roll20 Compendium, «Treasure Themes».
+- Estado: cobertura inicial añadida; auditoría pendiente.
