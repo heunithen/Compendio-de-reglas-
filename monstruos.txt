@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 20 de 503 monstruos comprobados y traducidos (4,0 %).
+Avance: 26 de 503 monstruos comprobados y traducidos (5,2 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -959,6 +959,257 @@ Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del t
 Abalanzarse. El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de Desgarro.
 Luz guía. El dragón utiliza Lanzamiento de conjuros para lanzar saeta guía (versión de nivel 2).
 Trueno. Tirada de salvación de Constitución: CD 22, cada criatura en una esfera de 20 pies de radio centrada en un punto que el dragón pueda ver a 120 pies o menos. Fallo: 13 (3d8) de daño de trueno y el objetivo queda ensordecido hasta el final de su siguiente turno.
+
+============================================================
+22. DRAGÓN DE COBRE ANCIANO
+============================================================
+Desafío: 21 (33.000 PX, o 41.000 PX en su guarida; bonificador de competencia +7)
+
+ESTADÍSTICAS
+Clase de Armadura: 21
+Iniciativa: +15 (25)
+Puntos de golpe: 367 (21d20 + 147)
+Velocidad: 40 pies, trepar 40 pies, vuelo 80 pies.
+
+FUE: 27 (+8); salvación +8
+DES: 12 (+1); salvación +8
+CON: 25 (+7); salvación +7
+INT: 20 (+5); salvación +5
+SAB: 17 (+3); salvación +10
+CAR: 22 (+6); salvación +6
+
+Habilidades: Engaño +13, Percepción +17, Sigilo +8
+Inmunidades: ácido
+Sentidos: visión ciega 60 pies, visión en la oscuridad 120 pies; Percepción pasiva 27
+Idiomas: común, dracónico
+Desafío: 21 (33.000 PX, o 41.000 PX en su guarida; bonificador de competencia +7)
+
+RASGOS
+Resistencia legendaria (4/día, o 5/día en su guarida). Si el dragón falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir uno de ellos por (A) su Aliento ralentizador o (B) el uso de Lanzamiento de conjuros para lanzar clavo mental (versión de nivel 5).
+Desgarro. Ataque cuerpo a cuerpo: +15 al ataque; alcance 15 pies. Impacto: 19 (2d10 + 8) de daño cortante más 9 (2d8) de daño de ácido.
+Aliento ácido (recarga 5–6). Tirada de salvación de Destreza: CD 22, cada criatura en una línea de 90 pies de largo y 10 pies de ancho. Fallo: 63 (14d8) de daño de ácido. Éxito: la mitad del daño.
+Aliento ralentizador. Tirada de salvación de Constitución: CD 22, cada criatura en un cono de 90 pies. Fallo: el objetivo no puede realizar reacciones, su velocidad se reduce a la mitad y solo puede realizar una acción o una acción adicional en su turno, pero no ambas. El efecto dura hasta el final de su siguiente turno.
+Lanzamiento de conjuros. El dragón lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD 21):
+A voluntad: cambiar de forma (solo forma de bestia o humanoide; no obtiene puntos de golpe temporales del conjuro y no necesita concentración ni puntos de golpe temporales para mantenerlo), clavo mental (versión de nivel 5), detectar magia, ilusión menor.
+1/día cada uno: imagen mayor, proyectar imagen, restablecimiento mayor.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el dragón puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+Abalanzarse. El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de Desgarro.
+Magia de la risa. Tirada de salvación de Carisma: CD 21, una criatura que el dragón pueda ver a 120 pies o menos. Fallo: 31 (9d6) de daño psíquico. Hasta el final de su siguiente turno, el objetivo tira 1d8 cada vez que realiza una prueba de característica o tirada de ataque y resta el resultado de la prueba con d20. Tanto si tiene éxito como si falla, el dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+Sacudida mental. El dragón utiliza Lanzamiento de conjuros para lanzar clavo mental (versión de nivel 5). El dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+============================================================
+23. DRAGÓN DE ORO ANCIANO
+============================================================
+Desafío: 24 (62.000 PX, o 75.000 PX en su guarida; bonificador de competencia +7)
+
+ESTADÍSTICAS
+Clase de Armadura: 22
+Iniciativa: +16 (26)
+Puntos de golpe: 546 (28d20 + 252)
+Velocidad: 40 pies, vuelo 80 pies, nado 40 pies.
+
+FUE: 30 (+10); salvación +10
+DES: 14 (+2); salvación +9
+CON: 29 (+9); salvación +9
+INT: 18 (+4); salvación +4
+SAB: 17 (+3); salvación +10
+CAR: 28 (+9); salvación +9
+
+Habilidades: Perspicacia +10, Percepción +17, Persuasión +16, Sigilo +9
+Inmunidades: fuego
+Sentidos: visión ciega 60 pies, visión en la oscuridad 120 pies; Percepción pasiva 27
+Idiomas: común, dracónico
+Desafío: 24 (62.000 PX, o 75.000 PX en su guarida; bonificador de competencia +7)
+
+RASGOS
+Anfibio. El dragón puede respirar aire y agua.
+Resistencia legendaria (4/día, o 5/día en su guarida). Si el dragón falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir uno de ellos por (A) el uso de Lanzamiento de conjuros para lanzar saeta guía (versión de nivel 4) o (B) su Aliento debilitador.
+Desgarro. Ataque cuerpo a cuerpo: +17 al ataque; alcance 15 pies. Impacto: 19 (2d8 + 10) de daño cortante más 9 (2d8) de daño de fuego.
+Aliento de fuego (recarga 5–6). Tirada de salvación de Destreza: CD 24, cada criatura en un cono de 90 pies. Fallo: 71 (13d10) de daño de fuego. Éxito: la mitad del daño.
+Aliento debilitador. Tirada de salvación de Fuerza: CD 24, cada criatura que no esté afectada ya por este aliento en un cono de 90 pies. Fallo: el objetivo tiene desventaja en las pruebas con d20 basadas en Fuerza y resta 5 (1d10) a sus tiradas de daño. Repite la tirada de salvación al final de cada uno de sus turnos y termina el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+Lanzamiento de conjuros. El dragón lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD 24):
+A voluntad: cambiar de forma (solo forma de bestia o humanoide; no obtiene puntos de golpe temporales del conjuro y no necesita concentración ni puntos de golpe temporales para mantenerlo), detectar magia, saeta guía (versión de nivel 4).
+1/día cada uno: golpe flamígero (versión de nivel 6), palabra de regreso, zona de la verdad.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el dragón puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+Abalanzarse. El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de Desgarro.
+Desterrar. Tirada de salvación de Carisma: CD 24, una criatura que el dragón pueda ver a 120 pies o menos. Fallo: 24 (7d6) de daño de fuerza y el objetivo queda incapacitado y es transportado a un semiplano inofensivo hasta el comienzo del siguiente turno del dragón. En ese momento reaparece en un espacio desocupado que el dragón elija a 120 pies o menos de este. Tanto si tiene éxito como si falla, el dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+Luz guía. El dragón utiliza Lanzamiento de conjuros para lanzar saeta guía (versión de nivel 4).
+
+============================================================
+24. DRAGÓN VERDE ANCIANO
+============================================================
+Desafío: 22 (41.000 PX, o 50.000 PX en su guarida; bonificador de competencia +7)
+
+ESTADÍSTICAS
+Clase de Armadura: 21
+Iniciativa: +15 (25)
+Puntos de golpe: 402 (23d20 + 161)
+Velocidad: 40 pies, vuelo 80 pies, nado 40 pies.
+
+FUE: 27 (+8); salvación +8
+DES: 12 (+1); salvación +8
+CON: 25 (+7); salvación +7
+INT: 20 (+5); salvación +5
+SAB: 17 (+3); salvación +10
+CAR: 22 (+6); salvación +6
+
+Habilidades: Engaño +13, Percepción +17, Persuasión +13, Sigilo +8
+Inmunidades: veneno; envenenado
+Sentidos: visión ciega 60 pies, visión en la oscuridad 120 pies; Percepción pasiva 27
+Idiomas: común, dracónico
+Desafío: 22 (41.000 PX, o 50.000 PX en su guarida; bonificador de competencia +7)
+
+RASGOS
+Anfibio. El dragón puede respirar aire y agua.
+Resistencia legendaria (4/día, o 5/día en su guarida). Si el dragón falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir uno de ellos por el uso de Lanzamiento de conjuros para lanzar clavo mental (versión de nivel 5).
+Desgarro. Ataque cuerpo a cuerpo: +15 al ataque; alcance 15 pies. Impacto: 17 (2d8 + 8) de daño cortante más 10 (3d6) de daño de veneno.
+Aliento venenoso (recarga 5–6). Tirada de salvación de Constitución: CD 22, cada criatura en un cono de 90 pies. Fallo: 77 (22d6) de daño de veneno. Éxito: la mitad del daño.
+Lanzamiento de conjuros. El dragón lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD 21):
+A voluntad: clavo mental (versión de nivel 5), detectar magia.
+1/día cada uno: alterar los recuerdos, geas.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el dragón puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+Abalanzarse. El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de Desgarro.
+Invasión mental. El dragón utiliza Lanzamiento de conjuros para lanzar clavo mental (versión de nivel 5).
+Miasma venenoso. Tirada de salvación de Constitución: CD 21, cada criatura en una esfera de 30 pies de radio centrada en un punto que el dragón pueda ver a 90 pies o menos. Fallo: 17 (5d6) de daño de veneno y el objetivo recibe un penalizador de −2 a la CA hasta el final de su siguiente turno. Tanto si tiene éxito como si falla, el dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+============================================================
+25. DRAGÓN ROJO ANCIANO
+============================================================
+Desafío: 24 (62.000 PX, o 75.000 PX en su guarida; bonificador de competencia +7)
+
+ESTADÍSTICAS
+Clase de Armadura: 22
+Iniciativa: +14 (24)
+Puntos de golpe: 507 (26d20 + 234)
+Velocidad: 40 pies, trepar 40 pies, vuelo 80 pies.
+
+FUE: 30 (+10); salvación +10
+DES: 10 (+0); salvación +7
+CON: 29 (+9); salvación +9
+INT: 18 (+4); salvación +4
+SAB: 15 (+2); salvación +9
+CAR: 27 (+8); salvación +8
+
+Habilidades: Percepción +16, Sigilo +7
+Inmunidades: fuego
+Sentidos: visión ciega 60 pies, visión en la oscuridad 120 pies; Percepción pasiva 26
+Idiomas: común, dracónico
+Desafío: 24 (62.000 PX, o 75.000 PX en su guarida; bonificador de competencia +7)
+
+RASGOS
+Resistencia legendaria (4/día, o 5/día en su guarida). Si el dragón falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir uno de ellos por el uso de Lanzamiento de conjuros para lanzar rayo abrasador (versión de nivel 3).
+Desgarro. Ataque cuerpo a cuerpo: +17 al ataque; alcance 15 pies. Impacto: 19 (2d8 + 10) de daño cortante más 10 (3d6) de daño de fuego.
+Aliento de fuego (recarga 5–6). Tirada de salvación de Destreza: CD 24, cada criatura en un cono de 90 pies. Fallo: 91 (26d6) de daño de fuego. Éxito: la mitad del daño.
+Lanzamiento de conjuros. El dragón lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD 23, +15 al ataque con conjuros):
+A voluntad: detectar magia, orden imperiosa (versión de nivel 2), rayo abrasador (versión de nivel 3).
+1/día cada uno: bola de fuego (versión de nivel 6), escudriñar.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el dragón puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+Abalanzarse. El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de Desgarro.
+Presencia imponente. El dragón utiliza Lanzamiento de conjuros para lanzar orden imperiosa (versión de nivel 2). El dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+Rayos ardientes. El dragón utiliza Lanzamiento de conjuros para lanzar rayo abrasador (versión de nivel 3). El dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+============================================================
+26. DRAGÓN DE PLATA ANCIANO
+============================================================
+Desafío: 23 (50.000 PX, o 62.000 PX en su guarida; bonificador de competencia +7)
+
+ESTADÍSTICAS
+Clase de Armadura: 22
+Iniciativa: +14 (24)
+Puntos de golpe: 468 (24d20 + 216)
+Velocidad: 40 pies, vuelo 80 pies.
+
+FUE: 30 (+10); salvación +10
+DES: 10 (+0); salvación +7
+CON: 29 (+9); salvación +9
+INT: 18 (+4); salvación +4
+SAB: 15 (+2); salvación +9
+CAR: 26 (+8); salvación +8
+
+Habilidades: Historia +11, Percepción +16, Sigilo +7
+Inmunidades: frío
+Sentidos: visión ciega 60 pies, visión en la oscuridad 120 pies; Percepción pasiva 26
+Idiomas: común, dracónico
+Desafío: 23 (50.000 PX, o 62.000 PX en su guarida; bonificador de competencia +7)
+
+RASGOS
+Resistencia legendaria (4/día, o 5/día en su guarida). Si el dragón falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir uno de ellos por (A) su Aliento paralizante o (B) el uso de Lanzamiento de conjuros para lanzar cuchillo de hielo (versión de nivel 2).
+Desgarro. Ataque cuerpo a cuerpo: +17 al ataque; alcance 15 pies. Impacto: 19 (2d8 + 10) de daño cortante más 9 (2d8) de daño de frío.
+Aliento gélido (recarga 5–6). Tirada de salvación de Constitución: CD 24, cada criatura en un cono de 90 pies. Fallo: 67 (15d8) de daño de frío. Éxito: la mitad del daño.
+Aliento paralizante. Tirada de salvación de Constitución: CD 24, cada criatura en un cono de 90 pies. Primer fallo: el objetivo queda incapacitado hasta el final de su siguiente turno, cuando repite la tirada de salvación. Segundo fallo: el objetivo queda paralizado y repite la tirada de salvación al final de cada uno de sus turnos; si tiene éxito, termina el efecto. Después de 1 minuto, tiene éxito automáticamente.
+Lanzamiento de conjuros. El dragón lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD 23, +15 al ataque con conjuros):
+A voluntad: cambiar de forma (solo forma de bestia o humanoide; no obtiene puntos de golpe temporales del conjuro y no necesita concentración ni puntos de golpe temporales para mantenerlo), cuchillo de hielo (versión de nivel 2), detectar magia, inmovilizar monstruo.
+1/día cada uno: controlar el clima, teletransporte, tormenta de hielo (versión de nivel 7), zona de la verdad.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el dragón puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+Abalanzarse. El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de Desgarro.
+Congelar. El dragón utiliza Lanzamiento de conjuros para lanzar inmovilizar monstruo. El dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+Vendaval helado. Tirada de salvación de Destreza: CD 23, cada criatura en una línea de 60 pies de largo y 10 pies de ancho. Fallo: 14 (4d6) de daño de frío y el objetivo es empujado hasta 30 pies en línea recta alejándose del dragón. Éxito: solo recibe la mitad del daño. Tanto si tiene éxito como si falla, el dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+============================================================
+27. DRAGÓN BLANCO ANCIANO
+============================================================
+Desafío: 20 (25.000 PX, o 33.000 PX en su guarida; bonificador de competencia +6)
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +12 (22)
+Puntos de golpe: 333 (18d20 + 144)
+Velocidad: 40 pies, excavar 40 pies, vuelo 80 pies, nado 40 pies.
+
+FUE: 26 (+8); salvación +8
+DES: 10 (+0); salvación +6
+CON: 26 (+8); salvación +8
+INT: 10 (+0); salvación +0
+SAB: 13 (+1); salvación +7
+CAR: 18 (+4); salvación +4
+
+Habilidades: Percepción +13, Sigilo +6
+Inmunidades: frío
+Sentidos: visión ciega 60 pies, visión en la oscuridad 120 pies; Percepción pasiva 23
+Idiomas: común, dracónico
+Desafío: 20 (25.000 PX, o 33.000 PX en su guarida; bonificador de competencia +6)
+
+RASGOS
+Caminar por el hielo. El dragón puede moverse y trepar por superficies heladas sin tener que hacer pruebas de característica. Además, el terreno difícil compuesto de hielo o nieve no le cuesta movimiento adicional.
+Resistencia legendaria (4/día, o 5/día en su guarida). Si el dragón falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro.
+Desgarro. Ataque cuerpo a cuerpo: +14 al ataque; alcance 15 pies. Impacto: 17 (2d8 + 8) de daño cortante más 7 (2d6) de daño de frío.
+Aliento gélido (recarga 5–6). Tirada de salvación de Constitución: CD 22, cada criatura en un cono de 90 pies. Fallo: 63 (14d8) de daño de frío. Éxito: la mitad del daño.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el dragón puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+Abalanzarse. El dragón se mueve hasta la mitad de su velocidad y realiza un ataque de Desgarro.
+Estallido helador. Tirada de salvación de Constitución: CD 20, cada criatura en una esfera de 30 pies de radio centrada en un punto que el dragón pueda ver a 120 pies o menos. Fallo: 14 (4d6) de daño de frío y la velocidad del objetivo se reduce a 0 hasta el final de su siguiente turno. Tanto si tiene éxito como si falla, el dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+Presencia aterradora. El dragón lanza terror, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD 18). El dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+
 ============================================================
 NOTAS DE AUDITORÍA
 ============================================================
@@ -966,6 +1217,6 @@ NOTAS DE AUDITORÍA
 - Las fichas conservan los valores, dados, CD, bonificadores y mecánicas de los registros originales de data/monsters.json.
 - Las distancias se expresan en pies para mantener la unidad del catálogo original.
 - Aberrant Cultist aparece identificado en el catálogo de AideDD como «Sectario aberrante», pero su ficha individual completa aún no se ha contrastado; queda provisional y no se cuenta en el avance.
-- Se han incorporado y contrastado las fichas completas del elemental de aire, el alosaurio y los cuatro primeros dragones ancianos.
-- Avance: 20 de 503 monstruos comprobados y traducidos (4,0 %).
+- Se han incorporado y contrastado las fichas completas del elemental de aire, el alosaurio y los diez primeros dragones ancianos.
+- Avance: 26 de 503 monstruos comprobados y traducidos (5,2 %).
 - Siguiente monstruo pendiente en orden alfabético: Ancient Copper Dragon (dragón de cobre anciano).
