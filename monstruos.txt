@@ -2348,7 +2348,7 @@ Idiomas: común
 Desafío: 2 (450 PX; bonificador de competencia +2)
 
 RASGOS
-Frenesí de herido. Mientras esté maltrecho, el berserker tiene ventaja en las tiradas de ataque y las tiradas de salvación.
+Frenesí maltrecho. Mientras esté maltrecho, el berserker tiene ventaja en las tiradas de ataque y las tiradas de salvación.
 
 ACCIONES
 Hacha a dos manos. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 9 (1d12 + 3) de daño cortante.
@@ -2420,7 +2420,7 @@ Idiomas: entiende silvano, pero no puede hablar
 Desafío: 3 (700 PX; bonificador de competencia +2)
 
 RASGOS
-Evasión. Si la bestia trémula está sujeta a un efecto que le permita realizar una tirada de salvación para recibir solo la mitad del daño, no recibe daño si tiene éxito y solo recibe la mitad si falla. No puede utilizar este rasgo si está incapacitada.
+Evitar. Si la bestia trémula está sujeta a un efecto que le permita realizar una tirada de salvación para recibir solo la mitad del daño, no recibe daño si tiene éxito y solo recibe la mitad si falla. No puede utilizar este rasgo si está incapacitada.
 
 Desplazamiento. Las tiradas de ataque contra la bestia trémula tienen desventaja, porque proyecta una ilusión que hace que parezca estar cerca de su ubicación real. Este rasgo queda suprimido mientras esté incapacitada.
 
@@ -2786,7 +2786,7 @@ Anfibio. El bullywug puede respirar aire y agua.
 Hablar con ranas y sapos. El bullywug puede comunicar conceptos sencillos a ranas y sapos cuando habla en bullywug.
 
 ACCIONES
-Estoque quitinoso. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño perforante más 2 (1d4) de daño de veneno.
+Estoque insectil. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño perforante más 2 (1d4) de daño de veneno.
 
 ACCIONES ADICIONALES
 Salto. El bullywug salta hasta 30 pies gastando 10 pies de movimiento.
@@ -2803,7 +2803,6 @@ NOTAS DE AUDITORÍA
 - Se han incorporado y contrastado las fichas completas del anquilosaurio, el simio, el arcanaloth y la archisaga.
 - Se han incorporado y contrastado las fichas completas del archelon, archimago, arcipreste, asesino, arbusto despertado y árbol despertado.
 - Se han incorporado y contrastado las fichas completas del pico de hacha, azer piromante, azer centinela, babuino, tejón, balor, bandido, bandido capitán, bandido señor del crimen, embaucador bandido y banshee.
-- Avance: 53 de 503 monstruos comprobados y traducidos (10,5 %).
 - Se han incorporado y contrastado las fichas completas del barlgura, basilisco, behir, berserker, berserker comandante, bestia trémula, bocón barbotante, broza movediza, búho, búho gigante, buitre, buitre gigante, bulette, bulette cachorro, bullywug erudito del pantano y bullywug guerrero.
 - Avance: 69 de 503 monstruos comprobados y traducidos (13,7 %).
 - Siguiente monstruo pendiente en orden alfabético: Caballero (Knight).
