@@ -4,13 +4,13 @@ AUDITORÍA DE ERRORES — COMPENDIO DE REGLAS
 Estado: auditoría y corrección en curso. Se han aplicado varias tandas de correcciones en los catálogos de objetos; todavía quedan comprobaciones de cobertura y contenido.
 
 Avance de revisión
-- Conjuros: 391 registros revisados; 7 hallazgos únicos confirmados.
-- Objetos: 591 registros actuales (390 de la Guía del Dungeon Master y 201 del Manual del Jugador); se corrigieron descripciones, perfiles de armas, armaduras, venenos y vehículos.
-- Monstruos: 503 registros revisados; 24 correcciones de erratas oficiales y observaciones estructurales.
-- Rasgos: 417 registros revisados; 1 tabla incompleta confirmada.
-- Reglas: 757 registros revisados; omisiones de reglas y tablas, y problemas de metadatos.
+- Conjuros: 391 registros revisados; 7 hallazgos únicos corregidos.
+- Objetos: 592 registros actuales (incluye Rubí del mago de guerra); se corrigieron descripciones, perfiles de armas, armaduras, venenos y vehículos.
+- Monstruos: 503 registros revisados; 24 erratas oficiales corregidas y estructura normalizada.
+- Rasgos: 417 registros revisados; tabla de Sobrecarga de magia salvaje completada.
+- Reglas: 809 registros actuales; se incorporaron reglas generales omitidas y quedan otros bloques por completar.
 
-Este archivo distingue errores confirmados, omisiones de cobertura, problemas de extracción y puntos pendientes. Catálogos actuales: data/items.json (591 registros) y data/rules.json (782 registros). Las correcciones aplicadas se detallan al final; la auditoría de objetos sigue abierta.
+Este archivo distingue errores confirmados, omisiones de cobertura, problemas de extracción y puntos pendientes. Catálogos actuales: data/spells.json (391), data/items.json (592), data/monsters.json (503), data/traits.json (417) y data/rules.json (809). Las correcciones aplicadas se detallan al final; la auditoría de objetos sigue abierta.
 
 CONJUROS — HALLAZGOS
 
@@ -1498,7 +1498,7 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se conservó el perfil de ataque ya presente.
 - La corrección se cotejó con la Guía del Dungeon Master 2024, capítulo 3, página PDF 71 (impresa 70).
 
-[CONFIRMADO] O54. Perfiles de armas de fuego incompletos
+[RESUELTO] O54. Perfiles de armas de fuego incompletos
 - Se compararon las ocho armas de fuego de la tabla “Armas de fuego” de la Guía del Dungeon Master 2024 con sus registros en ambos catálogos.
 - Los registros de items.json solo contenían descripciones ambientales; rules.json remitía genéricamente a las reglas de armas. Faltaban daño, propiedades, cargador, alcance y maestría.
 - Se incorporaron los perfiles exactos de la tabla a data/items.json y data/rules.json:
