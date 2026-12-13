@@ -2793,6 +2793,131 @@ Salto. El bullywug salta hasta 30 pies gastando 10 pies de movimiento.
 
 
 ============================================================
+71. CABALLERO
+============================================================
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 187
+Página impresa: 184
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +0 (10)
+Puntos de golpe: 52 (8d8 + 16)
+Velocidad: 30 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 11 (+0); salvación +0
+CON: 14 (+2); salvación +4
+INT: 11 (+0); salvación +0
+SAB: 11 (+0); salvación +2
+CAR: 15 (+2); salvación +2
+
+Inmunidades: Asustado
+Equipo: espadón, ballesta pesada, armadura de placas
+Sentidos: Percepción pasiva 10
+Idiomas: común y otro idioma
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El caballero realiza dos ataques con el espadón o la ballesta pesada, en cualquier combinación.
+
+Espadón. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante más 4 (1d8) de daño radiante.
+
+Ballesta pesada. Ataque a distancia: +2 al ataque; alcance 100/400 pies. Impacto: 11 (2d10) de daño perforante más 4 (1d8) de daño radiante.
+
+REACCIONES
+Parada. Detonante: el caballero recibe un impacto de una tirada de ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: el caballero suma 2 a su CA contra ese ataque, lo que puede hacer que falle.
+
+
+============================================================
+72. KOBOLD GUERRERO
+============================================================
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 188
+Página impresa: 185
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 7 (3d6 − 3)
+Velocidad: 30 pies.
+
+FUE: 7 (−2); salvación −2
+DES: 15 (+2); salvación +2
+CON: 9 (−1); salvación −1
+INT: 8 (−1); salvación −1
+SAB: 7 (−2); salvación −2
+CAR: 8 (−1); salvación −1
+
+Equipo: dagas (3)
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 8
+Idiomas: común, dracónico
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+RASGOS
+Atacar en manada. El kobold tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados se encuentra a 5 pies o menos de esa criatura y no tiene el estado de incapacitado.
+
+Sensibilidad a la luz solar. Mientras esté bajo la luz del sol, el kobold tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Daga. Ataque cuerpo a cuerpo o a distancia: +4 al ataque; alcance 5 pies o distancia 20/60 pies. Impacto: 4 (1d4 + 2) de daño perforante.
+
+
+============================================================
+73. KRAKEN
+============================================================
+Desafío: 23 (50.000 PX, o 62.000 en la guarida; bonificador de competencia +7)
+Página del documento: 190
+Página impresa: 187
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +14 (24)
+Puntos de golpe: 481 (26d20 + 208)
+Velocidad: 30 pies, nadar 120 pies.
+
+FUE: 30 (+10); salvación +17
+DES: 11 (+0); salvación +7
+CON: 26 (+8); salvación +15
+INT: 22 (+6); salvación +6
+SAB: 18 (+4); salvación +11
+CAR: 20 (+5); salvación +5
+
+Habilidades: Historia +13, Percepción +11
+Inmunidades: frío, relámpago; Asustado, Agarrado, Paralizado, Apresado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 21
+Idiomas: entiende abisal, celestial, infernal y primordial, pero no puede hablar; telepatía 120 pies
+Desafío: 23 (50.000 PX, o 62.000 en la guarida; bonificador de competencia +7)
+
+RASGOS
+Anfibio. El kraken puede respirar aire y agua.
+
+Resistencia legendaria (4/día, o 5/día en la guarida). Si el kraken falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Monstruo de asedio. El kraken inflige el doble de daño a objetos y estructuras.
+
+ACCIONES
+Ataque múltiple. El kraken realiza dos ataques de Tentáculo y usa Lanzar, Relámpago o Engullir.
+
+Tentáculo. Ataque cuerpo a cuerpo: +17 al ataque; alcance 30 pies. Impacto: 24 (4d6 + 10) de daño contundente. El objetivo queda agarrado (CD 20 para escapar) por uno de los diez tentáculos y queda apresado hasta que termine el agarre.
+
+Lanzar. El kraken arroja una criatura Grande o más pequeña que tenga agarrada a un espacio que pueda ver a 60 pies o menos de sí mismo y que no esté en el aire. Tirada de salvación de Destreza: CD 25, la criatura arrojada y cada criatura en el espacio de destino. Fallo: 18 (4d8) de daño contundente y el objetivo queda derribado. Éxito: solo recibe la mitad del daño.
+
+Relámpago. Tirada de salvación de Destreza: CD 23, una criatura que el kraken pueda ver a 120 pies o menos. Fallo: 33 (6d10) de daño de relámpago. Éxito: la mitad del daño.
+
+Engullir. Tirada de salvación de Destreza: CD 25, una criatura agarrada por el kraken (puede tener hasta cuatro criaturas engullidas a la vez). Fallo: 23 (3d8 + 10) de daño perforante. Si el objetivo es Grande o más pequeño, queda engullido y deja de estar agarrado. Una criatura engullida queda apresada, tiene cobertura total contra ataques y otros efectos desde el exterior del kraken y recibe 24 (7d6) de daño de ácido al principio de cada uno de sus turnos.
+Si el kraken recibe 50 o más de daño en un solo turno de una criatura que esté dentro de él, debe superar una tirada de salvación de Constitución CD 25 al final de ese turno o regurgitará a todas las criaturas engullidas. Cada una cae en un espacio a 10 pies o menos del kraken y queda derribada.
+Si el kraken muere, cualquier criatura engullida deja de estar apresada y puede escapar del cadáver gastando 15 pies de movimiento; sale derribada.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en la guarida). Inmediatamente después del turno de otra criatura, el kraken puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al principio de cada uno de sus turnos.
+
+Golpe de tormenta. El kraken usa Relámpago.
+
+Tinta tóxica. Tirada de salvación de Constitución: CD 23, cada criatura en una emanación de 15 pies originada en el kraken mientras está bajo el agua. Fallo: el objetivo queda cegado y envenenado hasta el final del siguiente turno del kraken. Después, el kraken se mueve hasta su velocidad. Tanto si se falla como si se tiene éxito, el kraken no puede volver a realizar esta acción hasta el principio de su siguiente turno.
+
+
+============================================================
 NOTAS DE AUDITORÍA
 ============================================================
 - Las correspondencias de nombres y las fichas se contrastan con las entradas españolas de AideDD para D&D 5.5 (2024).
@@ -2804,5 +2929,6 @@ NOTAS DE AUDITORÍA
 - Se han incorporado y contrastado las fichas completas del archelon, archimago, arcipreste, asesino, arbusto despertado y árbol despertado.
 - Se han incorporado y contrastado las fichas completas del pico de hacha, azer piromante, azer centinela, babuino, tejón, balor, bandido, bandido capitán, bandido señor del crimen, embaucador bandido y banshee.
 - Se han incorporado y contrastado las fichas completas del barlgura, basilisco, behir, berserker, berserker comandante, bestia trémula, bocón barbotante, broza movediza, búho, búho gigante, buitre, buitre gigante, bulette, bulette cachorro, bullywug erudito del pantano y bullywug guerrero.
-- Avance: 69 de 503 monstruos comprobados y traducidos (13,7 %).
-- Siguiente monstruo pendiente en orden alfabético: Caballero (Knight).
+- Se han incorporado y contrastado las fichas completas del caballero, kobold guerrero y kraken.
+- Avance: 72 de 503 monstruos comprobados y traducidos (14,3 %).
+- Siguiente monstruo pendiente en orden alfabético: Kuo-toa.
