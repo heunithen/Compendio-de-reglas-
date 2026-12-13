@@ -1677,3 +1677,12 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 [ACTUALIZACIÓN DE ESTADOS — OBJETOS]
 - Se verificaron directamente los catálogos actuales y se marcaron como resueltos los hallazgos O1–O6, O10–O14, O16, O17, O37, O51, O53 y O54: sus descripciones, perfiles o entradas correspondientes ya están incorporados.
 - O9 no se modifica en este resumen porque requiere confirmar la normalización del nombre de la variante de silla. Los demás hallazgos de objetos siguen pendientes hasta cotejar cada ficha con el manual.
+
+
+[RESUELTO — REVISIÓN DE ESTADO DE O52]
+- Se cotejaron los seis candidatos de O52 con las versiones actuales de items.json y rules.json.
+- Bastón de curación, Ojo y mano de Vecna, Pergamino de protección y Varita del terror ya contienen las reglas mecánicas que se habían señalado como ausentes. Se retiran como pendientes; no se duplican correcciones.
+- Anillo de almacenamiento de conjuros: se añadió la clasificación «raro (requiere sintonización)» a items.json y rules.json.
+- Collar de plegarias: se añadió la clasificación «objeto maravilloso raro (requiere sintonización por parte de un clérigo, druida o paladín)» a items.json y rules.json.
+- Las dos fichas quedaron sincronizadas entre ambos catálogos.
+- Fuentes de contraste: Guía del Dungeon Master 2024, capítulo 7; D&D Beyond, Basic Rules 2024, «Magic Items A–Z».
