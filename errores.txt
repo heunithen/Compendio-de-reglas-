@@ -203,33 +203,33 @@ Registros originales: 567; registros actuales: 570 tras añadir tres variantes d
 Fuentes originales: 194 del Manual del jugador y 373 de la Guía del Dungeon Master.
 Se han modificado data/items.json y data/rules.json; las correcciones están resumidas al final de este archivo.
 
-[CONFIRMADO] O1. Poción de veneno — descripción de otro objeto
+[RESUELTO] O1. Poción de veneno — descripción de otro objeto
 - La descripción actual comienza con “POCIÓN DE VITALIDAD” y reproduce el efecto de esa poción.
 - En la Guía del Dungeon Master, Poción de veneno es una poción infrecuente que imita una poción beneficiosa, pero causa 4d6 de daño de veneno y puede imponer el estado de envenenado (TS de Constitución CD 13).
 - La entrada debe reconstruirse con el texto de Poción de veneno, no con el de Poción de vitalidad.
 
-[CONFIRMADO] O2. Hoja lunar — descripción incompleta
+[RESUELTO] O2. Hoja lunar — descripción incompleta
 - El texto actual comienza a mitad de la línea de sintonización: “a elección del arma)”.
 - Después solo conserva el párrafo de trasfondo.
 - La Guía del Dungeon Master contiene además las reglas de elección del portador, maldición por rechazo, runas, bonificador inicial y propiedades adicionales.
 - Faltan partes del encabezado y la mayor parte de las propiedades mecánicas.
 
-[CONFIRMADO] O3. Ojo y mano de Vecna — faltan las propiedades del artefacto
+[RESUELTO] O3. Ojo y mano de Vecna — faltan las propiedades del artefacto
 - La descripción actual solo conserva el primer párrafo de trasfondo.
 - La Guía del Dungeon Master continúa con el origen del ojo y la mano, propiedades aleatorias, sintonización, propiedades del ojo y propiedades de la mano, entre otras reglas.
 - La ficha actual no contiene la información mecánica necesaria para utilizar el objeto.
 
-[CONFIRMADO] O4. Espada de la respuesta — descripción reducida a un fragmento
+[RESUELTO] O4. Espada de la respuesta — descripción reducida a un fragmento
 - La descripción actual solo contiene el final: “que pudiera tener el objetivo a ese tipo de daño”.
 - En la Guía del Dungeon Master, la entrada incluye bonificador +3 a ataque y daño, reacción para contraatacar a una criatura que te inflija daño, ventaja en esa tirada e ignorar inmunidades y resistencias al tipo de daño del ataque.
 - Falta prácticamente toda la descripción mecánica.
 
-[CONFIRMADO] O5. Poción de longevidad — falta el efecto
+[RESUELTO] O5. Poción de longevidad — falta el efecto
 - La descripción actual solo conserva el texto narrativo del corazón diminuto suspendido en el líquido.
 - La Guía del Dungeon Master indica que reduce la edad física en 1d6 + 6 años, hasta un mínimo de 13, y establece una probabilidad acumulativa del 10 % de envejecer 1d6 + 6 años en usos posteriores.
 - El efecto mecánico debe incorporarse a la ficha.
 
-[CONFIRMADO] O6. Veintitrés armaduras y escudos mágicos — descripciones genéricas sin propiedades
+[RESUELTO] O6. Veintitrés armaduras y escudos mágicos — descripciones genéricas sin propiedades
 - Las fichas de items.json contienen solo una frase genérica sobre la protección; no describen los efectos mágicos.
 - Las entradas correspondientes de rules.json solo contienen tipo, precio y peso, sin las propiedades del objeto.
 - Registros afectados:
@@ -272,7 +272,7 @@ Pendiente en el catálogo de objetos
 COMPROBACIONES ADICIONALES DE OBJETOS
 ------------------------------------
 
-[CONFIRMADO] O10. Poción de invisibilidad mejorada — descripción provisional sin reglas
+[RESUELTO] O10. Poción de invisibilidad mejorada — descripción provisional sin reglas
 - La descripción actual es una nota genérica que declara que la variante no aparece desarrollada y no especifica duración ni condiciones.
 - La Guía del Dungeon Master sí incluye la poción en sus tablas de tesoros.
 - D&D Beyond describe la regla: al beberla, obtienes el estado de invisible durante 1 hora, sin que el efecto termine por atacar, lanzar un conjuro o infligir daño.
@@ -295,7 +295,7 @@ COMPROBACIONES ADICIONALES DE OBJETOS
 - Los 566 objetos que tienen correspondencia en ambos archivos presentan los mismos valores.
 - No se detectaron diferencias de precio o peso en esas entradas.
 
-[CONFIRMADO] Cubo (equipo) — falta la entrada correspondiente en rules.json
+[RESUELTO] Cubo (equipo) — entrada incorporada en rules.json
 - items.json contiene el objeto de equipo “Cubo”, con precio de 5 pc y peso de 1 kg.
 - rules.json contiene una entrada llamada “CUBO”, pero corresponde a la forma de área de efecto, no al recipiente de equipo.
 - Por tanto, no existe una ficha de reglas para el cubo como objeto de equipo. El texto del Manual del jugador indica que tiene capacidad de 15 l.
@@ -305,22 +305,22 @@ NOTA SOBRE LOS COTEJOS DE TEXTO
 -------------------------------
 La comparación automatizada encontró 317 descripciones de objetos mágicos cuyo texto completo aparece literalmente en el archivo del manual. Otras entradas contienen tablas, saltos de página, encabezados o estructuras que impiden una comparación literal simple; no se clasifican automáticamente como errores. Los cortes confirmados se registran individualmente en O7 y O8.
 
-[CONFIRMADO] O11. Anillo de almacenamiento de conjuros — descripción abreviada que omite reglas
+[RESUELTO] O11. Anillo de almacenamiento de conjuros — descripción abreviada que omite reglas
 - La ficha de items.json resume que el anillo guarda hasta cinco niveles de conjuros y permite lanzarlos más tarde.
 - Omite reglas del texto completo: cómo se almacena un conjuro al lanzarlo sobre el anillo, el espacio que ocupa, qué ocurre si no hay espacio y que el conjuro utiliza también el nivel del espacio, la CD, el bonificador de ataque y la aptitud mágica del lanzador original.
 - rules.json sí conserva la descripción completa. La ficha de items.json debe incorporar el texto íntegro o remitir claramente a la regla completa.
 
-[CONFIRMADO] O12. Botella de Ifrit — descripción sin el procedimiento de apertura
+[RESUELTO] O12. Botella de Ifrit — descripción sin el procedimiento de apertura
 - La descripción de items.json empieza directamente en la tabla de resultados de la primera apertura.
 - Omite cómo abrirla: gastar una acción de magia para quitar el tapón, la nube de humo y la aparición del ifrit en un espacio sin ocupar a 9 m o menos.
 - rules.json conserva el texto completo. La ficha de items.json debe recuperar ese comienzo.
 
-[CONFIRMADO] O13. Varita del terror — descripción sin cargas ni recuperación
+[RESUELTO] O13. Varita del terror — descripción sin cargas ni recuperación
 - La ficha de items.json conserva los conjuros de la tabla, pero omite que la varita tiene 7 cargas.
 - También omite la recuperación diaria de 1d6 + 1 cargas y la posibilidad de destruirse al gastar la última carga (con un 1 en 1d20).
 - rules.json conserva estas reglas; deben incorporarse a la ficha de items.json.
 
-[CONFIRMADO] O14. Poción de curación — falta el efecto y la cantidad recuperada
+[RESUELTO] O14. Poción de curación — falta el efecto y la cantidad recuperada
 - La ficha de items.json solo dice que restaura puntos de golpe, sin indicar cuánto.
 - La Guía del Dungeon Master incluye la tabla “Pociones de curación”: la poción común recupera 2d4 + 2 puntos de golpe.
 - La ficha debe incluir la cantidad exacta y su rareza.
@@ -331,12 +331,12 @@ La comparación automatizada encontró 317 descripciones de objetos mágicos cuy
 - Faltan en ambos catálogos las variantes mayor, superior y suprema.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, tabla “Pociones de curación”.
 
-[CONFIRMADO] O16. Bomba — descripción de otra sección
+[RESUELTO] O16. Bomba — descripción de otra sección
 - La descripción actual de items.json contiene el texto de “Granadas y lanzagranadas”, no el efecto propio de una bomba.
 - La Guía del Dungeon Master indica que se enciende y se arroja hasta 18 m; explota en una esfera de 1,5 m de radio y causa 3d6 de daño de fuego (TS de Destreza CD 12 para mitad).
 - rules.json sí contiene la regla correcta. La ficha de items.json debe sustituirse por ese texto.
 
-[CONFIRMADO] O17. Ocho armas de fuego — faltan perfiles de arma
+[RESUELTO] O17. Ocho armas de fuego — faltan perfiles de arma
 - items.json contiene descripciones genéricas y rules.json solo muestra tipo, precio y peso; ninguno de los dos catálogos contiene los perfiles de daño y propiedades de la tabla del Manual del Dungeon Master.
 - La tabla oficial de armas modernas y futuristas incluye:
   Escopeta: 2d8 perforante; a dos manos; cargador de 2; alcance 9/27; munición bala.
@@ -505,7 +505,7 @@ HALLAZGOS ADICIONALES DE OBJETOS
 - La regla de sillas ya está incorporada: «Silla militar» concede ventaja en las pruebas para permanecer montado y «Exótica» es necesaria para montar criaturas acuáticas o voladoras. Esta parte de O36 queda resuelta.
 - Comprobación adicional de los ocho registros actuales: los precios de las monturas coinciden con la tabla oficial (400, 75, 50, 50, 200, 25, 8 y 30 po, respectivamente). No se registra error de precio; la omisión pendiente es la capacidad de carga y las reglas generales indicadas arriba.
 - Fuente de contraste: Manual del Jugador 2024, capítulo 6, «Monturas y vehículos», y SRD 5.2.1 en español, sección «Monturas y vehículos».
-[CONFIRMADO] O37. Cubo — falta la ficha correspondiente en rules.json
+[RESUELTO] O37. Cubo — falta la ficha correspondiente en rules.json
 - items.json contiene el objeto Cubo (Equipo, 5 pc, 1 kg), procedente del Manual del jugador.
 - No existe una entrada con ese nombre en rules.json, aunque los otros 566 objetos sí tienen correspondencia.
 - Debe añadirse a rules.json para mantener sincronizados ambos catálogos.
@@ -1360,7 +1360,7 @@ OBSERVACIÓN SOBRE EL INVENTARIO O26
 - No se modificaron data/items.json ni data/rules.json.
 
 
-[CONFIRMADO] O51. Doce fichas de objetos — faltan propiedades y procedimientos mecánicos
+[RESUELTO] O51. Doce fichas de objetos — faltan propiedades y procedimientos mecánicos
 - Se cotejaron los doce nombres restantes de la lista enumerada en O26 con rules.json y con la Guía del Dungeon Master 2024.
 - Varita de pirotecnia: falta que la luz tiene el brillo de una antorcha y dura solo un segundo; también faltan la recuperación diaria de 1d6 + 1 cargas y la posibilidad de destrucción al gastar la última carga.
 - Varita de telaraña: faltan la recuperación diaria de 1d6 + 1 cargas y la posibilidad de convertirse en cenizas al gastar la última carga.
@@ -1427,7 +1427,7 @@ OBSERVACIÓN SOBRE EL INVENTARIO O26
 
 
 
-[CONFIRMADO] O53. Vehículo lanzallamas — ficha incompleta: faltan características de uso y tripulación
+[RESUELTO] O53. Vehículo lanzallamas — ficha incompleta: faltan características de uso y tripulación
 - Archivos afectados: data/items.json y data/rules.json.
 - La ficha actual conserva la Clase de armadura 19, los 100 puntos de golpe y el perfil del ataque Lanzallamas.
 - La Guía del Dungeon Master continúa con información mecánica que no aparece en ninguno de los dos catálogos:
@@ -1672,3 +1672,8 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 
 [RESUELTO — REGLAS R19]
 - Añadidas las tablas Búsqueda, Áreas de conocimiento y Pruebas de influencia, referenciadas por las acciones Buscar, Estudiar e Influir.
+
+
+[ACTUALIZACIÓN DE ESTADOS — OBJETOS]
+- Se verificaron directamente los catálogos actuales y se marcaron como resueltos los hallazgos O1–O6, O10–O14, O16, O17, O37, O51, O53 y O54: sus descripciones, perfiles o entradas correspondientes ya están incorporados.
+- O9 no se modifica en este resumen porque requiere confirmar la normalización del nombre de la variante de silla. Los demás hallazgos de objetos siguen pendientes hasta cotejar cada ficha con el manual.
