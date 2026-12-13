@@ -1957,3 +1957,11 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
 - Restan cuatro tablas de Reliquias (infrecuentes, raras, muy raras y legendarias). O64 sigue abierto.
 - Fuente: Guía del Dungeon Master 2024, capítulo 7, «Relics Tables»; Roll20 Compendium, «Relics Tables».
+
+
+[RESUELTO PARCIALMENTE — O64: RELIQUIAS, OBJETOS INFRECUENTES]
+- Se incorporó en rules.json la tabla completa «Reliquias — objetos infrecuentes», con sus 17 intervalos 1d100 (01–00), contrastados con la Guía del Dungeon Master 2024, capítulo 7, y Roll20 Compendium, «Relics Tables».
+- Cruce con items.json (592 fichas): todos los resultados tienen correspondencia. «Periapto de salud» se vincula a «Amuleto de salud» y «Periapto de cierre de heridas» a «Talismán de cerrar heridas», que son las denominaciones usadas en el catálogo. Las variantes de Bastón lanzaconjuro y Pergamino de conjuro se vinculan a sus fichas generales. La Varita del mago de guerra +1 se vincula a la ficha general que agrupa sus bonificadores.
+- La tabla cubre 01–00 sin huecos ni solapamientos. No se crearon fichas nuevas ni se modificaron descripciones individuales.
+- Restan tres tablas de Reliquias (raras, muy raras y legendarias). O64 sigue abierto.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Relics Tables»; Roll20 Compendium, «Relics Tables».
