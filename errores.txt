@@ -1756,3 +1756,22 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se verificaron los cuatro registros en items.json y rules.json: Poción de curación (2d4 + 2, común), Poción de curación mayor (4d4 + 4, infrecuente), Poción de curación superior (8d4 + 8, rara) y Poción de curación suprema (10d4 + 20, muy rara).
 - Las tres variantes que figuraban como ausentes ya están incorporadas en ambos catálogos y sus efectos y rarezas coinciden con la tabla oficial. No fue necesario modificar los JSON.
 - Fuente de contraste: D&D Beyond, Basic Rules 2024, «Magic Items A–Z», tabla «Potions of Healing».
+
+
+[RESUELTO — O19, O20 Y O21: PERFILES DE ARMAS]
+- O19: corregidos los 21 nombres de maestría señalados para ajustarlos a las denominaciones del Manual del Jugador 2024: Ágil → Mellar; Lenta → Ralentizar; Vexar → Molestar; Cercenar → Hender.
+- O20: añadidos los tipos de proyectil omitidos en los nueve perfiles con propiedad Munición: flecha, virote, proyectil, dardo o bala, según corresponda.
+- O21: corregida la propiedad «alcance» por «Gran alcance» en Alabarda, Guja, Lanza de caballería, Látigo y Pica.
+- Las correcciones se aplicaron a rules.json. No fue necesario modificar items.json para estos tres hallazgos.
+- Fuente: Manual del Jugador 2024, tabla de armas y definiciones de propiedades y maestrías; D&D Beyond, Basic Rules 2024, sección Equipment.
+
+[RESUELTO — O22: ARMA LANZACONJURO]
+- Se completó la ficha en items.json y rules.json con la categoría de arma sencilla o marcial, requisito de sintonización, conjuro vinculado de nivel 8 o inferior, escuelas permitidas, 6 cargas, recuperación de 1d6 cargas al amanecer y gasto de 1 carga para lanzar el conjuro.
+- Se conservó la tabla de nivel, rareza, CD de salvación y bonificador de ataque; se aclara que estos valores corresponden al conjuro almacenado.
+- Fuente: Guía del Dungeon Master 2024, capítulo 7, «Enspelled Weapon»; contraste adicional con D&D Beyond, artículo «10 New Magic Items from the 2024 Dungeon Master's Guide».
+
+[REVISADO — O23, O24 Y O25: FICHAS YA COMPLETAS]
+- Bastón de curación (O23) ya incluye 10 cargas, tabla de conjuros, recuperación de 1d6 + 4 cargas al amanecer y riesgo de desaparecer al gastar la última carga con un 1 en 1d20.
+- Collar de plegarias (O24) ya incluye 1d4 + 2 cuentas mágicas, pérdida de magia al retirar una cuenta, requisito de llevarlo puesto, uso como acción adicional y recuperación al siguiente amanecer.
+- Pergamino de protección (O25) ya incluye la emanación de 1,5 m durante 5 minutos, sus restricciones y la salvación de Carisma CD 15 para dejar de estar afectado.
+- Las tres fichas actuales de items.json coinciden con las reglas completas de rules.json. No se realizaron cambios adicionales.
