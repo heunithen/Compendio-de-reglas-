@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#11131a">
+<meta name="application-name" content="Compendio D&D 2024">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Compendio D&D">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <title>Compendio D&D 2024</title>
 <style>
 :root{color-scheme:dark;--bg:#101218;--panel:#191e28;--panel2:#222a37;--line:#303949;--text:#f1f2f5;--muted:#9da8b8;--gold:#d9b36e;--gold-soft:#f0d7a8;--green:#9bc6a8;--r:16px}
@@ -973,6 +979,13 @@ $('quickSearchForm').addEventListener('submit',e=>{
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('quickSearchModal').hidden)closeQuickSearch();});
 
 loadCatalogs();
+
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){
+ window.addEventListener('load',()=>{
+  navigator.serviceWorker.register('sw.js').then(()=>console.info('Compendio preparado para uso sin conexión')).catch(error=>console.error('No se pudo activar el modo offline',error));
+ });
+}
+
 </script>
 
 
