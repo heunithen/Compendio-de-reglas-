@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Compendio D&D 2024",
+  "short_name": "Compendio D&D",
+  "description": "Referencia de reglas, rasgos, conjuros, objetos y monstruos de D&D 2024.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101218",
+  "theme_color": "#11131a",
+  "categories": ["books", "education", "utilities"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
