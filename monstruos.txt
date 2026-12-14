@@ -9389,7 +9389,7 @@ ACCIONES
 Golpetazo. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 5 (1d8 + 1) de daño contundente.
 
 ============================================================
-253. DIABLO BARBADO
+253. DIABLO ESPINOSO
 ============================================================
 Grupo: Infernal (diablo)
 Desafío: 5 (1.800 PX; bonificador de competencia +3)
