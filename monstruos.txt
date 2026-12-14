@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 378 de 503 monstruos incorporados (75,1 %).
+Avance: 384 de 503 monstruos incorporados (76,3 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -14103,3 +14103,211 @@ Ataque múltiple. El aparecido realiza dos ataques de Golpe con objeto y usa Inv
 Golpe con objeto. Ataque cuerpo a cuerpo o a distancia: +9 (con ventaja si el objetivo está dentro del espacio del aparecido), alcance 10 pies o alcance 30/90 pies. Impacto: 27 (5d8 + 5) de daño contundente.
 
 Invitación. Tirada de salvación de Carisma: CD 17, cada criatura en un cono de 60 pies. Fallo: el objetivo se teletransporta dentro del espacio del aparecido y es engullido. Una criatura engullida tiene cobertura total contra ataques y otros efectos que se originen fuera del aparecido. Mientras el aparecido tenga puntos de golpe, una criatura engullida solo puede salir de su espacio usando magia que permita viajar entre planos, como el conjuro Desplazamiento entre planos.
+
+============================================================
+379. HALCÓN
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 365
+Página impresa: 362
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 1 (1d4 - 1)
+Velocidad: 10 pies, volar 60 pies
+
+FUE: 5 (-3); salvación -3
+DES: 16 (+3); salvación +3
+CON: 8 (-1); salvación -1
+INT: 2 (-4); salvación -4
+SAB: 14 (+2); salvación +2
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +6
+Sentidos: Percepción pasiva 16
+Idiomas: ninguno
+
+ACCIONES
+Garras. Ataque cuerpo a cuerpo: +5, alcance 5 pies. Impacto: 1 de daño cortante.
+
+============================================================
+380. SABUESO INFERNAL
+============================================================
+Grupo: Infernal
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 168
+Página impresa: 165
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +1 (11)
+Puntos de golpe: 58 (9d8 + 18)
+Velocidad: 50 pies
+
+FUE: 17 (+3); salvación +3
+DES: 12 (+1); salvación +1
+CON: 14 (+2); salvación +2
+INT: 6 (-2); salvación -2
+SAB: 13 (+1); salvación +1
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +5
+Inmunidades: fuego
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: entiende infernal, pero no puede hablar
+
+RASGOS
+Tácticas de manada. El sabueso tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados se encuentra a 5 pies o menos de ella y no tiene la condición Incapacitado.
+
+ACCIONES
+Ataque múltiple. El sabueso realiza dos ataques de Mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +5, alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante más 3 (1d6) de daño de fuego.
+
+Aliento de fuego (recarga 5–6). Tirada de salvación de Destreza: CD 12, cada criatura en un cono de 15 pies. Fallo: 17 (5d6) de daño de fuego. Éxito: la mitad del daño.
+
+============================================================
+381. HORROR ACORAZADO
+============================================================
+Grupo: Autómata
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 169
+Página impresa: 166
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +3 (13)
+Puntos de golpe: 67 (9d8 + 27)
+Velocidad: 30 pies, volar 30 pies (levitar)
+
+FUE: 18 (+4); salvación +4
+DES: 13 (+1); salvación +1
+CON: 16 (+3); salvación +3
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +4
+Inmunidades: necrótico, veneno; Cegado, Hechizado, Ensordecido, Cansancio, Asustado, Paralizado, Petrificado, Envenenado, Aturdido
+Equipo: escudo
+Sentidos: visión ciega 60 pies; Percepción pasiva 14
+Idiomas: entiende común y otro idioma, pero no puede hablar
+
+RASGOS
+Resistencia mágica. El horror acorazado tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Inmunidad a conjuros. El horror acorazado es inmune a tres conjuros elegidos por su creador. Las opciones habituales incluyen Calentar metal, Relámpago y Proyectil mágico.
+
+ACCIONES
+Ataque múltiple. El horror acorazado realiza dos ataques de Espada arcana.
+
+Espada arcana. Ataque cuerpo a cuerpo: +6, alcance 5 pies. Impacto: 8 (1d8 + 4) de daño cortante más 5 (1d10) de daño de fuerza.
+
+============================================================
+382. HEZROU
+============================================================
+Grupo: Infernal (demonio)
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 170
+Página impresa: 167
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +6 (16)
+Puntos de golpe: 157 (15d10 + 75)
+Velocidad: 30 pies
+
+FUE: 19 (+4); salvación +7
+DES: 17 (+3); salvación +3
+CON: 20 (+5); salvación +8
+INT: 5 (-3); salvación -3
+SAB: 12 (+1); salvación +4
+CAR: 13 (+1); salvación +1
+
+Resistencias: frío, fuego, relámpago
+Inmunidades: veneno; Envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 11
+Idiomas: abisal; telepatía 120 pies
+
+RASGOS
+Restauración demoníaca. Si el hezrou muere fuera del Abismo, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Abismo.
+
+Resistencia mágica. El hezrou tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Hedor. Tirada de salvación de Constitución: CD 16, cualquier criatura que empiece su turno en una emanación de 10 pies que se origina en el hezrou. Fallo: el objetivo tendrá la condición Envenenado hasta el comienzo de su siguiente turno.
+
+ACCIONES
+Ataque múltiple. El hezrou realiza tres ataques de Desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +7, alcance 5 pies. Impacto: 6 (1d4 + 4) de daño cortante más 9 (2d8) de daño de veneno.
+
+ACCIONES ADICIONALES
+Salto. El hezrou gasta 10 pies de movimiento para saltar hasta 30 pies.
+
+============================================================
+383. HIPOGRIFO
+============================================================
+Grupo: Monstruosidad
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 172
+Página impresa: 169
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 26 (4d10 + 4)
+Velocidad: 40 pies, volar 60 pies
+
+FUE: 17 (+3); salvación +3
+DES: 13 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +5
+Sentidos: Percepción pasiva 15
+Idiomas: ninguno
+
+RASGOS
+Pasar volando. El hipogrifo no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.
+
+ACCIONES
+Ataque múltiple. El hipogrifo realiza dos ataques de Desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +5, alcance 5 pies. Impacto: 7 (1d8 + 3) de daño cortante.
+
+============================================================
+384. HIPOPÓTAMO
+============================================================
+Grupo: Bestia
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 365
+Página impresa: 362
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: -2 (8)
+Puntos de golpe: 82 (11d10 + 22)
+Velocidad: 30 pies, nadar 30 pies
+
+FUE: 21 (+5); salvación +7
+DES: 7 (-2); salvación -2
+CON: 15 (+2); salvación +2
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 4 (-3); salvación -3
+
+Habilidades: Percepción +3
+Sentidos: Percepción pasiva 13
+Idiomas: ninguno
+
+RASGOS
+Aguantar la respiración. El hipopótamo puede aguantar la respiración durante 10 minutos.
+
+ACCIONES
+Ataque múltiple. El hipopótamo realiza dos ataques de Mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +7, alcance 5 pies. Impacto: 16 (2d10 + 5) de daño perforante.
