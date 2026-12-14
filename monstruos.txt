@@ -740,7 +740,7 @@ SAB: 10 (+0); salvación +0
 CAR: 6 (-2); salvación -2
 
 Resistencias: contundente, relámpago, perforante, cortante
-Inmunidades: veneno, trueno; agotamiento, agarrado, paralizado, petrificado, envenenado, derribado, apresado, inconsciente
+Inmunidades: veneno, trueno; agotamiento, agarrado, paralizado, petrificado, envenenado, derribado, restringido, inconsciente
 Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
 Idiomas: primordial (aurano)
 Desafío: 5 (1.800 PX; bonificador de competencia +3)
@@ -12262,17 +12262,17 @@ CAR: 8 (-1); salvación -1
 
 Habilidades: Percepción +4
 Inmunidades a estados: cegado, hechizado, ensordecido, asustado, aturdido, inconsciente
-Equipo: hacha de batalla, mangual
+Equipo: hacha de batalla, lucero del alba
 Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
 Idiomas: gigante
 Desafío: 4 (1.100 PX; bonificador de competencia +2)
 
 ACCIONES
-Ataque múltiple. El ettin realiza un ataque de Hacha de batalla y un ataque de Mangual.
+Ataque múltiple. El ettin realiza un ataque de Hacha de batalla y un ataque de Lucero del alba.
 
 Hacha de batalla. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 14 (2d8 + 5) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, tiene el estado de derribado.
 
-Mangual. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 14 (2d8 + 5) de daño perforante, y el objetivo tiene desventaja en la siguiente tirada de ataque que realice antes del final de su siguiente turno.
+Lucero del alba. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 14 (2d8 + 5) de daño perforante, y el objetivo tiene desventaja en la siguiente tirada de ataque que realice antes del final de su siguiente turno.
 
 ============================================================
 327. DRAGÓN FEÉRICO ADULTO
@@ -12313,7 +12313,7 @@ A voluntad: Luces danzantes, Mano de mago, Ilusión menor.
 1/día cada uno: Terreno alucinatorio, Polimorfar.
 
 ACCIONES ADICIONALES
-Invisibilidad superior. El dragón se lanza Invisibilidad mejorada sobre sí mismo, sin necesidad de componentes de conjuro y usando la misma característica para lanzar conjuros que en Conjuros.
+Invisibilidad superior. El dragón se lanza Invisibilidad mayor sobre sí mismo, sin necesidad de componentes de conjuro y usando la misma característica para lanzar conjuros que en Conjuros.
 
 ============================================================
 328. DRAGÓN FEÉRICO JOVEN
@@ -12518,4 +12518,4 @@ Lanzar llamas. Ataque a distancia: +8 al ataque; alcance 120 pies. Impacto: 24 (
 
 Conjuros. El ifrit lanza uno de los siguientes conjuros, sin necesidad de componentes materiales y usando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 16):
 A voluntad: Detectar magia, Elementalismo.
-1/día cada uno: Forma gaseosa, Invisibilidad, Imagen mayor, Cambiar de plano, Hablar con los idiomas, Muro de fuego (versión de nivel 7).
+1/día cada uno: Forma gaseosa, Invisibilidad, Imagen mayor, Desplazamiento entre planos, Don de lenguas, Muro de fuego (versión de nivel 7).
