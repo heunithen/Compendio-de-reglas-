@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 489 de 503 monstruos incorporados (97,2 %).
+Avance: 495 de 503 monstruos incorporados (98,4 %).
 
 ===================================================
 1. AARAKOCRA AEROMANTE
@@ -18196,3 +18196,233 @@ Canción embelesadora. Tirada de salvación de Sabiduría: CD 15, cada criatura 
 Lanzamiento de conjuros. El artista lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 15):
 A voluntad: ilusión menor, prestidigitación.
 1/día: risa espantosa de Tasha (versión de nivel 3).
+
+===================================================
+490. ALMIRANTE PIRATA
+===================================================
+Desafío: 12 (8.400 PX; bonificador de competencia +4)
+Página del documento: 245
+Página impresa: 242
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +10 (20)
+Puntos de golpe: 182 (28d8 + 56)
+Velocidad: 30 pies.
+
+FUE: 14 (+2); salvación +6
+DES: 22 (+6); salvación +10
+CON: 14 (+2); salvación +2
+INT: 12 (+1); salvación +1
+SAB: 14 (+2); salvación +6
+CAR: 19 (+4); salvación +8
+
+Habilidades: Acrobacias +10, Atletismo +6, Percepción +6
+Equipo: pistola, cimitarra
+Sentidos: Percepción pasiva 16
+Idiomas: común y otro idioma
+Desafío: 12 (8.400 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El pirata realiza tres ataques, usando Cimitarra o Pistola en cualquier combinación.
+
+Cimitarra. Ataque cuerpo a cuerpo: +10 al ataque; alcance 5 pies. Impacto: 16 (3d6 + 6) de daño cortante más 7 (2d6) de daño de veneno, y el objetivo sufre uno de los siguientes efectos, a elección del pirata:
+Asombro. El objetivo queda hechizado hasta el comienzo del siguiente turno del pirata.
+Veneno. El objetivo queda envenenado hasta el comienzo del siguiente turno del pirata.
+
+Pistola. Ataque a distancia: +10 al ataque; alcance 30/90 pies. Impacto: 28 (4d10 + 6) de daño perforante.
+
+ACCIONES ADICIONALES
+Alentar (1/día). El pirata elige hasta tres criaturas distintas que pueda ver a 30 pies o menos. Hasta el comienzo del siguiente turno del pirata, los objetivos tienen ventaja en las tiradas de ataque y las tiradas de salvación.
+
+REACCIONES
+Postura defensiva. Desencadenante: el pirata recibe un impacto de una tirada de ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: el pirata suma 4 a su CA contra las tiradas de ataque cuerpo a cuerpo (incluido el ataque desencadenante) hasta el comienzo de su siguiente turno, lo que posiblemente haga que los ataques fallen.
+
+===================================================
+491. DIABLO DE LA SIMA
+===================================================
+Desafío: 20 (25.000 PX; bonificador de competencia +6)
+Página del documento: 246
+Página impresa: 243
+
+ESTADÍSTICAS
+Clase de Armadura: 21
+Iniciativa: +14 (24)
+Puntos de golpe: 337 (27d10 + 189)
+Velocidad: 30 pies, vuelo 60 pies.
+
+FUE: 26 (+8); salvación +8
+DES: 14 (+2); salvación +8
+CON: 24 (+7); salvación +7
+INT: 22 (+6); salvación +6
+SAB: 18 (+4); salvación +10
+CAR: 24 (+7); salvación +7
+
+Habilidades: Percepción +10, Persuasión +19
+Resistencias: frío
+Inmunidades: fuego, veneno; envenenado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 20
+Idiomas: infernal; telepatía 120 pies
+Desafío: 20 (25.000 PX; bonificador de competencia +6)
+
+RASGOS
+Restauración diabólica. Si el diablo de la sima muere fuera de los Nueve Infiernos, su cuerpo desaparece en un humo sulfuroso y obtiene instantáneamente un cuerpo nuevo, resucitando con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.
+
+Aura de miedo. El diablo de la sima emana un aura en un radio de 20 pies mientras no esté incapacitado. Tirada de salvación de Sabiduría: CD 21, cualquier enemigo que comience su turno en el aura. Fallo: el objetivo queda asustado hasta el comienzo de su siguiente turno. Éxito: el objetivo es inmune al aura de este diablo de la sima durante 24 horas.
+
+Resistencia legendaria (4/día). Si el diablo de la sima falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Resistencia mágica. El diablo de la sima tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El diablo de la sima realiza un ataque de Mordisco, dos ataques de Garra diabólica y un ataque de Maza ígnea.
+
+Mordisco. Ataque cuerpo a cuerpo: +14 al ataque; alcance 10 pies. Impacto: 18 (3d6 + 8) de daño perforante. Si el objetivo es una criatura, debe realizar la siguiente tirada de salvación. Tirada de salvación de Constitución: CD 21. Fallo: el objetivo queda envenenado. Mientras esté envenenado, no puede recuperar puntos de golpe y recibe 21 (6d6) de daño de veneno al comienzo de cada uno de sus turnos; además, repite la tirada de salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+
+Garra diabólica. Ataque cuerpo a cuerpo: +14 al ataque; alcance 10 pies. Impacto: 26 (4d8 + 8) de daño necrótico.
+
+Maza ígnea. Ataque cuerpo a cuerpo: +14 al ataque; alcance 10 pies. Impacto: 22 (4d6 + 8) de daño de fuerza más 21 (6d6) de daño de fuego.
+
+Lanzamiento de conjuros infernales (recarga 4–6). El diablo de la sima lanza dos veces bola de fuego (versión de nivel 5), sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 21). Puede reemplazar una de las bolas de fuego por monstruosidad o muro de fuego.
+
+===================================================
+492. PIXIE PORTADOR DE MARAVILLAS
+===================================================
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 247
+Página impresa: 244
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +5 (15)
+Puntos de golpe: 60 (24d4)
+Velocidad: 10 pies, vuelo 30 pies.
+
+FUE: 2 (-4); salvación -4
+DES: 20 (+5); salvación +5
+CON: 10 (+0); salvación +0
+INT: 11 (+0); salvación +0
+SAB: 14 (+2); salvación +2
+CAR: 18 (+4); salvación +4
+
+Habilidades: Arcanos +3, Percepción +5, Sigilo +8
+Sentidos: Percepción pasiva 15
+Idiomas: común, élfico, silvano
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Resistencia mágica. El pixie tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El pixie realiza dos ataques de Polvo feérico.
+
+Polvo feérico. Ataque cuerpo a cuerpo o a distancia: +7 al ataque; alcance 5 pies o alcance a distancia 60 pies. Impacto: 15 (2d10 + 4) de daño radiante, y el objetivo queda hechizado o envenenado (a elección del pixie) hasta el comienzo del siguiente turno del pixie.
+
+Lanzamiento de conjuros. El pixie lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: luces danzantes, artificio druídico, invisibilidad (solo sobre sí mismo).
+1/día cada uno: detectar pensamientos, volar, imagen mayor.
+
+ACCIONES ADICIONALES
+Estallido de maravilla (recarga 5–6). El pixie lanza enredar, polimorfar o risa espantosa de Tasha, sin necesitar componentes materiales y utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+===================================================
+493. DUENDE
+===================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 301
+Página impresa: 298
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +4 (14)
+Puntos de golpe: 10 (4d4)
+Velocidad: 10 pies, vuelo 40 pies.
+
+FUE: 3 (-4); salvación -4
+DES: 18 (+4); salvación +4
+CON: 10 (+0); salvación +0
+INT: 14 (+2); salvación +2
+SAB: 13 (+1); salvación +1
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +3, Sigilo +8
+Sentidos: Percepción pasiva 13
+Idiomas: común, élfico, silvano
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Espada aguja. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 6 (1d4 + 4) de daño perforante.
+
+Arco encantador. Ataque a distancia: +6 al ataque; alcance 40/160 pies. Impacto: 1 de daño perforante, y el objetivo queda hechizado hasta el comienzo del siguiente turno del duende.
+
+Vista del corazón. Tirada de salvación de Carisma: CD 10, una criatura que el duende pueda ver a 5 pies o menos (los celestiales, infernales y muertos vivientes fallan automáticamente la tirada). Fallo: el duende conoce las emociones y el alineamiento del objetivo.
+
+Invisibilidad. El duende se vuelve invisible, lanzando invisibilidad sobre sí mismo sin necesitar componentes y utilizando Carisma como característica para lanzar conjuros.
+
+===================================================
+494. MEFIT DE VAPOR
+===================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 211
+Página impresa: 208
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 17 (5d6)
+Velocidad: 30 pies, vuelo 30 pies.
+
+FUE: 5 (-3); salvación -3
+DES: 11 (+0); salvación +0
+CON: 10 (+0); salvación +0
+INT: 11 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 12 (+1); salvación +1
+
+Habilidades: Sigilo +2
+Inmunidades: fuego, veneno; agotamiento, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: primordial (acuano, ígneo)
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Forma borrosa. Las tiradas de ataque contra el mefit se realizan con desventaja, a menos que el mefit esté incapacitado.
+
+Estallido mortal. El mefit explota cuando muere. Tirada de salvación de Destreza: CD 10, cada criatura en un radio de 5 pies originado en el mefit. Fallo: 5 (2d4) de daño de fuego. Éxito: la mitad del daño.
+
+ACCIONES
+Garra. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 2 (1d4) de daño cortante más 2 (1d4) de daño de fuego.
+
+Aliento de vapor (recarga 6). Tirada de salvación de Constitución: CD 10, cada criatura en un cono de 15 pies. Fallo: 5 (2d4) de daño de fuego, y la velocidad del objetivo se reduce en 10 pies hasta el final del siguiente turno del mefit. Éxito: solo recibe la mitad del daño. Fallo o éxito: estar bajo el agua no otorga resistencia a este daño de fuego.
+
+===================================================
+495. ENJAMBRE DE MANOS RASTRERAS
+===================================================
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 86
+Página impresa: 83
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 49 (11d8)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 14 (+2); salvación +2
+DES: 14 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 5 (-3); salvación -3
+SAB: 10 (+0); salvación +0
+CAR: 4 (-3); salvación -3
+
+Resistencias: contundente, perforante, cortante
+Inmunidades: necrótico, veneno; hechizado, agotamiento, asustado, agarrado, incapacitado, paralizado, petrificado, envenenado, tumbado, apresado, aturdido
+Sentidos: visión ciega 30 pies; Percepción pasiva 10
+Idiomas: entiende común, pero no puede hablar
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Enjambre. El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para una criatura Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.
+
+ACCIONES
+Enjambre de manos aferradoras. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 20 (4d8 + 2) de daño necrótico, o 11 (2d8 + 2) de daño necrótico si el enjambre está maltrecho. Si el objetivo es una criatura Mediana o más pequeña, queda tumbada.
