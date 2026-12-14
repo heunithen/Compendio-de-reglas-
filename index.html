@@ -361,6 +361,17 @@ footer{border-color:var(--line);color:#877761}
 <button class="active" data-category="all"><span>⌂</span>Todo</button><button data-category="general"><span>⚖</span>Reglas</button><button data-category="combat"><span>⚔</span>Combate</button><button data-category="traits"><span>✧</span>Rasgos</button>
 </nav>
 <footer><div class="wrap">COMPENDIO D&D 2024 · Prototipo de interfaz · Los registros visibles son ejemplos de diseño, no una base de datos definitiva.</div></footer>
+<button class="quick-search-fab" id="quickSearchFab" type="button" aria-label="Abrir consulta rápida" title="Consulta rápida">
+ <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.8 27.7 9.4v13.2L16 29.2 4.3 22.6V9.4L16 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4.8 9.7 11.2 6.5 11.2-6.5M16 16.2v12.1M10.3 6.1l11.4 6.6M21.7 6.1l-11.4 6.6" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="16" y="21" text-anchor="middle" font-size="8" font-weight="800" fill="currentColor">20</text></svg>
+</button>
+<section class="quick-search-modal" id="quickSearchModal" hidden>
+ <div class="quick-search-panel" role="dialog" aria-modal="true" aria-labelledby="quickSearchTitle">
+  <div class="quick-search-head"><h2 id="quickSearchTitle">Voy a tener suerte</h2><button class="quick-search-close" id="quickSearchClose" type="button" aria-label="Cerrar">×</button></div>
+  <form class="quick-search-form" id="quickSearchForm"><input id="quickSearchInput" type="search" placeholder="Escribe tu pregunta…" autocomplete="off" aria-label="Pregunta"><button class="quick-search-submit" type="submit">Voy a tener suerte</button></form>
+  <div class="quick-search-hint">Busca en reglas, rasgos, conjuros, objetos y monstruos. La consulta se procesa localmente.</div>
+  <div class="quick-search-results" id="quickSearchResults" aria-live="polite"><div class="quick-search-empty">Escribe una pregunta para consultar el compendio.</div></div>
+ </div>
+</section>
 <script>
 const names={all:'Consulta rápida',general:'Reglas generales',combat:'Reglas de combate',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos'};
 const paths={general:'data/rules.json',combat:'data/rules.json',traits:'data/traits.json',spells:'data/spells.json',items:'data/items.json',monsters:'data/monsters-es.json'};
@@ -838,17 +849,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('quickSearchModa
 loadCatalogs();
 </script>
 
-<button class="quick-search-fab" id="quickSearchFab" type="button" aria-label="Abrir consulta rápida" title="Consulta rápida">
- <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.8 27.7 9.4v13.2L16 29.2 4.3 22.6V9.4L16 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4.8 9.7 11.2 6.5 11.2-6.5M16 16.2v12.1M10.3 6.1l11.4 6.6M21.7 6.1l-11.4 6.6" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="16" y="21" text-anchor="middle" font-size="8" font-weight="800" fill="currentColor">20</text></svg>
-</button>
-<section class="quick-search-modal" id="quickSearchModal" hidden>
- <div class="quick-search-panel" role="dialog" aria-modal="true" aria-labelledby="quickSearchTitle">
-  <div class="quick-search-head"><h2 id="quickSearchTitle">Voy a tener suerte</h2><button class="quick-search-close" id="quickSearchClose" type="button" aria-label="Cerrar">×</button></div>
-  <form class="quick-search-form" id="quickSearchForm"><input id="quickSearchInput" type="search" placeholder="Escribe tu pregunta…" autocomplete="off" aria-label="Pregunta"><button class="quick-search-submit" type="submit">Voy a tener suerte</button></form>
-  <div class="quick-search-hint">Busca en reglas, rasgos, conjuros, objetos y monstruos. La consulta se procesa localmente.</div>
-  <div class="quick-search-results" id="quickSearchResults" aria-live="polite"><div class="quick-search-empty">Escribe una pregunta para consultar el compendio.</div></div>
- </div>
-</section>
+
 
 </body>
 </html>
