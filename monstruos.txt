@@ -13874,3 +13874,232 @@ Ataque múltiple. El guardia realiza dos ataques, utilizando Jabalina o Espada l
 Jabalina. Ataque cuerpo a cuerpo o a distancia: +6, alcance 5 pies o 30/120 pies. Impacto: 14 (3d6 + 4) de daño perforante.
 
 Espada larga. Ataque cuerpo a cuerpo: +6, alcance 5 pies. Impacto: 15 (2d10 + 4) de daño cortante.
+
+============================================================
+373. NAGA GUARDIANA
+============================================================
+Grupo: —
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 164
+Página impresa: 161
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +4 (14)
+Puntos de golpe: 136 (16d10 + 48)
+Velocidad: 40 pies, trepar 40 pies, nadar 40 pies
+
+FUE: 19 (+4); salvación +4
+DES: 18 (+4); salvación +8
+CON: 16 (+3); salvación +7
+INT: 16 (+3); salvación +7
+SAB: 19 (+4); salvación +8
+CAR: 18 (+4); salvación +8
+
+Habilidades: Arcanos +11, Historia +11, Religión +11
+Inmunidades: veneno; Hechizado, Paralizado, Envenenado, Restringido
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: celestial, común
+
+RASGOS
+Restauración celestial. Si la naga muere, vuelve a la vida en 1d6 días y recupera todos sus puntos de golpe, a menos que se lance Disipar el bien y el mal sobre sus restos.
+
+ACCIONES
+Ataque múltiple. La naga realiza dos ataques de Mordisco. Puede reemplazar cualquier ataque por el uso de Saliva venenosa.
+
+Mordisco. Ataque cuerpo a cuerpo: +8, alcance 10 pies. Impacto: 17 (2d12 + 4) de daño perforante más 22 (4d10) de daño de veneno.
+
+Saliva venenosa. Tirada de salvación de Constitución: CD 16, una criatura que la naga pueda ver a 60 pies o menos. Fallo: 31 (7d8) de daño de veneno y el objetivo tiene la condición Cegado hasta el comienzo del siguiente turno de la naga. Éxito: solo la mitad del daño.
+
+Lanzamiento de conjuros. La naga lanza uno de los siguientes conjuros, sin componentes somáticos ni materiales y usando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 16):
+A voluntad: Taumaturgia.
+1/día cada uno: Clarividencia, Curar heridas (versión de nivel 6), Llamarada, Geas, Visión verdadera.
+
+============================================================
+374. BRUJA VERDE
+============================================================
+Grupo: —
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 159
+Página impresa: 156
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +1 (11)
+Puntos de golpe: 82 (11d8 + 33)
+Velocidad: 30 pies, nadar 30 pies
+
+FUE: 18 (+4); salvación +4
+DES: 12 (+1); salvación +1
+CON: 16 (+3); salvación +3
+INT: 13 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 14 (+2); salvación +2
+
+Habilidades: Arcanos +5, Engaño +4, Percepción +4, Sigilo +3
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: común, élfico, silvano
+
+RASGOS
+Anfibia. La bruja puede respirar aire y agua.
+
+Magia del aquelarre. Mientras esté a 30 pies o menos de al menos dos brujas aliadas, la bruja puede lanzar uno de los siguientes conjuros, sin componentes materiales, usando el tiempo de lanzamiento normal del conjuro y usando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 11): Augurio, Encontrar familiar, Identificar, Localizar objeto, Escudriñar o Sirviente invisible. La bruja debe terminar un descanso largo antes de volver a usar este rasgo para lanzar ese conjuro.
+
+Mimetismo. La bruja puede imitar sonidos de animales y voces de humanoides. Una criatura que oiga los sonidos puede reconocer que son imitaciones solo si supera una prueba de Sabiduría (Perspicacia) CD 14.
+
+ACCIONES
+Ataque múltiple. La bruja realiza dos ataques de Garra.
+
+Garra. Ataque cuerpo a cuerpo: +6, alcance 5 pies. Impacto: 8 (1d8 + 4) de daño cortante más 3 (1d6) de daño de veneno.
+
+Lanzamiento de conjuros. La bruja lanza uno de los siguientes conjuros, sin componentes materiales y usando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 12, +4 al impactar con ataques de conjuro):
+A voluntad: Luces danzantes, Disfrazarse (duración de 24 horas), Invisibilidad (solo sobre sí misma; además, la bruja no deja huellas mientras está invisible), Ilusión menor, Rayo enfermizo (versión de nivel 3).
+
+============================================================
+375. SLAAD VERDE
+============================================================
+Grupo: —
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 289
+Página impresa: 286
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +5 (15)
+Puntos de golpe: 144 (17d10 + 51)
+Velocidad: 30 pies
+
+FUE: 16 (+3); salvación +3
+DES: 15 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 11 (+0); salvación +0
+SAB: 8 (-1); salvación -1
+CAR: 18 (+4); salvación +4
+
+Habilidades: Arcanos +3, Percepción +2
+Resistencias: ácido, frío, fuego, relámpago, trueno
+Sentidos: visión ciega 30 pies, visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: común, slaad; telepatía 60 pies
+
+RASGOS
+Resistencia mágica. El slaad tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Regeneración. El slaad recupera 10 puntos de golpe al comienzo de cada uno de sus turnos si tiene al menos 1 punto de golpe.
+
+ACCIONES
+Ataque múltiple. El slaad realiza tres ataques con su Bastón del caos.
+
+Bastón del caos. Ataque cuerpo a cuerpo o a distancia: +7, alcance 10 pies o alcance 60 pies. Impacto: 8 (1d8 + 4) de daño de fuerza. Hasta el comienzo del siguiente turno del slaad, el objetivo tiene una condición determinada al tirar 1d4: con un 1, Hechizado; con un 2, Asustado; con un 3, Envenenado; con un 4, Incapacitado.
+
+Lanzamiento de conjuros. El slaad lanza uno de los siguientes conjuros, sin componentes materiales y usando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 14, +6 al impactar con ataques de conjuro):
+A voluntad: Detectar magia, Detectar pensamientos, Mano de mago.
+1/día cada uno: Bola de fuego, Invisibilidad (solo sobre sí mismo).
+
+ACCIONES ADICIONALES
+Cambio de forma. El slaad cambia de forma y adopta la apariencia de un humanoide Pequeño o Mediano, o vuelve a su forma verdadera. Sus estadísticas de juego son las mismas en cada forma, excepto por su tamaño. Cualquier equipo que lleve puesto o transporte no se transforma.
+
+============================================================
+376. PLAGA DE GULTHIAS
+============================================================
+Grupo: —
+Desafío: 16 (15.000 PX; bonificador de competencia +5)
+Página del documento: 48
+Página impresa: 45
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +5 (15)
+Puntos de golpe: 264 (16d20 + 96)
+Velocidad: 50 pies
+
+FUE: 25 (+7); salvación +7
+DES: 10 (+0); salvación +0
+CON: 22 (+6); salvación +6
+INT: 10 (+0); salvación +0
+SAB: 18 (+4); salvación +4
+CAR: 12 (+1); salvación +1
+
+Habilidades: Percepción +9
+Resistencias: fuego, necrótico
+Inmunidades: ensordecido
+Sentidos: visión ciega 120 pies; Percepción pasiva 19
+Idiomas: común, druídico
+
+RASGOS
+Semillas de plaga. Cuando termina un descanso largo, la plaga expulsa 1d6 semillas en espacios desocupados del suelo a 30 pies o menos de sí misma. Después de 24 horas, las semillas se convierten en criaturas bajo el control de la plaga. Tira 1d8 por cada semilla para determinar en qué criatura se convierte: con un resultado de 1–4, una Plaga de ramitas; con 5–6, una Plaga de agujas; con 7–8, una Plaga de enredaderas.
+
+ACCIONES
+Ataque múltiple. La plaga realiza dos ataques, usando Golpe o Lluvia de espinas en cualquier combinación. También usa Raíz drenavida.
+
+Golpe. Ataque cuerpo a cuerpo: +12, alcance 10 pies. Impacto: 25 (4d8 + 7) de daño contundente.
+
+Lluvia de espinas. Ataque a distancia: +12, alcance 60/180 pies. Impacto: 20 (3d8 + 7) de daño perforante.
+
+Raíz drenavida. Tirada de salvación de Constitución: CD 20, una criatura Enorme o más pequeña que la plaga pueda ver a 30 pies o menos. Fallo: 14 (2d6 + 7) de daño necrótico y el objetivo tiene la condición Agarrado (CD de escape 17) por una de las seis raíces. Mientras el agarre no termine, el objetivo tiene la condición Restringido y recibe 14 (4d6) de daño necrótico al comienzo de cada uno de sus turnos. El máximo de puntos de golpe del objetivo se reduce en una cantidad igual al daño necrótico recibido, y la plaga recupera una cantidad de puntos de golpe igual a esa cantidad.
+
+============================================================
+377. ARPÍA
+============================================================
+Grupo: —
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 167
+Página impresa: 164
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 38 (7d8 + 7)
+Velocidad: 20 pies, volar 40 pies
+
+FUE: 12 (+1); salvación +1
+DES: 13 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 7 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 13 (+1); salvación +1
+
+Sentidos: Percepción pasiva 10
+Idiomas: común
+
+ACCIONES
+Garra. Ataque cuerpo a cuerpo: +3, alcance 5 pies. Impacto: 6 (2d4 + 1) de daño cortante.
+
+Canto seductor. La arpía canta una melodía mágica, que dura hasta que termina su concentración en ella. Tirada de salvación de Sabiduría: CD 11, cada humanoide y gigante en un radio de emanación de 300 pies que se origine en la arpía cuando comienza el canto. Fallo: el objetivo tiene la condición Hechizado hasta que termine el canto y repite la tirada de salvación al final de cada uno de sus turnos. Mientras esté Hechizado, el objetivo tiene la condición Incapacitado e ignora el Canto seductor de otras arpías. Si el objetivo está a más de 5 pies de la arpía, se mueve en su turno hacia ella por la ruta más directa, intentando acercarse hasta quedar a 5 pies o menos. No evita los ataques de oportunidad; sin embargo, antes de entrar en terreno dañino (como lava o un foso) y cada vez que recibe daño de una fuente distinta de la arpía, repite la tirada de salvación. Éxito: el objetivo es inmune al Canto seductor de esta arpía durante 24 horas.
+
+============================================================
+378. APARECIDO ATORMENTADOR
+============================================================
+Grupo: —
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 263
+Página impresa: 260
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +5 (15)
+Puntos de golpe: 203 (14d20 + 56)
+Velocidad: 30 pies
+
+FUE: 20 (+5); salvación +5
+DES: 12 (+1); salvación +1
+CON: 18 (+4); salvación +8
+INT: 16 (+3); salvación +3
+SAB: 18 (+4); salvación +8
+CAR: 20 (+5); salvación +5
+
+Resistencias: necrótico, psíquico
+Inmunidades: veneno; Hechizado, Agotamiento, Asustado, Agarrado, Paralizado, Petrificado, Envenenado, Derribado, Restringido, Inconsciente
+Sentidos: visión verdadera 60 pies; Percepción pasiva 14
+Idiomas: común y otros dos idiomas
+
+RASGOS
+Zona encantada. Tirada de salvación de Constitución: CD 17, cualquier criatura que lance un conjuro mientras esté dentro del espacio del aparecido. Fallo: el conjuro falla y se desperdicia.
+
+Restauración de muertos vivientes. Si el aparecido muere, revive 24 horas después, a menos que se lance Disipar el mal o el bien sobre sus restos. Si revive, anima otro objeto o estructura Gargantuesco en otro lugar del mismo plano de existencia; ahora tiene un aspecto diferente, pero usa el mismo bloque de estadísticas y vuelve con todos sus puntos de golpe.
+
+ACCIONES
+Ataque múltiple. El aparecido realiza dos ataques de Golpe con objeto y usa Invitación.
+
+Golpe con objeto. Ataque cuerpo a cuerpo o a distancia: +9 (con ventaja si el objetivo está dentro del espacio del aparecido), alcance 10 pies o alcance 30/90 pies. Impacto: 27 (5d8 + 5) de daño contundente.
+
+Invitación. Tirada de salvación de Carisma: CD 17, cada criatura en un cono de 60 pies. Fallo: el objetivo se teletransporta dentro del espacio del aparecido y es engullido. Una criatura engullida tiene cobertura total contra ataques y otros efectos que se originen fuera del aparecido. Mientras el aparecido tenga puntos de golpe, una criatura engullida solo puede salir de su espacio usando magia que permita viajar entre planos, como el conjuro Desplazamiento entre planos.
