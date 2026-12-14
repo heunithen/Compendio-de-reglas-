@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 482 de 503 monstruos incorporados (95,8 %).
+Avance: 488 de 503 monstruos incorporados (97,0 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -17857,3 +17857,204 @@ Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir u
 Desgarro. Ataque cuerpo a cuerpo: +10 al ataque; alcance 10 pies. Impacto: 17 (2d10 + 6) de daño cortante.
 Aliento de fuego (recarga 5–6). Salvación de Destreza: CD 17; cada criatura en un cono de 30 pies. Fallo: 55 (10d10) de daño de fuego. Éxito: mitad del daño.
 Aliento debilitador. Salvación de Fuerza: CD 17; cada criatura en un cono de 30 pies que no esté afectada actualmente por este aliento. Fallo: el objetivo tiene desventaja en las pruebas de D20 basadas en Fuerza y resta 3 (1d6) a sus tiradas de daño. Repite la salvación al final de cada uno de sus turnos y termina el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+
+============================================================
+483. CONTEMPLADOR ZOMBI
+============================================================
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 350
+Página impresa: 347
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: -1 (9)
+Puntos de golpe: 93 (11d10 + 33)
+Velocidad: 5 pies, volar 20 pies (flotar)
+
+FUE: 14 (+2); salvación +2
+DES: 8 (-1); salvación -1
+CON: 16 (+3); salvación +3
+INT: 3 (-4); salvación -4
+SAB: 8 (-1); salvación +2
+CAR: 5 (-3); salvación -3
+
+Inmunidades: veneno; cansancio, envenenado, derribado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: entiende habla profunda e infracomún, pero no puede hablar
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Fortaleza de muerto viviente. Si el daño reduce al zombi a 0 puntos de golpe, realiza una salvación de Constitución (CD 5 más el daño recibido), a menos que el daño sea radiante o provenga de un impacto crítico. Si tiene éxito, en lugar de eso queda con 1 punto de golpe.
+
+ACCIONES
+Ataque múltiple. El zombi utiliza Rayos oculares dos veces.
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 16 (4d6 + 2) de daño perforante.
+Rayos oculares. El zombi dispara al azar uno de los siguientes rayos mágicos contra un objetivo que pueda ver a 120 pies o menos (tira 1d4; vuelve a tirar si el zombi ya ha utilizado ese rayo durante este turno):
+1: Rayo paralizante. Salvación de Constitución: CD 14. Fallo: el objetivo queda paralizado y repite la salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+2: Rayo de miedo. Salvación de Sabiduría: CD 14. Fallo: 13 (3d8) de daño psíquico y el objetivo queda asustado hasta el final de su siguiente turno.
+3: Rayo de debilitamiento. Salvación de Constitución: CD 14. Fallo: 10 (3d6) de daño necrótico y el objetivo queda envenenado hasta el final de su siguiente turno. Mientras esté envenenado, el objetivo no puede recuperar puntos de golpe. Éxito: solo la mitad del daño.
+4: Rayo de desintegración. Salvación de Destreza: CD 14. Fallo: 27 (5d10) de daño de fuerza. Si el objetivo es un objeto no mágico o una creación de fuerza mágica, un cubo de 10 pies de este se desintegra y se convierte en polvo. Éxito: mitad del daño. Tanto si tiene éxito como si falla, si el objetivo es una criatura y este daño la reduce a 0 puntos de golpe, se desintegra y se convierte en polvo.
+
+============================================================
+484. BESTIA DESPLAZADORA
+============================================================
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 101
+Página impresa: 98
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +4 (14)
+Puntos de golpe: 76 (9d10 + 27)
+Velocidad: 40 pies
+
+FUE: 18 (+4); salvación +4
+DES: 15 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 6 (-2); salvación -2
+SAB: 12 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: entiende silvano, pero no puede hablar
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Evasión. Si la bestia desplazadora está sometida a un efecto que le permite realizar una salvación para recibir solo la mitad del daño, en su lugar no recibe daño si tiene éxito en la salvación y recibe solo la mitad si falla. No puede utilizar este rasgo si está incapacitada.
+Desplazamiento. Las tiradas de ataque contra la bestia desplazadora tienen desventaja, ya que proyecta una ilusión que hace que parezca estar cerca de su ubicación real. Este rasgo queda suprimido mientras la bestia desplazadora esté incapacitada.
+
+ACCIONES
+Ataque múltiple. La bestia desplazadora realiza un ataque de Desgarro y uno de Tentáculo.
+Desgarro. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 9 (1d10 + 4) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
+Tentáculo. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño perforante.
+
+============================================================
+485. DRAGÓN VERDE JOVEN
+============================================================
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 155
+Página impresa: 152
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +4 (14)
+Puntos de golpe: 136 (16d10 + 48)
+Velocidad: 40 pies, volar 80 pies, nadar 40 pies
+
+FUE: 19 (+4); salvación +4
+DES: 12 (+1); salvación +4
+CON: 17 (+3); salvación +3
+INT: 16 (+3); salvación +3
+SAB: 13 (+1); salvación +4
+CAR: 15 (+2); salvación +2
+
+Habilidades: Engaño +5, Percepción +7, Sigilo +4
+Inmunidades: veneno; envenenado
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 17
+Idiomas: común, dracónico
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+RASGOS
+Anfibio. El dragón puede respirar aire y agua.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro.
+Desgarro. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño cortante más 7 (2d6) de daño de veneno.
+Aliento venenoso (recarga 5–6). Salvación de Constitución: CD 14; cada criatura en un cono de 30 pies. Fallo: 42 (12d6) de daño de veneno. Éxito: mitad del daño.
+
+============================================================
+486. DRAGÓN ROJO JOVEN
+============================================================
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 257
+Página impresa: 254
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +4 (14)
+Puntos de golpe: 178 (17d10 + 85)
+Velocidad: 40 pies, trepar 40 pies, volar 80 pies
+
+FUE: 23 (+6); salvación +6
+DES: 10 (+0); salvación +4
+CON: 21 (+5); salvación +5
+INT: 14 (+2); salvación +2
+SAB: 11 (+0); salvación +4
+CAR: 19 (+4); salvación +4
+
+Habilidades: Percepción +8, Sigilo +4
+Inmunidades: fuego
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 18
+Idiomas: común, dracónico
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro.
+Desgarro. Ataque cuerpo a cuerpo: +10 al ataque; alcance 10 pies. Impacto: 13 (2d6 + 6) de daño cortante más 3 (1d6) de daño de fuego.
+Aliento de fuego (recarga 5–6). Salvación de Destreza: CD 17; cada criatura en un cono de 30 pies. Fallo: 56 (16d6) de daño de fuego. Éxito: mitad del daño.
+
+============================================================
+487. DRAGÓN DE PLATA JOVEN
+============================================================
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Página del documento: 281
+Página impresa: 278
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +4 (14)
+Puntos de golpe: 168 (16d10 + 80)
+Velocidad: 40 pies, volar 80 pies
+
+FUE: 23 (+6); salvación +6
+DES: 10 (+0); salvación +4
+CON: 21 (+5); salvación +5
+INT: 14 (+2); salvación +2
+SAB: 11 (+0); salvación +4
+CAR: 19 (+4); salvación +4
+
+Habilidades: Historia +6, Percepción +8, Sigilo +4
+Inmunidades: frío
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 18
+Idiomas: común, dracónico
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir un ataque por un uso de Aliento paralizante.
+Desgarro. Ataque cuerpo a cuerpo: +10 al ataque; alcance 10 pies. Impacto: 15 (2d8 + 6) de daño cortante.
+Aliento frío (recarga 5–6). Salvación de Constitución: CD 17; cada criatura en un cono de 30 pies. Fallo: 49 (11d8) de daño de frío. Éxito: mitad del daño.
+Aliento paralizante. Salvación de Constitución: CD 17; cada criatura en un cono de 30 pies. Primer fallo: el objetivo queda incapacitado hasta el final de su siguiente turno, cuando repite la salvación. Segundo fallo: el objetivo queda paralizado y repite la salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+
+============================================================
+488. DRAGÓN BLANCO JOVEN
+============================================================
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 331
+Página impresa: 328
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +3 (13)
+Puntos de golpe: 123 (13d10 + 52)
+Velocidad: 40 pies, excavar 20 pies, volar 80 pies, nadar 40 pies
+
+FUE: 18 (+4); salvación +4
+DES: 10 (+0); salvación +3
+CON: 18 (+4); salvación +4
+INT: 6 (-2); salvación +2
+SAB: 11 (+0); salvación +3
+CAR: 12 (+1); salvación +1
+
+Habilidades: Percepción +6, Sigilo +3
+Inmunidades: frío
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 16
+Idiomas: común, dracónico
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+RASGOS
+Paso sobre el hielo. El dragón puede desplazarse y trepar por superficies heladas sin necesidad de realizar una prueba de característica. Además, el terreno difícil compuesto de hielo o nieve no le cuesta movimiento adicional.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro.
+Desgarro. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 9 (2d4 + 4) de daño cortante más 2 (1d4) de daño de frío.
+Aliento frío (recarga 5–6). Salvación de Constitución: CD 15; cada criatura en un cono de 30 pies. Fallo: 40 (9d8) de daño de frío. Éxito: mitad del daño.
