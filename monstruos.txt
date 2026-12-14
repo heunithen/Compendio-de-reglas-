@@ -10896,3 +10896,285 @@ A voluntad: detectar el bien y el mal, detectar magia, detectar pensamientos, ca
 
 ACCIONES ADICIONALES
 Ayuda divina (2/día). El couatl lanza Bendecir, Restauración menor o Santuario, sin necesitar componentes de conjuro y utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+============================================================
+293. CANGREJO
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 354
+Página impresa: 351
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +0 (10)
+Puntos de golpe: 3 (1d4 + 1)
+Velocidad: 20 pies, nadar 20 pies.
+
+FUE: 6 (-2); salvación -2
+DES: 11 (+0); salvación +0
+CON: 12 (+1); salvación +1
+INT: 1 (-5); salvación -5
+SAB: 8 (-1); salvación -1
+CAR: 2 (-4); salvación -4
+
+Habilidades: Sigilo +2
+Sentidos: visión ciega 30 pies; Percepción pasiva 9
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El cangrejo puede respirar aire y agua.
+
+ACCIONES
+Pinza. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño contundente.
+
+============================================================
+294. CÍCLOPE CENTINELA
+============================================================
+Grupo: Gigante
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 91
+Página impresa: 88
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +0 (10)
+Puntos de golpe: 138 (12d12 + 60)
+Velocidad: 40 pies.
+
+FUE: 22 (+6); salvación +6
+DES: 11 (+0); salvación +0
+CON: 20 (+5); salvación +5
+INT: 8 (-1); salvación -1
+SAB: 6 (-2); salvación -2
+CAR: 10 (+0); salvación +0
+
+Sentidos: Percepción pasiva 8
+Idiomas: gigante
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El cíclope realiza dos ataques, utilizando Garrote pesado o Roca en cualquier combinación.
+
+Garrote pesado. Ataque cuerpo a cuerpo: +9 al ataque; alcance 10 pies. Impacto: 16 (3d6 + 6) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, queda derribada.
+
+Roca. Ataque a distancia: +9 al ataque; alcance 30/120 pies. Impacto: 22 (3d10 + 6) de daño contundente.
+
+REACCIONES
+Previsión limitada (recarga 6). Desencadenante: una criatura que el cíclope pueda ver realiza una tirada de ataque contra él. Respuesta: el cíclope impone desventaja en la tirada y obtiene ventaja en las tiradas de ataque contra el objetivo hasta el final de su siguiente turno.
+
+============================================================
+295. CÍCLOPE ORÁCULO
+============================================================
+Grupo: Gigante
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 91
+Página impresa: 88
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +8 (18)
+Puntos de golpe: 207 (18d12 + 90)
+Velocidad: 40 pies.
+
+FUE: 22 (+6); salvación +6
+DES: 11 (+0); salvación +0
+CON: 20 (+5); salvación +9
+INT: 16 (+3); salvación +3
+SAB: 18 (+4); salvación +8
+CAR: 10 (+0); salvación +0
+
+Habilidades: Historia +11, Percepción +12
+Sentidos: visión verdadera 30 pies; Percepción pasiva 22
+Idiomas: gigante
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El cíclope realiza tres ataques, utilizando Golpe radiante o Destello de luz en cualquier combinación.
+
+Golpe radiante. Ataque cuerpo a cuerpo: +10 al ataque; alcance 10 pies. Impacto: 22 (3d10 + 6) de daño radiante.
+
+Destello de luz. Ataque a distancia: +10 al ataque; alcance 120 pies. Impacto: 17 (2d10 + 6) de daño radiante y el objetivo tiene desventaja en las tiradas de ataque hasta el final del siguiente turno del cíclope.
+
+Lanzamiento de conjuros. El cíclope lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 16):
+2/día cada uno: ojo arcano, detectar magia, localizar objeto.
+1/día: conocimiento de leyendas.
+
+REACCIONES
+Presagio (recarga 4-6). Desencadenante: el cíclope o un aliado que pueda ver realiza una prueba de D20. Respuesta: el cíclope tira 1d20 y elige si utiliza ese resultado en lugar del d20 obtenido para la prueba de D20.
+
+============================================================
+296. COCODRILO
+============================================================
+Grupo: Bestia
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 355
+Página impresa: 352
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +0 (10)
+Puntos de golpe: 13 (2d10 + 2)
+Velocidad: 20 pies, nadar 30 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 10 (+0); salvación +0
+CON: 13 (+1); salvación +3
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Habilidades: Sigilo +2
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Contener la respiración. El cocodrilo puede contener la respiración durante 1 hora.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, queda agarrada (CD 12 para escapar). Mientras esté agarrada, queda apresada.
+
+============================================================
+297. DAO
+============================================================
+Grupo: Elemental (genio)
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+Página del documento: 92
+Página impresa: 89
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +1 (11)
+Puntos de golpe: 200 (16d10 + 112)
+Velocidad: 30 pies, excavar 30 pies, volar 30 pies (levitar).
+
+FUE: 23 (+6); salvación +6
+DES: 12 (+1); salvación +5
+CON: 24 (+7); salvación +7
+INT: 12 (+1); salvación +1
+SAB: 13 (+1); salvación +5
+CAR: 18 (+4); salvación +4
+
+Inmunidades: petrificado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 11
+Idiomas: primordial (terrasco)
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+
+RASGOS
+Deslizamiento por tierra. El dao puede excavar a través de tierra y piedra no mágicas y sin trabajar. Mientras lo hace, no altera el material por el que se desplaza.
+
+Restauración elemental. Si el dao muere fuera del Plano Elemental de la Tierra, su cuerpo se disuelve en tierra y obtiene un cuerpo nuevo en 1d4 días, reviviendo con todos sus puntos de golpe en algún lugar del Plano de la Tierra.
+
+Resistencia mágica. El dao tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Deseos. El dao tiene un 30 por ciento de probabilidad de conocer el conjuro Deseo. Si lo conoce, solo puede lanzarlo en nombre de una criatura que no sea un genio y que comunique un deseo de una manera que el dao pueda entender. Si lanza el conjuro para la criatura, el dao no sufre ninguno de los efectos de estrés del conjuro. Una vez que lo ha lanzado tres veces, no puede volver a hacerlo durante 365 días.
+
+ACCIONES
+Ataque múltiple. El dao realiza tres ataques de Mazo terrenal o dos ataques de Explosión de tierra.
+
+Mazo terrenal. Ataque cuerpo a cuerpo: +10 al ataque; alcance 5 pies. Impacto: 20 (4d6 + 6) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
+
+Explosión de tierra. Ataque a distancia: +10 al ataque; alcance 120 pies. Impacto: 15 (2d8 + 6) de daño contundente. Impacte o falle: la tierra estalla desde el espacio del objetivo y crea el siguiente efecto. Salvación de Destreza: CD 16, cada criatura en una emanación de 10 pies cuyo origen incluye el objetivo. Fallo: 10 (3d6) de daño de trueno.
+
+Lanzamiento de conjuros. El dao lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 16):
+A voluntad: detectar el bien y el mal, detectar magia, moldear piedra.
+1/día cada uno: forma gaseosa, invisibilidad, mover tierra, pasamuros, cambio de plano, idiomas, muro de piedra.
+
+============================================================
+298. GARRA REPTANTE
+============================================================
+Grupo: Muerto viviente
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 86
+Página impresa: 83
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 2 (1d4)
+Velocidad: 20 pies, trepar 20 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 14 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 5 (-3); salvación -3
+SAB: 10 (+0); salvación +0
+CAR: 4 (-3); salvación -3
+
+Inmunidades: necrótico, veneno; hechizado, agotamiento, asustado, incapacitado, envenenado
+Sentidos: visión ciega 30 pies; Percepción pasiva 10
+Idiomas: entiende común, pero no puede hablar
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+ACCIONES
+Golpe. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 2 de daño necrótico.
+
+============================================================
+299. MANTOSCURO
+============================================================
+Grupo: Aberración
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 93
+Página impresa: 90
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +3 (13)
+Puntos de golpe: 22 (5d6 + 5)
+Velocidad: 10 pies, volar 30 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 12 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Habilidades: Sigilo +3
+Sentidos: visión ciega 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Aplastar. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño contundente y el mantoscuro se adhiere al objetivo. Si el objetivo es una criatura Mediana o más pequeña y el mantoscuro tenía ventaja en la tirada de ataque, lo cubre; el objetivo queda cegado y se asfixia mientras el mantoscuro permanezca adherido de esta manera.
+
+Mientras está adherido a un objetivo, el mantoscuro solo puede atacarlo, pero tiene ventaja en sus tiradas de ataque. Su velocidad pasa a ser 0, no puede beneficiarse de ningún bonificador a su velocidad y se mueve con el objetivo.
+
+Una criatura puede utilizar una acción para intentar desprenderse del mantoscuro, y lo consigue con una prueba de Fuerza (Atletismo) CD 13. En su turno, el mantoscuro puede desprenderse utilizando 5 pies de movimiento.
+
+Aura de oscuridad (1/día). Una oscuridad mágica llena una emanación de 15 pies cuyo origen es el mantoscuro. El efecto dura mientras el mantoscuro mantenga la concentración, hasta 10 minutos. La visión en la oscuridad no puede penetrar esta zona y ninguna luz puede iluminarla.
+
+============================================================
+300. PERRO DE LA MUERTE
+============================================================
+Grupo: Monstruosidad
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 94
+Página impresa: 91
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 39 (6d8 + 12)
+Velocidad: 40 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 14 (+2); salvación +2
+CON: 14 (+2); salvación +2
+INT: 3 (-4); salvación -4
+SAB: 13 (+1); salvación +1
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +5, Sigilo +4
+Inmunidades: cegado, hechizado, ensordecido, asustado, aturdido, inconsciente
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 15
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El perro de la muerte realiza dos ataques de Mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño perforante. Si el objetivo es una criatura, queda sometido al siguiente efecto.
+Salvación de Constitución: CD 12. Primer fallo: el objetivo queda envenenado. Mientras esté envenenado, su máximo de puntos de golpe no vuelve a la normalidad al terminar un descanso largo y repite la salvación cada 24 horas transcurridas; termina el efecto sobre sí mismo si tiene éxito. Fallos posteriores: el máximo de puntos de golpe del objetivo envenenado se reduce en 5 (1d10).
