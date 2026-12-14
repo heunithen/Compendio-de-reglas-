@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 471 de 503 monstruos incorporados (93,6 %).
+Avance: 477 de 503 monstruos incorporados (94,8 %).
 
 ===================================================
 1. AARAKOCRA AEROMANTE
@@ -17490,3 +17490,267 @@ ACCIONES
 Mordisco. Ataque cuerpo a cuerpo: +5 al ataque, alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante más 7 (2d6) de daño de veneno.
 
 Telaraña (recarga 5–6). Tirada de salvación de Destreza: CD 13, una criatura que la araña pueda ver a 60 pies o menos. Fallo: el objetivo queda restringido hasta que se destruya la telaraña (CA 10; PG 5; vulnerabilidad al daño de fuego; inmunidad al daño de veneno y psíquico).
+
+============================================================
+472. MASA DE ANIQUILACIÓN
+============================================================
+
+Desafío: 23 (50.000 PX; bonificador de competencia +7)
+Página del documento: 50
+Página impresa: 47
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +16 (26)
+Puntos de golpe: 448 (23d20 + 207)
+Velocidad: 30 pies
+
+FUE: 27 (+8); salvación +8
+DES: 14 (+2); salvación +9
+CON: 28 (+9); salvación +16
+INT: 10 (+0); salvación +0
+SAB: 16 (+3); salvación +3
+CAR: 10 (+0); salvación +0
+
+Resistencias: contundente, perforante y cortante
+Inmunidades: ácido, necrótico y veneno; hechizado, agotamiento, asustado, apresado, paralizado, petrificado, envenenado, tumbado, restringido, aturdido e inconsciente
+Sentidos: sentido ciego 120 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 23 (50.000 PX; bonificador de competencia +7)
+
+RASGOS
+Implosión astral. Si la masa queda reducida a 0 puntos de golpe, implosiona y expulsa al Mar Astral a todas las criaturas y objetos que haya engullido. La propia masa desaparece y deja una capa de limo sobre todo lo que estuviera a 600 pies o menos de ella. En 1d20 años, se recompone en un mundo aleatorio del Plano Material.
+
+Resistencia legendaria (4/día). Si la masa falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Resistencia mágica. La masa tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. La masa realiza dos ataques de pseudópodo y usa Engullir. Puede sustituir uno de los ataques por el uso de Globo apresador.
+
+Pseudópodo. Ataque cuerpo a cuerpo: +15 al ataque, alcance 30 pies. Impacto: 24 (3d10 + 8) de daño de fuerza.
+
+Engullir. La masa se mueve hasta su velocidad y puede atravesar los espacios de criaturas y objetos Grandes o más pequeños. Tirada de salvación de Fuerza: CD 23, cada criatura u objeto cuyo espacio atraviese la masa por primera vez durante este movimiento. Fallo: el objetivo queda engullido. Mientras esté engullido, el objetivo tiene cobertura total contra ataques y otros efectos procedentes del exterior de la masa, y se mueve junto con ella cuando esta se desplaza. Un objeto no mágico queda destruido después de permanecer engullido durante 1 minuto. Mientras esté engullida, una criatura recibe 21 (6d6) de daño de fuerza al comienzo de cada uno de sus turnos, se está asfixiando, tiene la condición de restringida y repite la tirada de salvación al final de cada uno de sus turnos. Una criatura engullida que quede reducida a 0 puntos de golpe se disuelve en cenizas, que son expulsadas al Mar Astral. Éxito: el objetivo escapa y aparece en el espacio desocupado más cercano.
+
+Globo apresador. La masa lanza una bola de limo contra una criatura Grande o más pequeña que pueda ver a 600 pies o menos. Tirada de salvación de Destreza: CD 23, la criatura objetivo. Fallo: 18 (3d6 + 8) de daño de ácido. El globo arrastra al objetivo 60 pies en línea recta hacia la masa, y el objetivo queda restringido hasta el final de su siguiente turno, momento en el que el globo se disuelve sin causar daño. Éxito: solo la mitad del daño.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3. Inmediatamente después del turno de otra criatura, la masa puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Descomposición. La masa inflige 14 (4d6) de daño necrótico a cada criatura que tenga engullida. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Globo aferrador. La masa usa Globo apresador. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Limo azotador. La masa realiza un ataque de pseudópodo.
+
+============================================================
+473. CATACLISMO ELEMENTAL
+============================================================
+
+Desafío: 22 (41.000 PX; bonificador de competencia +7)
+Página del documento: 114
+Página impresa: 111
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +18 (28)
+Puntos de golpe: 370 (20d20 + 160)
+Velocidad: 60 pies, excavar 60 pies, volar 80 pies (flotar), nadar 80 pies
+
+FUE: 26 (+8); salvación +8
+DES: 19 (+4); salvación +11
+CON: 27 (+8); salvación +15
+INT: 9 (-1); salvación -1
+SAB: 14 (+2); salvación +9
+CAR: 9 (-1); salvación +6
+
+Inmunidades: ácido, frío, fuego, relámpago, veneno y trueno; cegado, hechizado, ensordecido, agotamiento, asustado, apresado, paralizado, petrificado, envenenado, tumbado, restringido, aturdido e inconsciente
+Sentidos: visión verdadera 150 pies; Percepción pasiva 12
+Idiomas: primordial
+Desafío: 22 (41.000 PX; bonificador de competencia +7)
+
+RASGOS
+Deslizamiento terrestre. El cataclismo puede excavar a través de tierra y piedra no mágicas que no hayan sido trabajadas. Al hacerlo, no altera el material por el que se desplaza.
+
+Resistencia legendaria (4/día). Si el cataclismo falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Monstruo de asedio. El cataclismo inflige el doble de daño a objetos y estructuras.
+
+ACCIONES
+Ataque múltiple. El cataclismo realiza dos ataques de Estallido elemental.
+
+Estallido elemental. Ataque cuerpo a cuerpo o a distancia: +15 al ataque, alcance 30 pies o distancia 150 pies. Impacto: 25 (5d6 + 8) de daño de un tipo elegido por el cataclismo: ácido, frío, fuego, relámpago o trueno.
+
+Evento cataclísmico (recarga 4–6). El cataclismo crea al azar uno de los siguientes efectos ( tira 1d4):
+
+1: Llamas adherentes. Tirada de salvación de Destreza: CD 23, cada criatura en una esfera de 60 pies de radio centrada en un punto que el cataclismo pueda ver a 150 pies o menos. Fallo: 45 (13d6) de daño de fuego. Éxito: la mitad del daño. Tanto si tiene éxito como si falla, el objetivo comienza a arder.
+
+2: Olas gélidas. Tirada de salvación de Fuerza: CD 23, cada criatura en un cono de 90 pies. Fallo: 22 (5d8) de daño contundente más 22 (5d8) de daño de frío, y el objetivo queda tumbado. Éxito: solo la mitad del daño. Tanto si tiene éxito como si falla, la velocidad del objetivo se reduce a 0 hasta el final de su siguiente turno.
+
+3: Tormenta furiosa. Una nube de tormenta llena una esfera de 60 pies de radio centrada en un punto que el cataclismo pueda ver a 150 pies o menos. La nube dura 1 minuto o hasta que el cataclismo vuelva a usar Evento cataclísmico. Las criaturas que estén completamente dentro de la nube quedan cegadas y ensordecidas, y no pueden lanzar conjuros que requieran un componente verbal. Tirada de salvación de Destreza: CD 23, cada criatura que entre en la nube por primera vez durante un turno o que comience su turno allí. Fallo: 18 (4d8) de daño de relámpago más 18 (4d8) de daño de trueno. Éxito: la mitad del daño.
+
+4: Tierra devoradora. Tirada de salvación de Fuerza: CD 23, cada criatura en un cubo de 90 pies que se origine en un punto del suelo a 150 pies o menos. Fallo: 18 (4d8) de daño contundente más 18 (4d8) de daño de ácido, y el objetivo queda tumbado y enterrado bajo los escombros. Un objetivo enterrado tiene la condición de restringido, cuenta con cobertura total y se está asfixiando. Como acción, una criatura enterrada u otra criatura a 5 pies o menos de ella puede realizar una prueba de Fuerza (Atletismo) CD 18. Si tiene éxito, la criatura deja de estar enterrada. Éxito: solo la mitad del daño.
+
+Controlar el clima. El cataclismo lanza el conjuro Controlar el clima, sin necesidad de componentes y usando Constitución como característica para lanzar conjuros.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3. Inmediatamente después del turno de otra criatura, el cataclismo puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Erupción. El cataclismo realiza un ataque de Estallido elemental.
+
+Movimiento retumbante. El cataclismo se mueve hasta su velocidad, velocidad de vuelo o velocidad de nado sin provocar ataques de oportunidad. Cada criatura que se encuentre a 5 pies o menos del cataclismo mientras este se mueve es objetivo una vez del siguiente efecto. Tirada de salvación de Constitución: CD 23. Fallo: el objetivo queda tumbado. Tanto si tiene éxito como si falla, el cataclismo no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+============================================================
+474. HONGO DE ESPORAS GASEOSAS
+============================================================
+
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 128
+Página impresa: 125
+
+ESTADÍSTICAS
+Clase de Armadura: 8
+Iniciativa: -5 (5)
+Puntos de golpe: 13 (9d10 - 36)
+Velocidad: 5 pies, volar 10 pies (flotar)
+
+FUE: 5 (-3); salvación -3
+DES: 1 (-5); salvación -5
+CON: 3 (-4); salvación -4
+INT: 1 (-5); salvación -5
+SAB: 1 (-5); salvación -5
+CAR: 1 (-5); salvación -5
+
+Inmunidades: veneno; cegado, hechizado, ensordecido, asustado, paralizado, envenenado y tumbado
+Sentidos: sentido ciego 30 pies; Percepción pasiva 5
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Explosión mortal. La espora gaseosa estalla cuando muere. Tirada de salvación de Constitución: CD 10, cada criatura en un aura de 20 pies que se origine en la espora gaseosa. Fallo: el objetivo recibe 10 (3d6) de daño de veneno y queda envenenado durante 1d12 horas. A menos que se elimine la condición de envenenado, el objetivo muere al final de ese periodo y de él brotan 2d4 hongos de esporas gaseosas diminutos (cada uno con 1 punto de golpe). Después de 2d6 días, crecen hasta alcanzar un tamaño Grande y tienen 13 puntos de golpe.
+
+ACCIONES
+Zarcillo. Ataque cuerpo a cuerpo: +0 al ataque, alcance 5 pies. Impacto: 3 (1d6) de daño de veneno, y el objetivo queda envenenado hasta el final de su siguiente turno.
+
+============================================================
+475. SLAAD GRIS
+============================================================
+
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Página del documento: 289
+Página impresa: 286
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +7 (17)
+Puntos de golpe: 150 (20d8 + 60)
+Velocidad: 40 pies
+
+FUE: 19 (+4); salvación +4
+DES: 17 (+3); salvación +3
+CON: 16 (+3); salvación +3
+INT: 13 (+1); salvación +1
+SAB: 8 (-1); salvación -1
+CAR: 18 (+4); salvación +4
+
+Habilidades: Arcanos +5, Percepción +7
+Resistencias: ácido, frío, fuego, relámpago y trueno
+Sentidos: sentido ciego 60 pies, visión en la oscuridad 60 pies; Percepción pasiva 17
+Idiomas: común, slaad; telepatía 60 pies
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+
+RASGOS
+Resistencia mágica. El slaad tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Regeneración. El slaad recupera 10 puntos de golpe al comienzo de cada uno de sus turnos si tiene al menos 1 punto de golpe.
+
+ACCIONES
+Ataque múltiple. El slaad realiza dos ataques de Garra del caos.
+
+Garra del caos. Ataque cuerpo a cuerpo: +8 al ataque, alcance 10 pies. Impacto: 9 (1d10 + 4) de daño cortante más 11 (2d10) de daño necrótico. Hasta el comienzo del siguiente turno del slaad, el objetivo tiene una condición determinada al tirar 1d4: con un 1, hechizado; con un 2, asustado; con un 3, envenenado; o con un 4, incapacitado.
+
+Lanzamiento de conjuros. El slaad lanza uno de los siguientes conjuros, sin necesidad de componentes materiales y usando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 16):
+A voluntad: Detectar magia, Detectar pensamientos, Invisibilidad (solo sobre sí mismo), Mano de mago, Imagen mayor.
+1/día cada uno: Nube aniquiladora, Volar, Cambio de plano (solo sobre sí mismo), Hablar con los idiomas.
+
+ACCIONES ADICIONALES
+Cambio de forma. El slaad cambia de forma para adoptar la de un humanoide Pequeño o Mediano, o vuelve a su forma verdadera. Aparte de su tamaño, sus estadísticas de juego son las mismas en cada forma. Cualquier equipo que lleve puesto o transporte no se transforma.
+
+============================================================
+476. AZOTAMENTES ARCANISTA
+============================================================
+
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+Página del documento: 217
+Página impresa: 214
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +6 (16)
+Puntos de golpe: 143 (26d8 + 26)
+Velocidad: 30 pies, volar 30 pies (flotar)
+
+FUE: 11 (+0); salvación +0
+DES: 14 (+2); salvación +6
+CON: 13 (+1); salvación +1
+INT: 20 (+5); salvación +9
+SAB: 17 (+3); salvación +7
+CAR: 17 (+3); salvación +7
+
+Habilidades: Arcanos +13, Perspicacia +7, Percepción +7, Sigilo +6
+Inmunidades: psíquico; hechizado y asustado
+Equipo: coraza
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 17
+Idiomas: habla de las profundidades, infracomún; telepatía 120 pies
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+
+RASGOS
+Resistencia mágica. El azotamentes tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El azotamentes realiza tres ataques de Tentáculos arcanos.
+
+Tentáculos arcanos. Ataque cuerpo a cuerpo o a distancia: +9 al ataque, alcance 5 pies o distancia 120 pies. Impacto: 27 (4d10 + 5) de daño psíquico, y el azotamentes puede teletransportar al objetivo hasta 30 pies a un espacio desocupado que pueda ver, sobre una superficie o líquido capaz de sostenerlo. Si este daño reduce al objetivo a 0 puntos de golpe, el azotamentes lo mata y devora mágicamente su cerebro.
+
+Estallido mental (recarga 5–6). Tirada de salvación de Inteligencia: CD 17, cada criatura en un aura de 40 pies que se origine en el azotamentes. Fallo: 41 (8d8 + 5) de daño psíquico, y el objetivo queda aturdido hasta el final del siguiente turno del azotamentes. Éxito: solo la mitad del daño.
+
+Lanzamiento de conjuros. El azotamentes lanza uno de los siguientes conjuros, sin necesidad de componentes y usando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 17):
+A voluntad: Detectar magia, Detectar pensamientos, Disfrazarse, Mano de mago (la mano es invisible).
+1/día cada uno: Escudriñar, Puerta dimensional, Bola de fuego (versión de nivel 5), Relámpago (versión de nivel 5), Cambio de plano (solo sobre sí mismo), Enviar.
+
+REACCIONES
+Escudo (2/día). El azotamentes lanza Escudo en respuesta al desencadenante de ese conjuro, usando la misma característica para lanzar conjuros que Lanzamiento de conjuros.
+
+============================================================
+477. MONODRÓN MODRÓN
+============================================================
+
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 219
+Página impresa: 216
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 5 (1d8 + 1)
+Velocidad: 30 pies, volar 30 pies
+
+FUE: 10 (+0); salvación +0
+DES: 14 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 4 (-3); salvación -3
+SAB: 10 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Inmunidades: hechizado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 10
+Idiomas: modrón
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+RASGOS
+Desintegración. Si el modrón muere, se desintegra y se convierte en polvo, dejando atrás todo lo que llevara puesto o transportara.
+
+ACCIONES
+Engranaje. Ataque cuerpo a cuerpo: +4 al ataque, alcance 5 pies. Impacto: 6 (1d8 + 2) de daño de fuerza.
+
+Lanzador de engranajes. Ataque a distancia: +4 al ataque, distancia 120 pies. Impacto: 6 (1d8 + 2) de daño de fuerza.
