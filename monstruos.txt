@@ -13453,3 +13453,206 @@ Arco corto. Ataque a distancia: +4, alcance 80/320 pies. Impacto: 5 (1d6 + 2) de
 
 ACCIONES ADICIONALES
 Escape ágil. El goblin realiza la acción Destrabarse o Esconderse.
+
+============================================================
+361. GÓLEM DE HIERRO
+============================================================
+Grupo: —
+Desafío: 16 (PX 15,000; bonificador de competencia +5)
+Página del documento: 184
+Página impresa: 181
+
+ESTADÍSTICAS
+Clase de Armadura 20 Iniciativa +9 (19)
+Puntos de golpe 252 (24d10 + 120)
+Velocidad 30 pies
+FUE 24 (+7); Salvación +7
+DES 9 (-1); Salvación -1
+CON 20 (+5); Salvación +5
+INT 3 (-4); Salvación -4
+SAB 11 (+0); Salvación +0
+CAR 1 (-5); Salvación -5
+Inmunidades fuego, veneno, psíquico; Hechizado, Agotamiento, Asustado, Paralizado, Petrsiicado, venenoed Senses visión en la oscuridad 120 pies; Percepción pasiva 10
+Idiomas Entiende Común más two other languages pero no puede hablar
+Clase de ArmaduraCIONES Ataque múltiple. El gólem makes dos ataques, utilizando Brazo afilado o Proyectil ígneo en cualquier combinación. Brazo afilado. Tirada de ataque cuerpo a cuerpo: +12, alpuedece 10 pies Impacto: 20 (3d8 + 7) cotante daño más 10 (3d6) fuego daño. Proyectil ígneo. Tirada de ataque a distancia: +10, alpuedece 120 pies Impacto: 36 (8d8) fuego daño. Aliento venenoso (Recarga 6). Tirada de salvación de Constitución: CD 18, cada criatura in a 60-foot cono. Fallo: 55 (10d10) veneno daño. Éxito: Half daño.
+
+RASGOS
+fuego
+Absoption. Siempre que el gólem se ve afectado por fuego daño, it recupera a number of puntos de golpe igual al the fuego daño dealt.
+Immutable
+Fom. El gólem no puede cambiar de foma.
+Magic
+Resistance. El gólem has ventaja on tiradas de salvación against conjuros y other efectos mágicos.
+ACCIONES
+Ataque múltiple. El gólem makes dos ataques, utilizando Brazo afilado o Proyectil ígneo en cualquier combinación.
+Bladed
+Arm. Tirada de ataque cuerpo a cuerpo: +12, alpuedece 10 pies Impacto: 20 (3d8 + 7) cotante daño más 10 (3d6) fuego daño.
+Fiery
+Bolt. Tirada de ataque a distancia: +10, alpuedece 120 pies Impacto: 36 (8d8) fuego daño. Aliento venenoso (Recarga 6). Tirada de salvación de Constitución: CD 18, cada criatura in a 60-foot
+cono. Fallo: 55 (10d10) veneno daño. Éxito: Half daño.
+
+============================================================
+362. GÓLEM DE PIEDRA
+============================================================
+Grupo: —
+Desafío: 10 (PX 5,900; bonificador de competencia +4)
+Página del documento: 304
+Página impresa: 301
+
+ESTADÍSTICAS
+Clase de Armadura 18 Iniciativa +3 (13)
+Puntos de golpe 220 (21d10 + 105)
+Velocidad 30 pies
+FUE 22 (+6); Salvación +6
+DES 9 (-1); Salvación -1
+CON 20 (+5); Salvación +5
+INT 3 (-4); Salvación -4
+SAB 11 (+0); Salvación +0
+CAR 1 (-5); Salvación -5
+Inmunidades veneno, psíquico; Hechizado, Agotamiento, Asustado, Paralizado, Petrsiicado, venenoed Senses visión en la oscuridad 120 pies; Percepción pasiva 10
+Idiomas Entiende Común más two other languages pero no puede hablar
+Clase de ArmaduraCIONES Ataque múltiple. El gólem makes dos ataques, utilizando Golpetazo o Proyectil de fuerza en cualquier combinación. Golpetazo. Tirada de ataque cuerpo a cuerpo: +10, alpuedece 5 pies Impacto: 15 (2d8 + 6) contundente daño más 9 (2d8) fuerza daño. Proyectil de fuerza. Tirada de ataque a distancia: +9, alpuedece 120 pies Impacto: 22 (4d10) fuerza daño. Bonus AcTIONS Ralentizar (Recarga 5-6). El gólem lanzas the Ralentizar conjuro, requiring no componentes de conjuro y utilizando Constitution as the aptitud mágica (conjuro save CD 17).
+
+RASGOS
+Immutable
+Fom. El gólem no puede cambiar de foma.
+Magic
+Resistance. El gólem has ventaja on tiradas de salvación against conjuros y other efectos mágicos.
+ACCIONES
+Ataque múltiple. El gólem makes dos ataques, utilizando Golpetazo o Proyectil de fuerza en cualquier combinación.
+Golpetazo. Tirada de ataque cuerpo a cuerpo: +10, alpuedece 5 pies Impacto: 15 (2d8 + 6) contundente daño más 9 (2d8) fuerza daño.
+fuerza
+Bolt. Tirada de ataque a distancia: +9, alpuedece 120 pies Impacto: 22 (4d10) fuerza daño. Bonus AcTIONS Ralentizar (Recarga 5-6). El gólem lanzas the Ralentizar conjuro, requiring no componentes de conjuro y utilizando Constitution as the aptitud mágica (conjuro save CD 17).
+
+============================================================
+363. GORGON
+============================================================
+Grupo: —
+Desafío: 5 (PX 1,800; bonificador de competencia +3)
+Página del documento: 151
+Página impresa: 148
+
+ESTADÍSTICAS
+Clase de Armadura 19 Iniciativa +0 (10)
+Puntos de golpe 114 (12d10 + 48)
+Velocidad 40 pies
+FUE 20 (+5); Salvación +5
+DES 11 (+0); Salvación +0
+CON 18 (+4); Salvación +4
+INT 2 (-4); Salvación -4
+SAB 12 (+1); Salvación +1
+CAR 7 (-2); Salvación -2
+Habilidades Perception +7
+Inmunidades Agotamiento, Petrsiicado Senses visión en la oscuridad 60 pies; Percepción pasiva 17
+Idiomas Ninguno
+Clase de ArmaduraCIONES Conada. Tirada de ataque cuerpo a cuerpo: +8, alpuedece 5 pies Impacto: 18 (2d12 + 5) perfoante daño. Si el objetivo is a Large o smaller criatura y the gogon moversed 20+ feet en línea recta hacia it inmediatamente antes del impacto, el objetivo tiene la condición Derribado condición. Aliento petrsiicado (Recarga 5-6). Constitution Saving Throw: CD 15, cada criatura in a 30-foot cono. First Fallo: El objetivo tiene la condición Restringido condición y repeats the save al final de su siguiente turnoo si it is still Restringido, y el efecto termina si tiene éxito. Second Fallo: El objetivo tiene la condición Petrsiicado condición instead of the Restringido condición.
+Clase de ArmaduraCIONES ADICIONALES Pisotear. Tirada de salvación de Destreza: CD 16, una criatura a 5 feet that tiene la condición Derribado condición. Fallo: 16 (2d10 + 5) contundente daño. Éxito: Half daño.
+
+ACCIONES
+Conada. Tirada de ataque cuerpo a cuerpo: +8, alpuedece 5 pies Impacto: 18 (2d12 + 5) perfoante daño. Si el objetivo is a Large o smaller criatura y the gogon moversed 20+ feet en línea recta hacia it inmediatamente antes del impacto, el objetivo tiene la condición Derribado condición. Aliento petrsiicado (Recarga 5-6). Tirada de salvación de Constitución: CD 15, cada criatura in a 30-foot
+cono. First Fallo: El objetivo tiene la condición Restringido condición y repeats the save al final de su siguiente turnoo si it is still Restringido, y el efecto termina si tiene éxito. Second Fallo: El objetivo tiene la condición Petrsiicado condición instead of the Restringido condición.
+ACCIONES ADICIONALES
+Pisotear. Tirada de salvación de Destreza: CD 16, una criatura a 5 feet that tiene la condición Derribado condición. Fallo: 16 (2d10 + 5) contundente daño. Éxito: Half daño.
+
+============================================================
+364. GORGON DE LATÓN
+============================================================
+Grupo: —
+Desafío: 9 (PX 5,000; bonificador de competencia +4)
+Página del documento: 152
+Página impresa: 149
+
+ESTADÍSTICAS
+Clase de Armadura 19 Iniciativa +2 (12)
+Puntos de golpe 161 (17d10 + 68)
+Velocidad 40 pies
+FUE 18 (+4); Salvación +4
+DES 14 (+2); Salvación +2
+CON 19 (+4); Salvación +4
+INT 2 (-4); Salvación -4
+SAB 14 (+2); Salvación +2
+CAR 7 (-2); Salvación -2
+Habilidades Perception +10
+Inmunidades fuego; Agotamiento, Petrsiicado Senses visión en la oscuridad 60 pies; Percepción pasiva 20
+Idiomas Ninguno
+Clase de ArmaduraCIONES Ataque múltiple. The gogon makes two Conada attacks. Conada. Tirada de ataque cuerpo a cuerpo: +8, alpuedece 5 pies Impacto: 11 (2d6 + 4) perfoante daño más 10 (3d6) fuego daño. Carga fundente (Recarga 5-6). The gogon moverses hasta its Velocidad sin provocar ataques de opotunidad y puede moverse through the espacios of Medium o smaller criaturas. Each time the gogon enters a criatura’s espacio fo the por primera vez durante este movimientorse, that objetivo se ve afectado por el siguiente efecto. Tirada de salvación de Destreza: CD 16. Fallo: 13 (2d8 + 4) perfoante daño más 13 (3d8) fuego daño, y el objetivo is atraído into the gogon’s espacio y tiene la condición Agarrado condición (CD de escape 14); si the gogon already has a criatura Agarrado, el objetivo tiene la condición Derribado condición instead. Until the grapple ends, el objetivo tiene la condición Restringido condición. When the gogon moverses, the Agarrado objetivo moverses with it, costing no extra moversement.
+
+RASGOS
+Flame
+Aura. Al final de cada uno de the gogon’s turnoos, cada criatura in a 5-foot emanación oiginating from the gogon recibe 13 (3d8) fuego daño.
+Iluminación. The gogon sheds luz brillante in a 10-foot radius y luz tenue fo an additional 10 feet.
+ACCIONES
+Ataque múltiple. The gogon makes two Conada attacks.
+Conada. Tirada de ataque cuerpo a cuerpo: +8, alpuedece 5 pies Impacto: 11 (2d6 + 4) perfoante daño más 10 (3d6) fuego daño. Carga fundente (Recarga 5-6). The gogon moverses hasta its Velocidad sin provocar ataques de opotunidad y puede moverse through the espacios of Medium o smaller criaturas. Each time the gogon enters a criatura’s espacio fo the por primera vez durante este movimientorse, that objetivo se ve afectado por el siguiente efecto. Tirada de salvación de Destreza: CD 16. Fallo: 13 (2d8 + 4) perfoante daño más 13 (3d8) fuego daño, y el objetivo is atraído into the gogon’s espacio y tiene la condición Agarrado condición (CD de escape 14); si the gogon already has a criatura Agarrado, el objetivo tiene la condición Derribado condición instead. Until the grapple ends, el objetivo tiene la condición Restringido condición. When the gogon moverses, the Agarrado objetivo moverses with it, costing no extra moversement.
+
+============================================================
+365. GORISTRO
+============================================================
+Grupo: —
+Desafío: 17 (PX 18,000; bonificador de competencia +6)
+Página del documento: 153
+Página impresa: 150
+
+ESTADÍSTICAS
+Clase de Armadura 19 Iniciativa +6 (16)
+Puntos de golpe 310 (23d12 + 161)
+Velocidad 50 pies
+FUE 25 (+7); Salvación +13
+DES 11 (+0); Salvación +6
+CON 25 (+7); Salvación +13
+INT 6 (-2); Salvación -2
+SAB 13 (+1); Salvación +7
+CAR 14 (+2); Salvación +2
+Habilidades Perception +7, Survival +7
+Resistencias frío, fuego, relámpago
+Inmunidades veneno; venenoed Senses visión en la oscuridad 120 pies; Percepción pasiva 17
+Idiomas Abisal
+Clase de ArmaduraCIONES Ataque múltiple. The goistro makes one Brutal Conada attack y two Golpetazo attacks. Brutal Conada. Tirada de ataque cuerpo a cuerpo: +13, alpuedece 10 pies Impacto: 40 (6d10 + 7) perfoante daño. Si el objetivo is a Huge o smaller criatura, it is empujado hasta 20 feet straight away from the goistro y tiene la condición Derribado condición. Golpetazo. Tirada de ataque cuerpo a cuerpo: +13, alpuedece 10 pies Impacto: 29 (4d10 +7) contundente daño.
+Clase de ArmaduraCIONES ADICIONALES Carga. The goistro moverses hasta half its Velocidad en línea recta hacia an enemy it que pueda ver.
+
+RASGOS
+Demonic
+Restoation. Si the goistro dies fuera de the Abyss, its cuerpo dissolves into icho, y it gains a new cuerpo al instante, y revive with todos sus puntos de golpe en algún lugar in the
+Abyss.
+Magic
+Resistance. The goistro has ventaja on tiradas de salvación against conjuros y other efectos mágicos.
+Siege
+Monster. The goistro inflige el doble de daño to objetos y estructuras.
+ACCIONES
+Ataque múltiple. The goistro makes one Brutal Conada attack y two Golpetazo attacks.
+Brutal
+Conada. Tirada de ataque cuerpo a cuerpo: +13, alpuedece 10 pies Impacto: 40 (6d10 + 7) perfoante daño. Si el objetivo is a Huge o smaller criatura, it is empujado hasta 20 feet en línea recta from the goistro y tiene la condición Derribado condición.
+Golpetazo. Tirada de ataque cuerpo a cuerpo: +13, alpuedece 10 pies Impacto: 29 (4d10 +7) contundente daño.
+ACCIONES ADICIONALES
+Carga. The goistro moverses hasta half its Velocidad en línea recta hacia an enemy it que pueda ver.
+
+============================================================
+366. GRELL
+============================================================
+Grupo: —
+Desafío: 3 (PX 700; bonificador de competencia +2)
+Página del documento: 160
+Página impresa: 157
+
+ESTADÍSTICAS
+Clase de Armadura 12 Iniciativa +6 (16)
+Puntos de golpe 55 (10d8 + 10)
+Velocidad 10 pies, vuelo 30 pies (vuelo estacionario)
+FUE 15 (+2); Salvación +2
+DES 14 (+2); Salvación +2
+CON 13 (+1); Salvación +1
+INT 12 (+1); Salvación +1
+SAB 11 (+0); Salvación +0
+CAR 9 (-1); Salvación -1
+Habilidades Perception +4, Stealth +6
+Inmunidades relámpago; Cegado, Derribado Senses Blindsight 60 pies; Percepción pasiva 14
+Idiomas Habla profunda
+Clase de ArmaduraCIONES Ataque múltiple. El grell makes one Pico attack y one Tentáculos paralizantes attack. Pico. Tirada de ataque cuerpo a cuerpo: +4, alpuedece 5 pies Impacto: 11 (2d8 + 2) perfoante daño. Tentáculos paralizantes. Tirada de ataque cuerpo a cuerpo: +4, alpuedece 10 pies Impacto: 7 (1d10 + 2) perfoante daño. Si el objetivo is a Medium o smaller criatura, it tiene la condición Agarrado condición (CD de escape 12) from two of ten tentacles. El objetivo is also afectado por el siguiente efecto. Tirada de salvación de Constitución: CD 11. Fallo: El objetivo tiene la condición venenoed condición y repeats the save at the end of cada uno de its turnoos, y el efecto termina si tiene éxito. After 1 minuto, it succeeds automatically. While venenoed, the objetivo tiene la condición Paralizado condición.
+
+RASGOS
+Secuestrar. El grell needn't spend extra moversement to moverse a criatura it is grappling.
+ACCIONES
+Ataque múltiple. El grell makes one Pico attack y one Tentáculos paralizantes attack.
+Pico. Tirada de ataque cuerpo a cuerpo: +4, alpuedece 5 pies Impacto: 11 (2d8 + 2) perfoante daño.
+Paralyzing
+Tentacles. Tirada de ataque cuerpo a cuerpo: +4, alpuedece 10 pies Impacto: 7 (1d10 + 2) perfoante daño. Si el objetivo is a Medium o smaller criatura, it tiene la condición Agarrado condición (CD de escape 12) from two of ten tentacles. El objetivo is also afectado por el siguiente efecto. Tirada de salvación de Constitución: CD 11. Fallo: El objetivo tiene la condición venenoed condición y repeats the save at the end of cada uno de its turnoos, y el efecto termina si tiene éxito. After 1 minuto, it succeeds automatically. While venenoed, el objetivo tiene la condición Paralizado condición.
