@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 164 de 503 monstruos incorporados (32,6 %).
+Avance: 241 de 503 monstruos incorporados (47,9 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -8691,3 +8691,255 @@ Arco largo (solo forma humanoide o híbrida). Ataque a distancia: +4 al ataque; 
 
 ACCIONES ADICIONALES
 Cambio de forma. El hombre lobo cambia a una forma híbrida de lobo-humanoide Grande o a un lobo Mediano, o recupera su verdadera forma humanoide. Sus estadísticas de juego, salvo su tamaño, son las mismas en todas las formas. El equipo que lleva puesto o transporta no se transforma.
+
+
+============================================================
+235. TUMULARIO
+============================================================
+Grupo: Muerto viviente
+Desafío: 3 (700 PX; bonificador de competencia +2
+Página del documento: 335
+Página impresa: 332
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +4 (14)
+Puntos de golpe: 82 (11d8 + 33)
+Velocidad: 30 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 14 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 10 (+0); salvación +0
+SAB: 13 (+1); salvación +1
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +3, Sigilo +4
+Resistencias: necrótico
+Inmunidades: veneno; agotamiento, envenenado
+Equipo: armadura de cuero tachonado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: común y otro idioma
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+Sensibilidad a la luz solar. Mientras está bajo la luz del sol, el tumulario tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Ataque múltiple. El tumulario realiza dos ataques, en cualquier combinación de Espada necrótica o Arco necrótico. Puede sustituir uno de esos ataques por el uso de Drenar vida.
+
+Espada necrótica. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño cortante más 4 (1d8) de daño necrótico.
+
+Arco necrótico. Ataque a distancia: +4 al ataque; alcance 150/600 pies. Impacto: 6 (1d8 + 2) de daño perforante más 4 (1d8) de daño necrótico.
+
+Drenar vida. Tirada de salvación de Constitución: CD 13, una criatura a 5 pies o menos. Fallo: 6 (1d8 + 2) de daño necrótico y el máximo de puntos de golpe del objetivo se reduce en una cantidad igual al daño recibido.
+Un humanoide muerto por este ataque se alza 24 horas después como zombi bajo el control del tumulario, a menos que sea devuelto a la vida o su cuerpo sea destruido. El tumulario puede controlar un máximo de doce zombis a la vez.
+
+
+============================================================
+236. FUEGO FATUO
+============================================================
+Grupo: Muerto viviente
+Desafío: 2 (450 PX; bonificador de competencia +2
+Página del documento: 336
+Página impresa: 333
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +9 (19)
+Puntos de golpe: 27 (11d4)
+Velocidad: 5 pies, vuelo 50 pies (flota).
+
+FUE: 1 (-5); salvación -5
+DES: 28 (+9); salvación +9
+CON: 10 (+0); salvación +0
+INT: 13 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 11 (+0); salvación +0
+
+Resistencias: ácido, contundente, frío, fuego, necrótico, perforante, cortante
+Inmunidades: relámpago, veneno; agotamiento, agarrado, paralizado, petrificado, envenenado, tumbado, apresado, inconsciente
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 12
+Idiomas: común y otro idioma
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+Efímero. El fuego fatuo no puede llevar ni transportar nada.
+
+Iluminación. El fuego fatuo emite luz brillante en un radio de 20 pies y luz tenue 20 pies más allá.
+
+Movimiento incorpóreo. El fuego fatuo puede atravesar otras criaturas y objetos como si fueran terreno difícil. Si termina su turno dentro de un objeto, recibe 5 (1d10) de daño de fuerza.
+
+ACCIONES
+Descarga. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 11 (2d8 + 2) de daño de relámpago.
+
+ACCIONES ADICIONALES
+Consumir vida. Tirada de salvación de Constitución: CD 10, una criatura viva que el fuego fatuo pueda ver a 5 pies o menos y que tenga 0 puntos de golpe. Fallo: el objetivo muere y el fuego fatuo recupera 10 (3d6) puntos de golpe.
+
+Desvanecerse. El fuego fatuo y su luz adquieren la condición invisible hasta que termina la concentración del fuego fatuo en este efecto. El efecto termina antes inmediatamente después de que realice una tirada de ataque o use Consumir vida.
+
+
+============================================================
+237. LOBO INVERNAL
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (700 PX; bonificador de competencia +2
+Página del documento: 337
+Página impresa: 334
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 75 (10d10 + 20)
+Velocidad: 50 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 13 (+1); salvación +1
+CON: 14 (+2); salvación +2
+INT: 7 (-2); salvación -2
+SAB: 12 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +5, Sigilo +5
+Inmunidades: frío
+Sentidos: Percepción pasiva 15
+Idiomas: común, gigante
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+Tácticas de manada. El lobo tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y ese aliado no tiene la condición incapacitado.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 11 (2d6 + 4) de daño perforante. Si el objetivo es Grande o más pequeño, queda tumbado.
+
+Aliento gélido (recarga 5-6). Tirada de salvación de Constitución: CD 12, cada criatura en un cono de 15 pies. Fallo: 18 (4d8) de daño de frío. Éxito: mitad del daño.
+
+
+============================================================
+238. LOBO
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (50 PX; bonificador de competencia +2
+Página del documento: 376
+Página impresa: 373
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 40 pies.
+
+FUE: 14 (+2); salvación +2
+DES: 15 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 3 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +5, Sigilo +4
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+Tácticas de manada. El lobo tiene ventaja en las tiradas de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y ese aliado no tiene la condición incapacitado.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante. Si el objetivo es Mediano o más pequeño, queda tumbado.
+
+
+============================================================
+239. HUARGO
+============================================================
+Grupo: Feérico
+Desafío: 1/2 (100 PX; bonificador de competencia +2
+Página del documento: 338
+Página impresa: 335
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 26 (4d10 + 4)
+Velocidad: 50 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 13 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 7 (-2); salvación -2
+SAB: 11 (+0); salvación +0
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +4
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: goblin, huargo
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante, y la siguiente tirada de ataque realizada contra el objetivo antes del comienzo del siguiente turno del huargo tiene ventaja.
+
+
+============================================================
+240. APARICIÓN
+============================================================
+Grupo: Muerto viviente
+Desafío: 5 (1,800 PX; bonificador de competencia +3
+Página del documento: 339
+Página impresa: 336
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 67 (9d8 + 27)
+Velocidad: 5 pies, vuelo 60 pies (flota).
+
+FUE: 6 (-2); salvación -2
+DES: 16 (+3); salvación +3
+CON: 16 (+3); salvación +3
+INT: 12 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 15 (+2); salvación +2
+
+Resistencias: ácido, contundente, frío, fuego, perforante, cortante
+Inmunidades: necrótico, veneno; hechizado, agotamiento, agarrado, paralizado, petrificado, envenenado, tumbado, apresado, inconsciente
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: común y otros dos idiomas
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+Movimiento incorpóreo. La aparición puede atravesar otras criaturas y objetos como si fueran terreno difícil. Si termina su turno dentro de un objeto, recibe 5 (1d10) de daño de fuerza.
+
+Sensibilidad a la luz solar. Mientras está bajo la luz del sol, la aparición tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Drenar vida. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 21 (4d8 + 3) de daño necrótico. Si el objetivo es una criatura, su máximo de puntos de golpe se reduce en una cantidad igual al daño recibido.
+
+Crear espectro. La aparición elige el cadáver de un humanoide a 10 pies o menos de ella que haya muerto hace no más de 1 minuto. El espíritu del objetivo se alza como espectro en el espacio de su cadáver o en el espacio desocupado más cercano. El espectro está bajo el control de la aparición. La aparición puede controlar un máximo de siete espectros a la vez.
+
+
+============================================================
+241. GUIVERNO
+============================================================
+Grupo: Dragón
+Desafío: 6 (2,300 PX; bonificador de competencia +3
+Página del documento: 340
+Página impresa: 337
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +0 (10)
+Puntos de golpe: 127 (15d10 + 45)
+Velocidad: 30 pies, vuelo 80 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 10 (+0); salvación +0
+CON: 16 (+3); salvación +3
+INT: 5 (-3); salvación -3
+SAB: 12 (+1); salvación +1
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +4
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 14
+Idiomas: ninguno
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El guiverno realiza un ataque de Mordisco y uno de Aguijón.
+
+Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño perforante.
+
+Aguijón. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño perforante más 24 (7d6) de daño de veneno, y el objetivo queda envenenado hasta el comienzo del siguiente turno del guiverno.
