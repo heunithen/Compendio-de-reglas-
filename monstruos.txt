@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 241 de 503 monstruos incorporados (47,9 %).
+Avance: 252 de 503 monstruos incorporados (50,1 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -8943,3 +8943,447 @@ Ataque múltiple. El guiverno realiza un ataque de Mordisco y uno de Aguijón.
 Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño perforante.
 
 Aguijón. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño perforante más 24 (7d6) de daño de veneno, y el objetivo queda envenenado hasta el comienzo del siguiente turno del guiverno.
+
+
+============================================================
+242. DRAGÓN BLANCO CRÍA
+============================================================
+Grupo: Dragón
+Desafío: 2 (450 XP PX; bonificador de competencia +2
+Página del documento: 331
+Página impresa: 328
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +2 (12)
+Puntos de golpe: 32 (5d8 + 10)
+Velocidad: 30 pies, excavar 15 pies, vuelo 60 pies, nadar 30 pies.
+
+FUE: 14 (+2); salvación +2
+DES: 10 (+0); salvación +2
+CON: 14 (+2); salvación +2
+INT: 5 (-3); salvación -3
+SAB: 10 (+0); salvación +2
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +4, Sigilo +2
+Inmunidades: frío
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: dracónico
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+Caminar sobre hielo. El dragón puede moverse y trepar por superficies heladas sin necesidad de realizar una prueba de característica. Además, el hielo y la nieve no cuentan como terreno difícil para él.
+
+ACCIONES
+Ataque múltiple. El dragón realiza dos ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño cortante más 2 (1d4) de daño de frío.
+
+Aliento gélido (recarga 5-6). Tirada de salvación de Constitución: CD 12, cada criatura en un cono de 15 pies. Fallo: 22 (5d8) de daño de frío. Éxito: mitad del daño.
+
+============================================================
+243. KOBOLD ALADO
+============================================================
+Grupo: Dragón
+Desafío: 1/4 (50 PX; bonificador de competencia +2
+Página del documento: 188
+Página impresa: 185
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +3 (13)
+Puntos de golpe: 10 (4d6 - 4)
+Velocidad: 30 pies, vuelo 30 pies.
+
+FUE: 7 (-2); salvación -2
+DES: 16 (+3); salvación +3
+CON: 9 (-1); salvación -1
+INT: 8 (-1); salvación -1
+SAB: 7 (-2); salvación -2
+CAR: 8 (-1); salvación -1
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 8
+Idiomas: común, dracónico
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+Tácticas de manada. El kobold tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y ese aliado no tiene la condición incapacitado.
+
+Sensibilidad a la luz solar. Mientras está bajo la luz del sol, el kobold tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Hoja de diente de dragón. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño perforante.
+
+Escupitajo cromático. Ataque a distancia: +5 al ataque; alcance 30 pies. Impacto: 6 (1d6 + 3) de daño de un tipo elegido por el kobold: ácido, frío, fuego, relámpago o veneno.
+
+============================================================
+244. XORN
+============================================================
+Grupo: Elemental
+Desafío: 5 (1,800 PX; bonificador de competencia +3
+Página del documento: 341
+Página impresa: 338
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +0 (10)
+Puntos de golpe: 84 (8d8 + 48)
+Velocidad: 20 pies, excavar 20 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 10 (+0); salvación +0
+CON: 22 (+6); salvación +6
+INT: 11 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +6, Sigilo +6
+Inmunidades: veneno; paralizado, petrificado, envenenado
+Sentidos: visión en la oscuridad 60 pies, sentido de las vibraciones 60 pies; Percepción pasiva 16
+Idiomas: primordial (terráneo)
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+Deslizamiento terrestre. El xorn puede excavar a través de tierra y piedra no mágicas y sin trabajar. Al hacerlo, no altera el material por el que se desplaza.
+
+Sentido del tesoro. El xorn puede localizar la posición de metales y piedras preciosas a 60 pies o menos de sí mismo.
+
+ACCIONES
+Ataque múltiple. El xorn realiza un ataque de Mordisco y tres ataques de Garra.
+
+Mordisco. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 17 (4d6 + 3) de daño perforante.
+
+Garra. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 8 (1d10 + 3) de daño cortante.
+
+ACCIONES ADICIONALES
+Carga. El xorn se mueve hasta su velocidad o su velocidad de excavación en línea recta hacia un enemigo que pueda detectar.
+
+============================================================
+245. YETI
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (700 PX; bonificador de competencia +2
+Página del documento: 342
+Página impresa: 339
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +1 (11)
+Puntos de golpe: 51 (6d10 + 18)
+Velocidad: 40 pies, trepar 40 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 13 (+1); salvación +1
+CON: 16 (+3); salvación +3
+INT: 8 (-1); salvación -1
+SAB: 12 (+1); salvación +1
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +5, Sigilo +5
+Inmunidades: frío
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: yeti
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+Temor al fuego. Si el yeti recibe daño de fuego, tiene desventaja en las tiradas de ataque y las pruebas de característica hasta el final de su siguiente turno.
+
+ACCIONES
+Ataque múltiple. El yeti puede usar Mirada gélida y realiza dos ataques, en cualquier combinación de Garra o Lanzamiento de hielo.
+
+Garra. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 7 (1d6 + 4) de daño cortante más 3 (1d6) de daño de frío.
+
+Lanzamiento de hielo. Ataque a distancia: +6 al ataque; alcance 30/120 pies. Impacto: 6 (1d4 + 4) de daño contundente más 2 (1d4) de daño de frío.
+
+Mirada gélida. Tirada de salvación de Constitución: CD 13, una criatura que el yeti pueda ver a 30 pies o menos. Fallo: 5 (2d4) de daño de frío y el objetivo queda paralizado hasta el comienzo del siguiente turno del yeti, a menos que sea inmune al daño de frío. Éxito: el objetivo es inmune a la Mirada gélida de todos los yetis (pero no de los yetis abominables) durante 1 hora.
+
+============================================================
+246. YOCHLOL
+============================================================
+Grupo: Infernal (demonio)
+Desafío: 10 (5,900 PX; bonificador de competencia +4
+Página del documento: 344
+Página impresa: 341
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +8 (18)
+Puntos de golpe: 153 (18d8 + 72)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 19 (+4); salvación +8
+CON: 18 (+4); salvación +4
+INT: 13 (+1); salvación +5
+SAB: 15 (+2); salvación +6
+CAR: 17 (+3); salvación +7
+
+Habilidades: Engaño +11, Perspicacia +6
+Resistencias: frío, fuego, relámpago
+Inmunidades: veneno; envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 12
+Idiomas: abisal, élfico, infracomún
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+
+Restauración demoníaca. Si el yochlol muere fuera del Abismo, su cuerpo se disuelve y obtiene instantáneamente un cuerpo nuevo, resucitando con todos sus puntos de golpe en el Abismo.
+
+Resistencia mágica. El yochlol tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Trepar como araña. El yochlol puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar una prueba de característica.
+
+Caminante de telarañas. El yochlol ignora las restricciones al movimiento causadas por las telarañas.
+
+ACCIONES
+Ataque múltiple. El yochlol realiza dos ataques de Látigo cáustico y puede usar Lanzamiento de conjuros para lanzar Telaraña o Dominar persona, si está disponible.
+
+Látigo cáustico. Ataque cuerpo a cuerpo o a distancia: +8 al ataque; alcance 10 pies o alcance a distancia 120 pies. Impacto: 25 (6d6 + 4) de daño de ácido.
+
+Lanzamiento de conjuros. El yochlol lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: detectar pensamientos, forma gaseosa (solo sobre sí mismo), telaraña.
+1/día: dominar persona.
+
+ACCIONES ADICIONALES
+Cambio de forma. El yochlol adopta la forma de un humanoide Mediano o una araña Mediana, o regresa a su forma verdadera. Sus estadísticas de juego son las mismas en cada forma. El equipo que lleve o transporte no se transforma.
+
+REACCIONES
+Escape tóxico. Desencadenante: el yochlol recibe el impacto de una tirada de ataque. Respuesta: reduce a la mitad el daño del ataque (redondeando hacia abajo) y se teletransporta a un espacio desocupado que pueda ver a 30 pies o menos. Tirada de salvación de Constitución: CD 15, cada criatura a 5 pies o menos del espacio de destino del yochlol. Fallo: el objetivo queda envenenado hasta el final de su siguiente turno. Mientras esté envenenado, también queda incapacitado.
+
+============================================================
+247. ABOMINACIÓN YUAN-TI
+============================================================
+Grupo: Monstruosidad
+Desafío: 7 (2,900 PX; bonificador de competencia +3
+Página del documento: 348
+Página impresa: 345
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +6 (16)
+Puntos de golpe: 127 (15d10 + 45)
+Velocidad: 40 pies, trepar 30 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 16 (+3); salvación +3
+CON: 17 (+3); salvación +3
+INT: 17 (+3); salvación +3
+SAB: 18 (+4); salvación +4
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +7, Sigilo +6
+Inmunidades: veneno; envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 17
+Idiomas: abisal, común, dracónico
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+
+Resistencia mágica. El yuan-ti tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El yuan-ti realiza dos ataques de Mordisco y puede usar Lanzamiento de conjuros para lanzar Sugestión, si está disponible.
+
+Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 11 (2d6 + 4) de daño perforante más 10 (3d6) de daño de veneno.
+
+Constricción. Tirada de salvación de Fuerza: CD 15, una criatura Grande o más pequeña a 5 pies o menos. Fallo: 28 (7d6 + 4) de daño contundente. El objetivo queda agarrado (CD 14 para escapar) y apresado hasta que termine el agarre. Éxito: solo recibe la mitad del daño.
+
+Rociada venenosa (recarga 5-6). Tirada de salvación de Constitución: CD 14, cada criatura en un cono de 30 pies. Fallo: 21 (6d6) de daño de veneno y el objetivo queda envenenado hasta el final del siguiente turno del yuan-ti. Mientras esté envenenado, queda cegado. Éxito: solo recibe la mitad del daño.
+
+Lanzamiento de conjuros (solo forma yuan-ti). El yuan-ti lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: amistad con los animales (solo serpientes).
+3/día: sugestión.
+
+ACCIONES ADICIONALES
+Cambio de forma. El yuan-ti adopta la forma de una serpiente Grande o regresa a su forma verdadera. Si muere, permanece en su forma actual. Sus estadísticas de juego son las mismas en cada forma, salvo donde se indique. El equipo que lleve o transporte no se transforma.
+
+============================================================
+248. INFILTRADOR YUAN-TI
+============================================================
+Grupo: Monstruosidad
+Desafío: 1 (200 PX; bonificador de competencia +2
+Página del documento: 345
+Página impresa: 342
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 40 (9d8)
+Velocidad: 30 pies.
+
+FUE: 11 (+0); salvación +0
+DES: 12 (+1); salvación +1
+CON: 11 (+0); salvación +0
+INT: 13 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 12 (+1); salvación +1
+
+Habilidades: Engaño +5, Percepción +4, Sigilo +3
+Inmunidades: veneno; envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: abisal, común, dracónico
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+Resistencia mágica. El yuan-ti tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El yuan-ti realiza dos ataques con Cimitarra.
+
+Cimitarra. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 4 (1d6 + 1) de daño cortante.
+
+Rayo venenoso. Ataque a distancia: +4 al ataque; alcance 120 pies. Impacto: 9 (2d6 + 2) de daño de veneno.
+
+Lanzamiento de conjuros. El yuan-ti lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 12):
+A voluntad: amistad con los animales (solo serpientes).
+2/día: sugestión.
+
+============================================================
+249. YUAN-TI CORRUPTO (TIPO 1)
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (700 PX; bonificador de competencia +2
+Página del documento: 346
+Página impresa: 343
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 66 (12d8 + 12)
+Velocidad: 30 pies, trepar 30 pies (solo en forma de serpiente).
+
+FUE: 16 (+3); salvación +3
+DES: 14 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 14 (+2); salvación +2
+SAB: 16 (+3); salvación +3
+CAR: 12 (+1); salvación +1
+
+Habilidades: Sigilo +4 (+6 en forma de serpiente)
+Inmunidades: veneno; envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: abisal, común, dracónico
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+Resistencia mágica. El yuan-ti tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El yuan-ti realiza dos ataques, en cualquier combinación de Mordisco o Rayo venenoso, y puede usar Lanzamiento de conjuros para lanzar Sugestión, si está disponible.
+
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño perforante más 7 (2d6) de daño de veneno.
+
+Rayo venenoso (solo forma yuan-ti). Ataque a distancia: +5 al ataque; alcance 120 pies. Impacto: 12 (2d8 + 3) de daño de veneno.
+
+Lanzamiento de conjuros (solo forma yuan-ti). El yuan-ti lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 13):
+A voluntad: amistad con los animales (solo serpientes).
+2/día: sugestión.
+
+ACCIONES ADICIONALES
+Cambio de forma. El yuan-ti adopta la forma de una serpiente Mediana o regresa a su forma verdadera. Si muere, permanece en su forma actual. Sus estadísticas de juego son las mismas en cada forma, salvo donde se indique. El equipo que lleve o transporte no se transforma.
+
+============================================================
+250. YUAN-TI CORRUPTO (TIPO 2)
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (700 PX; bonificador de competencia +2
+Página del documento: 346
+Página impresa: 343
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 66 (12d8 + 12)
+Velocidad: 30 pies, trepar 30 pies (solo en forma de serpiente).
+
+FUE: 16 (+3); salvación +3
+DES: 14 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 14 (+2); salvación +2
+SAB: 16 (+3); salvación +3
+CAR: 12 (+1); salvación +1
+
+Habilidades: Sigilo +4 (+6 en forma de serpiente)
+Inmunidades: veneno; envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: abisal, común, dracónico
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+Resistencia mágica. El yuan-ti tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El yuan-ti realiza dos ataques de Mordisco y puede usar Lanzamiento de conjuros para lanzar Sugestión, si está disponible.
+
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 10 pies. Impacto: 7 (1d8 + 3) de daño perforante más 7 (2d6) de daño de veneno.
+
+Lanzamiento de conjuros (solo forma yuan-ti). El yuan-ti lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 13):
+A voluntad: amistad con los animales (solo serpientes).
+2/día: sugestión.
+
+ACCIONES ADICIONALES
+Cambio de forma. El yuan-ti adopta la forma de una serpiente Mediana o regresa a su forma verdadera. Si muere, permanece en su forma actual. Sus estadísticas de juego son las mismas en cada forma, salvo donde se indique. El equipo que lleve o transporte no se transforma.
+
+============================================================
+251. YUAN-TI CORRUPTO (TIPO 3)
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (700 PX; bonificador de competencia +2
+Página del documento: 347
+Página impresa: 344
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 66 (12d8 + 12)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 14 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 14 (+2); salvación +2
+SAB: 16 (+3); salvación +3
+CAR: 12 (+1); salvación +1
+
+Habilidades: Sigilo +4 (+6 en forma de serpiente)
+Inmunidades: veneno; envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: abisal, común, dracónico
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+Resistencia mágica. El yuan-ti tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El yuan-ti realiza dos ataques de Explosión venenosa y puede usar Lanzamiento de conjuros para lanzar Sugestión, si está disponible.
+
+Explosión venenosa (solo forma yuan-ti). Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o alcance a distancia 120 pies. Impacto: 12 (2d8 + 3) de daño de veneno.
+
+Constricción. Tirada de salvación de Fuerza: CD 13, una criatura Mediana o más pequeña a 5 pies o menos. Fallo: 21 (4d8 + 3) de daño contundente. El objetivo queda agarrado (CD 13 para escapar) y apresado hasta que termine el agarre.
+
+Lanzamiento de conjuros (solo forma yuan-ti). El yuan-ti lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 13):
+A voluntad: amistad con los animales (solo serpientes).
+2/día: sugestión.
+
+ACCIONES ADICIONALES
+Cambio de forma. El yuan-ti adopta la forma de una serpiente Mediana o regresa a su forma verdadera. Si muere, permanece en su forma actual. Sus estadísticas de juego son las mismas en cada forma, salvo donde se indique. El equipo que lleve o transporte no se transforma.
+
+============================================================
+252. ZOMBI
+============================================================
+Grupo: Muerto viviente
+Desafío: 1/4 (50 PX; bonificador de competencia +2
+Página del documento: 349
+Página impresa: 346
+
+ESTADÍSTICAS
+Clase de Armadura: 8
+Iniciativa: -2 (8)
+Puntos de golpe: 15 (2d8 + 6)
+Velocidad: 20 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 6 (-2); salvación -2
+CON: 16 (+3); salvación +3
+INT: 3 (-4); salvación -4
+SAB: 6 (-2); salvación +0
+CAR: 5 (-3); salvación -3
+
+Inmunidades: veneno; agotamiento, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 8
+Idiomas: comprende común y otro idioma, pero no puede hablar
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+Fortaleza de los no muertos. Si el daño reduce al zombi a 0 puntos de golpe, realiza una tirada de salvación de Constitución (CD 5 + el daño recibido), a menos que el daño sea radiante o proceda de un golpe crítico. Si tiene éxito, en lugar de ello queda reducido a 1 punto de golpe.
+
+ACCIONES
+Golpetazo. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 5 (1d8 + 1) de daño contundente.
