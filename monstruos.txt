@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 495 de 503 monstruos incorporados (98,4 %).
+Avance: 502 de 503 monstruos incorporados (99,8 %).
 
 ===================================================
 1. AARAKOCRA AEROMANTE
@@ -18426,3 +18426,223 @@ Enjambre. El enjambre puede ocupar el espacio de otra criatura y viceversa, y pu
 
 ACCIONES
 Enjambre de manos aferradoras. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 20 (4d8 + 2) de daño necrótico, o 11 (2d8 + 2) de daño necrótico si el enjambre está maltrecho. Si el objetivo es una criatura Mediana o más pequeña, queda tumbada.
+===================================================
+496. ARTISTA
+===================================================
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 239
+Página impresa: 236
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 27 (5d8 + 5)
+Velocidad: 30 pies.
+
+FUE: 12 (+1); salvación +1
+DES: 16 (+3); salvación +5
+CON: 12 (+1); salvación +1
+INT: 13 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 16 (+3); salvación +5
+
+Habilidades: Acrobacias +5, Atletismo +3, Interpretación +7
+Equipo: espada corta
+Sentidos: Percepción pasiva 12
+Idiomas: común y otro idioma
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Espada corta. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño perforante.
+
+REACCIONES
+Esquiva asombrosa. Desencadenante: el artista recibe el impacto de una tirada de ataque. Respuesta: el artista reduce a la mitad el daño que recibe de ese ataque (redondeado hacia abajo).
+
+===================================================
+497. ENJAMBRE DE MURCIÉLAGOS
+===================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 373
+Página impresa: 370
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 11 (2d10)
+Velocidad: 5 pies, vuelo 30 pies.
+
+FUE: 5 (-3); salvación -3
+DES: 15 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 4 (-3); salvación -3
+
+Resistencias: contundente, perforante y cortante
+Inmunidades: hechizado, asustado, agarrado, paralizado, petrificado, derribado, apresado, aturdido
+Sentidos: visión ciega 60 pies; Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Enjambre. El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para que pase un murciélago Diminuto. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.
+
+ACCIONES
+Mordiscos. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (2d4) de daño perforante, o 2 (1d4) de daño perforante si el enjambre está maltrecho.
+
+===================================================
+498. ENJAMBRE DE PIRAÑAS
+===================================================
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 373
+Página impresa: 370
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 28 (8d8 - 8)
+Velocidad: 5 pies, nado 40 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 16 (+3); salvación +3
+CON: 9 (-1); salvación -1
+INT: 1 (-5); salvación -5
+SAB: 7 (-2); salvación -2
+CAR: 2 (-4); salvación -4
+
+Resistencias: contundente, perforante y cortante
+Inmunidades: hechizado, asustado, agarrado, paralizado, petrificado, derribado, apresado, aturdido
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 8
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Enjambre. El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para que pase una piraña Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.
+Respiración acuática. El enjambre solo puede respirar bajo el agua.
+
+ACCIONES
+Mordiscos. Ataque cuerpo a cuerpo: +5 al ataque (con ventaja si el objetivo no tiene todos sus puntos de golpe); alcance 5 pies. Impacto: 8 (2d4 + 3) de daño perforante, o 5 (1d4 + 3) de daño perforante si el enjambre está maltrecho.
+
+===================================================
+499. ENJAMBRE DE RATAS
+===================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 373
+Página impresa: 370
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 14 (4d8 - 4)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 9 (-1); salvación -1
+DES: 11 (+0); salvación +2
+CON: 9 (-1); salvación -1
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Resistencias: contundente, perforante y cortante
+Inmunidades: hechizado, asustado, agarrado, paralizado, petrificado, derribado, apresado, aturdido
+Sentidos: visión en la oscuridad 30 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Enjambre. El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para que pase una rata Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.
+
+ACCIONES
+Mordiscos. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 5 (2d4) de daño perforante, o 2 (1d4) de daño perforante si el enjambre está maltrecho.
+
+===================================================
+500. ENJAMBRE DE ESTIRGES
+===================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 302
+Página impresa: 299
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +3 (13)
+Puntos de golpe: 36 (8d8)
+Velocidad: 10 pies, vuelo 40 pies.
+
+FUE: 4 (-3); salvación -3
+DES: 16 (+3); salvación +3
+CON: 11 (+0); salvación +0
+INT: 2 (-4); salvación -4
+SAB: 8 (-1); salvación -1
+CAR: 6 (-2); salvación -2
+
+Resistencias: contundente, perforante y cortante
+Inmunidades: hechizado, asustado, agarrado, paralizado, petrificado, derribado, apresado, aturdido
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Enjambre. El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para que pase una criatura Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.
+
+ACCIONES
+Enjambre de probóscides. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 14 (2d10 + 3) de daño perforante, o 8 (1d10 + 3) de daño perforante si el enjambre está maltrecho. Si el objetivo es una criatura Mediana o más pequeña que se encuentra en el espacio del enjambre, queda agarrado (CD 13 para escapar). Hasta que el agarre termine, el objetivo recibe 7 (2d6) de daño necrótico al final de cada uno de sus turnos.
+
+===================================================
+501. ENJAMBRE DE SERPIENTES VENENOSAS
+===================================================
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 374
+Página impresa: 371
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +4 (14)
+Puntos de golpe: 36 (8d8)
+Velocidad: 30 pies, nado 30 pies.
+
+FUE: 8 (-1); salvación -1
+DES: 18 (+4); salvación +4
+CON: 11 (+0); salvación +0
+INT: 1 (-5); salvación -5
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Resistencias: contundente, perforante y cortante
+Inmunidades: hechizado, asustado, agarrado, paralizado, petrificado, derribado, apresado, aturdido
+Sentidos: visión ciega 10 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Enjambre. El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para que pase una serpiente Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales.
+
+ACCIONES
+Mordiscos. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 8 (1d8 + 4) de daño perforante, o 6 (1d4 + 4) de daño perforante si el enjambre está maltrecho, más 10 (3d6) de daño de veneno.
+
+===================================================
+502. SERPIENTE VENENOSA
+===================================================
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 375
+Página impresa: 372
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 5 (2d4)
+Velocidad: 30 pies, nado 30 pies.
+
+FUE: 2 (-4); salvación -4
+DES: 15 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 1 (-5); salvación -5
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Sentidos: visión ciega 10 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño perforante más 3 (1d6) de daño de veneno.
+
