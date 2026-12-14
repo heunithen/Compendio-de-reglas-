@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 396 de 503 monstruos incorporados (78,7 %).
+Avance: 402 de 503 monstruos incorporados (79,9 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -14743,3 +14743,203 @@ A voluntad: Disfrazarse, Etéreo.
 
 ACCIONES ADICIONALES
 Pesadilla (recarga 6). Tirada de salvación de Sabiduría: CD 15, una criatura que el íncubo pueda ver a 60 pies o menos. Fallo: si el objetivo tiene 20 puntos de golpe o menos, queda con la condición Inconsciente durante 1 hora, hasta que reciba daño o hasta que una criatura a 5 pies o menos use una acción para despertarlo. De lo contrario, el objetivo recibe 18 (4d8) de daño psíquico.
+
+
+============================================================
+397. DEVORADOR DE INTELECTOS
+============================================================
+Grupo: Aberración
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 182
+Página impresa: 179
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 28 (8d4 + 8)
+Velocidad: 40 pies
+
+FUE: 6 (-2); salvación -2
+DES: 14 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 14 (+2); salvación +2
+SAB: 11 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +2, Sigilo +4
+Resistencias: psíquico
+Sentidos: visión ciega 60 pies; Percepción pasiva 12
+Idiomas: entiende habla de las profundidades pero no puede hablar; telepatía 60 pies
+
+RASGOS
+Detectar inteligencia.
+
+ACCIONES
+Ataque múltiple.
+Garra.
+Devorar intelecto.
+Robar cuerpo.
+
+============================================================
+398. ACECHADOR INVISIBLE
+============================================================
+Grupo: Elemental
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 183
+Página impresa: 180
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +7 (22)
+Puntos de golpe: 97 (13d10 + 26)
+Velocidad: 50 pies, volar 50 pies (levitar)
+
+FUE: 16 (+3); salvación +3
+DES: 19 (+4); salvación +4
+CON: 14 (+2); salvación +2
+INT: 10 (+0); salvación +0
+SAB: 15 (+2); salvación +2
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +8, Sigilo +10
+Resistencias: contundente, perforante, cortante
+Inmunidades: veneno; Agotamiento, Agarrado, Paralizado, Petrificado, Envenenado, Derribado, Apresado, Inconsciente
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 18
+Idiomas: común, primordial (aurano)
+
+RASGOS
+Forma de aire. El acechador puede entrar en el espacio de un enemigo y detenerse allí. Puede moverse a través de un espacio de solo 1 pulgada de ancho sin gastar movimiento adicional para hacerlo.
+
+Invisibilidad. El acechador tiene la condición Invisible.
+
+ACCIONES
+Ataque múltiple. El acechador realiza tres ataques con su Zarpazo de viento. Puede sustituir un ataque por un uso de su Vórtice.
+
+Zarpazo de viento. Ataque cuerpo a cuerpo: +7, alcance 5 pies. Impacto: 11 (2d6 + 4) de daño de fuerza.
+
+Vórtice. Tirada de salvación de Constitución: CD 14, una criatura Grande o más pequeña en el espacio del acechador. Fallo: 7 (1d8 + 3) de daño de trueno y el objetivo tendrá la condición Agarrado (CD 13 para escapar). Hasta que el agarre termine, el objetivo no podrá lanzar conjuros con un componente verbal y recibirá 7 (2d6) de daño de trueno al principio de cada turno del acechador.
+
+============================================================
+399. CHACAL
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 367
+Página impresa: 364
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 3 (1d6)
+Velocidad: 40 pies
+
+FUE: 8 (-1); salvación -1
+DES: 15 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 3 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +5, Sigilo +4
+Sentidos: visión en la oscuridad 90 pies; Percepción pasiva 15
+Idiomas: ninguno
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +1, alcance 5 pies. Impacto: 1 (1d4 - 1) de daño perforante.
+
+============================================================
+400. ORCA
+============================================================
+Grupo: Bestia
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 367
+Página impresa: 364
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 90 (12d12 + 12)
+Velocidad: 5 pies, nadar 60 pies
+
+FUE: 19 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 3 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +3, Sigilo +4
+Sentidos: visión ciega 120 pies; Percepción pasiva 13
+Idiomas: ninguno
+
+RASGOS
+Aguantar la respiración. La orca puede aguantar la respiración durante 30 minutos.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +6, alcance 5 pies. Impacto: 21 (5d6 + 4) de daño perforante.
+
+============================================================
+401. AZOTAMENTES
+============================================================
+Grupo: Aberración
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+Página del documento: 217
+Página impresa: 214
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +4 (14)
+Puntos de golpe: 99 (18d8 + 18)
+Velocidad: 30 pies, volar 15 pies (levitar)
+
+FUE: 11 (+0); salvación +0
+DES: 12 (+1); salvación +4
+CON: 12 (+1); salvación +1
+INT: 19 (+4); salvación +7
+SAB: 17 (+3); salvación +6
+CAR: 17 (+3); salvación +6
+
+Habilidades: Conocimiento arcano +7, Perspicacia +6, Percepción +6, Sigilo +4
+Resistencias: psíquico
+Equipo: coraza
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 16
+Idiomas: habla de las profundidades, infracomún; telepatía 120 pies
+
+RASGOS
+Resistencia mágica.
+
+ACCIONES
+Tentáculos.
+Descarga mental (recarga 5–6).
+Extraer cerebro.
+Lanzamiento de conjuros.
+
+============================================================
+402. MINOTAURO DE BAFOMET
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 218
+Página impresa: 215
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +0 (10)
+Puntos de golpe: 85 (10d10 + 30)
+Velocidad: 40 pies
+
+FUE: 18 (+4); salvación +4
+DES: 11 (+0); salvación +0
+CON: 16 (+3); salvación +3
+INT: 6 (-2); salvación -2
+SAB: 16 (+3); salvación +3
+CAR: 9 (-1); salvación -1
+
+Habilidades: Percepción +7, Supervivencia +7
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 17
+Idiomas: abisal
+
+ACCIONES
+Guja abisal. Ataque cuerpo a cuerpo: +6, alcance 10 pies. Impacto: 10 (1d12 + 4) de daño cortante más 10 (3d6) de daño necrótico.
+
+Cornada (recarga 5–6). Ataque cuerpo a cuerpo: +6, alcance 5 pies. Impacto: 18 (4d6 + 4) de daño perforante. Si el objetivo es una criatura Grande o más pequeña y el minotauro recorre al menos 10 pies en línea recta hacia ella justo antes de acertarle, esta recibirá 10 (3d6) de daño perforante adicional y tendrá la condición Derribado.
