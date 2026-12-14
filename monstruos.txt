@@ -10270,3 +10270,328 @@ Saltador. La distancia de salto del gato se determina utilizando su Destreza en 
 
 ACCIONES
 Arañazo. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 1 de daño cortante.
+
+============================================================
+277. CENTAURO SOLDADO
+============================================================
+Grupo: Feérico
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 70
+Página impresa: 67
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +2 (12)
+Puntos de golpe: 45 (6d10 + 12)
+Velocidad: 50 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 14 (+2); salvación +2
+INT: 9 (-1); salvación -1
+SAB: 13 (+1); salvación +1
+CAR: 11 (+0); salvación +0
+
+Habilidades: Atletismo +6, Percepción +3
+Equipo: Coraza, arco largo, pica
+Sentidos: Percepción pasiva 13
+Idiomas: élfico, silvano
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El centauro realiza dos ataques, utilizando Pica o Arco largo en cualquier combinación.
+
+Pica. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 9 (1d10 + 4) de daño perforante.
+
+Arco largo. Ataque a distancia: +4 al ataque; alcance 150/600 pies. Impacto: 6 (1d8 + 2) de daño perforante.
+
+ACCIONES ADICIONALES
+Carga pisoteadora (recarga 5-6). El centauro se mueve hasta su velocidad sin provocar ataques de oportunidad y puede moverse a través de los espacios de criaturas Medianas o más pequeñas. Cada criatura cuyo espacio atraviese el centauro es objetivo una vez del siguiente efecto.
+Salvación de Fuerza: CD 14. Fallo: 7 (1d6 + 4) de daño contundente y el objetivo queda derribado.
+
+============================================================
+278. CENTAURO GUARDIÁN
+============================================================
+Grupo: Feérico
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+Página del documento: 70
+Página impresa: 67
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +2 (12)
+Puntos de golpe: 105 (14d10 + 28)
+Velocidad: 50 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 14 (+2); salvación +5
+INT: 9 (-1); salvación -1
+SAB: 18 (+4); salvación +7
+CAR: 11 (+0); salvación +0
+
+Habilidades: Atletismo +7, Naturaleza +5, Percepción +7
+Sentidos: Percepción pasiva 17
+Idiomas: druídico, élfico, silvano
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El centauro realiza dos ataques, utilizando Bastón del bosque o Rayo solar en cualquier combinación.
+
+Bastón del bosque. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño contundente más 14 (4d6) de daño de veneno.
+
+Rayo solar. Ataque a distancia: +7 al ataque; alcance 90 pies. Impacto: 14 (3d6 + 4) de daño radiante y el objetivo queda cegado hasta el comienzo del siguiente turno del centauro.
+
+Lanzamiento de conjuros. El centauro lanza uno de los siguientes conjuros, utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: druidismo, hablar con los animales.
+
+ACCIONES ADICIONALES
+Sendero enredante (recarga 5-6). El centauro se mueve hasta su velocidad sin provocar ataques de oportunidad. Cada criatura que esté a 5 pies o menos del centauro mientras se mueve es objetivo una vez del siguiente efecto.
+Salvación de Fuerza: CD 15. Fallo: 11 (2d6 + 4) de daño contundente y el objetivo queda apresado hasta el final de su siguiente turno.
+
+============================================================
+279. DIABLO DE LAS CADENAS
+============================================================
+Grupo: Infernal (diablo)
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 71
+Página impresa: 68
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +5 (15)
+Puntos de golpe: 85 (10d8 + 40)
+Velocidad: 30 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 15 (+2); salvación +2
+CON: 18 (+4); salvación +7
+INT: 11 (+0); salvación +0
+SAB: 12 (+1); salvación +4
+CAR: 14 (+2); salvación +2
+
+Resistencias: contundente, frío, perforante, cortante
+Inmunidades: fuego, veneno; envenenado
+Sentidos: visión en la oscuridad 120 pies (no impedida por oscuridad mágica); Percepción pasiva 11
+Idiomas: infernal; telepatía 120 pies
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+RASGOS
+Restauración diabólica. Si el diablo muere fuera de los Nueve Infiernos, su cuerpo desaparece en un humo sulfuroso y obtiene instantáneamente un cuerpo nuevo, reviviendo con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.
+
+Resistencia mágica. El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El diablo realiza dos ataques de Cadena y utiliza Invocar cadena infernal.
+
+Cadena. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, queda agarrada (CD 14 para escapar) por una de las dos cadenas y queda apresada hasta que termine el agarre.
+
+Invocar cadena infernal. El diablo conjura una cadena ardiente para atar a una criatura.
+Salvación de Destreza: CD 15, una criatura que el diablo pueda ver a 60 pies o menos. Fallo: 9 (2d4 + 4) de daño de fuego y el objetivo queda apresado hasta el final del siguiente turno del diablo, momento en que la cadena desaparece. Si el objetivo es Grande o más pequeño, el diablo lo mueve hasta 30 pies en línea recta hacia sí mismo. Éxito: la cadena desaparece.
+
+REACCIONES
+Mirada desconcertante. Desencadenante: una criatura que el diablo pueda ver comienza su turno a 30 pies o menos del diablo y puede verlo. Respuesta: salvación de Sabiduría CD 15, la criatura desencadenante. Fallo: el objetivo queda asustado hasta el final de su turno. Éxito: el objetivo es inmune a la Mirada desconcertante de este diablo durante 24 horas.
+
+============================================================
+280. CHASME
+============================================================
+Grupo: Infernal (demonio)
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 72
+Página impresa: 69
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +5 (15)
+Puntos de golpe: 78 (12d10 + 12)
+Velocidad: 20 pies, volar 60 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 15 (+2); salvación +5
+CON: 12 (+1); salvación +1
+INT: 11 (+0); salvación +0
+SAB: 14 (+2); salvación +5
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +5
+Resistencias: frío, fuego, relámpago
+Inmunidades: veneno; envenenado
+Sentidos: visión ciega 10 pies, visión en la oscuridad 120 pies; Percepción pasiva 15
+Idiomas: abisal; telepatía 120 pies
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+RASGOS
+Restauración demoníaca. Si el chasme muere fuera del Abismo, su cuerpo se disuelve en icor y obtiene instantáneamente un cuerpo nuevo, reviviendo con todos sus puntos de golpe en algún lugar del Abismo.
+
+Resistencia mágica. El chasme tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Trepar como araña. El chasme puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar una prueba de característica.
+
+ACCIONES
+Probóscide. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 16 (4d6 + 2) de daño perforante más 21 (6d6) de daño necrótico. Si el objetivo es una criatura, sus puntos de golpe máximos se reducen en una cantidad igual al daño necrótico recibido.
+
+ACCIONES ADICIONALES
+Zumbido. Salvación de Constitución: CD 12, cada criatura en un aura de 30 pies que se origine en el chasme (los demonios tienen éxito automáticamente en esta salvación). Fallo: el objetivo queda inconsciente y repite la salvación al final de cada uno de sus turnos. El objetivo tiene éxito automáticamente después de 10 minutos, si recibe daño o si una criatura a 5 pies o menos utiliza una acción para vaciar sobre él un frasco de agua bendita. Éxito: el objetivo es inmune al Zumbido de este chasme durante 24 horas.
+
+============================================================
+281. QUIMERA
+============================================================
+Grupo: Monstruosidad
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 73
+Página impresa: 70
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +0 (10)
+Puntos de golpe: 114 (12d10 + 48)
+Velocidad: 30 pies, volar 60 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 11 (+0); salvación +0
+CON: 19 (+4); salvación +4
+INT: 3 (-4); salvación -4
+SAB: 14 (+2); salvación +2
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +8
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 18
+Idiomas: entiende dracónico, pero no puede hablar
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. La quimera realiza un ataque de Cornada, uno de Mordisco y uno de Garra. Puede sustituir el ataque de Garra por el uso de Aliento de fuego, si está disponible.
+
+Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 11 (2d6 + 4) de daño perforante, o 18 (4d6 + 4) de daño perforante si la quimera tenía ventaja en la tirada de ataque.
+
+Garra. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 7 (1d6 + 4) de daño cortante.
+
+Cornada. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 10 (1d12 + 4) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, queda derribada.
+
+Aliento de fuego (recarga 5-6). Salvación de Destreza: CD 15, cada criatura en un cono de 15 pies. Fallo: 31 (7d8) de daño de fuego. Éxito: la mitad del daño.
+
+============================================================
+282. CHUUL
+============================================================
+Grupo: Aberración
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 74
+Página impresa: 71
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +0 (10)
+Puntos de golpe: 76 (9d10 + 27)
+Velocidad: 30 pies, nadar 30 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 10 (+0); salvación +0
+CON: 16 (+3); salvación +3
+INT: 5 (-3); salvación -3
+SAB: 11 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Habilidades: Percepción +4
+Inmunidades: veneno; envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: entiende habla profunda, pero no puede hablar
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El chuul puede respirar aire y agua.
+
+Sentir magia. El chuul percibe la magia a 120 pies o menos de sí mismo. Por lo demás, este rasgo funciona como el conjuro Detectar magia, pero no es mágico en sí mismo.
+
+ACCIONES
+Ataque múltiple. El chuul realiza dos ataques de Pinza y utiliza Tentáculos paralizantes.
+
+Pinza. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 9 (1d10 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, queda agarrada (CD 14 para escapar) por una de las dos pinzas.
+
+Tentáculos paralizantes. Salvación de Constitución: CD 13, una criatura agarrada por el chuul. Fallo: el objetivo queda envenenado y repite la salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente. Mientras esté envenenado, el objetivo también queda paralizado.
+
+============================================================
+283. GÓLEM DE ARCILLA
+============================================================
+Grupo: Autómata
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Página del documento: 75
+Página impresa: 72
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +3 (13)
+Puntos de golpe: 123 (13d10 + 52)
+Velocidad: 30 pies.
+
+FUE: 20 (+5); salvación +5
+DES: 9 (-1); salvación -1
+CON: 18 (+4); salvación +4
+INT: 3 (-4); salvación -4
+SAB: 8 (-1); salvación -1
+CAR: 1 (-5); salvación -5
+
+Resistencias: contundente, perforante, cortante
+Inmunidades: ácido, veneno, psíquico; hechizado, agotamiento, asustado, paralizado, petrificado, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: común y otro idioma
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+
+RASGOS
+Absorción de ácido. Siempre que el gólem sea sometido a daño de ácido, no recibe daño y, en su lugar, recupera una cantidad de puntos de golpe igual al daño de ácido infligido.
+
+Frenesí. Siempre que el gólem comience su turno maltrecho, tira 1d6. Con un 6, el gólem entra en frenesí. En cada uno de sus turnos mientras esté en frenesí, ataca a la criatura más cercana que pueda ver. Si ninguna criatura está lo bastante cerca como para que pueda moverse y atacarla, ataca un objeto. Una vez que entra en frenesí, continúa así hasta que es destruido o deja de estar maltrecho.
+
+Forma inmutable. El gólem no puede cambiar de forma.
+
+Resistencia mágica. El gólem tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El gólem realiza dos ataques de Golpe, o realiza tres ataques de Golpe si ha utilizado Acelerar este turno.
+
+Golpe. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 10 (1d10 + 5) de daño contundente más 6 (1d12) de daño de ácido, y los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño de ácido recibido.
+
+ACCIONES ADICIONALES
+Acelerar (recarga 5-6). El gólem realiza las acciones de Correr y Destrabarse.
+
+============================================================
+284. MANTO
+============================================================
+Grupo: Aberración
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 76
+Página impresa: 73
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +5 (15)
+Puntos de golpe: 91 (14d10 + 14)
+Velocidad: 10 pies, volar 40 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 15 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 13 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 7 (-2); salvación -2
+
+Habilidades: Sigilo +5
+Inmunidades: asustado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 12
+Idiomas: habla profunda, infracomún
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+RASGOS
+Sensibilidad a la luz. Mientras esté bajo luz brillante, el manto tiene desventaja en las tiradas de ataque.
+
+ACCIONES
+Ataque múltiple. El manto realiza un ataque de Adherirse y dos ataques de Cola.
+
+Adherirse. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 13 (3d6 + 3) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, el manto se adhiere a ella. Mientras el manto esté adherido, el objetivo queda cegado y el manto no puede realizar ataques de Adherirse contra otros objetivos. Además, el manto recibe la mitad del daño que le inflijan (redondeado hacia abajo) y el objetivo recibe esa misma cantidad de daño.
+El manto puede desprenderse gastando 5 pies de movimiento. El objetivo o una criatura a 5 pies o menos de él puede utilizar una acción para intentar desprender al manto, si tiene éxito en una prueba de Fuerza (Atletismo) CD 14.
+
+Cola. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 8 (1d10 + 3) de daño cortante.
+
+ACCIONES ADICIONALES
+Fantasmas (recarga tras un descanso corto o largo). El manto lanza el conjuro Imagen múltiple, sin necesitar componentes de conjuro y utilizando Sabiduría como característica para lanzar conjuros. El conjuro termina antes si el manto comienza o termina su turno bajo luz brillante.
+
+Gemido. Salvación de Sabiduría: CD 13, cada criatura en un aura de 60 pies que se origine en el manto. Fallo: el objetivo queda asustado hasta el final del siguiente turno del manto. Éxito: el objetivo es inmune al Gemido de este manto durante las siguientes 24 horas.
