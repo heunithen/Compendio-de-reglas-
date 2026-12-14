@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 465 de 503 monstruos incorporados (92,4 %).
+Avance: 471 de 503 monstruos incorporados (93,6 %).
 
 ===================================================
 1. AARAKOCRA AEROMANTE
@@ -17291,3 +17291,202 @@ Desafío: 1/4 (50 PX; bonificador de competencia +2)
 
 ACCIONES
 Mordisco. Ataque cuerpo a cuerpo: +5 al ataque, alcance 5 pies. Impacto: 6 (1d6 + 3) de daño perforante.
+
+===================================================
+466. CABALLO DE TIRO
+===================================================
+Desafío: 1/4 (PX 50; bonificador de competencia +2)
+Página del documento: 355
+Página impresa: 352
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 15 (2d10 + 4)
+Velocidad: 40 pies
+
+FUE: 18 (+4); salvación +4
+DES: 10 (+0); salvación +0
+CON: 15 (+2); salvación +2
+INT: 2 (-4); salvación -4
+SAB: 11 (+0); salvación +0
+CAR: 7 (-2); salvación -2
+
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Cascos. Ataque cuerpo a cuerpo: +6 al ataque, alcance 5 pies. Impacto: 6 (1d4 + 4) de daño contundente.
+
+===================================================
+467. MEPHIT DE POLVO
+===================================================
+Desafío: 1/2 (PX 100; bonificador de competencia +2)
+Página del documento: 209
+Página impresa: 206
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 17 (5d6)
+Velocidad: 30 pies, vuelo 30 pies
+
+FUE: 5 (-3); salvación -3
+DES: 14 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 9 (-1); salvación -1
+SAB: 11 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +2, Sigilo +4
+Vulnerabilidades: fuego
+Inmunidades: veneno; agotamiento y envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: primordial (aurano, terrano)
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Explosión al morir. El mephit explota cuando muere. Tirada de salvación de Destreza: CD 10, cada criatura en un radio de 5 pies originado en el mephit. Fallo: 5 (2d4) de daño contundente. Éxito: la mitad del daño.
+
+ACCIONES
+Garras. Ataque cuerpo a cuerpo: +4 al ataque, alcance 5 pies. Impacto: 4 (1d4 + 2) de daño cortante.
+
+Aliento cegador (recarga 6). Tirada de salvación de Destreza: CD 10, cada criatura en un cono de 15 pies. Fallo: el objetivo queda cegado hasta el final del siguiente turno del mephit.
+
+Sueño (1/día). El mephit lanza el conjuro Sueño, sin componentes y usando Carisma como característica para lanzar conjuros (CD de salvación 10).
+
+===================================================
+468. PICO DE HACHA GIGANTE
+===================================================
+Desafío: 5 (PX 1,800; bonificador de competencia +3)
+Página del documento: 27
+Página impresa: 24
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +5 (15)
+Puntos de golpe: 84 (8d12 + 32)
+Velocidad: 50 pies
+
+FUE: 21 (+5); salvación +5
+DES: 14 (+2); salvación +2
+CON: 19 (+4); salvación +4
+INT: 3 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 5 (-3); salvación -3
+
+Habilidades: Percepción +4
+Sentidos: Percepción pasiva 14
+Idiomas: ninguno
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El pico de hacha realiza un ataque de Pico afilado y un ataque de Garras.
+
+Pico afilado. Ataque cuerpo a cuerpo: +8 al ataque, alcance 10 pies. Impacto: 18 (2d12 + 5) de daño cortante, y una criatura situada a 5 pies del objetivo (a elección del pico de hacha) recibe 6 (1d12) de daño cortante.
+
+Garras. Ataque cuerpo a cuerpo: +8 al ataque, alcance 5 pies. Impacto: 14 (2d8 + 5) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
+
+===================================================
+469. RANA GIGANTE
+===================================================
+Desafío: 1/4 (PX 50; bonificador de competencia +2)
+Página del documento: 360
+Página impresa: 357
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 18 (4d8)
+Velocidad: 30 pies, nadar 30 pies
+
+FUE: 12 (+1); salvación +1
+DES: 13 (+1); salvación +1
+CON: 11 (+0); salvación +0
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Habilidades: Percepción +2, Sigilo +4
+Sentidos: visión en la oscuridad 30 pies; Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. La rana puede respirar aire y agua.
+
+Salto en pie. El salto largo de la rana alcanza hasta 20 pies y su salto alto hasta 10 pies, con o sin carrera.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +3 al ataque, alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, queda apresada (CD 11 para escapar).
+
+Tragar. La rana se traga a un objetivo Pequeño o más pequeño al que tenga apresado. Mientras está tragado, el objetivo deja de estar apresado, pero queda cegado y restringido, y tiene cobertura total contra ataques y otros efectos procedentes del exterior de la rana. Mientras traga al objetivo, la rana no puede usar Mordisco. Si la rana muere, el objetivo tragado deja de estar restringido y puede escapar del cadáver usando 5 pies de movimiento, saliendo derribado. Al final del siguiente turno de la rana, el objetivo tragado recibe 5 (2d4) de daño de ácido. Si ese daño no lo mata, la rana lo expulsa y el objetivo sale derribado.
+
+===================================================
+470. CABALLITO DE MAR GIGANTE
+===================================================
+Desafío: 1/2 (PX 100; bonificador de competencia +2)
+Página del documento: 362
+Página impresa: 359
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +1 (11)
+Puntos de golpe: 16 (3d10)
+Velocidad: 5 pies, nadar 40 pies
+
+FUE: 15 (+2); salvación +2
+DES: 12 (+1); salvación +1
+CON: 11 (+0); salvación +0
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 5 (-3); salvación -3
+
+Sentidos: Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Respiración acuática. El caballito de mar solo puede respirar bajo el agua.
+
+ACCIONES
+Embestida. Ataque cuerpo a cuerpo: +4 al ataque, alcance 5 pies. Impacto: 9 (2d6 + 2) de daño contundente, o 11 (2d8 + 2) de daño contundente si el caballito de mar se movió al menos 20 pies en línea recta hacia el objetivo inmediatamente antes del impacto.
+
+ACCIONES ADICIONALES
+Impulso de burbuja. Mientras está bajo el agua, el caballito de mar se mueve hasta la mitad de su velocidad de nado sin provocar ataques de oportunidad.
+
+===================================================
+471. ARAÑA GIGANTE
+===================================================
+Desafío: 1 (PX 200; bonificador de competencia +2)
+Página del documento: 362
+Página impresa: 359
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +3 (13)
+Puntos de golpe: 26 (4d10 + 4)
+Velocidad: 30 pies, trepar 30 pies
+
+FUE: 14 (+2); salvación +2
+DES: 16 (+3); salvación +3
+CON: 12 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 11 (+0); salvación +0
+CAR: 4 (-3); salvación -3
+
+Habilidades: Percepción +4, Sigilo +7
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Trepar como araña. La araña puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar una prueba de característica.
+
+Caminante de telarañas. La araña ignora las restricciones de movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura en contacto con la misma telaraña.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque, alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante más 7 (2d6) de daño de veneno.
+
+Telaraña (recarga 5–6). Tirada de salvación de Destreza: CD 13, una criatura que la araña pueda ver a 60 pies o menos. Fallo: el objetivo queda restringido hasta que se destruya la telaraña (CA 10; PG 5; vulnerabilidad al daño de fuego; inmunidad al daño de veneno y psíquico).
