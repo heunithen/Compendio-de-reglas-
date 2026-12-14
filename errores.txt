@@ -2072,3 +2072,10 @@ Limitaciones
 - La auditoría semántica debe continuar por bloques, empezando por las 23 fichas de Armas y las entradas de reglas generales/combate, comparando cada texto con su fuente.
 
 Estado: primera pasada automática completada. No se alteraron datos del catálogo.
+
+
+[ACLARACIÓN DE CONTEO — AUDITORÍA AUTOMÁTICA 14-12-2026]
+- La búsqueda por frase de referencia encontró 27 fichas de la categoría Armas, pero no todas son fichas incompletas.
+- 23 fichas de armas mágicas comparten exactamente la descripción genérica, sin sus propiedades específicas en rules.json. Son las 23 enumeradas en el hallazgo anterior.
+- Las otras cuatro son armas normales (Guja, Hacha de guerra, Lucero del alba y Maza a dos manos). También contienen la frase de referencia, pero después sí incluyen daño, propiedades y maestría; no se consideran parte del grupo de 23 descripciones idénticas ni se marcan como incompletas por este motivo.
+- Las 27 fichas tienen un registro homónimo en data/items.json. Esto confirma que existe una ficha paralela, pero no sustituye el cotejo de sus textos.
