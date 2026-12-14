@@ -9389,7 +9389,7 @@ ACCIONES
 Golpetazo. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 5 (1d8 + 1) de daño contundente.
 
 ============================================================
-253. DIABLO ESPINOSO
+253. DIABLO PUNZANTE
 ============================================================
 Grupo: Infernal (diablo)
 Desafío: 5 (1.800 PX; bonificador de competencia +3)
@@ -9704,3 +9704,359 @@ Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 
 
 ACCIONES ADICIONALES
 Teletransporte (recarga 4-6). El perro se teletransporta hasta 40 pies a un espacio desocupado que pueda ver.
+
+============================================================
+261. HALCÓN SANGRIENTO
+============================================================
+Grupo: Bestia
+Desafío: 1/8 (25 PX; bonificador de competencia +2
+Página del documento: 353
+Página impresa: 350
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 7 (2d6)
+Velocidad: 10 pies, volar 60 pies.
+
+FUE: 6 (-2); salvación -2
+DES: 14 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 3 (-4); salvación -4
+SAB: 14 (+2); salvación +2
+CAR: 5 (-3); salvación -3
+
+Habilidades: Percepción +6
+Sentidos: Percepción pasiva 16
+Idiomas: ninguno
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+RASGOS
+Tácticas de manada. El halcón tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de ella y ese aliado no está incapacitado.
+
+ACCIONES
+Pico. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño perforante, o 6 (1d8 + 2) de daño perforante si el objetivo está maltrecho.
+
+============================================================
+262. DRAGÓN AZUL CRÍA
+============================================================
+Grupo: Dragón
+Desafío: 3 (700 PX; bonificador de competencia +2
+Página del documento: 51
+Página impresa: 48
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +2 (12)
+Puntos de golpe: 65 (10d8 + 20)
+Velocidad: 30 pies, excavar 15 pies, volar 60 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 10 (+0); salvación +2
+CON: 15 (+2); salvación +2
+INT: 12 (+1); salvación +1
+SAB: 11 (+0); salvación +2
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +4, Sigilo +2
+Inmunidades: relámpago
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: dracónico
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El dragón realiza dos ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 8 (1d10 + 3) de daño cortante más 3 (1d6) de daño de relámpago.
+
+Aliento de relámpago (recarga 5-6). Salvación de Destreza: CD 12, cada criatura en una Línea de 30 pies de largo y 5 pies de ancho. Fallo: 21 (6d6) de daño de relámpago. Éxito: la mitad del daño.
+
+============================================================
+263. SLAAD AZUL
+============================================================
+Grupo: Aberración
+Desafío: 7 (2,900 PX; bonificador de competencia +3
+Página del documento: 288
+Página impresa: 285
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 133 (14d10 + 56)
+Velocidad: 30 pies.
+
+FUE: 20 (+5); salvación +5
+DES: 15 (+2); salvación +2
+CON: 18 (+4); salvación +4
+INT: 7 (-2); salvación -2
+SAB: 7 (-2); salvación -2
+CAR: 9 (-1); salvación -1
+
+Habilidades: Percepción +1
+Resistencias: ácido, frío, fuego, relámpago, trueno
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: slaad; telepatía 60 pies
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+
+RASGOS
+Resistencia mágica. El slaad tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Regeneración. El slaad recupera 10 puntos de golpe al comienzo de cada uno de sus turnos si tiene al menos 1 punto de golpe.
+
+ACCIONES
+Ataque múltiple. El slaad realiza tres ataques de Garra mutadora.
+
+Garra mutadora. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 12 (2d6 + 5) de daño cortante más 3 (1d6) de daño de veneno. Si el objetivo es un Humanoide que no esté maldito por un slaad, queda sometido al siguiente efecto. Salvación de Constitución: CD 15. Fallo: el objetivo queda maldito. El objetivo maldito no puede recuperar puntos de golpe y su máximo de puntos de golpe disminuye en 10 (3d6) cada 24 horas; esta reducción no se revierte al terminar un descanso largo. Si la maldición reduce el máximo de puntos de golpe del objetivo a 0, la maldición termina y, en lugar de morir, el objetivo se transforma instantáneamente en un slaad rojo o, si puede lanzar conjuros de nivel 3 o superior, en un slaad verde. Solo un conjuro de Deseo puede revertir esta transformación.
+
+============================================================
+264. JABALÍ
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (50 PX; bonificador de competencia +2
+Página del documento: 353
+Página impresa: 350
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +0 (10)
+Puntos de golpe: 13 (2d8 + 4)
+Velocidad: 40 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 11 (+0); salvación +0
+CON: 14 (+2); salvación +2
+INT: 2 (-4); salvación -4
+SAB: 9 (-1); salvación -1
+CAR: 5 (-3); salvación -3
+
+Sentidos: Percepción pasiva 9
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Furia maltrecha. Mientras esté maltrecho, el jabalí tiene ventaja en las tiradas de ataque.
+
+ACCIONES
+Cornada. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 4 (1d6 + 1) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña y el jabalí se ha movido 20 pies o más en línea recta hacia ella inmediatamente antes del impacto, el objetivo recibe 3 (1d6) de daño perforante adicional y queda derribado.
+
+============================================================
+265. DIABLO ÓSEO
+============================================================
+Grupo: Infernal (diablo)
+Desafío: 9 (5,000 PX; bonificador de competencia +4
+Página del documento: 55
+Página impresa: 52
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +7 (17)
+Puntos de golpe: 161 (17d10 + 68)
+Velocidad: 40 pies, volar 40 pies.
+
+FUE: 18 (+4); salvación +8
+DES: 16 (+3); salvación +3
+CON: 18 (+4); salvación +4
+INT: 13 (+1); salvación +5
+SAB: 14 (+2); salvación +6
+CAR: 16 (+3); salvación +7
+
+Habilidades: Engaño +7, Perspicacia +6
+Resistencias: frío
+Inmunidades: fuego, veneno; envenenado
+Sentidos: visión en la oscuridad 120 pies (no obstaculizada por oscuridad mágica); Percepción pasiva 12
+Idiomas: infernal; telepatía 120 pies
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+
+RASGOS
+Restauración diabólica. Si el diablo muere fuera de los Nueve Infiernos, su cuerpo desaparece en un humo sulfuroso y obtiene instantáneamente un cuerpo nuevo, reviviendo con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.
+
+Resistencia mágica. El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El diablo realiza dos ataques de Garra y un ataque de Aguijón infernal.
+
+Garra. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 13 (2d8 + 4) de daño cortante.
+
+Aguijón infernal. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 15 (2d10 + 4) de daño perforante más 18 (4d8) de daño de veneno, y el objetivo queda envenenado hasta el comienzo del siguiente turno del diablo. Mientras esté envenenado, el objetivo no puede recuperar puntos de golpe.
+
+============================================================
+266. NAGA ÓSEA
+============================================================
+Grupo: Muerto viviente
+Desafío: 4 (1,100 PX; bonificador de competencia +2
+Página del documento: 56
+Página impresa: 53
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +3 (13)
+Puntos de golpe: 65 (10d10 + 10)
+Velocidad: 40 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 16 (+3); salvación +3
+CON: 12 (+1); salvación +1
+INT: 16 (+3); salvación +3
+SAB: 15 (+2); salvación +2
+CAR: 15 (+2); salvación +2
+
+Inmunidades: veneno; hechizado, agotamiento, paralizado, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: común y otro idioma
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. La naga realiza dos ataques de Mordisco. Puede sustituir cualquier ataque por el uso de Mirada serpentina.
+
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 10 pies. Impacto: 10 (2d6 + 3) de daño perforante más 7 (2d6) de daño necrótico.
+
+Mirada serpentina. Salvación de Sabiduría: CD 13, una criatura que la naga pueda ver a 60 pies o menos. Fallo: 13 (3d6 + 3) de daño psíquico y el objetivo queda hechizado hasta el comienzo del siguiente turno de la naga.
+
+Lanzamiento de conjuros. La naga lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 13):
+A voluntad: mano de mago, taumaturgia.
+1/día cada uno: orden imperiosa, detectar pensamientos, relámpago.
+
+============================================================
+267. DRAGÓN DE LATÓN CRÍA
+============================================================
+Grupo: Dragón
+Desafío: 1 (200 PX; bonificador de competencia +2
+Página del documento: 57
+Página impresa: 54
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 22 (4d8 + 4)
+Velocidad: 30 pies, excavar 15 pies, volar 60 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 10 (+0); salvación +2
+CON: 13 (+1); salvación +1
+INT: 10 (+0); salvación +0
+SAB: 11 (+0); salvación +2
+CAR: 13 (+1); salvación +1
+
+Habilidades: Percepción +4, Sigilo +2
+Inmunidades: fuego
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: dracónico
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+ACCIONES
+Desgarrar. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (1d10 + 2) de daño cortante.
+
+Aliento de fuego (recarga 5-6). Salvación de Destreza: CD 11, cada criatura en una Línea de 20 pies de largo y 5 pies de ancho. Fallo: 14 (4d6) de daño de fuego. Éxito: la mitad del daño.
+
+Aliento de sueño. Salvación de Constitución: CD 11, cada criatura en un Cono de 15 pies. Fallo: el objetivo queda incapacitado hasta el final de su siguiente turno, momento en el que repite la salvación. Segundo fallo: el objetivo queda inconsciente durante 1 minuto. Este efecto termina para el objetivo si recibe daño o si una criatura a 5 pies o menos utiliza una acción para despertarlo.
+
+============================================================
+268. GORGONA DE LATÓN
+============================================================
+Grupo: Autómata
+Desafío: 9 (5,000 PX; bonificador de competencia +4
+Página del documento: 152
+Página impresa: 149
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +2 (12)
+Puntos de golpe: 161 (17d10 + 68)
+Velocidad: 40 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 19 (+4); salvación +4
+INT: 2 (-4); salvación -4
+SAB: 14 (+2); salvación +2
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +10
+Inmunidades: fuego; agotamiento, petrificado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 20
+Idiomas: ninguno
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+
+RASGOS
+Aura de llamas. Al final de cada uno de sus turnos, cada criatura en un área de 5 pies que se extiende desde la gorgona recibe 13 (3d8) de daño de fuego.
+
+Iluminación. La gorgona emite luz brillante en un radio de 10 pies y luz tenue otros 10 pies más allá.
+
+ACCIONES
+Ataque múltiple. La gorgona realiza dos ataques de Cornada.
+
+Cornada. Ataque cuerpo a cuerpo: +8 al ataque; alcance 5 pies. Impacto: 11 (2d6 + 4) de daño perforante más 10 (3d6) de daño de fuego.
+
+Carga fundente (recarga 5-6). La gorgona se mueve hasta su velocidad sin provocar ataques de oportunidad y puede atravesar los espacios de criaturas Medianas o más pequeñas. Cada vez que entra por primera vez en el espacio de una criatura durante este movimiento, el objetivo queda sometido al siguiente efecto. Salvación de Destreza: CD 16. Fallo: 13 (2d8 + 4) de daño perforante más 13 (3d8) de daño de fuego, y el objetivo es atraído al espacio de la gorgona y queda agarrado (CD 14 para escapar); si la gorgona ya tiene una criatura agarrada, el objetivo queda derribado en su lugar. Mientras dure el agarre, el objetivo también queda apresado. Cuando la gorgona se mueve, la criatura agarrada se mueve con ella sin gastar movimiento adicional.
+
+============================================================
+269. DRAGÓN DE BRONCE CRÍA
+============================================================
+Grupo: Dragón
+Desafío: 2 (450 PX; bonificador de competencia +2
+Página del documento: 61
+Página impresa: 58
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 39 (6d8 + 12)
+Velocidad: 30 pies, volar 60 pies, nadar 30 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 10 (+0); salvación +2
+CON: 15 (+2); salvación +2
+INT: 12 (+1); salvación +1
+SAB: 11 (+0); salvación +2
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +4, Sigilo +2
+Inmunidades: relámpago
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: dracónico
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El dragón puede respirar aire y agua.
+
+ACCIONES
+Ataque múltiple. El dragón realiza dos ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 8 (1d10 + 3) de daño cortante.
+
+Aliento de relámpago (recarga 5-6). Salvación de Destreza: CD 12, cada criatura en una Línea de 40 pies de largo y 5 pies de ancho. Fallo: 16 (3d10) de daño de relámpago. Éxito: la mitad del daño.
+
+Aliento de repulsión. Salvación de Fuerza: CD 12, cada criatura en un Cono de 30 pies. Fallo: el objetivo es empujado hasta 30 pies en línea recta alejándose del dragón y queda derribado.
+
+============================================================
+270. OSO PARDO
+============================================================
+Grupo: Bestia
+Desafío: 1 (200 PX; bonificador de competencia +2
+Página del documento: 353
+Página impresa: 350
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 22 (3d10 + 6)
+Velocidad: 40 pies, trepar 30 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 12 (+1); salvación +1
+CON: 15 (+2); salvación +2
+INT: 2 (-4); salvación -4
+SAB: 13 (+1); salvación +1
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +3
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El oso realiza un ataque de Mordisco y uno de Garra.
+
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante.
+
+Garra. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
