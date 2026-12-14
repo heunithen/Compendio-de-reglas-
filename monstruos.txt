@@ -13453,3 +13453,238 @@ Arco corto. Ataque a distancia: +4, alcance 80/320 pies. Impacto: 5 (1d6 + 2) de
 
 ACCIONES ADICIONALES
 Escape ágil. El goblin realiza la acción Destrabarse o Esconderse.
+
+============================================================
+361. GÓLEM DE HIERRO
+============================================================
+Grupo: —
+Desafío: 16 (15.000 PX; bonificador de competencia +5)
+Página del documento: 184
+Página impresa: 181
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +9 (19)
+Puntos de golpe: 252 (24d10 + 120)
+Velocidad: 30 pies
+
+FUE: 24 (+7); salvación +7
+DES: 9 (-1); salvación -1
+CON: 20 (+5); salvación +5
+INT: 3 (-4); salvación -4
+SAB: 11 (+0); salvación +0
+CAR: 1 (-5); salvación -5
+
+Inmunidades: fuego, veneno, psíquico; hechizado, agotamiento, asustado, paralizado, petrificado, envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 10
+Idiomas: entiende común y otros dos idiomas, pero no puede hablar.
+
+RASGOS
+Absorción de fuego. Siempre que el gólem recibe daño de fuego, recupera una cantidad de puntos de golpe igual al daño de fuego recibido.
+
+Forma inmutable. El gólem no puede cambiar de forma.
+
+Resistencia mágica. El gólem tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El gólem realiza dos ataques, utilizando Brazo cuchilla o Rayo ardiente en cualquier combinación.
+
+Brazo cuchilla. Ataque cuerpo a cuerpo: +12, alcance 10 pies. Impacto: 20 (3d8 + 7) de daño cortante más 10 (3d6) de daño de fuego.
+
+Rayo ardiente. Ataque a distancia: +10, alcance 120 pies. Impacto: 36 (8d8) de daño de fuego.
+
+Aliento venenoso (recarga 6). Tirada de salvación de Constitución: CD 18, cada criatura en un cono de 60 pies. Fallo: 55 (10d10) de daño de veneno. Éxito: la mitad del daño.
+
+============================================================
+362. GÓLEM DE PIEDRA
+============================================================
+Grupo: —
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 304
+Página impresa: 301
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +3 (13)
+Puntos de golpe: 220 (21d10 + 105)
+Velocidad: 30 pies
+
+FUE: 22 (+6); salvación +6
+DES: 9 (-1); salvación -1
+CON: 20 (+5); salvación +5
+INT: 3 (-4); salvación -4
+SAB: 11 (+0); salvación +0
+CAR: 1 (-5); salvación -5
+
+Inmunidades: veneno, psíquico; hechizado, agotamiento, asustado, paralizado, petrificado, envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 10
+Idiomas: entiende común y otros dos idiomas, pero no puede hablar.
+
+RASGOS
+Forma inmutable. El gólem no puede cambiar de forma.
+
+Resistencia mágica. El gólem tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El gólem realiza dos ataques, utilizando Golpetazo o Proyectil de fuerza en cualquier combinación.
+
+Golpetazo. Ataque cuerpo a cuerpo: +10, alcance 5 pies. Impacto: 15 (2d8 + 6) de daño contundente más 9 (2d8) de daño de fuerza.
+
+Proyectil de fuerza. Ataque a distancia: +9, alcance 120 pies. Impacto: 22 (4d10) de daño de fuerza.
+
+ACCIONES ADICIONALES
+Ralentizar (recarga 5-6). El gólem lanza el conjuro ralentizar, sin componentes de conjuro y utilizando Constitución como aptitud mágica (CD de salvación de conjuro 17).
+
+============================================================
+363. GORGON
+============================================================
+Grupo: —
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 151
+Página impresa: 148
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +0 (10)
+Puntos de golpe: 114 (12d10 + 48)
+Velocidad: 40 pies
+
+FUE: 20 (+5); salvación +5
+DES: 11 (+0); salvación +0
+CON: 18 (+4); salvación +4
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +7
+Inmunidades: agotamiento, petrificado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 17
+Idiomas: ninguno
+
+ACCIONES
+Cornada. Ataque cuerpo a cuerpo: +8, alcance 5 pies. Impacto: 18 (2d12 + 5) de daño perforante. Si el objetivo es una criatura Grande o más pequeña y el gorgon se movió 20 pies o más en línea recta hacia él inmediatamente antes del impacto, el objetivo tiene la condición Derribado.
+
+Aliento petrificador (recarga 5-6). Tirada de salvación de Constitución: CD 15, cada criatura en un cono de 30 pies.
+Primer fallo: el objetivo tiene la condición Restringido y repite la tirada de salvación al final de su siguiente turno si todavía está Restringido. El efecto termina si tiene éxito.
+Segundo fallo: el objetivo tiene la condición Petrificado en lugar de la condición Restringido.
+
+ACCIONES ADICIONALES
+Pisotear. Tirada de salvación de Destreza: CD 16, una criatura a 5 pies que tenga la condición Derribado. Fallo: 16 (2d10 + 5) de daño contundente. Éxito: la mitad del daño.
+
+============================================================
+364. GORGON DE LATÓN
+============================================================
+Grupo: —
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Página del documento: 152
+Página impresa: 149
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +2 (12)
+Puntos de golpe: 161 (17d10 + 68)
+Velocidad: 40 pies
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 19 (+4); salvación +4
+INT: 2 (-4); salvación -4
+SAB: 14 (+2); salvación +2
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +10
+Inmunidades: fuego; agotamiento, petrificado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 20
+Idiomas: ninguno
+
+RASGOS
+Aura de llamas. Al final de cada uno de los turnos del gorgon, cada criatura en una emanación de 5 pies originada en él recibe 13 (3d8) de daño de fuego.
+
+Iluminación. El gorgon emite luz brillante en un radio de 10 pies y luz tenue en 10 pies adicionales.
+
+ACCIONES
+Ataque múltiple. El gorgon realiza dos ataques de Cornada.
+
+Cornada. Ataque cuerpo a cuerpo: +8, alcance 5 pies. Impacto: 11 (2d6 + 4) de daño perforante más 10 (3d6) de daño de fuego.
+
+Carga fundente (recarga 5-6). El gorgon se mueve hasta su velocidad sin provocar ataques de oportunidad y puede moverse a través de los espacios de criaturas Medianas o más pequeñas. Cada vez que el gorgon entra en el espacio de una criatura por primera vez durante este movimiento, el objetivo se ve sometido al siguiente efecto. Tirada de salvación de Destreza: CD 16. Fallo: 13 (2d8 + 4) de daño perforante más 13 (3d8) de daño de fuego, y el objetivo es atraído al espacio del gorgon y tiene la condición Agarrado (CD de escape 14); si el gorgon ya tiene a una criatura Agarrada, el objetivo tiene la condición Derribado en su lugar. Mientras dure el agarre, el objetivo tiene la condición Restringido. Cuando el gorgon se mueve, el objetivo Agarrado se mueve con él, sin coste de movimiento adicional.
+
+============================================================
+365. GORISTRO
+============================================================
+Grupo: —
+Desafío: 17 (18.000 PX; bonificador de competencia +6)
+Página del documento: 153
+Página impresa: 150
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +6 (16)
+Puntos de golpe: 310 (23d12 + 161)
+Velocidad: 50 pies
+
+FUE: 25 (+7); salvación +13
+DES: 11 (+0); salvación +6
+CON: 25 (+7); salvación +13
+INT: 6 (-2); salvación -2
+SAB: 13 (+1); salvación +7
+CAR: 14 (+2); salvación +2
+
+Habilidades: Percepción +7, Supervivencia +7
+Resistencias: frío, fuego, relámpago
+Inmunidades: veneno; envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 17
+Idiomas: abisal
+
+RASGOS
+Restauración demoníaca. Si el goristro muere fuera del Abismo, su cuerpo se disuelve en icor y obtiene un cuerpo nuevo al instante, reviviendo con todos sus puntos de golpe en algún lugar del Abismo.
+
+Resistencia mágica. El goristro tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Monstruo de asedio. El goristro inflige el doble de daño a objetos y estructuras.
+
+ACCIONES
+Ataque múltiple. El goristro realiza un ataque de Cornada brutal y dos ataques de Golpetazo.
+
+Cornada brutal. Ataque cuerpo a cuerpo: +13, alcance 10 pies. Impacto: 40 (6d10 + 7) de daño perforante. Si el objetivo es una criatura Enorme o más pequeña, es empujado hasta 20 pies en línea recta alejándose del goristro y tiene la condición Derribado.
+
+Golpetazo. Ataque cuerpo a cuerpo: +13, alcance 10 pies. Impacto: 29 (4d10 + 7) de daño contundente.
+
+ACCIONES ADICIONALES
+Carga. El goristro se mueve hasta la mitad de su velocidad en línea recta hacia un enemigo que pueda ver.
+
+============================================================
+366. GRELL
+============================================================
+Grupo: —
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 160
+Página impresa: 157
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +6 (16)
+Puntos de golpe: 55 (10d8 + 10)
+Velocidad: 10 pies, vuelo 30 pies (vuelo estacionario)
+
+FUE: 15 (+2); salvación +2
+DES: 14 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 12 (+1); salvación +1
+SAB: 11 (+0); salvación +0
+CAR: 9 (-1); salvación -1
+
+Habilidades: Percepción +4, Sigilo +6
+Inmunidades: relámpago; cegado, derribado
+Sentidos: visión ciega 60 pies; Percepción pasiva 14
+Idiomas: habla profunda
+
+RASGOS
+Secuestrar. El grell no necesita gastar movimiento adicional para mover a una criatura a la que tiene agarrada.
+
+ACCIONES
+Ataque múltiple. El grell realiza un ataque de Pico y un ataque de Tentáculos paralizantes.
+
+Pico. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 11 (2d8 + 2) de daño perforante.
+
+Tentáculos paralizantes. Ataque cuerpo a cuerpo: +4, alcance 10 pies. Impacto: 7 (1d10 + 2) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, tiene la condición Agarrado (CD de escape 12) por dos de los diez tentáculos. El objetivo también se ve sometido al siguiente efecto. Tirada de salvación de Constitución: CD 11. Fallo: el objetivo tiene la condición Envenenado y repite la tirada de salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente. Mientras esté Envenenado, el objetivo tiene la condición Paralizado.
