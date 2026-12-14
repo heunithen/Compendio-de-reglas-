@@ -9709,7 +9709,7 @@ Teletransporte (recarga 4-6). El perro se teletransporta hasta 40 pies a un espa
 261. HALCÓN SANGRIENTO
 ============================================================
 Grupo: Bestia
-Desafío: 1/8 (25 PX; bonificador de competencia +2
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
 Página del documento: 353
 Página impresa: 350
 
@@ -9741,7 +9741,7 @@ Pico. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2)
 262. DRAGÓN AZUL CRÍA
 ============================================================
 Grupo: Dragón
-Desafío: 3 (700 PX; bonificador de competencia +2
+Desafío: 3 (700 PX; bonificador de competencia +2)
 Página del documento: 51
 Página impresa: 48
 
@@ -9775,7 +9775,7 @@ Aliento de relámpago (recarga 5-6). Salvación de Destreza: CD 12, cada criatur
 263. SLAAD AZUL
 ============================================================
 Grupo: Aberración
-Desafío: 7 (2,900 PX; bonificador de competencia +3
+Desafío: 7 (2,900 PX; bonificador de competencia +3)
 Página del documento: 288
 Página impresa: 285
 
@@ -9812,7 +9812,7 @@ Garra mutadora. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 
 264. JABALÍ
 ============================================================
 Grupo: Bestia
-Desafío: 1/4 (50 PX; bonificador de competencia +2
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
 Página del documento: 353
 Página impresa: 350
 
@@ -9843,7 +9843,7 @@ Cornada. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 4 (1d6 +
 265. DIABLO ÓSEO
 ============================================================
 Grupo: Infernal (diablo)
-Desafío: 9 (5,000 PX; bonificador de competencia +4
+Desafío: 9 (5,000 PX; bonificador de competencia +4)
 Página del documento: 55
 Página impresa: 52
 
@@ -9883,7 +9883,7 @@ Aguijón infernal. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impact
 266. NAGA ÓSEA
 ============================================================
 Grupo: Muerto viviente
-Desafío: 4 (1,100 PX; bonificador de competencia +2
+Desafío: 4 (1,100 PX; bonificador de competencia +2)
 Página del documento: 56
 Página impresa: 53
 
@@ -9920,7 +9920,7 @@ A voluntad: mano de mago, taumaturgia.
 267. DRAGÓN DE LATÓN CRÍA
 ============================================================
 Grupo: Dragón
-Desafío: 1 (200 PX; bonificador de competencia +2
+Desafío: 1 (200 PX; bonificador de competencia +2)
 Página del documento: 57
 Página impresa: 54
 
@@ -9954,7 +9954,7 @@ Aliento de sueño. Salvación de Constitución: CD 11, cada criatura en un Cono 
 268. GORGONA DE LATÓN
 ============================================================
 Grupo: Autómata
-Desafío: 9 (5,000 PX; bonificador de competencia +4
+Desafío: 9 (5,000 PX; bonificador de competencia +4)
 Página del documento: 152
 Página impresa: 149
 
@@ -9993,7 +9993,7 @@ Carga fundente (recarga 5-6). La gorgona se mueve hasta su velocidad sin provoca
 269. DRAGÓN DE BRONCE CRÍA
 ============================================================
 Grupo: Dragón
-Desafío: 2 (450 PX; bonificador de competencia +2
+Desafío: 2 (450 PX; bonificador de competencia +2)
 Página del documento: 61
 Página impresa: 58
 
@@ -10032,7 +10032,7 @@ Aliento de repulsión. Salvación de Fuerza: CD 12, cada criatura en un Cono de 
 270. OSO PARDO
 ============================================================
 Grupo: Bestia
-Desafío: 1 (200 PX; bonificador de competencia +2
+Desafío: 1 (200 PX; bonificador de competencia +2)
 Página del documento: 353
 Página impresa: 350
 
