@@ -12519,3 +12519,286 @@ Lanzar llamas. Ataque a distancia: +8 al ataque; alcance 120 pies. Impacto: 24 (
 Conjuros. El ifrit lanza uno de los siguientes conjuros, sin necesidad de componentes materiales y usando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 16):
 A voluntad: Detectar magia, Elementalismo.
 1/día cada uno: Forma gaseosa, Invisibilidad, Imagen mayor, Desplazamiento entre planos, Don de lenguas, Muro de fuego (versión de nivel 7).
+
+============================================================
+333. FLUMPH
+============================================================
+Grupo: Aberración
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 125
+Página impresa: 122
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 7 (2d6)
+Velocidad: 5 pies; volar 30 pies (flotar)
+
+FUE: 6 (-2); salvación -2
+DES: 15 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 14 (+2); salvación +2
+SAB: 14 (+2); salvación +2
+CAR: 11 (+0); salvación +0
+
+Habilidades: Arcanos +4, Historia +4, Religión +4
+Vulnerabilidades al daño: psíquico
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: entiende infracomún, pero no puede hablar; telepatía 60 pies
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+RASGOS
+Telepatía avanzada. El flumph percibe el contenido de cualquier comunicación telepática que se produzca a 60 pies o menos de él.
+
+Deficiencia al quedar derribado. Si el flumph recibe el estado de derribado, tira un dado. Con un resultado impar, tiene el estado de incapacitado. Al final de cada uno de sus turnos, el flumph realiza una tirada de salvación de Destreza CD 10, poniendo fin al estado de incapacitado si tiene éxito.
+
+Velo telepático. Los pensamientos del flumph no pueden leerse por ningún medio, y la magia no puede detectar su ubicación ni observarlo a distancia.
+
+ACCIONES
+Tentáculo. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño de ácido.
+
+Rociada fétida (1/día). Salvación de Destreza: CD 10; una criatura que el flumph pueda ver a 15 pies o menos. Fallo: el objetivo queda cubierto por un líquido maloliente, desprende un hedor durante 1d4 horas y tiene el estado de envenenado mientras dure el hedor. Otras criaturas tienen el estado de envenenado mientras estén en una emanación de 5 pies originada en el objetivo cubierto. El objetivo puede eliminar el hedor de sí mismo si se baña durante un descanso corto o largo.
+
+============================================================
+334. FOMORÉ
+============================================================
+Grupo: Gigante
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 126
+Página impresa: 123
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +0 (10)
+Puntos de golpe: 172 (15d12 + 75)
+Velocidad: 40 pies
+
+FUE: 23 (+6); salvación +6
+DES: 10 (+0); salvación +0
+CON: 20 (+5); salvación +5
+INT: 9 (-1); salvación -1
+SAB: 14 (+2); salvación +2
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +8, Sigilo +3
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 18
+Idiomas: gigante, infracomún
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El fomoré realiza dos ataques de Garrote de piedra. Puede reemplazar uno de los ataques por un uso de Maleficio distorsionador, si está disponible.
+
+Gran garrote. Ataque cuerpo a cuerpo: +9 al ataque; alcance 15 pies. Impacto: 24 (4d8 + 6) de daño contundente.
+
+Maleficio distorsionador (recarga 4–6). Salvación de Sabiduría: CD 16; una criatura que el fomoré pueda ver a 120 pies o menos. Fallo: 21 (6d6) de daño psíquico y el objetivo gana 1 nivel de agotamiento. Éxito: solo la mitad del daño.
+
+============================================================
+335. SERPIENTE VOLADORA
+============================================================
+Grupo: Monstruosidad
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 356
+Página impresa: 353
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 5 (2d4)
+Velocidad: 30 pies; volar 60 pies; nadar 30 pies
+
+FUE: 4 (-3); salvación -3
+DES: 15 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 5 (-3); salvación -3
+
+Sentidos: visión ciega 10 pies; Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+RASGOS
+Sobrevuelo. La serpiente no provoca ataques de oportunidad cuando sale volando del alcance de un enemigo.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 1 de daño perforante más 5 (2d4) de daño de veneno.
+
+============================================================
+336. RANA
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 357
+Página impresa: 354
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 1 (1d4 - 1)
+Velocidad: 20 pies; nadar 20 pies
+
+FUE: 1 (-5); salvación -5
+DES: 13 (+1); salvación +1
+CON: 8 (-1); salvación -1
+INT: 1 (-5); salvación -5
+SAB: 8 (-1); salvación -1
+CAR: 3 (-4); salvación -4
+
+Habilidades: Percepción +1, Sigilo +3
+Sentidos: visión en la oscuridad 30 pies; Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. La rana puede respirar aire y agua.
+
+Salto estando quieta. El salto largo de la rana alcanza hasta 10 pies y su salto alto hasta 5 pies, con o sin carrera previa.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 1 de daño perforante.
+
+============================================================
+337. GIGANTE DE ESCARCHA
+============================================================
+Grupo: Gigante
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 127
+Página impresa: 124
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 149 (13d12 + 65)
+Velocidad: 40 pies
+
+FUE: 23 (+6); salvación +6
+DES: 9 (-1); salvación -1
+CON: 21 (+5); salvación +8
+INT: 9 (-1); salvación -1
+SAB: 10 (+0); salvación +3
+CAR: 12 (+1); salvación +4
+
+Habilidades: Atletismo +9, Percepción +3
+Inmunidades al daño: frío
+Sentidos: Percepción pasiva 13
+Idiomas: gigante
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El gigante realiza dos ataques, usando Hacha de escarcha o Arco largo en cualquier combinación.
+
+Hacha de escarcha. Ataque cuerpo a cuerpo: +9 al ataque; alcance 10 pies. Impacto: 19 (2d12 + 6) de daño cortante más 9 (2d8) de daño de frío.
+
+Arco largo. Ataque a distancia: +9 al ataque; alcance 150/600 pies. Impacto: 17 (2d10 + 6) de daño perforante más 7 (2d6) de daño de frío, y la velocidad del objetivo se reduce en 10 pies hasta el final de su siguiente turno.
+
+ACCIONES ADICIONALES
+Grito de guerra (recarga 5–6). El gigante o una criatura de su elección que pueda verlo u oírlo obtiene 16 (2d10 + 5) puntos de golpe temporales y tiene ventaja en las tiradas de ataque hasta el comienzo del siguiente turno del gigante.
+
+============================================================
+338. GALEB DUHR
+============================================================
+Grupo: Elemental
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 130
+Página impresa: 127
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +2 (12)
+Puntos de golpe: 123 (13d8 + 65)
+Velocidad: 15 pies (30 pies al rodar; 60 pies al rodar cuesta abajo)
+
+FUE: 20 (+5); salvación +5
+DES: 14 (+2); salvación +2
+CON: 20 (+5); salvación +5
+INT: 11 (+0); salvación +0
+SAB: 12 (+1); salvación +1
+CAR: 11 (+0); salvación +0
+
+Inmunidades al daño: veneno
+Inmunidades a estados: hechizado, agotamiento, asustado, paralizado, petrificado, envenenado
+Sentidos: visión en la oscuridad 60 pies, sentido de las vibraciones 60 pies; Percepción pasiva 11
+Idiomas: primordial (terráneo)
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+ACCIONES
+Golpe de avalancha. Ataque cuerpo a cuerpo: +8 al ataque; alcance 5 pies. Impacto: 12 (2d6 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña y el galeb duhr se movió 20 pies o más en línea recta hacia él inmediatamente antes del impacto, el objetivo recibe 7 (2d6) de daño contundente adicional y tiene el estado de derribado.
+
+Animar rocas (1/día). El galeb duhr anima mágicamente una o dos rocas que pueda ver a 60 pies o menos de sí mismo. Cada roca usa el bloque de estadísticas del Galeb Duhr, excepto que sus puntuaciones de Inteligencia y Carisma son 1 y carece de esta acción. La roca realiza su turno inmediatamente después del galeb duhr en el mismo resultado de Iniciativa y obedece al galeb duhr. La roca permanece animada durante 1 minuto o hasta que ella o el galeb duhr mueran.
+
+============================================================
+339. GÁRGOLA
+============================================================
+Grupo: Elemental
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 131
+Página impresa: 128
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 67 (9d8 + 27)
+Velocidad: 30 pies; volar 60 pies
+
+FUE: 15 (+2); salvación +2
+DES: 11 (+0); salvación +0
+CON: 16 (+3); salvación +3
+INT: 6 (-2); salvación -2
+SAB: 11 (+0); salvación +0
+CAR: 7 (-2); salvación -2
+
+Habilidades: Sigilo +4
+Inmunidades al daño: veneno
+Inmunidades a estados: agotamiento, petrificado, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: primordial (terráneo)
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Sobrevuelo. La gárgola no provoca ataques de oportunidad cuando sale volando del alcance de un enemigo.
+
+ACCIONES
+Ataque múltiple. La gárgola realiza dos ataques de Garra.
+
+Garra. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (2d4 + 2) de daño cortante.
+
+============================================================
+340. CUBO GELATINOSO
+============================================================
+Grupo: Cieno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 132
+Página impresa: 129
+
+ESTADÍSTICAS
+Clase de Armadura: 6
+Iniciativa: -4 (6)
+Puntos de golpe: 63 (6d10 + 30)
+Velocidad: 15 pies
+
+FUE: 14 (+2); salvación +2
+DES: 3 (-4); salvación -4
+CON: 20 (+5); salvación +5
+INT: 1 (-5); salvación -5
+SAB: 6 (-2); salvación -2
+CAR: 1 (-5); salvación -5
+
+Inmunidades al daño: ácido
+Inmunidades a estados: cegado, hechizado, ensordecido, agotamiento, asustado, derribado
+Sentidos: visión ciega 60 pies; Percepción pasiva 8
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Cubo de cieno. El cubo ocupa todo su espacio y es transparente. Otras criaturas pueden entrar en ese espacio, pero una criatura que lo haga queda sometida a su acción Engullir y tiene desventaja en la tirada de salvación.
+
+Las criaturas dentro del cubo tienen cobertura total, y el cubo puede contener en su interior una criatura Grande o hasta cuatro criaturas Medianas o Pequeñas a la vez.
+
+Como acción, una criatura a 5 pies o menos del cubo puede sacar de él a una criatura o un objeto si supera una prueba de Fuerza (Atletismo) CD 12; quien tira de la criatura u objeto recibe 10 (3d6) de daño de ácido.
+
+Transparente. Incluso cuando el cubo está a plena vista, una criatura debe superar una prueba de Sabiduría (Percepción) CD 15 para advertirlo, siempre que no haya presenciado cómo se mueve o actúa de otro modo.
+
+ACCIONES
+Pseudópodo. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 12 (3d6 + 2) de daño de ácido.
+
+Engullir. El cubo se mueve hasta su velocidad sin provocar ataques de oportunidad. El cubo puede moverse por los espacios de criaturas Grandes o más pequeñas si tiene espacio suficiente en su interior para contenerlas (consulta el rasgo Cubo de cieno). Salvación de Destreza: CD 12; cada criatura cuyo espacio atraviese el cubo por primera vez durante este movimiento. Fallo: 10 (3d6) de daño de ácido y el objetivo es engullido. Un objetivo engullido se está asfixiando, no puede lanzar conjuros con componente verbal, tiene el estado de apresado y recibe 10 (3d6) de daño de ácido al comienzo de cada uno de los turnos del cubo. Cuando el cubo se mueve, el objetivo engullido se mueve con él. Un objetivo engullido puede intentar escapar usando una acción para realizar una prueba de Fuerza (Atletismo) CD 12. Si tiene éxito, escapa y entra en el espacio desocupado más cercano. Éxito: la mitad del daño, y el objetivo se mueve a un espacio desocupado a 5 pies o menos del cubo. Si no hay ningún espacio desocupado, el objetivo falla la salvación en su lugar.
