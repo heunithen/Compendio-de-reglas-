@@ -8372,7 +8372,7 @@ SAB: 11 (+0); salvación +0
 CAR: 10 (+0); salvación +0
 
 Habilidades: Atletismo +5, Percepción +2
-Equipo: espadón, ballesta pesada, armadura de escamas
+Equipo: espadón, ballesta pesada, armadura de bandas
 Sentidos: Percepción pasiva 12
 Idiomas: común y otro idioma
 Desafío: 3 (700 PX; bonificador de competencia +2)
