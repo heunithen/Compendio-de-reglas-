@@ -307,6 +307,30 @@ footer{border-color:var(--line);color:#877761}
  .monster-core-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .monster-ability-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+/* Consulta rápida local: no utiliza IA ni servicios externos */
+.quick-search-fab{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:1100;width:52px;height:52px;border:1px solid #8f3028;border-radius:50%;display:grid;place-items:center;background:#8f3028;color:#fff8e9;box-shadow:0 5px 18px #30201555;cursor:pointer}
+.quick-search-fab:hover{background:#74251f}
+.quick-search-fab svg{width:27px;height:27px}
+.quick-search-modal{position:fixed;inset:0;z-index:1099;display:flex;align-items:flex-end;justify-content:flex-end;padding:20px;background:#21180f55;backdrop-filter:blur(2px)}
+.quick-search-modal[hidden]{display:none}
+.quick-search-panel{width:min(430px,100%);max-height:min( min(72dvh,650px),calc(100dvh - 40px));display:flex;flex-direction:column;overflow:hidden;border:1px solid #b9a889;border-radius:16px;background:#f3ead8;color:#30271f;box-shadow:0 18px 55px #24180f55}
+.quick-search-head{display:flex;align-items:center;gap:10px;padding:13px 15px;border-bottom:1px solid #cbb998;background:#eadfc9}
+.quick-search-head h2{flex:1;margin:0;font:700 20px Georgia,serif}
+.quick-search-close{width:34px;height:34px;border:1px solid #b9a889;border-radius:50%;background:#f8f1e4;color:#493d30;font-size:21px}
+.quick-search-form{display:flex;gap:8px;padding:13px 14px 10px}
+.quick-search-form input{min-width:0;flex:1;border:1px solid #b9a889;border-radius:9px;background:#fffaf0;color:#30271f;padding:11px 12px;outline-color:#9a3028}
+.quick-search-submit{flex:0 0 auto;border:0;border-radius:9px;background:#8f3028;color:#fff8e9;padding:0 13px;font-weight:700;font-size:12px}
+.quick-search-hint{padding:0 15px 10px;color:#786a56;font-size:11px}
+.quick-search-results{overflow:auto;overscroll-behavior:contain;padding:0 12px 13px}
+.quick-search-result{padding:11px 12px;margin-top:8px;border:1px solid #d0bea0;border-radius:10px;background:#f9f2e5}
+.quick-search-result h3{margin:0 0 3px;font:700 16px Georgia,serif;color:#30271f}
+.quick-search-result .quick-search-category{font-size:9px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#96382d}
+.quick-search-result p{margin:6px 0 9px;color:#574a3a;font-size:12px;line-height:1.5;white-space:pre-wrap}
+.quick-search-open{border:1px solid #b9a889;border-radius:7px;background:#eadfc9;color:#74251f;padding:6px 9px;font-size:11px;font-weight:700}
+.quick-search-empty{padding:18px 8px;text-align:center;color:#786a56;font-size:13px}
+@media(max-width:600px){.quick-search-modal{padding:10px;align-items:flex-end}.quick-search-panel{width:100%;max-height:74dvh}.quick-search-fab{width:48px;height:48px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom))}}
+
 </style>
 </head>
 <body>
@@ -739,7 +763,92 @@ async function loadCatalogs(){
   if($('resultsView').classList.contains('visible'))render();
  }catch(error){$('dataStatus').textContent='Error al cargar datos';$('entries').innerHTML='<div class="data-error">No se pudieron cargar los catálogos. Comprueba la conexión o vuelve a intentarlo.</div>';console.error(error);}
 }
+
+function quickSearchText(x){
+ return normalizeText([x.name,x.title,x.description,x.statBlock,x.category,x.type,x.group,x.school,(x.classes||[]).join(' '),x.source,x.cr,x.level,x.price,x.weight,getClassAndLevel(x).className].join(' '));
+}
+function quickSearchSection(key,x){
+ if(key==='general'){
+  if(x.category==='Objetos')return 'items';
+  if(x.category==='Reglas de combate'||combatRuleCategories.has(x.category))return 'combat';
+  return 'general';
+ }
+ return key;
+}
+function quickSearchLabel(key){
+ return ({general:'Reglas generales',combat:'Reglas de combate',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos'})[key]||'Compendio';
+}
+function quickSearchSnippet(x){
+ const text=String(x.description||x.statBlock||'').replace(/\s+/g,' ').trim();
+ return text.length>230?text.slice(0,227)+'…':text||'Consulta la ficha completa para ver sus datos.';
+}
+function runQuickSearch(query){
+ const ignored=new Set(['que','como','hace','para','del','las','los','una','uno','con','por','necesito','tiene','es','el','la','de','un','cuanto','cuanta','cual','cuales','funciona','alcance','tirada']);
+ const terms=normalizeText(query).split(/[^a-z0-9]+/).filter(t=>t.length>1&&!ignored.has(t));
+ if(!terms.length)return [];
+ const records=Object.entries(catalogs).flatMap(([key,arr])=>(arr||[]).map(x=>({...x,_quickKey:key,_quickSection:quickSearchSection(key,x)})));
+ const phrase=normalizeText(query).replace(/[¿?¡!.,;:]/g,' ').trim();
+ return records.map(x=>{
+  const hay=quickSearchText(x),name=normalizeText(x.name||x.title||'');
+  let score=0;
+  if(phrase.length>2&&hay.includes(phrase))score+=12;
+  for(const term of terms){
+   if(name===term)score+=12;
+   else if(name.includes(term))score+=7;
+   if(normalizeText(x.description||'').includes(term))score+=3;
+   if(normalizeText(x.statBlock||'').includes(term))score+=2;
+   if(hay.includes(term))score+=1;
+  }
+  return {...x,_quickScore:score};
+ }).filter(x=>x._quickScore>0).sort((a,b)=>b._quickScore-a._quickScore||String(a.name||'').localeCompare(String(b.name||''),'es')).slice(0,7);
+}
+function openQuickSearch(){
+ $('quickSearchModal').hidden=false;
+ setTimeout(()=>$('quickSearchInput').focus(),30);
+}
+function closeQuickSearch(){
+ $('quickSearchModal').hidden=true;
+ $('quickSearchFab').focus();
+}
+function showQuickSearchResults(query){
+ const results=runQuickSearch(query),box=$('quickSearchResults');
+ if(!results.length){box.innerHTML='<div class="quick-search-empty">No se encontraron coincidencias. Prueba con el nombre de la regla, objeto, conjuro o monstruo.</div>';return;}
+ box.innerHTML=results.map((x,i)=>'<article class="quick-search-result"><div class="quick-search-category">'+esc(quickSearchLabel(x._quickSection))+'</div><h3>'+esc(x.name||x.title||'Sin nombre')+'</h3><p>'+esc(quickSearchSnippet(x))+'</p><button class="quick-search-open" type="button" data-quick-index="'+i+'">Abrir ficha</button></article>').join('');
+ box.querySelectorAll('[data-quick-index]').forEach(button=>button.addEventListener('click',()=>{
+  const x=results[Number(button.dataset.quickIndex)];
+  const section=x._quickSection;
+  closeQuickSearch();
+  openCategory(section);
+  $('sectionSearch').value=x.name||x.title||'';
+  searchTerm=normalizeText($('sectionSearch').value);
+  render();
+ }));
+}
+$('quickSearchFab').addEventListener('click',openQuickSearch);
+$('quickSearchClose').addEventListener('click',closeQuickSearch);
+$('quickSearchModal').addEventListener('click',e=>{if(e.target===$('quickSearchModal'))closeQuickSearch();});
+$('quickSearchForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const query=$('quickSearchInput').value.trim();
+ if(!query){$('quickSearchInput').focus();return;}
+ showQuickSearchResults(query);
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('quickSearchModal').hidden)closeQuickSearch();});
+
 loadCatalogs();
 </script>
+
+<button class="quick-search-fab" id="quickSearchFab" type="button" aria-label="Abrir consulta rápida" title="Consulta rápida">
+ <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.8 27.7 9.4v13.2L16 29.2 4.3 22.6V9.4L16 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4.8 9.7 11.2 6.5 11.2-6.5M16 16.2v12.1M10.3 6.1l11.4 6.6M21.7 6.1l-11.4 6.6" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="16" y="21" text-anchor="middle" font-size="8" font-weight="800" fill="currentColor">20</text></svg>
+</button>
+<section class="quick-search-modal" id="quickSearchModal" hidden>
+ <div class="quick-search-panel" role="dialog" aria-modal="true" aria-labelledby="quickSearchTitle">
+  <div class="quick-search-head"><h2 id="quickSearchTitle">Voy a tener suerte</h2><button class="quick-search-close" id="quickSearchClose" type="button" aria-label="Cerrar">×</button></div>
+  <form class="quick-search-form" id="quickSearchForm"><input id="quickSearchInput" type="search" placeholder="Escribe tu pregunta…" autocomplete="off" aria-label="Pregunta"><button class="quick-search-submit" type="submit">Voy a tener suerte</button></form>
+  <div class="quick-search-hint">Busca en reglas, rasgos, conjuros, objetos y monstruos. La consulta se procesa localmente.</div>
+  <div class="quick-search-results" id="quickSearchResults" aria-live="polite"><div class="quick-search-empty">Escribe una pregunta para consultar el compendio.</div></div>
+ </div>
+</section>
+
 </body>
 </html>
