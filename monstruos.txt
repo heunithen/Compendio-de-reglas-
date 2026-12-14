@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 462 de 503 monstruos incorporados (91,8 %).
+Avance: 459 de 503 monstruos incorporados (91,3 %).
 
 ===================================================
 1. AARAKOCRA AEROMANTE
@@ -17119,102 +17119,3 @@ ACCIONES
 Ataque múltiple. El dragón realiza tres ataques de Desgarro.
 Desgarro. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 9 (2d4 + 4) de daño cortante más 2 (1d4) de daño de frío.
 Aliento frío (recarga 5–6). Salvación de Constitución: CD 15; cada criatura en un cono de 30 pies. Fallo: 40 (9d8) de daño de frío. Éxito: mitad del daño.
-
-===================================================
-460. ARAKOCRA AEROMANTE
-===================================================
-Desafío: 4 (1.100 PX; bonificador de competencia +2)
-Página del documento: 13
-Página impresa: 10
-
-ESTADÍSTICAS
-Clase de Armadura: 16
-Iniciativa: +3 (13)
-Puntos de golpe: 66 (12d8 + 12)
-Velocidad: 20 pies, volar 50 pies
-
-FUE: 10 (+0); salvación +0
-DES: 16 (+3); salvación +5
-CON: 12 (+1); salvación +1
-INT: 13 (+1); salvación +1
-SAB: 17 (+3); salvación +5
-CAR: 12 (+1); salvación +1
-
-Habilidades: Arcanos +3, Naturaleza +5, Percepción +7
-Sentidos: Percepción pasiva 17
-Idiomas: aarakocra, primordial (aurano)
-Desafío: 4 (1.100 PX; bonificador de competencia +2)
-
-ACCIONES
-Ataque múltiple. El aarakocra realiza dos ataques con Bastón de viento y puede utilizar Lanzar ráfaga de viento mediante Lanzamiento de conjuros.
-Bastón de viento. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o alcance 120 pies. Impacto: 7 (1d8 + 3) de daño contundente más 11 (2d10) de daño de relámpago.
-Lanzamiento de conjuros. El aarakocra lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación 13):
-A voluntad: Elementalismo, Lanzar ráfaga de viento, Mano de mago, Mensaje.
-1/día: Relámpago.
-
-REACCIONES
-Caída de pluma (1/día). El aarakocra lanza Caída de pluma en respuesta al desencadenante de ese conjuro, utilizando la misma característica para lanzar conjuros que Lanzamiento de conjuros.
-
-===================================================
-461. ARAKOCRA HOSTIGADOR
-===================================================
-Desafío: 1/4 (50 PX; bonificador de competencia +2)
-Página del documento: 13
-Página impresa: 10
-
-ESTADÍSTICAS
-Clase de Armadura: 12
-Iniciativa: +2 (12)
-Puntos de golpe: 11 (2d8 + 2)
-Velocidad: 20 pies, volar 50 pies
-
-FUE: 10 (+0); salvación +0
-DES: 14 (+2); salvación +2
-CON: 12 (+1); salvación +1
-INT: 11 (+0); salvación +0
-SAB: 12 (+1); salvación +1
-CAR: 11 (+0); salvación +0
-
-Habilidades: Percepción +5
-Sentidos: Percepción pasiva 15
-Idiomas: aarakocra, primordial (aurano)
-Desafío: 1/4 (50 PX; bonificador de competencia +2)
-
-ACCIONES
-Garras. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño cortante, o 9 (3d4 + 2) de daño cortante si el aarakocra se desplazó 30 pies o más en línea recta hacia el objetivo inmediatamente antes del impacto.
-Jabalina de viento. Ataque cuerpo a cuerpo o a distancia: +4 al ataque; alcance 5 pies o alcance 30/120 pies. Impacto: 5 (1d6 + 2) de daño perforante más 2 (1d4) de daño de trueno. Impacte o falle: la jabalina regresa mágicamente a la mano del aarakocra inmediatamente después de un ataque a distancia.
-
-===================================================
-462. CULTISTA ABERRANTE
-===================================================
-Desafío: 8 (3.900 PX; bonificador de competencia +3)
-Página del documento: 89
-Página impresa: 86
-
-ESTADÍSTICAS
-Clase de Armadura: 14
-Iniciativa: +7 (17)
-Puntos de golpe: 137 (25d8 + 25)
-Velocidad: 30 pies
-
-FUE: 10 (+0); salvación +0
-DES: 19 (+4); salvación +4
-CON: 12 (+1); salvación +1
-INT: 16 (+3); salvación +6
-SAB: 18 (+4); salvación +7
-CAR: 15 (+2); salvación +2
-
-Habilidades: Arcanos +6, Percepción +7, Religión +6
-Sentidos: visión en la oscuridad 90 pies; Percepción pasiva 17
-Idiomas: común, habla profunda; telepatía 30 pies
-Desafío: 8 (3.900 PX; bonificador de competencia +3)
-
-ACCIONES
-Ataque múltiple. El cultista realiza dos ataques de Latigazo tentacular. Puede sustituir cualquier ataque por un uso de Podredumbre mental.
-Latigazo tentacular. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 7 (1d6 + 4) de daño cortante más 14 (4d6) de daño psíquico. Si el objetivo es una criatura Grande o más pequeña, queda apresado por uno de los dos tentáculos (CD 14 para escapar) y también queda neutralizado mientras dure el apresamiento.
-Podredumbre mental. Salvación de Sabiduría: CD 15; una criatura que el cultista pueda ver a 90 pies o menos. Fallo: 27 (6d8) de daño psíquico y el objetivo queda envenenado hasta el comienzo del siguiente turno del cultista. Éxito: solo la mitad del daño.
-Lanzamiento de conjuros. El cultista lanza uno de los siguientes conjuros utilizando Sabiduría como característica para lanzar conjuros (CD de salvación 15):
-A voluntad: Detectar pensamientos, Ilusión menor.
-
-REACCIONES
-Contrahechizo (2/día). El cultista lanza Contrahechizo en respuesta al desencadenante de ese conjuro, utilizando la misma característica para lanzar conjuros que Lanzamiento de conjuros.
