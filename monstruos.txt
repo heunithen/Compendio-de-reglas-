@@ -13458,7 +13458,7 @@ Escape ágil. El goblin realiza la acción Destrabarse o Esconderse.
 361. GÓLEM DE HIERRO
 ============================================================
 Grupo: —
-Desafío: 16 (15.000 PX; bonificador de competencia +5)
+Desafío: 16 (15,000 PX; bonificador de competencia +5)
 Página del documento: 184
 Página impresa: 181
 
@@ -13499,7 +13499,7 @@ Aliento venenoso (recarga 6). Tirada de salvación de Constitución: CD 18, cada
 362. GÓLEM DE PIEDRA
 ============================================================
 Grupo: —
-Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Desafío: 10 (5,900 PX; bonificador de competencia +4)
 Página del documento: 304
 Página impresa: 301
 
@@ -13539,7 +13539,7 @@ Ralentizar (recarga 5-6). El gólem lanza el conjuro ralentizar, sin componentes
 363. GORGON
 ============================================================
 Grupo: —
-Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Desafío: 5 (1,800 PX; bonificador de competencia +3)
 Página del documento: 151
 Página impresa: 148
 
@@ -13575,7 +13575,7 @@ Pisotear. Tirada de salvación de Destreza: CD 16, una criatura a 5 pies que ten
 364. GORGON DE LATÓN
 ============================================================
 Grupo: —
-Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Desafío: 9 (5,000 PX; bonificador de competencia +4)
 Página del documento: 152
 Página impresa: 149
 
@@ -13613,7 +13613,7 @@ Carga fundente (recarga 5-6). El gorgon se mueve hasta su velocidad sin provocar
 365. GORISTRO
 ============================================================
 Grupo: —
-Desafío: 17 (18.000 PX; bonificador de competencia +6)
+Desafío: 17 (18,000 PX; bonificador de competencia +6)
 Página del documento: 153
 Página impresa: 150
 
