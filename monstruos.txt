@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 458 de 503 monstruos incorporados (91,1 %).
+Avance: 464 de 503 monstruos incorporados (92,2 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -17015,3 +17015,206 @@ Respirar bajo el agua. El tiburón solo puede respirar bajo el agua.
 
 ACCIONES
 Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (2d4 + 2) de daño perforante.
+
+============================================================
+459. REDIVIVO
+============================================================
+Grupo: Muerto viviente Mediano
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 262
+Página impresa: 259
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 127 (15d8 + 60)
+Velocidad: 30 pies
+
+FUE: 18 (+4); salvación +7
+DES: 14 (+2); salvación +2
+CON: 18 (+4); salvación +7
+INT: 13 (+1); salvación +1
+SAB: 16 (+3); salvación +6
+CAR: 18 (+4); salvación +7
+
+Resistencias: necrótico, psíquico
+Inmunidades: veneno; hechizado, cansancio, asustado, paralizado, envenenado, aturdido
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: común más otro idioma
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Regeneración. El redivivo recupera 10 puntos de golpe al comienzo de cada uno de sus turnos. Si recibe daño de fuego o radiante, este rasgo no funciona al comienzo de su siguiente turno. Su cuerpo solo queda destruido si comienza su turno con 0 puntos de golpe y no se regenera.
+Recuperación de muerto viviente. Si el redivivo muere, revive 24 horas después en un cuerpo diferente, a menos que se lance disipar el bien y el mal sobre su cadáver. Si revive, anima un cadáver humanoide en otro lugar del mismo plano de existencia; ahora tiene un aspecto diferente, pero utiliza el mismo bloque de estadísticas y recupera todos sus puntos de golpe.
+
+ACCIONES
+Ataque múltiple. El redivivo usa Mirada vengativa y realiza dos ataques de golpe.
+Golpe. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 11 (2d6 + 4) de daño necrótico.
+Mirada vengativa. Salvación de Sabiduría: CD 15; una criatura que el redivivo pueda ver a 30 pies o menos. Fallo: el objetivo queda asustado y repite la salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente. Si el objetivo asustado está maldito por el redivivo (consulta Voto de venganza), también queda paralizado mientras dure el efecto.
+
+ACCIONES ADICIONALES
+Voto de venganza (1/día). El redivivo maldice a una criatura que pueda ver a 30 pies o menos. Conoce la distancia y la dirección hacia el objetivo maldito, incluso si está en otro plano de existencia. La maldición termina si el redivivo usa esta acción adicional sobre otra criatura.
+
+============================================================
+460. RINOCERONTE
+============================================================
+Grupo: Bestia Grande
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 371
+Página impresa: 368
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: -1 (9)
+Puntos de golpe: 45 (6d10 + 12)
+Velocidad: 40 pies
+
+FUE: 21 (+5); salvación +5
+DES: 8 (-1); salvación -1
+CON: 15 (+2); salvación +2
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 6 (-2); salvación -2
+
+Sentidos: Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ACCIONES
+Cornada. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 14 (2d8 + 5) de daño perforante. Si el objetivo es una criatura Grande o más pequeña y el rinoceronte se ha movido al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, el objetivo recibe 9 (2d8) de daño perforante adicional y queda tumbado.
+
+============================================================
+461. CABALLO DE MONTA
+============================================================
+Grupo: Bestia Grande
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 371
+Página impresa: 368
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 13 (2d10 + 2)
+Velocidad: 60 pies
+
+FUE: 16 (+3); salvación +3
+DES: 13 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 11 (+0); salvación +0
+CAR: 7 (-2); salvación -2
+
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Cascos. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño contundente.
+
+============================================================
+462. LACERO
+============================================================
+Grupo: Aberración Grande
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 265
+Página impresa: 262
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +5 (15)
+Puntos de golpe: 93 (11d10 + 33)
+Velocidad: 10 pies, trepar 20 pies
+
+FUE: 18 (+4); salvación +4
+DES: 8 (-1); salvación -1
+CON: 17 (+3); salvación +3
+INT: 7 (-2); salvación -2
+SAB: 16 (+3); salvación +3
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +6, Sigilo +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 16
+Idiomas: ninguno
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Trepar cual arácnido. El lacero puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.
+
+ACCIONES
+Ataque múltiple. El lacero realiza dos ataques con sus tentáculos, usa la acción de atraer y hace dos ataques de mordisco.
+Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 17 (3d8 + 4) de daño perforante.
+Tentáculo. Ataque cuerpo a cuerpo: +7 al ataque; alcance 60 pies. Impacto: el objetivo queda agarrado (CD 14 para escapar) por uno de los seis tentáculos y envenenado hasta que termine el agarre. El tentáculo puede recibir daño y libera a la criatura agarrada cuando es destruido (CA 20, 10 PG e inmunidad al daño de veneno y psíquico). Dañar el tentáculo no causa daño al lacero y un tentáculo destruido vuelve a crecer al comienzo del siguiente turno del lacero.
+Atraer. El lacero arrastra hasta 30 pies en línea recta hacia sí a cada criatura que tenga agarrada.
+
+============================================================
+463. MONSTRUO OXIDANTE
+============================================================
+Grupo: Monstruosidad Mediana
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 266
+Página impresa: 263
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +1 (11)
+Puntos de golpe: 33 (6d8 + 6)
+Velocidad: 40 pies
+
+FUE: 13 (+1); salvación +1
+DES: 12 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 13 (+1); salvación +1
+CAR: 6 (-2); salvación -2
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Olfato de hierro. El monstruo oxidante puede localizar con precisión la posición de metales ferrosos a 30 pies o menos de sí.
+
+ACCIONES
+Ataque múltiple. El monstruo oxidante realiza un ataque de mordisco y usa Antenas dos veces.
+Mordisco. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 5 (1d8 + 1) de daño perforante.
+Antenas. El monstruo oxidante elige un objeto metálico no mágico —una armadura o un arma— que una criatura lleve puesto o transporte a 5 pies o menos de él. Salvación de Destreza: CD 11, la criatura que tiene el objeto. Fallo: el objeto recibe una penalización de -1 a la CA que ofrece (armadura) o a sus tiradas de ataque (arma). La armadura se destruye si la penalización reduce su CA a 10, y un arma se destruye si la penalización llega a -5. La penalización puede eliminarse lanzando el conjuro reparar sobre la armadura o el arma.
+Destruir metal. El monstruo oxidante toca un objeto metálico no mágico a 5 pies o menos de él que no esté siendo llevado o transportado. El contacto destruye un cubo de 1 pie del objeto.
+
+REACCIONES
+Antenas reflejas. Desencadenante: una tirada de ataque impacta al monstruo oxidante. Respuesta: el monstruo oxidante usa Antenas.
+
+============================================================
+464. TIGRE DIENTES DE SABLE
+============================================================
+Grupo: Bestia Grande
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 372
+Página impresa: 369
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 52 (7d10 + 14)
+Velocidad: 40 pies
+
+FUE: 18 (+4); salvación +6
+DES: 17 (+3); salvación +5
+CON: 15 (+2); salvación +2
+INT: 3 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +5, Sigilo +7
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Saltar con carrera. Si se ha movido al menos 10 pies justo antes, el tigre puede realizar un salto de longitud de hasta 25 pies.
+
+ACCIONES
+Ataque múltiple. El tigre realiza dos ataques de desgarro.
+Desgarro. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 11 (2d6 + 4) de daño cortante.
+
+ACCIONES ADICIONALES
+Huida veloz. El tigre realiza las acciones de destrabarse o esconderse.
