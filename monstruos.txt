@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 428 de 503 monstruos incorporados (85,1 %).
+Avance: 434 de 503 monstruos incorporados (86,3 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -15920,3 +15920,226 @@ Arco corto. Ataque a distancia: +4 al ataque; alcance 80/320 pies. Impacto: 5 (1
 
 ACCIONES ADICIONALES
 Huida veloz. El goblin realiza las acciones de Destrabarse o Esconderse.
+
+
+============================================================
+429. DRAGÓN DE ORO CRÍA
+============================================================
+Grupo: Dragón (metálico)
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 147
+Página impresa: 144
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +4 (14)
+Puntos de golpe: 60 (8d8 + 24)
+Velocidad: 30 pies, volar 60 pies, nadar 30 pies
+
+FUE: 19 (+4); salvación +4
+DES: 14 (+2); salvación +4
+CON: 17 (+3); salvación +3
+INT: 14 (+2); salvación +2
+SAB: 11 (+0); salvación +2
+CAR: 16 (+3); salvación +3
+
+Habilidades: Percepción +4, Sigilo +4
+Inmunidades: fuego
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: dracónico
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El dragón puede respirar tanto dentro como fuera del agua.
+
+ACCIONES
+Ataque múltiple. El dragón realiza dos ataques de desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 9 (1d10 + 4) de daño cortante.
+
+Aliento de fuego (recarga 5–6). Tirada de salvación de Destreza: CD 13, todas las criaturas en un cono de 15 pies. Fallo: 22 (4d10) de daño de fuego. Éxito: la mitad del daño.
+
+Aliento debilitador. Tirada de salvación de Fuerza: CD 13, todas las criaturas que no estén afectadas ya por este aliento en un cono de 15 pies. Fallo: el objetivo tiene desventaja en las pruebas con d20 basadas en la Fuerza y resta 2 (1d4) a sus tiradas de daño. Repite la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se libra del efecto. Tras 1 minuto, tiene éxito automáticamente.
+
+============================================================
+430. GORGON
+============================================================
+Grupo: Autómata
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 151
+Página impresa: 148
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +0 (10)
+Puntos de golpe: 114 (12d10 + 48)
+Velocidad: 40 pies
+
+FUE: 20 (+5); salvación +5
+DES: 11 (+0); salvación +0
+CON: 18 (+4); salvación +4
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +7
+Inmunidades: Cansancio, Petrificado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 17
+Idiomas: ninguno
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+ACCIONES
+Cornada. Ataque cuerpo a cuerpo: +8 al ataque; alcance 5 pies. Impacto: 18 (2d12 + 5) de daño perforante. Si el objetivo es una criatura Grande o más pequeña y el gorgon se ha desplazado al menos 20 pies en línea recta hacia ella inmediatamente antes del impacto, tendrá la condición Derribado.
+
+Aliento petrificador (recarga 5–6). Tirada de salvación de Constitución: CD 15, todas las criaturas en un cono de 30 pies. Primer fallo: el objetivo tendrá la condición Apresado. Si al final de su siguiente turno sigue Apresado, repetirá la tirada de salvación y se librará del efecto si la supera. Segundo fallo: el objetivo tendrá la condición Petrificado en vez de Apresado.
+
+ACCIONES ADICIONALES
+Arrollar. Tirada de salvación de Destreza: CD 16, una criatura a 5 pies o menos que tenga la condición Derribado. Fallo: 16 (2d10 + 5) de daño contundente. Éxito: la mitad del daño.
+
+============================================================
+431. CIENO GRIS
+============================================================
+Grupo: Cieno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 154
+Página impresa: 151
+
+ESTADÍSTICAS
+Clase de Armadura: 9
+Iniciativa: -2 (13)
+Puntos de golpe: 22 (3d8 + 9)
+Velocidad: 10 pies, trepar 10 pies
+
+FUE: 12 (+1); salvación +1
+DES: 6 (-2); salvación -2
+CON: 16 (+3); salvación +3
+INT: 1 (-5); salvación -5
+SAB: 6 (-2); salvación -2
+CAR: 2 (-4); salvación -4
+
+Habilidades: Sigilo +2
+Resistencias: ácido, frío, fuego
+Inmunidades: Cegado, Hechizado, Ensordecido, Cansancio, Asustado, Agarrado, Derribado, Apresado
+Sentidos: visión ciega 60 pies; Percepción pasiva 8
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Amorfo. El cieno puede moverse a través de un espacio de solo 1 pulgada de ancho sin gastar movimiento adicional para hacerlo.
+
+Forma corrosiva. La munición no mágica se destruye de inmediato tras impactar en el cieno y causarle daño. Cualquier arma no mágica recibe un penalizador acumulativo de -1 a las tiradas de ataque inmediatamente después de causar daño al cieno y entrar en contacto con él. Si el penalizador llega a -5, el arma se destruye. El penalizador se puede eliminar lanzando el conjuro Reparar sobre el arma. El cieno es capaz de devorar 2 pulgadas de madera o metal no mágicos en 1 asalto.
+
+ACCIONES
+Pseudópodo. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 10 (2d8 + 1) de daño de ácido. La armadura no mágica que lleve el objetivo recibe un penalizador de -1 a la CA que ofrece. La armadura se destruye si el penalizador reduce su CA hasta 10. El penalizador se puede eliminar lanzando el conjuro Reparar sobre la armadura.
+
+============================================================
+432. DRAGÓN VERDE CRÍA
+============================================================
+Grupo: Dragón (cromático)
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 155
+Página impresa: 152
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +3 (13)
+Puntos de golpe: 38 (7d8 + 7)
+Velocidad: 30 pies, volar 60 pies, nadar 30 pies
+
+FUE: 15 (+2); salvación +2
+DES: 12 (+1); salvación +3
+CON: 13 (+1); salvación +1
+INT: 14 (+2); salvación +2
+SAB: 11 (+0); salvación +2
+CAR: 13 (+1); salvación +1
+
+Habilidades: Percepción +4, Sigilo +3
+Inmunidades: veneno; Envenenado
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: dracónico
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El dragón puede respirar tanto dentro como fuera del agua.
+
+ACCIONES
+Ataque múltiple. El dragón realiza dos ataques de desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (1d10 + 2) de daño cortante más 3 (1d6) de daño de veneno.
+
+Aliento venenoso (recarga 5–6). Tirada de salvación de Constitución: CD 11, todas las criaturas en un cono de 15 pies. Fallo: 21 (6d6) de daño de veneno. Éxito: la mitad del daño.
+
+============================================================
+433. SAGA CETRINA
+============================================================
+Grupo: Feérico
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 159
+Página impresa: 156
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +1 (11)
+Puntos de golpe: 82 (11d8 + 33)
+Velocidad: 30 pies, nadar 30 pies
+
+FUE: 18 (+4); salvación +4
+DES: 12 (+1); salvación +1
+CON: 16 (+3); salvación +3
+INT: 13 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 14 (+2); salvación +2
+
+Habilidades: Conocimiento arcano +5, Engaño +4, Percepción +4, Sigilo +3
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: común, élfico, silvano
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibia. La saga puede respirar tanto dentro como fuera del agua.
+
+Imitación. La saga puede imitar sonidos de animales y voces de humanoides. Una criatura que oiga estos sonidos solo puede darse cuenta de que son imitaciones si supera una prueba de Sabiduría (Perspicacia) con CD 14.
+
+Magia del aquelarre. Mientras esté a 30 pies o menos de un mínimo de dos sagas aliadas, la saga puede lanzar uno de los siguientes conjuros, que no requiere componentes materiales, emplea el tiempo de lanzamiento normal y usa la Inteligencia como aptitud mágica (CD de salvación de conjuros 11): augurio, encontrar familiar, escudriñar, identificar, localizar objeto o sirviente invisible. La saga debe finalizar un descanso largo antes de usar este rasgo para lanzar ese conjuro otra vez.
+
+ACCIONES
+Ataque múltiple. La saga realiza dos ataques con sus garras.
+
+Garra. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 8 (1d8 + 4) de daño cortante más 3 (1d6) de daño de veneno.
+
+Lanzamiento de conjuros. La saga lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza la Sabiduría como aptitud mágica (CD de salvación de conjuros 12, +4 a acertar con ataques de conjuro):
+A voluntad: luces danzantes, disfrazarse (24 horas de duración), invisibilidad (solo lanzador y la saga no deja huellas mientras está invisible), ilusión menor, rayo nauseabundo (versión de nivel 3).
+
+============================================================
+434. GUARDIA CAPITÁN
+============================================================
+Grupo: Humanoide
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 165
+Página impresa: 162
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +4 (14)
+Puntos de golpe: 75 (10d8 + 30)
+Velocidad: 30 pies
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 12 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 13 (+1); salvación +1
+
+Habilidades: Atletismo +6, Percepción +4
+Equipo: coraza, jabalinas (6), espada larga, escudo
+Sentidos: Percepción pasiva 14
+Idiomas: común
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El guardia realiza dos ataques con su espada larga o sus jabalinas en cualquier combinación.
+
+Espada larga. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 15 (2d10 + 4) de daño cortante.
+
+Jabalina. Ataque cuerpo a cuerpo o a distancia: +6 al ataque; alcance 5 pies o 30/120 pies a distancia. Impacto: 14 (3d6 + 4) de daño perforante.
