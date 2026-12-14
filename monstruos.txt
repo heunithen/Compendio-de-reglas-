@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 404 de 503 monstruos incorporados (80,3 %).
+Avance: 410 de 503 monstruos incorporados (81,5 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -15128,3 +15128,196 @@ Respirar bajo el agua. El caballito de mar solo puede respirar bajo el agua.
 ACCIONES
 Carrera burbujeante. Mientras está bajo el agua, el caballito de mar se mueve hasta su velocidad de nado sin provocar ataques de oportunidad.
 
+============================================================
+405. CANGREJO GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 359
+Página impresa: 356
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +1 (11)
+Puntos de golpe: 13 (3d8)
+Velocidad: 30 pies, nadar 30 pies
+
+FUE: 13 (+1); salvación +1
+DES: 13 (+1); salvación +1
+CON: 11 (+0); salvación +0
+INT: 1 (-5); salvación -5
+SAB: 9 (-1); salvación -1
+CAR: 3 (-4); salvación -4
+
+Habilidades: Sigilo +3
+Sentidos: visión ciega 30 pies; Percepción pasiva 9
+Idiomas: ninguno
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El cangrejo puede respirar aire y agua.
+
+ACCIONES
+Pinza. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 4 (1d6 + 1) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tiene la condición Agarrado (CD 11 para escapar) por una de las dos pinzas.
+
+============================================================
+406. ESCARABAJO DE FUEGO GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 360
+Página impresa: 357
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +0 (10)
+Puntos de golpe: 4 (1d6 + 1)
+Velocidad: 30 pies, trepar 30 pies
+
+FUE: 8 (-1); salvación -1
+DES: 10 (+0); salvación +0
+CON: 12 (+1); salvación +1
+INT: 1 (-5); salvación -5
+SAB: 7 (-2); salvación -2
+CAR: 3 (-4); salvación -4
+
+Resistencias: fuego
+Sentidos: visión ciega 30 pies; Percepción pasiva 8
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Iluminación. El escarabajo emite luz brillante en un radio de 10 pies y luz tenue 10 pies más allá.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +1 al ataque; alcance 5 pies. Impacto: 1 de daño de fuego.
+
+============================================================
+407. HIENA GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 360
+Página impresa: 357
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 45 (6d10 + 12)
+Velocidad: 50 pies
+
+FUE: 16 (+3); salvación +3
+DES: 14 (+2); salvación +2
+CON: 14 (+2); salvación +2
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +3
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño perforante.
+
+ACCIONES ADICIONALES
+Frenesí (1/día). Inmediatamente después de infligir daño a una criatura que ya estuviera maltrecha, la hiena puede moverse hasta la mitad de su velocidad y realizar un ataque de mordisco.
+
+============================================================
+408. LAGARTO GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 361
+Página impresa: 358
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +1 (11)
+Puntos de golpe: 19 (3d10 + 3)
+Velocidad: 40 pies, trepar 40 pies
+
+FUE: 15 (+2); salvación +2
+DES: 12 (+1); salvación +3
+CON: 13 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Trepar cual arácnido. El lagarto puede trepar por superficies difíciles e incluso recorrer techos sin tener que realizar pruebas de característica.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño perforante.
+
+============================================================
+409. PULPO GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 361
+Página impresa: 358
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 45 (7d10 + 7)
+Velocidad: 10 pies, nadar 60 pies
+
+FUE: 17 (+3); salvación +3
+DES: 13 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 5 (-3); salvación -3
+SAB: 10 (+0); salvación +0
+CAR: 4 (-3); salvación -3
+
+Habilidades: Percepción +4, Sigilo +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Respirar en el agua. El pulpo solo puede respirar bajo el agua. Puede aguantar la respiración durante 1 hora fuera del agua.
+
+ACCIONES
+Tentáculos. Ataque cuerpo a cuerpo: +5 al ataque; alcance 10 pies. Impacto: 10 (2d6 + 3) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tiene la condición Agarrado (CD 13 para escapar) por los ocho tentáculos. Mientras esté agarrado, tiene la condición Apresado.
+
+REACCIONES
+Nube de tinta (1/día). Detonante: el pulpo recibe daño mientras está bajo el agua. Respuesta: el pulpo libera tinta que llena un cubo de 10 pies centrado en sí mismo y se mueve hasta su velocidad nadando. El cubo queda muy oscurecido durante 1 minuto o hasta que una corriente fuerte o un efecto similar disperse la tinta.
+
+============================================================
+410. ESCORPIÓN GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 362
+Página impresa: 359
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +1 (11)
+Puntos de golpe: 52 (7d10 + 14)
+Velocidad: 40 pies
+
+FUE: 16 (+3); salvación +3
+DES: 13 (+1); salvación +1
+CON: 15 (+2); salvación +2
+INT: 1 (-5); salvación -5
+SAB: 9 (-1); salvación -1
+CAR: 3 (-4); salvación -4
+
+Sentidos: visión ciega 60 pies; Percepción pasiva 9
+Idiomas: ninguno
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El escorpión realiza dos ataques con sus pinzas y uno con su aguijón.
+
+Pinza. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tiene la condición Agarrado (CD 13 para escapar) por una de las dos pinzas.
+
+Aguijón. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante más 11 (2d10) de daño de veneno.
