@@ -10060,3 +10060,213 @@ Ataque múltiple. El oso realiza un ataque de Mordisco y uno de Garra.
 Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante.
 
 Garra. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
+
+============================================================
+271. OSGO ACECHADOR
+============================================================
+Grupo: Feérico (trasgo)
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 65
+Página impresa: 62
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 65 (10d8 + 20)
+Velocidad: 30 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 14 (+2); salvación +2
+CON: 14 (+2); salvación +4
+INT: 11 (+0); salvación +0
+SAB: 12 (+1); salvación +3
+CAR: 11 (+0); salvación +0
+
+Habilidades: Sigilo +6, Supervivencia +3
+Equipo: Camisote de mallas, jabalinas (6), mangual
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: común, goblin
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Secuestrar. El osgo no necesita gastar movimiento adicional para mover a una criatura a la que tenga agarrada.
+
+ACCIONES
+Ataque múltiple. El osgo realiza dos ataques con Jabalina o Mangual.
+
+Jabalina. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 10 pies o alcance a distancia 30/120 pies. Impacto: 13 (3d6 + 3) de daño perforante.
+
+Mangual. Ataque cuerpo a cuerpo: +5 al ataque (con ventaja si el objetivo está agarrado por el osgo); alcance 10 pies. Impacto: 12 (2d8 + 3) de daño perforante.
+
+ACCIONES ADICIONALES
+Agarre rápido. Salvación de Destreza: CD 13, una criatura Mediana o más pequeña que el osgo pueda ver a 10 pies o menos. Fallo: el objetivo queda agarrado (CD 13 para escapar).
+
+============================================================
+272. OSGO GUERRERO
+============================================================
+Grupo: Feérico (trasgo)
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 65
+Página impresa: 62
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 33 (6d8 + 6)
+Velocidad: 30 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 14 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 8 (-1); salvación -1
+SAB: 11 (+0); salvación +0
+CAR: 9 (-1); salvación -1
+
+Habilidades: Sigilo +6, Supervivencia +2
+Equipo: Armadura de pieles, martillos ligeros (3)
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: común, goblin
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Secuestrar. El osgo no necesita gastar movimiento adicional para mover a una criatura a la que tenga agarrada.
+
+ACCIONES
+Agarrar. Ataque cuerpo a cuerpo: +4 al ataque; alcance 10 pies. Impacto: 9 (2d6 + 2) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, queda agarrado (CD 12 para escapar).
+
+Martillo ligero. Ataque cuerpo a cuerpo o a distancia: +4 al ataque (con ventaja si el objetivo está agarrado por el osgo); alcance 10 pies o alcance a distancia 20/60 pies. Impacto: 9 (3d4 + 2) de daño contundente.
+
+============================================================
+273. CAMBIÓN
+============================================================
+Grupo: Infernal
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 68
+Página impresa: 65
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +4 (14)
+Puntos de golpe: 105 (14d8 + 42)
+Velocidad: 30 pies, volar 60 pies.
+
+FUE: 18 (+4); salvación +7
+DES: 18 (+4); salvación +4
+CON: 16 (+3); salvación +6
+INT: 14 (+2); salvación +5
+SAB: 12 (+1); salvación +1
+CAR: 16 (+3); salvación +6
+
+Habilidades: Engaño +6, Percepción +4, Sigilo +7
+Resistencias: frío, fuego, relámpago, veneno
+Inmunidades: envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 14
+Idiomas: abisal, común, infernal
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El cambión realiza dos ataques, utilizando Garra o Rayo de fuego en cualquier combinación.
+
+Garra. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 8 (1d8 + 4) de daño cortante más 7 (2d6) de daño de fuego.
+
+Rayo de fuego. Ataque a distancia: +7 al ataque; alcance 120 pies. Impacto: 13 (3d6 + 3) de daño de fuego.
+
+Lanzamiento de conjuros. El cambión lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 14):
+2/día cada uno: alterar el propio aspecto, orden imperiosa (versión de nivel 3), detectar magia.
+1/día cada uno: dominar persona (versión de nivel 8), cambio de plano (solo a sí mismo).
+
+============================================================
+274. CAMELLO
+============================================================
+Grupo: Bestia
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 354
+Página impresa: 351
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: -1 (9)
+Puntos de golpe: 17 (2d10 + 6)
+Velocidad: 50 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 8 (-1); salvación -1
+CON: 17 (+3); salvación +5
+INT: 2 (-4); salvación -4
+SAB: 11 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño contundente.
+
+============================================================
+275. CARROÑERO REPTANTE
+============================================================
+Grupo: Monstruosidad
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 69
+Página impresa: 66
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 51 (6d10 + 18)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 14 (+2); salvación +2
+DES: 13 (+1); salvación +1
+CON: 16 (+3); salvación +3
+INT: 1 (-5); salvación -5
+SAB: 12 (+1); salvación +1
+CAR: 5 (-3); salvación -3
+
+Habilidades: Percepción +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Trepar como araña. El carroñero puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar una prueba de característica.
+
+ACCIONES
+Ataque múltiple. El carroñero utiliza Tentáculos paralizantes y realiza un ataque de Mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (2d4 + 2) de daño perforante más 3 (1d6) de daño de veneno.
+
+Tentáculos paralizantes. Salvación de Constitución: CD 12, una criatura que el carroñero pueda ver a 10 pies o menos. Fallo: el objetivo queda envenenado y repite la salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente. Mientras esté envenenado, el objetivo también queda paralizado.
+
+============================================================
+276. GATO
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 354
+Página impresa: 351
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 2 (1d4)
+Velocidad: 40 pies, trepar 40 pies.
+
+FUE: 3 (-4); salvación -4
+DES: 15 (+2); salvación +4
+CON: 10 (+0); salvación +0
+INT: 3 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +3, Sigilo +4
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Saltador. La distancia de salto del gato se determina utilizando su Destreza en lugar de su Fuerza.
+
+ACCIONES
+Arañazo. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 1 de daño cortante.
