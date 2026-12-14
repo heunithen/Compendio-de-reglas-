@@ -2793,43 +2793,6 @@ Salto. El bullywug salta hasta 30 pies gastando 10 pies de movimiento.
 
 
 ============================================================
-71. CABALLERO
-============================================================
-Desafío: 3 (700 PX; bonificador de competencia +2)
-Página del documento: 187
-Página impresa: 184
-
-ESTADÍSTICAS
-Clase de Armadura: 18
-Iniciativa: +0 (10)
-Puntos de golpe: 52 (8d8 + 16)
-Velocidad: 30 pies.
-
-FUE: 16 (+3); salvación +3
-DES: 11 (+0); salvación +0
-CON: 14 (+2); salvación +4
-INT: 11 (+0); salvación +0
-SAB: 11 (+0); salvación +2
-CAR: 15 (+2); salvación +2
-
-Inmunidades: Asustado
-Equipo: espadón, ballesta pesada, armadura de placas
-Sentidos: Percepción pasiva 10
-Idiomas: común y otro idioma
-Desafío: 3 (700 PX; bonificador de competencia +2)
-
-ACCIONES
-Ataque múltiple. El caballero realiza dos ataques con el espadón o la ballesta pesada, en cualquier combinación.
-
-Espadón. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante más 4 (1d8) de daño radiante.
-
-Ballesta pesada. Ataque a distancia: +2 al ataque; alcance 100/400 pies. Impacto: 11 (2d10) de daño perforante más 4 (1d8) de daño radiante.
-
-REACCIONES
-Parada. Detonante: el caballero recibe un impacto de una tirada de ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: el caballero suma 2 a su CA contra ese ataque, lo que puede hacer que falle.
-
-
-============================================================
 72. KOBOLD GUERRERO
 ============================================================
 Desafío: 1/8 (25 PX; bonificador de competencia +2)
@@ -5761,36 +5724,6 @@ Desafío: 0 (10 PX; bonificador de competencia +2)
 
 ACCIONES
 Aguijón. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño perforante más 3 (1d6) de daño de veneno.
-
-============================================================
-153. CABALLITO DE MAR
-============================================================
-Página del documento: 372
-Página impresa: 369
-
-ESTADÍSTICAS
-Clase de Armadura: 12
-Iniciativa: +1 (11)
-Puntos de golpe: 1 (1d4 - 1)
-Velocidad: 5 pies, nado 20 pies.
-
-FUE: 1 (-5); salvación -5
-DES: 12 (+1); salvación +1
-CON: 8 (-1); salvación -1
-INT: 1 (-5); salvación -5
-SAB: 10 (+0); salvación +0
-CAR: 2 (-4); salvación -4
-
-Habilidades: Percepción +2, Sigilo +5
-Sentidos: Percepción pasiva 12
-Idiomas: ninguno
-Desafío: 0 (0 PX; bonificador de competencia +2)
-
-RASGOS
-Respirar bajo el agua. El caballito de mar solo puede respirar bajo el agua.
-
-ACCIONES
-Carrera burbujeante. Mientras está bajo el agua, el caballito de mar se mueve hasta su velocidad de nado sin provocar ataques de oportunidad.
 
 ============================================================
 154. SOMBRA
@@ -10176,34 +10109,6 @@ Lanzamiento de conjuros. El cambión lanza uno de los siguientes conjuros, sin n
 1/día cada uno: dominar persona (versión de nivel 8), cambio de plano (solo a sí mismo).
 
 ============================================================
-274. CAMELLO
-============================================================
-Grupo: Bestia
-Desafío: 1/8 (25 PX; bonificador de competencia +2)
-Página del documento: 354
-Página impresa: 351
-
-ESTADÍSTICAS
-Clase de Armadura: 10
-Iniciativa: -1 (9)
-Puntos de golpe: 17 (2d10 + 6)
-Velocidad: 50 pies.
-
-FUE: 15 (+2); salvación +2
-DES: 8 (-1); salvación -1
-CON: 17 (+3); salvación +5
-INT: 2 (-4); salvación -4
-SAB: 11 (+0); salvación +0
-CAR: 5 (-3); salvación -3
-
-Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
-Idiomas: ninguno
-Desafío: 1/8 (25 PX; bonificador de competencia +2)
-
-ACCIONES
-Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño contundente.
-
-============================================================
 275. CARROÑERO REPTANTE
 ============================================================
 Grupo: Monstruosidad
@@ -10896,38 +10801,6 @@ A voluntad: detectar el bien y el mal, detectar magia, detectar pensamientos, ca
 
 ACCIONES ADICIONALES
 Ayuda divina (2/día). El couatl lanza Bendecir, Restauración menor o Santuario, sin necesitar componentes de conjuro y utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
-
-============================================================
-293. CANGREJO
-============================================================
-Grupo: Bestia
-Desafío: 0 (10 PX; bonificador de competencia +2)
-Página del documento: 354
-Página impresa: 351
-
-ESTADÍSTICAS
-Clase de Armadura: 11
-Iniciativa: +0 (10)
-Puntos de golpe: 3 (1d4 + 1)
-Velocidad: 20 pies, nadar 20 pies.
-
-FUE: 6 (-2); salvación -2
-DES: 11 (+0); salvación +0
-CON: 12 (+1); salvación +1
-INT: 1 (-5); salvación -5
-SAB: 8 (-1); salvación -1
-CAR: 2 (-4); salvación -4
-
-Habilidades: Sigilo +2
-Sentidos: visión ciega 30 pies; Percepción pasiva 9
-Idiomas: ninguno
-Desafío: 0 (10 PX; bonificador de competencia +2)
-
-RASGOS
-Anfibio. El cangrejo puede respirar aire y agua.
-
-ACCIONES
-Pinza. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño contundente.
 
 ============================================================
 294. CÍCLOPE CENTINELA
@@ -15014,35 +14887,6 @@ ACCIONES
 Carrera burbujeante. Mientras está bajo el agua, el caballito de mar se mueve hasta su velocidad nadando sin provocar ataques de oportunidad.
 
 ============================================================
-405. CABRA
-============================================================
-Grupo: Bestia
-Desafío: 0 (10 PX; bonificador de competencia +2)
-Página del documento: 365
-Página impresa: 362
-
-ESTADÍSTICAS
-Clase de Armadura: 10
-Iniciativa: +0 (10)
-Puntos de golpe: 4 (1d8)
-Velocidad: 40 pies, trepar 30 pies
-
-FUE: 11 (+0); salvación +2
-DES: 10 (+0); salvación +0
-CON: 11 (+0); salvación +0
-INT: 2 (-4); salvación -4
-SAB: 10 (+0); salvación +0
-CAR: 5 (-3); salvación -3
-
-Habilidades: Percepción +2
-Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
-Idiomas: ninguno
-Desafío: 0 (10 PX; bonificador de competencia +2)
-
-ACCIONES
-Embestir. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño contundente, o 2 (1d4) de daño contundente si la cabra se movió al menos 20 pies en línea recta hacia el objetivo inmediatamente antes de acertarle.
-
-============================================================
 406. CAMELLO
 ============================================================
 Grupo: Bestia
@@ -15103,6 +14947,68 @@ ACCIONES
 Garras. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño contundente.
 
 ============================================================
+274. CAMELLO
+============================================================
+Grupo: Bestia
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 354
+Página impresa: 351
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: -1 (9)
+Puntos de golpe: 17 (2d10 + 6)
+Velocidad: 50 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 8 (-1); salvación -1
+CON: 17 (+3); salvación +5
+INT: 2 (-4); salvación -4
+SAB: 11 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño contundente.
+
+
+============================================================
+293. CANGREJO
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 354
+Página impresa: 351
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +0 (10)
+Puntos de golpe: 3 (1d4 + 1)
+Velocidad: 20 pies, nadar 20 pies.
+
+FUE: 6 (-2); salvación -2
+DES: 11 (+0); salvación +0
+CON: 12 (+1); salvación +1
+INT: 1 (-5); salvación -5
+SAB: 8 (-1); salvación -1
+CAR: 2 (-4); salvación -4
+
+Habilidades: Sigilo +2
+Sentidos: visión ciega 30 pies; Percepción pasiva 9
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El cangrejo puede respirar aire y agua.
+
+ACCIONES
+Pinza. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño contundente.
+
+
+============================================================
 408. CABRA GIGANTE
 ============================================================
 Grupo: Bestia
@@ -15130,3 +15036,103 @@ Desafío: 1/2 (100 PX; bonificador de competencia +2)
 
 ACCIONES
 Embestir. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño contundente. Si el objetivo es una criatura Grande o más pequeña y la cabra se movió al menos 20 pies en línea recta hacia él inmediatamente antes de acertarle, el objetivo recibe 5 (2d4) de daño contundente adicional y tiene la condición Derribado.
+
+
+============================================================
+405. CABRA
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 365
+Página impresa: 362
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 4 (1d8)
+Velocidad: 40 pies, trepar 30 pies
+
+FUE: 11 (+0); salvación +2
+DES: 10 (+0); salvación +0
+CON: 11 (+0); salvación +0
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Habilidades: Percepción +2
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+ACCIONES
+Embestir. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño contundente, o 2 (1d4) de daño contundente si la cabra se movió al menos 20 pies en línea recta hacia el objetivo inmediatamente antes de acertarle.
+
+
+============================================================
+71. CABALLERO
+============================================================
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 187
+Página impresa: 184
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +0 (10)
+Puntos de golpe: 52 (8d8 + 16)
+Velocidad: 30 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 11 (+0); salvación +0
+CON: 14 (+2); salvación +4
+INT: 11 (+0); salvación +0
+SAB: 11 (+0); salvación +2
+CAR: 15 (+2); salvación +2
+
+Inmunidades: Asustado
+Equipo: espadón, ballesta pesada, armadura de placas
+Sentidos: Percepción pasiva 10
+Idiomas: común y otro idioma
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El caballero realiza dos ataques con el espadón o la ballesta pesada, en cualquier combinación.
+
+Espadón. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante más 4 (1d8) de daño radiante.
+
+Ballesta pesada. Ataque a distancia: +2 al ataque; alcance 100/400 pies. Impacto: 11 (2d10) de daño perforante más 4 (1d8) de daño radiante.
+
+REACCIONES
+Parada. Detonante: el caballero recibe un impacto de una tirada de ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: el caballero suma 2 a su CA contra ese ataque, lo que puede hacer que falle.
+
+
+
+============================================================
+153. CABALLITO DE MAR
+============================================================
+Página del documento: 372
+Página impresa: 369
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +1 (11)
+Puntos de golpe: 1 (1d4 - 1)
+Velocidad: 5 pies, nado 20 pies.
+
+FUE: 1 (-5); salvación -5
+DES: 12 (+1); salvación +1
+CON: 8 (-1); salvación -1
+INT: 1 (-5); salvación -5
+SAB: 10 (+0); salvación +0
+CAR: 2 (-4); salvación -4
+
+Habilidades: Percepción +2, Sigilo +5
+Sentidos: Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 0 (0 PX; bonificador de competencia +2)
+
+RASGOS
+Respirar bajo el agua. El caballito de mar solo puede respirar bajo el agua.
+
+ACCIONES
+Carrera burbujeante. Mientras está bajo el agua, el caballito de mar se mueve hasta su velocidad de nado sin provocar ataques de oportunidad.
+
