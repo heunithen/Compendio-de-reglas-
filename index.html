@@ -588,13 +588,13 @@ function metaFor(x){
  const cl=getClassAndLevel(x),sub=(x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();if(cl.className)bits.push(cl.className);if(sub)bits.push(sub);if(cl.level!==null)bits.push('Nivel '+cl.level);return [...new Set(bits)];
 }
 function normaliseLines(value){
- const raw=String(value||'').replace(/\\r/g,'').split('\\n'),blocks=[];
+ const raw=String(value||'').replace(/\r/g,'').split('\n'),blocks=[];
  let paragraph=[];
- const flush=()=>{if(paragraph.length){const text=paragraph.join(' ').replace(/\\s+/g,' ').trim();if(text)blocks.push({type:'text',text});paragraph=[];}};
- const isList=s=>/^(?:[•●▪◦*-]|\\d+[.)])\\s+/.test(s);
+ const flush=()=>{if(paragraph.length){const text=paragraph.join(' ').replace(/\s+/g,' ').trim();if(text)blocks.push({type:'text',text});paragraph=[];}};
+ const isList=s=>/^(?:[•●▪◦*-]|\d+[.)])\s+/.test(s);
  const isHeading=s=>/^[A-ZÁÉÍÓÚÜÑ0-9][A-ZÁÉÍÓÚÜÑ0-9 /’'()-]{2,}$/.test(s)&&s.length<70;
- const isField=s=>/^(?:Clase|Subclase|Nivel|Tipo|Precio|Peso|Rareza|Requisito|Lanzamiento|Alcance|Componentes|Duración|Objetivo|Área|Salvación|Daño|Éxito|Fallo|Fracaso|CD|Prueba|Ataque|Defensa|Competencia|Efecto|Coste|Costo|Uso|Usos|Recarga|Resistencia|Inmunidad|Vulnerabilidad|Sentidos|Idiomas|Habilidades|Bonificador)\\s*:/i.test(s);
- const isSubheading=s=>s.length<=65&&/^[A-ZÁÉÍÓÚÜÑ][^.!?]{2,58}\\.$/.test(s);
+ const isField=s=>/^(?:Clase|Subclase|Nivel|Tipo|Precio|Peso|Rareza|Requisito|Lanzamiento|Alcance|Componentes|Duración|Objetivo|Área|Salvación|Daño|Éxito|Fallo|Fracaso|CD|Prueba|Ataque|Defensa|Competencia|Efecto|Coste|Costo|Uso|Usos|Recarga|Resistencia|Inmunidad|Vulnerabilidad|Sentidos|Idiomas|Habilidades|Bonificador)\s*:/i.test(s);
+ const isSubheading=s=>s.length<=65&&/^[A-ZÁÉÍÓÚÜÑ][^.!?]{2,58}\.$/.test(s);
  const isTable=s=>s.includes('|')&&s.split('|').filter(x=>x.trim()).length>=2;
  const isBareItem=s=>s.length<=52&&!/[.!?:;]$/.test(s)&&!isField(s)&&!isHeading(s);
  for(let i=0;i<raw.length;i++){
@@ -605,12 +605,18 @@ function normaliseLines(value){
    while(i<raw.length&&isTable(raw[i].trim())){rows.push(raw[i].trim().split('|').map(v=>v.trim()).filter(Boolean));i++;}
    i--;if(rows.length)blocks.push({type:'table',rows});continue;
   }
+  if(paragraph.length&&/:$/.test(paragraph[paragraph.length-1])&&isBareItem(line)){
+   flush();const items=[];
+   while(i<raw.length&&isBareItem(raw[i].trim())&&!isHeading(raw[i].trim())){items.push(raw[i].trim());i++;}
+   i--;if(items.length>=2){blocks.push({type:'loose-list',items});continue;}
+   paragraph.push(...items);continue;
+  }
   if(isList(line)){
-   flush();blocks.push({type:'list',text:line.replace(/^(?:[•●▪◦*-]|\\d+[.)])\\s+/,'').trim(),ordered:/^\\d+[.)]/.test(line)});continue;
+   flush();blocks.push({type:'list',text:line.replace(/^(?:[•●▪◦*-]|\d+[.)])\s+/,'').trim(),ordered:/^\d+[.)]/.test(line)});continue;
   }
   if(isHeading(line)){flush();blocks.push({type:'heading',text:line});continue;}
   if(isSubheading(line)){flush();blocks.push({type:'subheading',text:line.slice(0,-1)});continue;}
-  if(isField(line)){flush();const m=line.match(/^([^:]{1,45}:)\\s*(.*)$/);blocks.push({type:'field',label:m[1],text:m[2]});continue;}
+  if(isField(line)){flush();const m=line.match(/^([^:]{1,45}:)\s*(.*)$/);blocks.push({type:'field',label:m[1],text:m[2]});continue;}
   paragraph.push(line);
  }
  flush();
