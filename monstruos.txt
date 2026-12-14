@@ -13135,3 +13135,331 @@ Salto potenciado psiónicamente (2/día). El githzerai lanza Salto, sin componen
 
 REACCIONES
 Defensa psiónica (2/día). El githzerai lanza Caída de pluma o Escudo en respuesta al desencadenante del conjuro, sin componentes de conjuro y usando la misma aptitud mágica que Lanzamiento de conjuros.
+
+============================================================
+351. GLABREZU
+============================================================
+Grupo: —
+Desafío: 9 (PX 5,000; bonificador de competencia +4)
+Página del documento: 141
+Página impresa: 138
+
+ESTADÍSTICAS
+Clase de Armadura: 17 Iniciativa +6 (16)
+Puntos de golpe: 189 (18d10 + 90)
+Velocidad: 40 pies
+FUE 20 (+5); Salvación +9
+DES 15 (+2); Salvación +2
+CON 21 (+5); Salvación +9
+INT 19 (+4); Salvación +4
+SAB 17 (+3); Salvación +7
+CAR 16 (+3); Salvación +7
+Habilidades: Engaño +7, Percepción +7
+Resistencias: Frío, Fuego, Relámpago
+Inmunidades: Veneno; Envenenado
+Sentidos: Visión verdadera 120 pies; Percepción pasiva 17
+Idiomas: Abisal; telepatía 120 ft.
+CR 9 (XP 5,000; PB +4)
+
+RASGOS
+Restauración demoníaca. Si el glabrezu muere fuera del Abismo, su cuerpo se disuelve en icor y obtiene un cuerpo nuevo al instante, reviviendo con todos sus puntos de golpe en algún lugar del Abismo.
+Resistencia mágica. El glabrezu tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El glabrezu realiza dos ataques de Pinza y usa Golpetazo o Lanzamiento de conjuros.
+Pinza. Ataque cuerpo a cuerpo: +9, alcance 10 pies. Impacto: 16 (2d10 + 5) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, queda agarrado (CD de escape 15) por una de las dos pinzas.
+Golpetazo. Salvación de Destreza: CD 17. Una criatura agarrada por el glabrezu. Fallo: 15 (3d6 + 5) de daño contundente. Éxito: La mitad del daño.
+Lanzamiento de conjuros. El glabrezu lanza uno de los siguientes conjuros, sin componentes materiales y usando Inteligencia como aptitud mágica (CD de salvación de conjuro 16):
+A voluntad: Oscuridad, Detectar magia, Disipar magia.
+1/día cada uno: Confusión, Volar, Palabra de poder: aturdir.
+
+
+============================================================
+352. GLADIADOR
+============================================================
+Grupo: —
+Desafío: 5 (PX 1,800; bonificador de competencia +3)
+Página del documento: 142
+Página impresa: 139
+
+ESTADÍSTICAS
+Clase de Armadura: 16 Iniciativa +5 (15)
+Puntos de golpe: 112 (15d8 + 45)
+Velocidad: 30 pies
+FUE 18 (+4); Salvación +7
+DES 15 (+2); Salvación +5
+CON 16 (+3); Salvación +6
+INT 10 (+0); Salvación +0
+SAB 12 (+1); Salvación +4
+CAR 15 (+2); Salvación +2
+Habilidades: Atletismo +10, Interpretación +5
+Equipo: Escudo, Lanzas (3), Armadura de cuero tachonado
+Sentidos: Percepción pasiva 11
+Idiomas: Común
+CR 5 (XP 1,800; PB +3)
+
+ACCIONES
+Ataque múltiple. El gladiador realiza tres ataques de Lanza. Puede reemplazar un ataque por un uso de Golpe con escudo.
+Lanza. Ataque cuerpo a cuerpo o a distancia: +7, alcance 5 pies o alcance 20/60 pies. Impacto: 11 (2d6 + 4) de daño perforante.
+Golpe con escudo. Salvación de Fuerza: CD 15. Una criatura que el gladiador pueda ver a 5 pies o menos. Fallo: 9 (2d4 + 4) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tiene el estado Derribado.
+
+REACCIONES
+Parada. Desencadenante: El gladiador recibe un impacto de un ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: El gladiador suma 3 a su CA contra ese ataque, lo que posiblemente haga que falle.
+
+
+============================================================
+353. GNOLL COLMILLO DE YEENOGHU
+============================================================
+Grupo: —
+Desafío: 4 (PX 1,100; bonificador de competencia +2)
+Página del documento: 144
+Página impresa: 141
+
+ESTADÍSTICAS
+Clase de Armadura: 14 Iniciativa +4 (14)
+Puntos de golpe: 71 (11d8 + 22)
+Velocidad: 30 pies
+FUE 17 (+3); Salvación +3
+DES 15 (+2); Salvación +2
+CON 15 (+2); Salvación +4
+INT 10 (+0); Salvación +0
+SAB 11 (+0); Salvación +2
+CAR 13 (+1); Salvación +3
+Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: Abisal, Gnoll
+CR 4 (XP 1,100; PB +2)
+
+ACCIONES
+Ataque múltiple. El gnoll realiza un ataque de Mordisco y dos ataques de Mayal de hueso.
+Mordisco. Ataque cuerpo a cuerpo: +5, alcance 5 pies. Impacto: 6 (1d6 + 3) de daño perforante más 7 (2d6) de daño de veneno, y el objetivo tiene el estado Envenenado hasta el comienzo del siguiente turno del gnoll.
+Mayal de hueso. Ataque cuerpo a cuerpo: +5, alcance 10 pies. Impacto: 7 (1d8 + 3) de daño perforante.
+
+ACCIONES ADICIONALES
+Arremetida (2/día). Inmediatamente después de infligir daño a una criatura que ya esté Maltrecha, el gnoll se mueve hasta la mitad de su velocidad y realiza un ataque de Mordisco.
+
+
+============================================================
+354. GNOLL DEMONÍACO
+============================================================
+Grupo: —
+Desafío: 8 (PX 3,900; bonificador de competencia +3)
+Página del documento: 144
+Página impresa: 141
+
+ESTADÍSTICAS
+Clase de Armadura: 16 Iniciativa +4 (14)
+Puntos de golpe: 135 (18d8 + 54)
+Velocidad: 30 pies
+FUE 16 (+3); Salvación +6
+DES 12 (+1); Salvación +1
+CON 17 (+3); Salvación +6
+INT 14 (+2); Salvación +2
+SAB 15 (+2); Salvación +5
+CAR 17 (+3); Salvación +6
+Habilidades: Percepción +5
+Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: Abisal, Común, Gnoll
+CR 8 (XP 3,900; PB +3)
+
+ACCIONES
+Ataque múltiple. El gnoll realiza dos ataques de Golpe abisal.
+Golpe abisal. Ataque cuerpo a cuerpo o a distancia: +6, alcance 5 pies o alcance 60 pies. Impacto: 20 (5d6 + 3) de daño de veneno.
+Hambre de Yeenoghu (Recarga 5-6). El gnoll conjura un Cubo de Oscuridad mágica de 30 pies, originado en un punto que pueda ver a 60 pies o menos. Dura 1 minuto o hasta que termine la concentración del gnoll. El área es terreno difícil. Salvación de Destreza: CD 14. Cualquier criatura que comience su turno en el área o entre en ella por primera vez durante un turno. Fallo: 28 (8d6) de daño necrótico, y el gnoll o una criatura de su elección que pueda ver obtiene 10 puntos de golpe temporales. Éxito: Solo la mitad del daño.
+
+ACCIONES ADICIONALES
+Arremetida (2/día). Inmediatamente después de infligir daño a una criatura que ya esté Maltrecha, el gnoll se mueve hasta la mitad de su velocidad y realiza un ataque de Golpe abisal.
+
+
+============================================================
+355. GNOLL GUERRERO
+============================================================
+Grupo: —
+Desafío: 1/2 (PX 100; bonificador de competencia +2)
+Página del documento: 143
+Página impresa: 140
+
+ESTADÍSTICAS
+Clase de Armadura: 15; Iniciativa +1 (11)
+Puntos de golpe: 27 (6d8)
+Velocidad: 30 pies
+FUE 14 (+2); Salvación +2
+DES 12 (+1); Salvación +1
+CON 11 (+0); Salvación +0
+INT 6 (-2); Salvación -2
+SAB 10 (+0); Salvación +0
+CAR 7 (-2); Salvación -2
+Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: Gnoll
+CR 1/2 (XP 100; PB +2)
+
+ACCIONES
+Desgarrar. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante.
+Arco de hueso. Ataque a distancia: +3, alcance 150/600 pies. Impacto: 6 (1d10 + 1) de daño perforante.
+
+ACCIONES ADICIONALES
+Arremetida (1/día). Inmediatamente después de infligir daño a una criatura que ya esté Maltrecha, el gnoll se mueve hasta la mitad de su velocidad y realiza un ataque de Desgarrar.
+
+
+============================================================
+356. GNOLL LÍDER DE MANADA
+============================================================
+Grupo: —
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 143
+Página impresa: 140
+
+ESTADÍSTICAS
+Clase de Armadura: 15 Iniciativa +4 (14)
+Puntos de golpe: 49 (9d8 + 9)
+Velocidad: 30 pies
+FUE 16 (+3); Salvación +3
+DES 14 (+2); Salvación +2
+CON 13 (+1); Salvación +1
+INT 8 (-1); Salvación -1
+SAB 11 (+0); Salvación +0
+CAR 9 (-1); Salvación -1
+Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: Gnoll
+CR 2 (XP 450; PB +2)
+
+ACCIONES
+Ataque múltiple. El gnoll realiza dos ataques, usando Látigo de hueso o Jabalina de hueso en cualquier combinación, y usa Incitar arremetida si está disponible.
+Látigo de hueso. Ataque cuerpo a cuerpo: +5, alcance 10 pies. Impacto: 8 (2d4 + 3) de daño cortante.
+Jabalina de hueso. Ataque a distancia: +5, alcance 30/120 pies. Impacto: 7 (1d8 + 3) de daño perforante.
+Incitar arremetida (Recarga 5-6). El gnoll elige otra criatura que pueda ver a 60 pies o menos y que tenga la acción adicional Arremetida. El objetivo puede usar una reacción para realizar un ataque cuerpo a cuerpo.
+
+ACCIONES ADICIONALES
+Arremetida (2/día). Inmediatamente después de infligir daño a una criatura que ya esté Maltrecha, el gnoll se mueve hasta la mitad de su velocidad y realiza un ataque de Látigo de hueso.
+
+
+============================================================
+357. GOBLIN EMBRUJADOR
+============================================================
+Grupo: —
+Desafío: 3 (PX 700; bonificador de competencia +2)
+Página del documento: 146
+Página impresa: 143
+
+ESTADÍSTICAS
+Clase de Armadura: 13 Iniciativa +3 (13)
+Puntos de golpe: 45 (10d6 + 10)
+Velocidad: 30 pies
+FUE 8 (-1); Salvación -1
+DES 16 (+3); Salvación +3
+CON 12 (+1); Salvación +1
+INT 16 (+3); Salvación +3
+SAB 10 (+0); Salvación +0
+CAR 10 (+0); Salvación +0
+Habilidades: Juego de manos +5, Sigilo +7
+Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: Común, Goblin
+CR 3 (XP 700; PB +2)
+
+ACCIONES
+Ataque múltiple. El goblin realiza dos ataques de Bastón maldito. Puede reemplazar un ataque por un uso de Lanzamiento de conjuros.
+Bastón maldito. Ataque cuerpo a cuerpo o a distancia: +5, alcance 5 pies o alcance 60 pies. Impacto: 12 (2d8 + 3) de daño psíquico.
+Lanzamiento de conjuros. El goblin lanza uno de los siguientes conjuros, usando Inteligencia como aptitud mágica (CD de salvación de conjuro 13):
+A voluntad: Ilusión menor.
+1/día cada uno: Ceguera/sordera, Fuego feérico, Grasa.
+
+REACCIONES
+Maleficio. Desencadenante: Una criatura que el goblin pueda ver le impacta con una tirada de ataque. Respuesta: Salvación de Sabiduría: CD 13, la criatura que activó el desencadenante. Fallo: El ataque falla en su lugar.
+
+
+============================================================
+358. GOBLIN JEFE
+============================================================
+Grupo: —
+Desafío: 1 (PX 200; bonificador de competencia +2)
+Página del documento: 146
+Página impresa: 143
+
+ESTADÍSTICAS
+Clase de Armadura: 17 Iniciativa +2 (12)
+Puntos de golpe: 21 (6d6)
+Velocidad: 30 pies
+FUE 10 (+0); Salvación +0
+DES 15 (+2); Salvación +2
+CON 10 (+0); Salvación +0
+INT 10 (+0); Salvación +0
+SAB 8 (-1); Salvación -1
+CAR 10 (+0); Salvación +0
+Habilidades: Sigilo +6
+Equipo: Camisote de malla, Cimitarra, Escudo, Arco corto
+Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: Común, Goblin
+CR 1 (XP 200; PB +2)
+
+ACCIONES
+Ataque múltiple. El goblin realiza dos ataques, usando Cimitarra o Arco corto en cualquier combinación.
+Cimitarra. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 5 (1d6 + 2) de daño cortante, más 2 (1d4) de daño cortante si la tirada de ataque tuvo ventaja.
+Arco corto. Ataque a distancia: +4, alcance 80/320 pies. Impacto: 5 (1d6 + 2) de daño perforante, más 2 (1d4) de daño perforante si la tirada de ataque tuvo ventaja.
+
+ACCIONES ADICIONALES
+Escape ágil. El goblin realiza la acción Destrabarse o Esconderse.
+
+REACCIONES
+Redirigir ataque. Desencadenante: Una criatura que el goblin pueda ver realiza una tirada de ataque contra él. Respuesta: El goblin elige un aliado Pequeño o Mediano que esté a 5 pies o menos de él. El goblin y ese aliado intercambian sus posiciones, y el aliado se convierte en el objetivo del ataque.
+
+
+============================================================
+359. GOBLIN SECUAZ
+============================================================
+Grupo: —
+Desafío: 1/8 (PX 25; bonificador de competencia +2)
+Página del documento: 145
+Página impresa: 142
+
+ESTADÍSTICAS
+Clase de Armadura: 12 Iniciativa +2 (12)
+Puntos de golpe: 7 (2d6)
+Velocidad: 30 pies
+FUE 8 (-1); Salvación -1
+DES 15 (+2); Salvación +2
+CON 10 (+0); Salvación +0
+INT 10 (+0); Salvación +0
+SAB 8 (-1); Salvación -1
+CAR 8 (-1); Salvación -1
+Habilidades: Sigilo +6
+Equipo: Dagas (3)
+Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: Común, Goblin
+CR 1/8 (XP 25; PB +2)
+
+ACCIONES
+Daga. Ataque cuerpo a cuerpo o a distancia: +4, alcance 5 pies o alcance 20/60 pies. Impacto: 4 (1d4 + 2) de daño perforante.
+
+ACCIONES ADICIONALES
+Escape ágil. El goblin realiza la acción Destrabarse o Esconderse.
+
+
+============================================================
+360. GOBLIN GUERRERO
+============================================================
+Grupo: —
+Desafío: 1/4 (PX 50; bonificador de competencia +2)
+Página del documento: 145
+Página impresa: 142
+
+ESTADÍSTICAS
+Clase de Armadura: 15 Iniciativa +2 (12)
+Puntos de golpe: 10 (3d6)
+Velocidad: 30 pies
+FUE 8 (-1); Salvación -1
+DES 15 (+2); Salvación +2
+CON 10 (+0); Salvación +0
+INT 10 (+0); Salvación +0
+SAB 8 (-1); Salvación -1
+CAR 8 (-1); Salvación -1
+Habilidades: Sigilo +6
+Equipo: Armadura de cuero, Cimitarra, Escudo, Arco corto
+Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: Común, Goblin
+CR 1/4 (XP 50; PB +2)
+
+ACCIONES
+Cimitarra. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 5 (1d6 + 2) de daño cortante, más 2 (1d4) de daño cortante si la tirada de ataque tuvo ventaja.
+Arco corto. Ataque a distancia: +4, alcance 80/320 pies. Impacto: 5 (1d6 + 2) de daño perforante, más 2 (1d4) de daño perforante si la tirada de ataque tuvo ventaja.
+
+ACCIONES ADICIONALES
+Escape ágil. El goblin realiza la acción Destrabarse o Esconderse.
