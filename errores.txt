@@ -2143,3 +2143,8 @@ RESULTADO DEL BLOQUE
 - No se modificó data/rules.json. Todos los hallazgos quedan pendientes de corrección y verificación final.
 
 Nota de alcance: la comparación detecta coincidencias y problemas estructurales; no certifica todavía la exactitud de todas las reglas frente al manual. Las correcciones deben realizarse después de cotejar cada ficha con su fuente en español.
+
+
+[CORRECCIÓN DE ALCANCE — BLOQUE 1]
+- En el encabezado «AUDITORÍA SEMÁNTICA — REGLAS GENERALES Y DE COMBATE» se indicó por error que se revisaron 18 fichas.
+- El recuento correcto es 22 fichas: 11 de «Reglas generales» y 11 de «Reglas de combate». Los hallazgos R1–R7 no cambian.
