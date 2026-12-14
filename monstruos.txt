@@ -11178,3 +11178,364 @@ Ataque múltiple. El perro de la muerte realiza dos ataques de Mordisco.
 
 Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño perforante. Si el objetivo es una criatura, queda sometido al siguiente efecto.
 Salvación de Constitución: CD 12. Primer fallo: el objetivo queda envenenado. Mientras esté envenenado, su máximo de puntos de golpe no vuelve a la normalidad al terminar un descanso largo y repite la salvación cada 24 horas transcurridas; termina el efecto sobre sí mismo si tiene éxito. Fallos posteriores: el máximo de puntos de golpe del objetivo envenenado se reduce en 5 (1d10).
+
+============================================================
+301. CABALLERO DE LA MUERTE
+============================================================
+Grupo: Muerto viviente
+Desafío: 17 (18.000 PX; bonificador de competencia +6)
+Página del documento: 95
+Página impresa: 92
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +12 (22)
+Puntos de golpe: 199 (21d8 + 105)
+Velocidad: 30 pies.
+
+FUE: 20 (+5); salvación +5
+DES: 11 (+0); salvación +6
+CON: 20 (+5); salvación +5
+INT: 12 (+1); salvación +1
+SAB: 16 (+3); salvación +9
+CAR: 18 (+4); salvación +4
+
+Inmunidades: necrótico, veneno; agotamiento, asustado, envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 13
+Idiomas: abisal, común
+Desafío: 17 (18.000 PX; bonificador de competencia +6)
+
+RASGOS
+Resistencia legendaria (3/día). Si el caballero de la muerte falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Resistencia mágica. El caballero de la muerte tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Comandar muertos vivientes. Las criaturas muertas vivientes que elija el caballero de la muerte (excepto él mismo) dentro de una emanación de 60 pies cuyo origen sea él tienen ventaja en las tiradas de ataque y en las tiradas de salvación. No puede utilizar este rasgo si está incapacitado.
+
+Restauración de muerto viviente. Si el caballero de la muerte es destruido antes de expiar su maldad, obtiene un cuerpo nuevo en 1d10 días y revive con todos sus puntos de golpe. El nuevo cuerpo aparece en un lugar significativo para el caballero de la muerte.
+
+ACCIONES
+Ataque múltiple. El caballero de la muerte realiza tres ataques de Espada aterradora.
+
+Espada aterradora. Ataque cuerpo a cuerpo: +11 al ataque; alcance 5 pies. Impacto: 12 (2d6 + 5) de daño cortante más 13 (3d8) de daño necrótico.
+
+Orbe de fuego infernal (recarga 5-6). Salvación de Destreza: CD 18, cada criatura en una esfera de 20 pies de radio centrada en un punto que el caballero de la muerte pueda ver a 120 pies o menos. Fallo: 35 (10d6) de daño de fuego más 35 (10d6) de daño necrótico. Éxito: la mitad del daño.
+
+Lanzamiento de conjuros. El caballero de la muerte lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 18):
+A voluntad: orden imperiosa, corcel fantasma.
+2/día cada uno: onda destructiva (necrótico), disipar magia.
+
+REACCIONES
+Parada. Desencadenante: el caballero de la muerte es impactado por una tirada de ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: el caballero de la muerte suma 6 a su CA contra ese ataque, lo que posiblemente haga que falle.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3. Inmediatamente después del turno de otra criatura, el caballero de la muerte puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Autoridad aterradora. El caballero de la muerte utiliza Lanzamiento de conjuros para lanzar Orden imperiosa. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Palabra siniestra. Salvación de Constitución: CD 18, una criatura que el caballero de la muerte pueda ver a 120 pies o menos. Fallo: 17 (5d6) de daño necrótico y el máximo de puntos de golpe del objetivo se reduce en una cantidad igual al daño recibido. Tanto si tiene éxito como si falla, el caballero de la muerte no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Embestida. El caballero de la muerte se mueve hasta la mitad de su velocidad y realiza un ataque de Espada aterradora.
+
+============================================================
+302. CABALLERO DE LA MUERTE ASPIRANTE
+============================================================
+Grupo: Muerto viviente
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+Página del documento: 96
+Página impresa: 93
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +4 (14)
+Puntos de golpe: 178 (21d8 + 84)
+Velocidad: 30 pies.
+
+FUE: 20 (+5); salvación +5
+DES: 10 (+0); salvación +4
+CON: 18 (+4); salvación +4
+INT: 10 (+0); salvación +0
+SAB: 12 (+1); salvación +5
+CAR: 16 (+3); salvación +3
+
+Inmunidades: necrótico, veneno; agotamiento, asustado, envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 11
+Idiomas: abisal, común
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+
+RASGOS
+Resistencia mágica. El aspirante tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Comandar muertos vivientes. Las criaturas muertas vivientes que elija el aspirante (excepto él mismo) dentro de una emanación de 60 pies cuyo origen sea él tienen ventaja en las tiradas de ataque y en las tiradas de salvación. No puede utilizar este rasgo si está incapacitado.
+
+ACCIONES
+Ataque múltiple. El aspirante realiza tres ataques de Espada aterradora.
+
+Espada aterradora. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 14 (2d8 + 5) de daño cortante más 10 (3d6) de daño necrótico.
+
+Orbe de fuego infernal (recarga 5-6). Salvación de Destreza: CD 15, cada criatura en una esfera de 20 pies de radio centrada en un punto que el aspirante pueda ver a 120 pies o menos de sí mismo. Fallo: 21 (6d6) de daño de fuego más 21 (6d6) de daño necrótico. Éxito: la mitad del daño.
+
+Lanzamiento de conjuros. El aspirante lanza uno de los siguientes conjuros, utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: corcel fantasma.
+1/día cada uno: onda destructiva (necrótico), disipar magia.
+
+REACCIONES
+Parada. Desencadenante: el aspirante es impactado por una tirada de ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: el aspirante suma 4 a su CA contra ese ataque, lo que posiblemente haga que falle.
+
+============================================================
+303. SLAAD DE LA MUERTE
+============================================================
+Grupo: Aberración
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 290
+Página impresa: 287
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +10 (20)
+Puntos de golpe: 178 (21d8 + 84)
+Velocidad: 40 pies.
+
+FUE: 20 (+5); salvación +5
+DES: 15 (+2); salvación +2
+CON: 19 (+4); salvación +4
+INT: 15 (+2); salvación +2
+SAB: 10 (+0); salvación +0
+CAR: 19 (+4); salvación +4
+
+Habilidades: Conocimiento arcano +6, Percepción +8
+Resistencias: ácido, frío, fuego, relámpago, trueno
+Sentidos: visión ciega 60 pies, visión en la oscuridad 60 pies; Percepción pasiva 18
+Idiomas: común, slaad; telepatía 60 pies
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+
+RASGOS
+Resistencia mágica. El slaad tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Regeneración. El slaad recupera 10 puntos de golpe al comienzo de cada uno de sus turnos si tiene al menos 1 punto de golpe.
+
+ACCIONES
+Ataque múltiple. El slaad realiza dos ataques de Filo del caos.
+
+Filo del caos. Ataque cuerpo a cuerpo: +9 al ataque; alcance 10 pies. Impacto: 11 (1d12 + 5) de daño cortante más 10 (3d6) de daño necrótico. Hasta el comienzo del siguiente turno del slaad, el objetivo sufre una condición determinada al tirar 1d4: con un 1, hechizado; con un 2, asustado; con un 3, envenenado; o con un 4, incapacitado.
+
+Lanzamiento de conjuros. El slaad lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 16):
+A voluntad: detectar magia, detectar pensamientos, invisibilidad (solo sobre sí mismo), mano de mago, imagen mayor.
+1/día cada uno: marchitar (versión de nivel 8), nube aniquiladora (versión de nivel 6), volar, cambio de plano, idiomas.
+
+ACCIONES ADICIONALES
+Cambiar de forma. El slaad cambia de forma y adopta la de un Humanoide Pequeño o Mediano, o vuelve a su forma verdadera. Aparte de su tamaño, sus estadísticas de juego son las mismas en cada forma. Cualquier equipo que lleve puesto o transporte no se transforma.
+
+============================================================
+304. TIRANO SEPULCRAL
+============================================================
+Grupo: Muerto viviente (contemplador)
+Desafío: 14 (11.500 PX, o 13.000 en guarida; bonificador de competencia +5)
+Página del documento: 98
+Página impresa: 95
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +12 (22)
+Puntos de golpe: 195 (26d10 + 52)
+Velocidad: 5 pies, volar 40 pies (levitar).
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 14 (+2); salvación +7
+INT: 19 (+4); salvación +4
+SAB: 15 (+2); salvación +7
+CAR: 19 (+4); salvación +4
+
+Habilidades: Percepción +12
+Inmunidades: veneno; hechizado, agotamiento, paralizado, petrificado, envenenado, derribado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 22
+Idiomas: habla profunda, infracomún
+Desafío: 14 (11.500 PX, o 13.000 en guarida; bonificador de competencia +5)
+
+RASGOS
+Resistencia legendaria (3/día, o 4/día en guarida). Si el tirano sepulcral falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. El tirano sepulcral utiliza Rayos oculares tres veces.
+
+Mordisco. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño perforante.
+
+Rayos oculares. El tirano sepulcral dispara aleatoriamente uno de los siguientes rayos mágicos contra un objetivo que pueda ver a 120 pies o menos de sí mismo (tira 1d10; repite la tirada si el tirano sepulcral ya ha utilizado ese rayo durante este turno):
+1: Rayo hechizador. Salvación de Sabiduría: CD 17. Fallo: 13 (3d8) de daño psíquico y el objetivo queda hechizado durante 1 hora o hasta que reciba daño. Éxito: solo la mitad del daño.
+2: Rayo paralizador. Salvación de Constitución: CD 17. Fallo: el objetivo queda paralizado y repite la salvación al final de cada uno de sus turnos; el efecto termina si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+3: Rayo aterrador. Salvación de Sabiduría: CD 17. Fallo: 10 (3d6) de daño psíquico y el objetivo queda asustado hasta el final de su siguiente turno. Éxito: solo la mitad del daño.
+4: Rayo ralentizador. Salvación de Constitución: CD 17. Fallo: 18 (4d8) de daño necrótico. Hasta el final del siguiente turno del objetivo, no puede realizar reacciones, su velocidad se reduce a la mitad y en su turno solo puede realizar una acción o una acción adicional, no ambas. Éxito: solo la mitad del daño.
+5: Rayo debilitador. Salvación de Constitución: CD 17. Fallo: 16 (3d10) de daño de veneno y el objetivo queda envenenado hasta el final de su siguiente turno. Mientras esté envenenado, no puede recuperar puntos de golpe. Éxito: solo la mitad del daño.
+6: Rayo telequinético. Salvación de Fuerza: CD 17 (el objetivo tiene éxito automáticamente si es Gargantuesco). Fallo: el tirano sepulcral mueve al objetivo hasta 30 pies en cualquier dirección. El objetivo queda apresado hasta el comienzo del siguiente turno del tirano sepulcral o hasta que este quede incapacitado. El tirano sepulcral también puede ejercer un control preciso sobre objetos con este rayo, por ejemplo, manipular una herramienta o abrir una puerta o recipiente.
+7: Rayo somnífero. Salvación de Sabiduría: CD 17 (el objetivo tiene éxito automáticamente si es un Autómata o un Muerto viviente). Fallo: el objetivo queda inconsciente durante 1 minuto. La condición termina si el objetivo recibe daño o si una criatura a 5 pies o menos de él utiliza una acción para despertarlo.
+8: Rayo petrificador. Salvación de Constitución: CD 17. Primer fallo: el objetivo queda apresado y repite la salvación al final de su siguiente turno si todavía está apresado; el efecto termina si tiene éxito. Segundo fallo: el objetivo queda petrificado en lugar de apresado.
+9: Rayo desintegrador. Salvación de Destreza: CD 17. Fallo: 36 (8d8) de daño de fuerza. Si el objetivo es un objeto no mágico o una creación de fuerza mágica, un cubo de 10 pies de él se desintegra y se convierte en polvo. Éxito: la mitad del daño. Tanto si tiene éxito como si falla, si el objetivo es una criatura y este daño la reduce a 0 puntos de golpe, se desintegra y se convierte en polvo.
+10: Rayo mortal. Salvación de Destreza: CD 17. Fallo: 55 (10d10) de daño necrótico. Éxito: la mitad del daño. Tanto si tiene éxito como si falla, el objetivo muere si el rayo lo reduce a 0 puntos de golpe.
+
+ACCIONES ADICIONALES
+Cono de energía negativa. El ojo central del tirano sepulcral emite una onda imperceptible de energía negativa y mágica en un cono de 150 pies. Las criaturas en esa zona no pueden recuperar puntos de golpe hasta el comienzo del siguiente turno del tirano sepulcral. Un cadáver intacto de un Humanoide en esa zona se alza inmediatamente como un Zombi bajo el control del tirano sepulcral y realiza su turno inmediatamente después del tirano sepulcral en el mismo resultado de iniciativa.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en guarida). Inmediatamente después del turno de otra criatura, el tirano sepulcral puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Mordisco voraz. El tirano sepulcral realiza dos ataques de Mordisco.
+
+Mirada. El tirano sepulcral utiliza Rayos oculares.
+
+============================================================
+305. CIERVO
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 355
+Página impresa: 352
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 4 (1d8)
+Velocidad: 50 pies.
+
+FUE: 11 (+0); salvación +0
+DES: 16 (+3); salvación +3
+CON: 11 (+0); salvación +0
+INT: 2 (-4); salvación -4
+SAB: 14 (+2); salvación +2
+CAR: 5 (-3); salvación -3
+
+Habilidades: Percepción +4
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Ágil. El ciervo no provoca ataques de oportunidad cuando se mueve fuera del alcance de un enemigo.
+
+ACCIONES
+Cornada. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 2 (1d4) de daño contundente.
+
+============================================================
+306. SEMILICHE
+============================================================
+Grupo: Muerto viviente
+Desafío: 18 (20.000 PX, o 22.000 en guarida; bonificador de competencia +6)
+Página del documento: 99
+Página impresa: 96
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +17 (27)
+Puntos de golpe: 180 (72d4)
+Velocidad: 5 pies, volar 30 pies (levitar).
+
+FUE: 1 (-5); salvación -5
+DES: 20 (+5); salvación +11
+CON: 10 (+0); salvación +6
+INT: 20 (+5); salvación +11
+SAB: 17 (+3); salvación +9
+CAR: 20 (+5); salvación +5
+
+Resistencias: contundente, perforante, cortante
+Inmunidades: necrótico, veneno, psíquico; hechizado, ensordecido, agotamiento, asustado, paralizado, petrificado, envenenado, derribado, aturdido
+Sentidos: visión verdadera 120 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 18 (20.000 PX, o 22.000 en guarida; bonificador de competencia +6)
+
+RASGOS
+Resistencia legendaria (3/día, o 4/día en guarida). Si el semiliche falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Restauración de muerto viviente. Si el semiliche es destruido, se reforma y recupera todos sus puntos de golpe en 1d10 días, a menos que se lance un conjuro de Deseo sobre sus restos.
+
+ACCIONES
+Ataque múltiple. El semiliche realiza tres ataques de Explosión necrótica.
+
+Explosión necrótica. Ataque cuerpo a cuerpo o a distancia: +11 al ataque; alcance 5 pies o alcance 120 pies. Impacto: 24 (7d6) de daño necrótico.
+
+Aullido (recarga 5-6). Salvación de Constitución: CD 19, cada criatura en una emanación de 30 pies cuyo origen sea el semiliche. Fallo: 70 (20d6) de daño psíquico. Tanto si tiene éxito como si falla, el objetivo queda asustado hasta el comienzo del siguiente turno del semiliche.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en guarida). Inmediatamente después del turno de otra criatura, el semiliche puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Drenar energía. Salvación de Constitución: CD 19, una criatura que el semiliche pueda ver a 120 pies o menos. Fallo: el máximo de puntos de golpe del objetivo se reduce en 14 (4d6). Tanto si tiene éxito como si falla, el semiliche no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Vuelo de polvo sepulcral. El semiliche vuela hasta su velocidad de vuelo y desprende polvo sepulcral. Cada criatura a 5 pies o menos del semiliche mientras se mueve es objetivo una vez del siguiente efecto. Salvación de Constitución: CD 19. Fallo: el objetivo queda cegado hasta el final del siguiente turno del semiliche. Tanto si tiene éxito como si falla, el semiliche no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Necrosis. El semiliche realiza un ataque de Explosión necrótica.
+
+============================================================
+307. DEVA
+============================================================
+Grupo: Celestial (ángel)
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 100
+Página impresa: 97
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +4 (14)
+Puntos de golpe: 229 (27d8 + 108)
+Velocidad: 30 pies, volar 90 pies (levitar).
+
+FUE: 18 (+4); salvación +4
+DES: 18 (+4); salvación +4
+CON: 18 (+4); salvación +4
+INT: 17 (+3); salvación +3
+SAB: 20 (+5); salvación +9
+CAR: 20 (+5); salvación +9
+
+Habilidades: Perspicacia +9, Percepción +9
+Resistencias: radiante
+Inmunidades: hechizado, agotamiento, asustado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 19
+Idiomas: todos; telepatía 120 pies
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+
+RASGOS
+Restauración exaltada. Si el deva muere fuera del Monte Celestia, su cuerpo desaparece y obtiene uno nuevo instantáneamente, reviviendo con todos sus puntos de golpe en algún lugar del Monte Celestia.
+
+Resistencia mágica. El deva tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El deva realiza dos ataques de Maza sagrada.
+
+Maza sagrada. Ataque cuerpo a cuerpo: +8 al ataque; alcance 5 pies. Impacto: 7 (1d6 + 4) de daño contundente más 18 (4d8) de daño radiante.
+
+Lanzamiento de conjuros. El deva lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 17):
+A voluntad: detectar el bien y el mal, cambiar de forma (solo forma de Bestia o Humanoide; no obtiene puntos de golpe temporales del conjuro y no necesita concentración ni puntos de golpe temporales para mantenerlo).
+1/día cada uno: comunión, alzar a los muertos.
+
+ACCIONES ADICIONALES
+Ayuda divina (2/día). El deva lanza Curar heridas, Restauración menor o Quitar maldición, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+============================================================
+308. LOBO TERRIBLE
+============================================================
+Grupo: Bestia
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 355
+Página impresa: 352
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 22 (3d10 + 6)
+Velocidad: 50 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 15 (+2); salvación +2
+CON: 15 (+2); salvación +2
+INT: 3 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +5, Sigilo +4
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Tácticas de manada. El lobo tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de la criatura y el aliado no está incapacitado.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 8 (1d10 + 3) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
