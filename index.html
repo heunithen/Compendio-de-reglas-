@@ -64,6 +64,7 @@ header{position:relative}
 .back-button{flex:0 0 auto;border:1px solid var(--line);border-radius:11px;background:var(--panel);padding:9px 12px;color:var(--gold-soft)}
 .results-toolbar h2{font:700 21px Georgia,serif;margin:0}
 .results-toolbar .count{margin-left:auto}
+.monster-language-control{align-items:center;gap:6px;margin-left:auto;color:var(--muted);font-size:12px;white-space:nowrap}.monster-language-control select{border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--gold-soft);padding:8px 9px;font:inherit}.monster-language-control+#count{margin-left:0}
 .results-view .filters{flex:0 0 auto}
 .results-view .entries{display:block;overflow:auto;min-height:0;padding:0 2px 16px;overscroll-behavior:contain}
 .results-view .entry{margin-bottom:8px}
@@ -324,7 +325,7 @@ footer{border-color:var(--line);color:#877761}
 </div>
 
 <section class="results-view" id="resultsView">
-<div class="results-toolbar"><button class="back-button" id="backButton" type="button">← Volver</button><h2 id="resultTitle">Reglas generales</h2><span class="count" id="count"></span></div><div id="dataStatus" class="status" style="margin:0 0 8px">Cargando catálogos…</div>
+<div class="results-toolbar"><button class="back-button" id="backButton" type="button">← Volver</button><h2 id="resultTitle">Reglas generales</h2><label id="monsterLanguageControl" class="monster-language-control" style="display:none">Idioma <select id="monsterLanguage"><option value="es">Español</option><option value="en">English</option></select></label><span class="count" id="count"></span></div><div id="dataStatus" class="status" style="margin:0 0 8px">Cargando catálogos…</div>
 <div class="search"><span class="glass">⌕</span><input id="sectionSearch" type="search" placeholder="Buscar en esta sección…" autocomplete="off" aria-label="Buscar en esta sección"></div>
 <div class="filters" id="filters"><button class="chip active" data-filter="all">Todos</button><button class="chip" data-filter="basic">Básico</button><button class="chip" data-filter="check">Pruebas</button><button class="chip" data-filter="combat">Combate</button><button class="chip" data-filter="condition">Condiciones</button><button class="chip" data-filter="magic">Magia</button></div>
 <section class="entries" id="entries"></section><div class="empty" id="empty">No se encontraron coincidencias. Prueba con otro término.</div>
@@ -338,8 +339,8 @@ footer{border-color:var(--line);color:#877761}
 <footer><div class="wrap">COMPENDIO D&D 2024 · Prototipo de interfaz · Los registros visibles son ejemplos de diseño, no una base de datos definitiva.</div></footer>
 <script>
 const names={all:'Consulta rápida',general:'Reglas generales',combat:'Reglas de combate',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos'};
-const paths={general:'data/rules.json',combat:'data/rules.json',traits:'data/traits.json',spells:'data/spells.json',items:'data/items.json',monsters:'data/monsters.json'};
-let catalogs={},category='all',filtersState={},openFilterMenu='',searchTerm='';
+const paths={general:'data/rules.json',combat:'data/rules.json',traits:'data/traits.json',spells:'data/spells.json',items:'data/items.json',monsters:'data/monsters-es.json'};
+let catalogs={},category='all',filtersState={},openFilterMenu='',searchTerm='',monsterLanguage='es';
 const combatRuleCategories=new Set(['Estado','Acción','Peligro']);
 const $=id=>document.getElementById(id);
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
@@ -574,34 +575,29 @@ function paragraphs(value){
 }
 function statBlockHTML(value){
  const lines=String(value||'').replace(/\r/g,'').split('\n').map(v=>v.trim()).filter(Boolean);
- const sections=new Set(['TRAITS','ACTIONS','BONUS ACTIONS','REACTIONS','LEGENDARY ACTIONS','MYTHIC ACTIONS']);
- const factPattern=/^(?:AC\b|HP\b|Speed\b|Initiative\b|STR\b|DEX\b|CON\b|INT\b|WIS\b|CHA\b|Skills\b|Senses\b|Languages\b|CR\b|Saving Throws\b|Damage\b|Condition\b)/i;
- const abilityPattern=/^(STR|DEX|CON|INT|WIS|CHA)\s+(-?\d+)\s*\(([^)]+)\)(.*)$/i;
+ const sections=new Set(['TRAITS','ACTIONS','BONUS ACTIONS','REACTIONS','LEGENDARY ACTIONS','MYTHIC ACTIONS','RASGOS','ACCIONES','ACCIONES BONUS','ACCIONES ADICIONALES','ACCIONES LEGENDARIAS','ACCIONES MÍTICAS','REACCIONES']);
+ const factPattern=/^(?:AC\b|HP\b|Speed\b|Initiative\b|STR\b|DEX\b|CON\b|INT\b|WIS\b|CHA\b|Skills\b|Senses\b|Languages\b|CR\b|Saving Throws\b|Damage\b|Condition\b|Clase de Armadura:|Puntos de golpe:|Velocidad:|Iniciativa:|Habilidades:|Sentidos:|Idiomas:|Desafío:|Salvaciones:|Resistencias:|Inmunidades:|Vulnerabilidades:)/i;
+ const abilityPattern=/^(STR|DEX|CON|INT|WIS|CHA|FUE|DES|SAB|CAR)\s*:?\s*(-?\d+)\s*\(([^)]+)\)(.*)$/i;
  const facts=[],abilities=[],entries=[];let section='',current='';
  const flush=()=>{if(current){entries.push({type:'entry',text:current});current='';}};
  for(const line of lines){
   const upper=line.toUpperCase();
   if(sections.has(upper)){flush();section=upper;entries.push({type:'section',text:upper});continue;}
-  if(!section&&factPattern.test(line)){
-   flush();
-   const parts=line.split(/;\s*(?=(?:AC|HP|Speed|Initiative|STR|DEX|CON|INT|WIS|CHA|Skills|Senses|Languages|CR|Saving Throws|Damage|Condition)\b)/i);
-   parts.forEach(part=>{const a=part.match(abilityPattern);if(a)abilities.push({name:a[1].toUpperCase(),score:a[2],mod:a[3],extra:a[4]});else facts.push(part.trim());});
-   continue;
-  }
   if(!section&&abilityPattern.test(line)){flush();const a=line.match(abilityPattern);abilities.push({name:a[1].toUpperCase(),score:a[2],mod:a[3],extra:a[4]});continue;}
-  const action=line.match(/^([^.;:]{2,55}\.)\s*(.*)$/);
+  if(!section&&factPattern.test(line)){flush();facts.push(line);continue;}
+  const action=line.match(/^([^.;:]{2,65}\.)\s*(.*)$/);
   if(section&&action){flush();current=action[1]+' '+action[2];continue;}
   if(!current)current=line;else current+=' '+line;
  }
  flush();
  let html='';
- if(facts.length)html+='<div class="monster-core-grid">'+facts.map(f=>{const m=f.match(/^(AC|HP|Speed|Initiative|CR|Skills|Senses|Languages|Saving Throws)\s*(.*)$/i);return '<div class="monster-core-fact"><span>'+esc(m?m[1]:'Dato')+'</span><strong>'+esc(m?m[2]:f)+'</strong></div>';}).join('')+'</div>';
+ if(facts.length)html+='<div class="monster-core-grid">'+facts.map(f=>{const m=f.match(/^((?:AC|HP|Speed|Initiative|CR|Skills|Senses|Languages|Saving Throws)\b|Clase de Armadura|Puntos de golpe|Velocidad|Iniciativa|Habilidades|Sentidos|Idiomas|Desafío|Salvaciones|Resistencias|Inmunidades|Vulnerabilidades)\s*:?[ ]*(.*)$/i);return '<div class="monster-core-fact"><span>'+esc(m?m[1]:'Dato')+'</span><strong>'+esc(m?m[2]:f)+'</strong></div>';}).join('')+'</div>';
  if(abilities.length)html+='<div class="monster-ability-grid">'+abilities.map(a=>'<div class="monster-ability"><b>'+esc(a.name)+'</b><strong>'+esc(a.score)+'</strong><span>'+esc(a.mod)+'</span>'+(a.extra?'<small>'+esc(a.extra)+'</small>':'')+'</div>').join('')+'</div>';
  html+=entries.map(e=>{
   if(e.type==='section')return '<h4 class="stat-section">'+esc(e.text)+'</h4>';
-  const a=e.text.match(/^([^.;:]{2,55}\.)\s*(.*)$/);
+  const a=e.text.match(/^([^.;:]{2,65}\.)\s*(.*)$/);
   if(a)return '<div class="stat-line action-line"><strong>'+esc(a[1])+'</strong><span>'+inlineRich(a[2])+'</span></div>';
-  const m=e.text.match(/^([^:]{2,35}:)\s*(.*)$/);
+  const m=e.text.match(/^([^:]{2,45}:)\s*(.*)$/);
   if(m)return '<div class="stat-line"><strong class="stat-label">'+esc(m[1])+'</strong> '+inlineRich(m[2])+'</div>';
   return '<div class="stat-line">'+inlineRich(e.text)+'</div>';
  }).join('');
@@ -645,7 +641,7 @@ function render(){
  $('entries').style.display=list.length?'block':'none';$('empty').style.display=list.length?'none':'block';
  $('count').textContent=list.length+' '+(list.length===1?'resultado':'resultados');$('resultTitle').textContent=names[category];
 }
-function openCategory(id){if(!Object.prototype.hasOwnProperty.call(names,id))return;category=id;filtersState={};searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';$('resultTitle').textContent=names[id];render();}
+function openCategory(id){if(!Object.prototype.hasOwnProperty.call(names,id))return;category=id;filtersState={};searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';$('resultTitle').textContent=names[id];$('monsterLanguageControl').style.display=id==='monsters'?'inline-flex':'none';render();}
 function goHome(){$('resultsView').classList.remove('visible');$('homeView').classList.remove('hidden');}
 const carousel=$('categories');
 const originalCards=[...carousel.querySelectorAll('.category')];
@@ -733,6 +729,7 @@ requestAnimationFrame(()=>{
 });
 $('backButton').addEventListener('click',goHome);
 $('sectionSearch').addEventListener('input',e=>{searchTerm=normalizeText(e.target.value.trim());render();});
+$('monsterLanguage').addEventListener('change',async e=>{const lang=e.target.value;if(lang===monsterLanguage)return;monsterLanguage=lang;$('dataStatus').textContent='Cambiando idioma…';try{const path=lang==='en'?'data/monsters.json':'data/monsters-es.json';const response=await fetch(path);if(!response.ok)throw new Error('No se pudo cargar '+path);catalogs.monsters=await response.json();filtersState={};searchTerm='';$('sectionSearch').value='';$('dataStatus').textContent='Catálogo de monstruos cargado';render();}catch(error){$('dataStatus').textContent='Error al cambiar el idioma';console.error(error);}});
 async function loadCatalogs(){
  try{
   const ids=['general','traits','spells','items','monsters'];
