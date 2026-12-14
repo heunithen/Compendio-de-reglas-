@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 416 de 503 monstruos incorporados (82,7 %).
+Avance: 422 de 503 monstruos incorporados (83,9 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -15509,3 +15509,196 @@ Ataque múltiple. El cocodrilo realiza un ataque de mordisco y uno con su cola.
 Mordisco. Ataque cuerpo a cuerpo: +8 al ataque; alcance 5 pies. Impacto: 21 (3d10 + 5) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, tiene la condición Agarrado (CD 15 para escapar). Mientras esté agarrado, tiene la condición Apresado y no puede ser objetivo del ataque de cola del cocodrilo.
 
 Cola. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 18 (3d8 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tiene la condición Derribado.
+
+
+============================================================
+417. ÁGUILA GIGANTE
+============================================================
+Grupo: Celestial
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 359
+Página impresa: 356
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 26 (4d10 + 4)
+Velocidad: 10 pies, volar 80 pies
+
+FUE: 16 (+3); salvación +3
+DES: 17 (+3); salvación +3
+CON: 13 (+1); salvación +1
+INT: 8 (-1); salvación -1
+SAB: 14 (+2); salvación +2
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +6
+Resistencias: necrótico, radiante
+Sentidos: Percepción pasiva 16
+Idiomas: entiende común y primordial (aurano), pero no puede hablarlos
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Celestial.
+
+ACCIONES
+Ataque múltiple. El águila realiza dos ataques de desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño cortante más 3 (1d6) de daño radiante.
+
+============================================================
+418. ALCE GIGANTE
+============================================================
+Grupo: Celestial
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 359
+Página impresa: 356
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +6 (16)
+Puntos de golpe: 42 (5d12 + 10)
+Velocidad: 60 pies
+
+FUE: 19 (+4); salvación +6
+DES: 18 (+4); salvación +6
+CON: 14 (+2); salvación +2
+INT: 7 (-2); salvación -2
+SAB: 14 (+2); salvación +2
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +4
+Resistencias: necrótico, radiante
+Sentidos: visión en la oscuridad 90 pies; Percepción pasiva 14
+Idiomas: entiende común, élfico y silvano, pero no puede hablarlos
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Celestial.
+
+ACCIONES
+Embestir. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño contundente más 5 (2d4) de daño radiante. Si el objetivo es una criatura Enorme o más pequeña y el alce se ha movido al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, el objetivo recibe 5 (2d4) de daño contundente adicional y tiene la condición Derribado.
+
+============================================================
+419. CABRA GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 360
+Página impresa: 357
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 19 (3d10 + 3)
+Velocidad: 40 pies, trepar 30 pies
+
+FUE: 17 (+3); salvación +5
+DES: 13 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 3 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +3
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Embestir. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño contundente. Si el objetivo es una criatura Grande o más pequeña y la cabra se ha movido al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, el objetivo recibe 5 (2d4) de daño contundente adicional y tiene la condición Derribado.
+
+============================================================
+420. RATA GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 361
+Página impresa: 358
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 7 (2d6)
+Velocidad: 30 pies, trepar 30 pies
+
+FUE: 7 (-2); salvación -2
+DES: 16 (+3); salvación +5
+CON: 11 (+0); salvación +0
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 4 (-3); salvación -3
+
+Habilidades: Percepción +2
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+RASGOS
+Atacar en manada. La rata tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados de la rata está a 5 pies o menos de la criatura y el aliado no tiene la condición Incapacitado.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño perforante.
+
+============================================================
+421. TIBURÓN GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 362
+Página impresa: 359
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 92 (8d12 + 40)
+Velocidad: 5 pies, nadar 60 pies
+
+FUE: 23 (+6); salvación +6
+DES: 11 (+0); salvación +0
+CON: 21 (+5); salvación +5
+INT: 1 (-5); salvación -5
+SAB: 10 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Habilidades: Percepción +3
+Sentidos: visión ciega 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Respirar en el agua. El tiburón solo puede respirar bajo el agua.
+
+ACCIONES
+Ataque múltiple. El tiburón realiza dos ataques de mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +9 al ataque, con ventaja si el objetivo no tiene todos sus puntos de golpe; alcance 5 pies. Impacto: 22 (3d10 + 6) de daño perforante.
+
+============================================================
+422. SERPIENTE VENENOSA GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 364
+Página impresa: 361
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +4 (14)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 40 pies, nadar 40 pies
+
+FUE: 10 (+0); salvación +0
+DES: 18 (+4); salvación +4
+CON: 13 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Habilidades: Percepción +2
+Sentidos: visión ciega 10 pies; Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 6 (1d4 + 4) de daño perforante más 4 (1d8) de daño de veneno.
