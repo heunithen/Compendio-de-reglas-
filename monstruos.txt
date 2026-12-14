@@ -12193,3 +12193,329 @@ Hebra de telaraña (recarga 5–6). Salvación de Destreza: CD 12; una criatura 
 
 ACCIONES ADICIONALES
 Atraer. El ettercap atrae hasta 25 pies en línea recta hacia sí a una criatura a 30 pies o menos que esté apresada por su Hebra de telaraña.
+
+============================================================
+325. CALAVERA LLAMEANTE
+============================================================
+Grupo: Muerto viviente
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 123
+Página impresa: 120
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 40 (9d4 + 18)
+Velocidad: 5 pies; volar 40 pies (flotar)
+
+FUE: 1 (-5); salvación -5
+DES: 17 (+3); salvación +3
+CON: 14 (+2); salvación +2
+INT: 16 (+3); salvación +3
+SAB: 10 (+0); salvación +0
+CAR: 11 (+0); salvación +0
+
+Habilidades: Arcanos +5, Percepción +2
+Inmunidades al daño: fuego, necrótico, veneno
+Inmunidades a estados: hechizado, agotamiento, asustado, paralizado, envenenado, derribado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: común y otros dos idiomas
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+RASGOS
+Iluminación. La calavera llameante emite luz brillante en un radio de 15 pies y luz tenue en 15 pies adicionales.
+
+Resistencia mágica. La calavera llameante tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Restauración de los muertos vivientes. Si la calavera llameante es destruida, recupera todos sus puntos de golpe en 1 hora, a menos que se rocíe agua bendita sobre sus restos o se lance el conjuro Disipar el bien y el mal sobre ellos.
+
+ACCIONES
+Ataque múltiple. La calavera llameante realiza dos ataques de Rayo de fuego.
+
+Rayo de fuego. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o alcance 60 pies. Impacto: 13 (3d6 + 3) de daño de fuego.
+
+Conjuros. La calavera llameante lanza uno de los siguientes conjuros, sin necesidad de componentes somáticos ni materiales y usando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 13):
+A voluntad: Mano de mago.
+2/día: Proyectil mágico (versión de nivel 2).
+1/día: Bola de fuego.
+
+============================================================
+326. ETTIN
+============================================================
+Grupo: Gigante
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 119
+Página impresa: 116
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: -1 (9)
+Puntos de golpe: 85 (10d10 + 30)
+Velocidad: 40 pies
+
+FUE: 21 (+5); salvación +5
+DES: 8 (-1); salvación -1
+CON: 17 (+3); salvación +3
+INT: 6 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +4
+Inmunidades a estados: cegado, hechizado, ensordecido, asustado, aturdido, inconsciente
+Equipo: hacha de batalla, mangual
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: gigante
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El ettin realiza un ataque de Hacha de batalla y un ataque de Mangual.
+
+Hacha de batalla. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 14 (2d8 + 5) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, tiene el estado de derribado.
+
+Mangual. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 14 (2d8 + 5) de daño perforante, y el objetivo tiene desventaja en la siguiente tirada de ataque que realice antes del final de su siguiente turno.
+
+============================================================
+327. DRAGÓN FEÉRICO ADULTO
+============================================================
+Grupo: Dragón
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 120
+Página impresa: 117
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +5 (15)
+Puntos de golpe: 35 (10d4 + 10)
+Velocidad: 10 pies; volar 60 pies
+
+FUE: 3 (-4); salvación -4
+DES: 20 (+5); salvación +5
+CON: 13 (+1); salvación +1
+INT: 14 (+2); salvación +2
+SAB: 12 (+1); salvación +1
+CAR: 16 (+3); salvación +3
+
+Habilidades: Arcanos +4, Percepción +3, Sigilo +7
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: dracónico, silvano; telepatía 60 pies (solo dragones feéricos)
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Resistencia mágica. El dragón tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 7 (1d4 + 5) de daño perforante más 3 (1d6) de daño psíquico.
+
+Aliento eufórico (recarga 5–6). Salvación de Sabiduría: CD 13; cada criatura en un cono de 15 pies. Fallo: el objetivo tiene el estado de incapacitado y repite la salvación al final de cada uno de sus turnos, poniendo fin al efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente. Mientras está incapacitado, el objetivo utiliza todo su movimiento en cada uno de sus turnos para moverse en una dirección aleatoria.
+
+Conjuros. El dragón lanza uno de los siguientes conjuros, sin necesidad de componentes materiales y usando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 13):
+A voluntad: Luces danzantes, Mano de mago, Ilusión menor.
+1/día cada uno: Terreno alucinatorio, Polimorfar.
+
+ACCIONES ADICIONALES
+Invisibilidad superior. El dragón se lanza Invisibilidad mejorada sobre sí mismo, sin necesidad de componentes de conjuro y usando la misma característica para lanzar conjuros que en Conjuros.
+
+============================================================
+328. DRAGÓN FEÉRICO JOVEN
+============================================================
+Grupo: Dragón
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 120
+Página impresa: 117
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 21 (6d4 + 6)
+Velocidad: 10 pies; volar 60 pies
+
+FUE: 3 (-4); salvación -4
+DES: 16 (+3); salvación +3
+CON: 12 (+1); salvación +1
+INT: 12 (+1); salvación +1
+SAB: 12 (+1); salvación +1
+CAR: 14 (+2); salvación +2
+
+Habilidades: Arcanos +3, Percepción +3, Sigilo +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: dracónico, silvano; telepatía 60 pies (solo dragones feéricos)
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Resistencia mágica. El dragón tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño perforante más 2 (1d4) de daño psíquico.
+
+Aliento eufórico (recarga 5–6). Salvación de Sabiduría: CD 12; cada criatura en un cono de 15 pies. Fallo: el objetivo tiene el estado de incapacitado hasta el final de su siguiente turno y utiliza todo su movimiento en su turno para moverse en una dirección aleatoria.
+
+Conjuros. El dragón lanza uno de los siguientes conjuros, sin necesidad de componentes materiales y usando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 12):
+A voluntad: Luces danzantes, Mano de mago, Ilusión menor.
+
+ACCIONES ADICIONALES
+Invisibilidad superior. El dragón se lanza Invisibilidad mejorada sobre sí mismo, sin necesidad de componentes de conjuro y usando la misma característica para lanzar conjuros que en Conjuros.
+
+============================================================
+329. ELEMENTAL DE FUEGO
+============================================================
+Grupo: Elemental
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 121
+Página impresa: 118
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 93 (11d10 + 33)
+Velocidad: 50 pies
+
+FUE: 10 (+0); salvación +0
+DES: 17 (+3); salvación +3
+CON: 16 (+3); salvación +3
+INT: 6 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 7 (-2); salvación -2
+
+Resistencias al daño: contundente, perforante, cortante
+Inmunidades al daño: fuego, veneno
+Inmunidades a estados: agotamiento, apresado, paralizado, petrificado, envenenado, derribado, apresado, inconsciente
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: primordial (ignano)
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Aura de fuego. Al final de cada uno de los turnos del elemental, cada criatura en una emanación de 10 pies originada en el elemental recibe 5 (1d10) de daño de fuego. Las criaturas y los objetos inflamables dentro de la emanación comienzan a arder.
+
+Forma de fuego. El elemental puede moverse por un espacio tan estrecho como 1 pulgada sin gastar movimiento adicional y puede entrar en el espacio de una criatura y detenerse allí. La primera vez que entra en el espacio de una criatura durante un turno, esa criatura recibe 5 (1d10) de daño de fuego.
+
+Iluminación. El elemental emite luz brillante en un radio de 30 pies y luz tenue en 30 pies adicionales.
+
+Vulnerabilidad al agua. El elemental recibe 3 (1d6) de daño de frío por cada 5 pies que se mueva en el agua o por cada galón de agua que se le arroje.
+
+ACCIONES
+Ataque múltiple. El elemental realiza dos ataques de Quemar.
+
+Quemar. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño de fuego. Si el objetivo es una criatura o un objeto inflamable, comienza a arder.
+
+============================================================
+330. GIGANTE DE FUEGO
+============================================================
+Grupo: Gigante
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Página del documento: 122
+Página impresa: 119
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +3 (13)
+Puntos de golpe: 162 (13d12 + 78)
+Velocidad: 30 pies
+
+FUE: 25 (+7); salvación +7
+DES: 9 (-1); salvación +3
+CON: 23 (+6); salvación +10
+INT: 10 (+0); salvación +0
+SAB: 14 (+2); salvación +2
+CAR: 13 (+1); salvación +5
+
+Habilidades: Atletismo +11, Percepción +6
+Inmunidades al daño: fuego
+Sentidos: Percepción pasiva 16
+Idiomas: gigante
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El gigante realiza dos ataques, usando Espada flamígera o Lanzamiento de martillo en cualquier combinación.
+
+Espada flamígera. Ataque cuerpo a cuerpo: +11 al ataque; alcance 10 pies. Impacto: 21 (4d6 + 7) de daño cortante más 10 (3d6) de daño de fuego.
+
+Lanzamiento de martillo. Ataque a distancia: +11 al ataque; alcance 60/240 pies. Impacto: 23 (3d10 + 7) de daño contundente más 4 (1d8) de daño de fuego, y el objetivo es empujado hasta 15 pies en línea recta alejándose del gigante y tiene desventaja en la siguiente tirada de ataque que realice antes del final de su siguiente turno.
+
+============================================================
+331. GÓLEM DE CARNE
+============================================================
+Grupo: Autómata
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 124
+Página impresa: 121
+
+ESTADÍSTICAS
+Clase de Armadura: 9
+Iniciativa: -1 (9)
+Puntos de golpe: 127 (15d8 + 60)
+Velocidad: 30 pies
+
+FUE: 19 (+4); salvación +4
+DES: 9 (-1); salvación -1
+CON: 18 (+4); salvación +4
+INT: 6 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Inmunidades al daño: relámpago, veneno
+Inmunidades a estados: hechizado, agotamiento, asustado, paralizado, petrificado, envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: entiende común y otro idioma, pero no puede hablar
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Aversión al fuego. Si el gólem recibe daño de fuego, tiene desventaja en las tiradas de ataque y las pruebas de característica hasta el final de su siguiente turno.
+
+Frenesí. Siempre que el gólem empieza su turno maltrecho, tira 1d6. Con un 6, el gólem entra en frenesí. En cada uno de sus turnos mientras está en frenesí, el gólem ataca a la criatura más cercana que pueda ver. Si ninguna criatura está lo bastante cerca como para que pueda moverse y atacarla, el gólem ataca un objeto. Una vez que entra en frenesí, permanece así hasta que es destruido o deja de estar maltrecho.
+
+El creador del gólem, si está a 60 pies o menos del gólem en frenesí, puede intentar calmarlo usando una acción para realizar una prueba de Carisma (Persuasión) CD 15; el gólem debe poder oír a su creador. Si la prueba tiene éxito, el gólem deja de estar en frenesí hasta el comienzo de su siguiente turno; en ese momento, vuelve a tirar para el rasgo Frenesí si todavía está maltrecho.
+
+Forma inmutable. El gólem no puede cambiar de forma.
+
+Absorción de relámpagos. Siempre que el gólem recibe daño de relámpago, recupera una cantidad de puntos de golpe igual al daño de relámpago recibido.
+
+Resistencia mágica. El gólem tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El gólem realiza dos ataques de Golpe.
+
+Golpe. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño contundente más 4 (1d8) de daño de relámpago.
+
+============================================================
+332. IFRIT
+============================================================
+Grupo: Elemental
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+Página del documento: 112
+Página impresa: 109
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +1 (11)
+Puntos de golpe: 212 (17d10 + 119)
+Velocidad: 40 pies; volar 60 pies (flotar)
+
+FUE: 22 (+6); salvación +6
+DES: 12 (+1); salvación +1
+CON: 24 (+7); salvación +7
+INT: 16 (+3); salvación +3
+SAB: 15 (+2); salvación +6
+CAR: 19 (+4); salvación +8
+
+Inmunidades al daño: fuego
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 12
+Idiomas: primordial (ignano)
+Desafío: 11 (7.200 PX; bonificador de competencia +4)
+
+RASGOS
+Restauración elemental. Si el ifrit muere fuera del Plano Elemental de Fuego, su cuerpo se disuelve en cenizas y obtiene un cuerpo nuevo en 1d4 días, reviviendo con todos sus puntos de golpe en algún lugar del Plano de Fuego.
+
+Resistencia mágica. El ifrit tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Deseos. El ifrit tiene un 30 por ciento de probabilidades de conocer el conjuro Deseo. Si lo conoce, solo puede lanzarlo en nombre de una criatura que no sea un genio y que comunique un deseo de una manera que el ifrit pueda entender. Si el ifrit lanza el conjuro para la criatura, no sufre ninguno de los efectos adversos del conjuro. Una vez que lo ha lanzado tres veces, no puede volver a hacerlo durante 365 días.
+
+ACCIONES
+Ataque múltiple. El ifrit realiza tres ataques, usando Hoja candente o Lanzar llamas en cualquier combinación.
+
+Hoja candente. Ataque cuerpo a cuerpo: +10 al ataque; alcance 5 pies. Impacto: 13 (2d6 + 6) de daño cortante más 13 (2d12) de daño de fuego.
+
+Lanzar llamas. Ataque a distancia: +8 al ataque; alcance 120 pies. Impacto: 24 (7d6) de daño de fuego.
+
+Conjuros. El ifrit lanza uno de los siguientes conjuros, sin necesidad de componentes materiales y usando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 16):
+A voluntad: Detectar magia, Elementalismo.
+1/día cada uno: Forma gaseosa, Invisibilidad, Imagen mayor, Cambiar de plano, Hablar con los idiomas, Muro de fuego (versión de nivel 7).
