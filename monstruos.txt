@@ -12859,7 +12859,7 @@ CAR 8 (-1); Salvación -1
 Resistencias: Necrotic
 Inmunidades: Veneno; Encantado, Agotamiento, Envenenado
 Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 10
-Idiomas: Common
+Idiomas: Común
 
 RASGOS
 Hedor. Salvación de Constitución: CD 10. Cualquier criatura que comience su turno en una emanación de 5 pies originada en el ghast. Fallo: El objetivo tiene el estado Envenenado hasta el comienzo de su siguiente turno. Éxito: El objetivo es inmune al Hedor de este ghast durante 24 horas.
@@ -12890,7 +12890,7 @@ CAR 8 (-1); Salvación -1
 Inmunidades: Necrótico, Veneno; Encantado, Agotamiento,
 Poisoned
 Sentidos: Visión en la oscuridad 120 pies; Percepción pasiva 12
-Idiomas: Abyssal, Common
+Idiomas: Abisal, Común
 
 RASGOS
 Hedor. Salvación de Constitución: CD 13. Cualquier criatura que comience su turno en una emanación de 5 pies originada en el ghast. Fallo: El objetivo tiene el estado Envenenado hasta el comienzo de su siguiente turno. Éxito: El objetivo es inmune al Hedor de este ghast durante 24 horas.
@@ -12923,7 +12923,7 @@ SAB 9 (-1); Salvación -1
 CAR 6 (-2); Salvación -2
 Habilidades: Percepción +2
 Sentidos: Percepción pasiva 12
-Idiomas: Giant
+Idiomas: Gigante
 
 ACCIONES
 Ataque múltiple. El gigante realiza dos ataques, usando Garrote arbóreo o Lanzamiento de basura en cualquier combinación.
@@ -12989,7 +12989,7 @@ SAB 12 (+1); Salvación +4
 CAR 9 (-1); Salvación -1
 Habilidades: Atletismo +12, Percepción +4, Sigilo +5
 Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 14
-Idiomas: Giant
+Idiomas: Gigante
 
 ACCIONES
 Ataque múltiple. El gigante realiza dos ataques, usando Garrote de piedra o Roca en cualquier combinación.
