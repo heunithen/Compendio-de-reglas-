@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 410 de 503 monstruos incorporados (81,5 %).
+Avance: 416 de 503 monstruos incorporados (82,7 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -15321,3 +15321,191 @@ Ataque múltiple. El escorpión realiza dos ataques con sus pinzas y uno con su 
 Pinza. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tiene la condición Agarrado (CD 13 para escapar) por una de las dos pinzas.
 
 Aguijón. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante más 11 (2d10) de daño de veneno.
+
+============================================================
+411. JABALÍ GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 358
+Página impresa: 355
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +0 (10)
+Puntos de golpe: 42 (5d10 + 15)
+Velocidad: 40 pies
+
+FUE: 17 (+3); salvación +5
+DES: 10 (+0); salvación +0
+CON: 16 (+3); salvación +3
+INT: 2 (-4); salvación -4
+SAB: 7 (-2); salvación -2
+CAR: 5 (-3); salvación -3
+
+Sentidos: Percepción pasiva 8
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Furia maltrecha. El jabalí tiene ventaja en las tiradas de ataque cuerpo a cuerpo mientras esté maltrecho.
+
+ACCIONES
+Colmillos. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño perforante. Si el objetivo es una criatura Grande o más pequeña y el jabalí se movió al menos 20 pies en línea recta hacia él inmediatamente antes de acertarle, el objetivo recibe 7 (2d6) de daño perforante adicional y tiene la condición Derribado.
+
+============================================================
+412. CIEMPIÉS GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 358
+Página impresa: 355
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 9 (2d6 + 2)
+Velocidad: 30 pies, trepar 30 pies
+
+FUE: 5 (-3); salvación -3
+DES: 14 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 1 (-5); salvación -5
+SAB: 7 (-2); salvación -2
+CAR: 3 (-4); salvación -4
+
+Sentidos: visión ciega 30 pies; Percepción pasiva 8
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño perforante y el objetivo tiene la condición Envenenado hasta el comienzo del siguiente turno del ciempiés.
+
+============================================================
+413. SERPIENTE CONSTRICTORA GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 358
+Página impresa: 355
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 60 (8d12 + 8)
+Velocidad: 30 pies, nadar 30 pies
+
+FUE: 19 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 1 (-5); salvación -5
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Habilidades: Percepción +2
+Sentidos: visión ciega 10 pies; Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. La serpiente realiza un ataque de mordisco y emplea su acción de constreñir.
+
+Mordisco. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 11 (2d6 + 4) de daño perforante.
+
+Constreñir. Tirada de salvación de Fuerza: CD 14, una criatura Grande o más pequeña que la serpiente pueda ver a 10 pies o menos. Fallo: 13 (2d8 + 4) de daño contundente y el objetivo tiene la condición Agarrado (CD 14 para escapar).
+
+============================================================
+414. AVISPA GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 364
+Página impresa: 361
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 22 (5d8)
+Velocidad: 10 pies, volar 50 pies
+
+FUE: 10 (+0); salvación +0
+DES: 14 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 1 (-5); salvación -5
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Pasar volando. La avispa no provoca ataques de oportunidad cuando vuela para salir del alcance de un enemigo.
+
+ACCIONES
+Aguijón. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante más 5 (2d4) de daño de veneno.
+
+============================================================
+415. COMADREJA GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 364
+Página impresa: 361
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 9 (2d8)
+Velocidad: 40 pies, trepar 30 pies
+
+FUE: 11 (+0); salvación +0
+DES: 17 (+3); salvación +3
+CON: 10 (+0); salvación +0
+INT: 4 (-3); salvación -3
+SAB: 12 (+1); salvación +1
+CAR: 5 (-3); salvación -3
+
+Habilidades: Acrobacias +5, Percepción +3, Sigilo +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño perforante.
+
+============================================================
+416. COCODRILO GIGANTE
+============================================================
+Grupo: Bestia
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 359
+Página impresa: 356
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: -1 (9)
+Puntos de golpe: 85 (9d12 + 27)
+Velocidad: 30 pies, nadar 50 pies
+
+FUE: 21 (+5); salvación +5
+DES: 9 (-1); salvación -1
+CON: 17 (+3); salvación +3
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 7 (-2); salvación -2
+
+Habilidades: Sigilo +5
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Aguantar la respiración. El cocodrilo puede aguantar la respiración durante 1 hora.
+
+ACCIONES
+Ataque múltiple. El cocodrilo realiza un ataque de mordisco y uno con su cola.
+
+Mordisco. Ataque cuerpo a cuerpo: +8 al ataque; alcance 5 pies. Impacto: 21 (3d10 + 5) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, tiene la condición Agarrado (CD 15 para escapar). Mientras esté agarrado, tiene la condición Apresado y no puede ser objetivo del ataque de cola del cocodrilo.
+
+Cola. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 18 (3d8 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tiene la condición Derribado.
