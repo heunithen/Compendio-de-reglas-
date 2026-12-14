@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 477 de 503 monstruos incorporados (94,8 %).
+Avance: 483 de 503 monstruos incorporados (96,0 %).
 
 ===================================================
 1. AARAKOCRA AEROMANTE
@@ -17754,3 +17754,217 @@ ACCIONES
 Engranaje. Ataque cuerpo a cuerpo: +4 al ataque, alcance 5 pies. Impacto: 6 (1d8 + 2) de daño de fuerza.
 
 Lanzador de engranajes. Ataque a distancia: +4 al ataque, distancia 120 pies. Impacto: 6 (1d8 + 2) de daño de fuerza.
+
+============================================================
+478. CALAMAR GIGANTE
+============================================================
+
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 363
+Página impresa: 360
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 120 (16d12 + 16)
+Velocidad: 5 pies, nadar 80 pies
+
+FUE: 23 (+6); salvación +9
+DES: 14 (+2); salvación +5
+CON: 12 (+1); salvación +1
+INT: 5 (-3); salvación -3
+SAB: 11 (+0); salvación +0
+CAR: 4 (-3); salvación -3
+
+Habilidades: Percepción +6
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 16
+Idiomas: ninguno
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+RASGOS
+Respiración acuática. El calamar solo puede respirar bajo el agua.
+
+ACCIONES
+Ataque múltiple. El calamar realiza un ataque de Mordisco y un ataque de Tentáculo.
+
+Mordisco. Ataque cuerpo a cuerpo: +9 al ataque, alcance 5 pies. Impacto: 28 (4d10 + 6) de daño perforante.
+
+Tentáculo. Ataque cuerpo a cuerpo: +9 al ataque, alcance 15 pies. Impacto: 19 (3d8 + 6) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, queda apresada por uno de los dos tentáculos (CD 16 para escapar), y el calamar puede arrastrarlo hasta 10 pies en línea recta hacia sí mismo.
+
+REACCIONES
+Nube de tinta (1/día). Desencadenante: el calamar recibe daño mientras está bajo el agua. Respuesta: el calamar libera tinta que llena un cubo de 15 pies centrado en sí mismo y se mueve hasta su velocidad de nado. El cubo queda muy oscurecido durante 1 minuto o hasta que una corriente fuerte u otro efecto similar disperse la tinta.
+
+============================================================
+479. PENTADRÓN MODRÓN
+============================================================
+
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 221
+Página impresa: 218
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +2 (12)
+Puntos de golpe: 32 (5d10 + 5)
+Velocidad: 40 pies
+
+FUE: 15 (+2); salvación +2
+DES: 14 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 13 (+1); salvación +1
+
+Habilidades: Percepción +4
+Inmunidades: hechizado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 14
+Idiomas: modrón
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Desintegración. Si el modrón muere, se desintegra y se convierte en polvo, dejando atrás todo lo que llevara puesto o transportara.
+
+ACCIONES
+Ataque múltiple. El modrón realiza cinco ataques de Golpe o cinco ataques de Descarga eléctrica.
+
+Golpe. Ataque cuerpo a cuerpo: +4 al ataque, alcance 5 pies. Impacto: 5 (1d6 + 2) de daño de fuerza.
+
+Descarga eléctrica. Ataque a distancia: +4 al ataque, distancia 120 pies. Impacto: 5 (1d6 + 2) de daño de relámpago.
+
+Gas paralizante (recarga 5–6). Tirada de salvación de Constitución: CD 11, cada criatura en un cono de 30 pies. Fallo: el objetivo queda paralizado y repite la tirada de salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+
+============================================================
+480. TRIDRÓN MODRÓN
+============================================================
+
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 220
+Página impresa: 217
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +1 (11)
+Puntos de golpe: 16 (3d8 + 3)
+Velocidad: 30 pies
+
+FUE: 12 (+1); salvación +1
+DES: 13 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 9 (-1); salvación -1
+SAB: 10 (+0); salvación +0
+CAR: 9 (-1); salvación -1
+
+Inmunidades: hechizado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 10
+Idiomas: modrón
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Desintegración. Si el modrón muere, se desintegra y se convierte en polvo, dejando atrás todo lo que llevara puesto o transportara.
+
+ACCIONES
+Ataque múltiple. El modrón realiza tres ataques de Lanza mecánica.
+
+Lanza mecánica. Ataque cuerpo a cuerpo o a distancia: +3 al ataque, alcance 5 pies o distancia 120 pies. Impacto: 4 (1d6 + 1) de daño de fuerza. Impacte o falle: la lanza regresa mágicamente a la mano del modrón inmediatamente después de un ataque a distancia.
+
+============================================================
+481. MEFIT DE LODO
+============================================================
+
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 210
+Página impresa: 207
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 13 (3d6 + 3)
+Velocidad: 20 pies, volar 20 pies, nadar 20 pies
+
+FUE: 8 (-1); salvación -1
+DES: 12 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 9 (-1); salvación -1
+SAB: 11 (+0); salvación +0
+CAR: 7 (-2); salvación -2
+
+Habilidades: Sigilo +3
+Inmunidades: veneno; agotamiento y envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: primordial (acuano, terrano)
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Explosión mortal. El mefit explota cuando muere. Tirada de salvación de Destreza: CD 11, cada criatura en un aura de 5 pies que se origine en el mefit. Fallo: el objetivo queda restringido hasta el final de su siguiente turno.
+
+ACCIONES
+Golpe. Ataque cuerpo a cuerpo: +3 al ataque, alcance 5 pies. Impacto: 4 (1d6 + 1) de daño contundente.
+
+Aliento de lodo (recarga 6). Tirada de salvación de Destreza: CD 11, una criatura que el mefit pueda ver a 15 pies o menos. Fallo: el objetivo queda restringido hasta el final del siguiente turno del mefit.
+
+============================================================
+482. ESPINA VIVIENTE
+============================================================
+
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 46
+Página impresa: 43
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +1 (11)
+Puntos de golpe: 16 (3d8 + 3)
+Velocidad: 30 pies
+
+FUE: 12 (+1); salvación +1
+DES: 12 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 4 (-3); salvación -3
+SAB: 8 (-1); salvación -1
+CAR: 3 (-4); salvación -4
+
+Inmunidades: ensordecido
+Sentidos: sentido ciego 60 pies; Percepción pasiva 9
+Idiomas: entiende común, pero no puede hablar
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Garra. Ataque cuerpo a cuerpo: +3 al ataque, alcance 5 pies. Impacto: 6 (2d4 + 1) de daño cortante.
+
+Espinas. Ataque a distancia: +3 al ataque, distancia 30/60 pies. Impacto: 6 (2d4 + 1) de daño perforante.
+
+============================================================
+483. PIXIE
+============================================================
+
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 247
+Página impresa: 244
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +5 (15)
+Puntos de golpe: 9 (6d4 - 6)
+Velocidad: 10 pies, volar 30 pies
+
+FUE: 2 (-4); salvación -4
+DES: 20 (+5); salvación +5
+CON: 8 (-1); salvación -1
+INT: 10 (+0); salvación +0
+SAB: 14 (+2); salvación +2
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +4, Sigilo +7
+Sentidos: Percepción pasiva 14
+Idiomas: silvano
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Resistencia mágica. La pixie tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Polvo feérico. Ataque cuerpo a cuerpo o a distancia: +4 al ataque, alcance 5 pies o distancia 60 pies. Impacto: 1 de daño radiante, y el objetivo queda hechizado o envenenado (a elección de la pixie) hasta el comienzo del siguiente turno de la pixie.
+
+Lanzamiento de conjuros. La pixie lanza uno de los siguientes conjuros, sin necesidad de componentes materiales y usando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 12):
+A voluntad: Luces danzantes, Druídismo, Invisibilidad (solo sobre sí misma).
+1/día cada uno: Detectar pensamientos, Volar, Dormir.
