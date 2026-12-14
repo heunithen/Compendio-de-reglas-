@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 476 de 503 monstruos incorporados (94,6 %).
+Avance: 482 de 503 monstruos incorporados (95,8 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -17658,3 +17658,202 @@ Tácticas de manada. El buitre tiene ventaja en una tirada de ataque contra una 
 
 ACCIONES
 Pico. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 2 (1d4) de daño perforante.
+
+============================================================
+477. DRAGÓN NEGRO JOVEN
+============================================================
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+Página del documento: 41
+Página impresa: 38
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +5 (15)
+Puntos de golpe: 127 (15d10 + 45)
+Velocidad: 40 pies, volar 80 pies, nadar 40 pies
+
+FUE: 19 (+4); salvación +4
+DES: 14 (+2); salvación +5
+CON: 17 (+3); salvación +3
+INT: 12 (+1); salvación +1
+SAB: 11 (+0); salvación +3
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +6, Sigilo +5
+Inmunidades: ácido
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 16
+Idiomas: común, dracónico
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+
+RASGOS
+Anfibio. El dragón puede respirar aire y agua.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro.
+Desgarro. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 9 (2d4 + 4) de daño cortante más 3 (1d6) de daño de ácido.
+Aliento ácido (recarga 5–6). Salvación de Destreza: CD 14; cada criatura en una línea de 30 pies de largo y 5 pies de ancho. Fallo: 49 (14d6) de daño de ácido. Éxito: mitad del daño.
+
+============================================================
+478. DRAGÓN AZUL JOVEN
+============================================================
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Página del documento: 51
+Página impresa: 48
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +4 (14)
+Puntos de golpe: 152 (16d10 + 64)
+Velocidad: 40 pies, excavar 20 pies, volar 80 pies
+
+FUE: 21 (+5); salvación +5
+DES: 10 (+0); salvación +4
+CON: 19 (+4); salvación +4
+INT: 14 (+2); salvación +2
+SAB: 13 (+1); salvación +5
+CAR: 17 (+3); salvación +3
+
+Habilidades: Percepción +9, Sigilo +4
+Inmunidades: relámpago
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 19
+Idiomas: común, dracónico
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro.
+Desgarro. Ataque cuerpo a cuerpo: +9 al ataque; alcance 10 pies. Impacto: 12 (2d6 + 5) de daño cortante más 5 (1d10) de daño de relámpago.
+Aliento de relámpago (recarga 5–6). Salvación de Destreza: CD 16; cada criatura en una línea de 60 pies de largo y 5 pies de ancho. Fallo: 55 (10d10) de daño de relámpago. Éxito: mitad del daño.
+
+============================================================
+479. DRAGÓN DE OROPEL JOVEN
+============================================================
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 57
+Página impresa: 54
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +3 (13)
+Puntos de golpe: 110 (13d10 + 39)
+Velocidad: 40 pies, excavar 20 pies, volar 80 pies
+
+FUE: 19 (+4); salvación +4
+DES: 10 (+0); salvación +3
+CON: 17 (+3); salvación +3
+INT: 12 (+1); salvación +1
+SAB: 11 (+0); salvación +3
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +6, Persuasión +5, Sigilo +3
+Inmunidades: fuego
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 16
+Idiomas: común, dracónico
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir dos ataques por un uso de Aliento somnífero.
+Desgarro. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 15 (2d10 + 4) de daño cortante.
+Aliento de fuego (recarga 5–6). Salvación de Destreza: CD 14; cada criatura en una línea de 40 pies de largo y 5 pies de ancho. Fallo: 38 (11d6) de daño de fuego. Éxito: mitad del daño.
+Aliento somnífero. Salvación de Constitución: CD 14; cada criatura en un cono de 30 pies. Fallo: el objetivo queda incapacitado hasta el final de su siguiente turno, momento en el que repite la salvación. Segundo fallo: el objetivo queda inconsciente durante 1 minuto. Este efecto termina para el objetivo si recibe daño o si una criatura a 5 pies o menos realiza una acción para despertarlo.
+
+============================================================
+480. DRAGÓN DE BRONCE JOVEN
+============================================================
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 61
+Página impresa: 58
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +3 (13)
+Puntos de golpe: 142 (15d10 + 60)
+Velocidad: 40 pies, volar 80 pies, nadar 40 pies
+
+FUE: 21 (+5); salvación +5
+DES: 10 (+0); salvación +3
+CON: 19 (+4); salvación +4
+INT: 14 (+2); salvación +2
+SAB: 13 (+1); salvación +4
+CAR: 17 (+3); salvación +3
+
+Habilidades: Perspicacia +4, Percepción +7, Sigilo +3
+Inmunidades: relámpago
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 17
+Idiomas: común, dracónico
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+RASGOS
+Anfibio. El dragón puede respirar aire y agua.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir un ataque por un uso de Aliento repulsor.
+Desgarro. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 16 (2d10 + 5) de daño cortante.
+Aliento de relámpago (recarga 5–6). Salvación de Destreza: CD 15; cada criatura en una línea de 60 pies de largo y 5 pies de ancho. Fallo: 49 (9d10) de daño de relámpago. Éxito: mitad del daño.
+Aliento repulsor. Salvación de Fuerza: CD 15; cada criatura en un cono de 30 pies. Fallo: el objetivo es empujado hasta 40 pies en línea recta alejándose del dragón y queda derribado.
+
+============================================================
+481. DRAGÓN DE COBRE JOVEN
+============================================================
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+Página del documento: 81
+Página impresa: 78
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +4 (14)
+Puntos de golpe: 119 (14d10 + 42)
+Velocidad: 40 pies, trepar 40 pies, volar 80 pies
+
+FUE: 19 (+4); salvación +4
+DES: 12 (+1); salvación +4
+CON: 17 (+3); salvación +3
+INT: 16 (+3); salvación +3
+SAB: 13 (+1); salvación +4
+CAR: 15 (+2); salvación +2
+
+Habilidades: Engaño +5, Percepción +7, Sigilo +4
+Inmunidades: ácido
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 17
+Idiomas: común, dracónico
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir un ataque por un uso de Aliento ralentizador.
+Desgarro. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 15 (2d10 + 4) de daño cortante.
+Aliento ácido (recarga 5–6). Salvación de Destreza: CD 14; cada criatura en una línea de 40 pies de largo y 5 pies de ancho. Fallo: 40 (9d8) de daño de ácido. Éxito: mitad del daño.
+Aliento ralentizador. Salvación de Constitución: CD 14; cada criatura en un cono de 30 pies. Fallo: el objetivo no puede realizar reacciones, su velocidad se reduce a la mitad y, durante su turno, solo puede realizar una acción o una acción adicional, no ambas. Este efecto dura hasta el final de su siguiente turno.
+
+============================================================
+482. DRAGÓN DE ORO JOVEN
+============================================================
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 147
+Página impresa: 144
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +6 (16)
+Puntos de golpe: 178 (17d10 + 85)
+Velocidad: 40 pies, volar 80 pies, nadar 40 pies
+
+FUE: 23 (+6); salvación +6
+DES: 14 (+2); salvación +6
+CON: 21 (+5); salvación +5
+INT: 16 (+3); salvación +3
+SAB: 13 (+1); salvación +5
+CAR: 20 (+5); salvación +5
+
+Habilidades: Perspicacia +5, Percepción +9, Persuasión +9, Sigilo +6
+Inmunidades: fuego
+Sentidos: visión ciega 30 pies, visión en la oscuridad 120 pies; Percepción pasiva 19
+Idiomas: común, dracónico
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+
+RASGOS
+Anfibio. El dragón puede respirar aire y agua.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir un ataque por un uso de Aliento debilitador.
+Desgarro. Ataque cuerpo a cuerpo: +10 al ataque; alcance 10 pies. Impacto: 17 (2d10 + 6) de daño cortante.
+Aliento de fuego (recarga 5–6). Salvación de Destreza: CD 17; cada criatura en un cono de 30 pies. Fallo: 55 (10d10) de daño de fuego. Éxito: mitad del daño.
+Aliento debilitador. Salvación de Fuerza: CD 17; cada criatura en un cono de 30 pies que no esté afectada actualmente por este aliento. Fallo: el objetivo tiene desventaja en las pruebas de D20 basadas en Fuerza y resta 3 (1d6) a sus tiradas de daño. Repite la salvación al final de cada uno de sus turnos y termina el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
