@@ -10083,7 +10083,7 @@ SAB: 12 (+1); salvación +3
 CAR: 11 (+0); salvación +0
 
 Habilidades: Sigilo +6, Supervivencia +3
-Equipo: Camisote de mallas, jabalinas (6), mangual
+Equipo: Camisa de malla, jabalinas (6), lucero del alba
 Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
 Idiomas: común, goblin
 Desafío: 3 (700 PX; bonificador de competencia +2)
@@ -10092,11 +10092,11 @@ RASGOS
 Secuestrar. El osgo no necesita gastar movimiento adicional para mover a una criatura a la que tenga agarrada.
 
 ACCIONES
-Ataque múltiple. El osgo realiza dos ataques con Jabalina o Mangual.
+Ataque múltiple. El osgo realiza dos ataques con Jabalina o Lucero del alba.
 
 Jabalina. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 10 pies o alcance a distancia 30/120 pies. Impacto: 13 (3d6 + 3) de daño perforante.
 
-Mangual. Ataque cuerpo a cuerpo: +5 al ataque (con ventaja si el objetivo está agarrado por el osgo); alcance 10 pies. Impacto: 12 (2d8 + 3) de daño perforante.
+Lucero del alba. Ataque cuerpo a cuerpo: +5 al ataque (con ventaja si el objetivo está agarrado por el osgo); alcance 10 pies. Impacto: 12 (2d8 + 3) de daño perforante.
 
 ACCIONES ADICIONALES
 Agarre rápido. Salvación de Destreza: CD 13, una criatura Mediana o más pequeña que el osgo pueda ver a 10 pies o menos. Fallo: el objetivo queda agarrado (CD 13 para escapar).
