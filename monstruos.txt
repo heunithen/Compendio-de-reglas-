@@ -18283,7 +18283,7 @@ Garra diabólica. Ataque cuerpo a cuerpo: +14 al ataque; alcance 10 pies. Impact
 
 Maza ígnea. Ataque cuerpo a cuerpo: +14 al ataque; alcance 10 pies. Impacto: 22 (4d6 + 8) de daño de fuerza más 21 (6d6) de daño de fuego.
 
-Lanzamiento de conjuros infernales (recarga 4–6). El diablo de la sima lanza dos veces bola de fuego (versión de nivel 5), sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 21). Puede reemplazar una de las bolas de fuego por monstruosidad o muro de fuego.
+Lanzamiento de conjuros infernales (recarga 4–6). El diablo de la sima lanza dos veces bola de fuego (versión de nivel 5), sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 21). Puede reemplazar una de las bolas de fuego por inmovilizar monstruo (versión de nivel 7) o muro de fuego.
 
 ===================================================
 492. PIXIE PORTADOR DE MARAVILLAS
