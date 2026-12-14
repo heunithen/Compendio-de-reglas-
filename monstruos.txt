@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 408 de 503 monstruos incorporados (81,1 %).
+Avance: 404 de 503 monstruos incorporados (80,3 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -14819,8 +14819,6 @@ Cornada (recarga 5–6). Ataque cuerpo a cuerpo: +6, alcance 5 pies. Impacto: 18
 
 
 ============================================================
-403. CABALLERO
-============================================================
 Grupo: Humanoide
 Desafío: 3 (700 PX; bonificador de competencia +2)
 Página del documento: 187
@@ -14855,8 +14853,6 @@ REACCIONES
 Parada. Detonante: una tirada de ataque cuerpo a cuerpo acierta al caballero mientras sostiene un arma. Respuesta: el caballero suma 2 a su CA contra ese ataque, lo que puede hacer que falle.
 
 ============================================================
-404. CABALLITO DE MAR
-============================================================
 Grupo: Bestia
 Desafío: 0 (0 PX; bonificador de competencia +2)
 Página del documento: 372
@@ -14887,8 +14883,6 @@ ACCIONES
 Carrera burbujeante. Mientras está bajo el agua, el caballito de mar se mueve hasta su velocidad nadando sin provocar ataques de oportunidad.
 
 ============================================================
-406. CAMELLO
-============================================================
 Grupo: Bestia
 Desafío: 1/8 (25 PX; bonificador de competencia +2)
 Página del documento: 354
@@ -14914,8 +14908,6 @@ Desafío: 1/8 (25 PX; bonificador de competencia +2)
 ACCIONES
 Mordiscos.
 
-============================================================
-407. CANGREJO
 ============================================================
 Grupo: Bestia
 Desafío: 0 (10 PX; bonificador de competencia +2)
@@ -15009,7 +15001,7 @@ Pinza. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 1 de daño
 
 
 ============================================================
-408. CABRA GIGANTE
+404. CABRA GIGANTE
 ============================================================
 Grupo: Bestia
 Desafío: 1/2 (100 PX; bonificador de competencia +2)
@@ -15039,7 +15031,7 @@ Embestir. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 
 
 
 ============================================================
-405. CABRA
+403. CABRA
 ============================================================
 Grupo: Bestia
 Desafío: 0 (10 PX; bonificador de competencia +2)
