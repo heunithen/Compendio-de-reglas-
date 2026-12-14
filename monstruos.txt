@@ -12802,3 +12802,346 @@ ACCIONES
 Pseudópodo. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 12 (3d6 + 2) de daño de ácido.
 
 Engullir. El cubo se mueve hasta su velocidad sin provocar ataques de oportunidad. El cubo puede moverse por los espacios de criaturas Grandes o más pequeñas si tiene espacio suficiente en su interior para contenerlas (consulta el rasgo Cubo de cieno). Salvación de Destreza: CD 12; cada criatura cuyo espacio atraviese el cubo por primera vez durante este movimiento. Fallo: 10 (3d6) de daño de ácido y el objetivo es engullido. Un objetivo engullido se está asfixiando, no puede lanzar conjuros con componente verbal, tiene el estado de apresado y recibe 10 (3d6) de daño de ácido al comienzo de cada uno de los turnos del cubo. Cuando el cubo se mueve, el objetivo engullido se mueve con él. Un objetivo engullido puede intentar escapar usando una acción para realizar una prueba de Fuerza (Atletismo) CD 12. Si tiene éxito, escapa y entra en el espacio desocupado más cercano. Éxito: la mitad del daño, y el objetivo se mueve a un espacio desocupado a 5 pies o menos del cubo. Si no hay ningún espacio desocupado, el objetivo falla la salvación en su lugar.
+
+============================================================
+341. GELATINA OCRE
+============================================================
+Grupo: —
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 233
+Página impresa: 230
+
+ESTADÍSTICAS
+Clase de Armadura: 8 Iniciativa -2 (8)
+Puntos de golpe: 52 (7d10 + 14)
+Velocidad: 20 pies, Climb 20 pies
+FUE 15 (+2); Salvación +2
+DES 6 (-2); Salvación -2
+CON 14 (+2); Salvación +2
+INT 2 (-4); Salvación -4
+SAB 6 (-2); Salvación -2
+CAR 1 (-5); Salvación -5
+Resistencias: Ácido
+Inmunidades: Relámpago, Cortante; Encantado, Ensordecido,
+Exhaustion, Frightened, Grappled, Prone, Restrained
+Sentidos: Visión ciega 60 pies; Percepción pasiva 8
+Idiomas: Ninguno
+CR 2 (XP 450; PB +2)
+
+RASGOS
+Amorfa. La gelatina puede moverse a través de un espacio de apenas 1 pulgada de ancho sin gastar movimiento adicional.
+Trepar como araña. La gelatina puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar una prueba de característica.
+
+ACCIONES
+Pseudópodo. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 12 (3d6 + 2) de daño de ácido.
+
+REACCIONES
+Dividirse. Desencadenante: Mientras la gelatina es Grande o Mediana y tiene 10 o más puntos de golpe, queda Maltrecha o recibe daño de relámpago o cortante. Respuesta: La gelatina se divide en dos nuevas gelatinas ocres. Cada nueva gelatina es una categoría de tamaño menor que la original y actúa en la iniciativa de esta. Los puntos de golpe de la gelatina original se dividen equitativamente entre las nuevas gelatinas (redondeando hacia abajo).
+
+
+============================================================
+342. GHAST
+============================================================
+Grupo: —
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 133
+Página impresa: 130
+
+ESTADÍSTICAS
+Clase de Armadura: 13 Iniciativa +3 (13)
+Puntos de golpe: 36 (8d8)
+Velocidad: 30 pies
+FUE 16 (+3); Salvación +3
+DES 17 (+3); Salvación +3
+CON 10 (+0); Salvación +0
+INT 11 (+0); Salvación +0
+SAB 10 (+0); Salvación +2
+CAR 8 (-1); Salvación -1
+Resistencias: Necrotic
+Inmunidades: Veneno; Encantado, Agotamiento, Envenenado
+Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: Common
+CR 2 (XP 450; PB +2)
+
+RASGOS
+Hedor. Salvación de Constitución: CD 10. Cualquier criatura que comience su turno en una emanación de 5 pies originada en el ghast. Fallo: El objetivo tiene el estado Envenenado hasta el comienzo de su siguiente turno. Éxito: El objetivo es inmune al Hedor de este ghast durante 24 horas.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5, alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante más 9 (2d8) de daño necrótico.
+Garra. Ataque cuerpo a cuerpo: +5, alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante. Si el objetivo no es un Muerto viviente, queda sujeto al siguiente efecto. Salvación de Constitución: CD 10. Fallo: El objetivo tiene el estado Paralizado hasta el final de su siguiente turno.
+
+
+============================================================
+343. GHAST LLAMATUMBAS
+============================================================
+Grupo: —
+Desafío: 6 (PX 2,300; bonificador de competencia +3)
+Página del documento: 133
+Página impresa: 130
+
+ESTADÍSTICAS
+Clase de Armadura: 16 Iniciativa +3 (13)
+Puntos de golpe: 97 (15d8 + 30)
+Velocidad: 30 pies
+FUE 16 (+3); Salvación +3
+DES 17 (+3); Salvación +3
+CON 14 (+2); Salvación +5
+INT 18 (+4); Salvación +4
+SAB 14 (+2); Salvación +5
+CAR 8 (-1); Salvación -1
+Inmunidades: Necrótico, Veneno; Encantado, Agotamiento,
+Poisoned
+Sentidos: Visión en la oscuridad 120 pies; Percepción pasiva 12
+Idiomas: Abyssal, Common
+CR 6 (XP 2,300; PB +3)
+
+RASGOS
+Hedor. Salvación de Constitución: CD 13. Cualquier criatura que comience su turno en una emanación de 5 pies originada en el ghast. Fallo: El objetivo tiene el estado Envenenado hasta el comienzo de su siguiente turno. Éxito: El objetivo es inmune al Hedor de este ghast durante 24 horas.
+
+ACCIONES
+Ataque múltiple. El ghast realiza dos ataques de Necrosis horripilante. Puede reemplazar uno de los ataques por un ataque de Garra.
+Garra. Ataque cuerpo a cuerpo: +6, alcance 5 pies. Impacto: 13 (3d6 + 3) de daño cortante. Si el objetivo no es un Muerto viviente, tiene el estado Paralizado hasta el final de su siguiente turno.
+Necrosis horripilante. Ataque cuerpo a cuerpo o a distancia: +7, alcance 5 pies o alcance 120 pies. Impacto: 15 (2d10 + 4) de daño necrótico, y el objetivo tiene el estado Asustado hasta el final de su siguiente turno.
+Lanzamiento de conjuros. El ghast lanza uno de los siguientes conjuros, sin componentes materiales y usando Inteligencia como aptitud mágica:
+A voluntad: Hablar con los muertos, Taumaturgia.
+
+
+============================================================
+344. GIGANTE DE LAS COLINAS
+============================================================
+Grupo: —
+Desafío: 5 (PX 1,800; bonificador de competencia +3)
+Página del documento: 171
+Página impresa: 168
+
+ESTADÍSTICAS
+Clase de Armadura: 13 Iniciativa +2 (12)
+Puntos de golpe: 105 (10d12 + 40)
+Velocidad: 40 pies
+FUE 21 (+5); Salvación +5
+DES 8 (-1); Salvación -1
+CON 19 (+4); Salvación +4
+INT 5 (-3); Salvación -3
+SAB 9 (-1); Salvación -1
+CAR 6 (-2); Salvación -2
+Habilidades: Percepción +2
+Sentidos: Percepción pasiva 12
+Idiomas: Giant
+CR 5 (XP 1,800; PB +3)
+
+ACCIONES
+Ataque múltiple. El gigante realiza dos ataques, usando Garrote arbóreo o Lanzamiento de basura en cualquier combinación.
+Garrote arbóreo. Ataque cuerpo a cuerpo: +8, alcance 10 pies. Impacto: 18 (3d8 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tiene el estado Derribado.
+Lanzamiento de basura. Ataque a distancia: +8, alcance 60/240 pies. Impacto: 16 (2d10 + 5) de daño contundente, y el objetivo tiene el estado Envenenado hasta el final de su siguiente turno.
+
+
+============================================================
+345. GIGANTE DE LAS TORMENTAS
+============================================================
+Grupo: —
+Desafío: 13 (PX 10,000; bonificador de competencia +5)
+Página del documento: 305
+Página impresa: 302
+
+ESTADÍSTICAS
+Clase de Armadura: 16 Iniciativa +7 (17)
+Puntos de golpe: 230 (20d12 + 100)
+Velocidad: 50 pies, Fly 25 pies (hover), Swim 50 pies
+FUE 29 (+9); Salvación +14
+DES 14 (+2); Salvación +2
+CON 20 (+5); Salvación +10
+INT 16 (+3); Salvación +3
+SAB 20 (+5); Salvación +10
+CAR 18 (+4); Salvación +9
+Habilidades: Arcanos +8, Atletismo +14, Historia +8, Percepción +10
+Resistencias: Frío
+Inmunidades: Relámpago, Thunder
+Sentidos: Visión en la oscuridad 120 pies, Visión verdadera 30 pies;
+Passive Perception 20
+Idiomas: Common, Giant
+CR 13 (XP 10,000; PB +5)
+
+RASGOS
+Anfibio. El gigante puede respirar aire y agua.
+
+ACCIONES
+Ataque múltiple. El gigante realiza dos ataques, usando Espada de tormenta o Rayo atronador en cualquier combinación.
+Espada de tormenta. Ataque cuerpo a cuerpo: +14, alcance 10 pies. Impacto: 23 (4d6 + 9) de daño cortante más 13 (3d8) de daño de relámpago.
+Rayo atronador. Ataque a distancia: +14, alcance 500 pies. Impacto: 22 (2d12 + 9) de daño de relámpago, y el objetivo tiene los estados Cegado y Ensordecido hasta el comienzo del siguiente turno del gigante.
+Tormenta de relámpagos (Recarga 5-6). Salvación de Destreza: CD 18. Cada criatura en un cilindro de 10 pies de radio y 40 pies de altura, originado en un punto que el gigante pueda ver a 500 pies o menos. Fallo: 55 (10d10) de daño de relámpago. Éxito: La mitad del daño.
+Lanzamiento de conjuros. El gigante lanza uno de los siguientes conjuros, sin componentes materiales y usando Sabiduría como aptitud mágica (CD de salvación de conjuro 18):
+A voluntad: Detectar magia, Luz.
+1/día: Controlar el clima.
+
+
+============================================================
+346. GIGANTE DE PIEDRA
+============================================================
+Grupo: —
+Desafío: 7 (PX 2,900; bonificador de competencia +3)
+Página del documento: 303
+Página impresa: 300
+
+ESTADÍSTICAS
+Clase de Armadura: 17 Iniciativa +5 (15)
+Puntos de golpe: 126 (11d12 + 55)
+Velocidad: 40 pies
+FUE 23 (+6); Salvación +6
+DES 15 (+2); Salvación +5
+CON 20 (+5); Salvación +8
+INT 10 (+0); Salvación +0
+SAB 12 (+1); Salvación +4
+CAR 9 (-1); Salvación -1
+Habilidades: Atletismo +12, Percepción +4, Sigilo +5
+Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: Giant
+CR 7 (XP 2,900; PB +3)
+
+ACCIONES
+Ataque múltiple. El gigante realiza dos ataques, usando Garrote de piedra o Roca en cualquier combinación.
+Garrote de piedra. Ataque cuerpo a cuerpo: +9, alcance 15 pies. Impacto: 22 (3d10 + 6) de daño contundente.
+Roca. Ataque a distancia: +9, alcance 60/240 pies. Impacto: 15 (2d8 + 6) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tiene el estado Derribado.
+
+REACCIONES
+Desviar proyectil (Recarga 5-6). Desencadenante: El gigante recibe un impacto de un ataque a distancia y sufre daño contundente, perforante o cortante de ese ataque. Respuesta: El gigante reduce el daño que recibe del ataque en 11 (1d10 + 6) y, si ese daño se reduce a 0, puede redirigir parte de la fuerza del ataque. Salvación de Destreza: CD 17. Una criatura que el gigante pueda ver a 60 pies o menos. Fallo: 11 (1d10 + 6) de daño de fuerza.
+
+
+============================================================
+347. GITHYANKI CABALLERO
+============================================================
+Grupo: —
+Desafío: 8 (PX 3,900; bonificador de competencia +3)
+Página del documento: 138
+Página impresa: 135
+
+ESTADÍSTICAS
+Clase de Armadura: 18 Iniciativa +5 (15)
+Puntos de golpe: 117 (18d8 + 36)
+Velocidad: 30 pies
+FUE 16 (+3); Salvación +3
+DES 14 (+2); Salvación +2
+CON 15 (+2); Salvación +5
+INT 14 (+2); Salvación +5
+SAB 14 (+2); Salvación +5
+CAR 15 (+2); Salvación +2
+Equipo: Armadura de placas
+Sentidos: Percepción pasiva 12
+Idiomas: Common, Gith
+CR 8 (XP 3,900; PB +3)
+
+ACCIONES
+Ataque múltiple. El githyanki realiza tres ataques de Espada plateada. Puede reemplazar uno de los ataques por un uso de Lanzamiento de conjuros para lanzar Telequinesis, si está disponible.
+Espada plateada. Ataque cuerpo a cuerpo: +6, alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante más 14 (4d6) de daño psíquico. Impacto crítico: Si el objetivo está en un cuerpo astral (como con el conjuro Proyección astral), el githyanki puede cortar el cordón plateado que une al objetivo con su cuerpo material en lugar de infligir daño.
+Lanzamiento de conjuros. El githyanki lanza uno de los siguientes conjuros, sin componentes de conjuro y usando Inteligencia como aptitud mágica (CD de salvación de conjuro 13):
+A voluntad: Mano de mago (la mano es invisible).
+2/día cada uno: No detección (solo a sí mismo), Idiomas.
+1/día cada uno: Cambio de plano, Telequinesis.
+
+ACCIONES ADICIONALES
+Paso brumoso (2/día). El githyanki lanza Paso brumoso, sin componentes de conjuro y usando la misma aptitud mágica que Lanzamiento de conjuros.
+
+
+============================================================
+348. GITHYANKI DRACOMANTE
+============================================================
+Grupo: —
+Desafío: 16 (PX 15,000; bonificador de competencia +5)
+Página del documento: 138
+Página impresa: 135
+
+ESTADÍSTICAS
+Clase de Armadura: 18 Iniciativa +8 (18)
+Puntos de golpe: 255 (30d8 + 120)
+Velocidad: 30 pies, Fly 30 pies (hover)
+FUE 10 (+0); Salvación +0
+DES 16 (+3); Salvación +8
+CON 18 (+4); Salvación +9
+INT 20 (+5); Salvación +10
+SAB 16 (+3); Salvación +8
+CAR 18 (+4); Salvación +4
+Habilidades: Arcanos +10, Percepción +8
+Sentidos: Visión ciega 30 pies; Percepción pasiva 18
+Idiomas: Common, Draconic, Gith
+CR 16 (XP 15,000; PB +5)
+
+ACCIONES
+Ataque múltiple. El githyanki realiza tres ataques de Golpe dracónico.
+Golpe dracónico. Ataque cuerpo a cuerpo o a distancia: +10, alcance 10 pies o alcance 120 pies. Impacto: 12 (2d6 + 5) de daño cortante más 17 (5d6) de daño de fuego, y el objetivo tiene el estado Asustado hasta el comienzo del siguiente turno del githyanki.
+Aliento de dragón conjurado (Recarga 5-6). Salvación de Destreza: CD 18. Cada criatura en un cono de 90 pies. Fallo: 27 (6d8) de daño de fuego más 27 (6d8) de daño de fuerza. Éxito: La mitad del daño.
+Lanzamiento de conjuros. El githyanki lanza uno de los siguientes conjuros, sin componentes de conjuro y usando Inteligencia como aptitud mágica (CD de salvación de conjuro 18, +10 al impacto con ataques de conjuro):
+A voluntad: Mano de mago (la mano es invisible).
+2/día cada uno: No detección (solo a sí mismo), Cambio de plano, Idiomas.
+
+ACCIONES ADICIONALES
+Paso brumoso (3/día). El githyanki lanza Paso brumoso, sin componentes de conjuro y usando la misma aptitud mágica que Lanzamiento de conjuros.
+
+
+============================================================
+349. GITHYANKI GUERRERO
+============================================================
+Grupo: —
+Desafío: 3 (PX 700; bonificador de competencia +2)
+Página del documento: 137
+Página impresa: 134
+
+ESTADÍSTICAS
+Clase de Armadura: 17 Iniciativa +4 (14)
+Puntos de golpe: 49 (9d8 + 9)
+Velocidad: 30 pies
+FUE 15 (+2); Salvación +2
+DES 14 (+2); Salvación +2
+CON 12 (+1); Salvación +3
+INT 13 (+1); Salvación +3
+SAB 13 (+1); Salvación +3
+CAR 10 (+0); Salvación +0
+Equipo: Half Armadura de placas
+Sentidos: Percepción pasiva 11
+Idiomas: Common, Gith
+CR 3 (XP 700; PB +2)
+
+ACCIONES
+Ataque múltiple. El githyanki realiza dos ataques de Hoja psiónica.
+Hoja psiónica. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 9 (2d6 + 2) de daño cortante más 7 (2d6) de daño psíquico.
+Lanzamiento de conjuros. El githyanki lanza uno de los siguientes conjuros, sin componentes de conjuro y usando Inteligencia como aptitud mágica:
+A voluntad: Mano de mago (la mano es invisible).
+2/día: No detección (solo a sí mismo).
+
+ACCIONES ADICIONALES
+Paso brumoso (2/día). El githyanki lanza Paso brumoso, sin componentes de conjuro y usando la misma aptitud mágica que Lanzamiento de conjuros.
+
+
+============================================================
+350. GITHZERAI MONJE
+============================================================
+Grupo: —
+Desafío: 2 (PX 450; bonificador de competencia +2)
+Página del documento: 139
+Página impresa: 136
+
+ESTADÍSTICAS
+Clase de Armadura: 14 Iniciativa +4 (14)
+Puntos de golpe: 38 (7d8 + 7)
+Velocidad: 40 pies
+FUE 12 (+1); Salvación +3
+DES 15 (+2); Salvación +4
+CON 12 (+1); Salvación +1
+INT 13 (+1); Salvación +3
+SAB 14 (+2); Salvación +4
+CAR 10 (+0); Salvación +0
+Habilidades: Perspicacia +4, Percepción +4
+Sentidos: Percepción pasiva 14
+Idiomas: Common, Gith
+CR 2 (XP 450; PB +2)
+
+ACCIONES
+Ataque múltiple. El githzerai realiza dos ataques de Golpe psiónico.
+Golpe psiónico. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 6 (1d8 + 2) de daño contundente más 9 (2d8) de daño psíquico.
+Lanzamiento de conjuros. El githzerai lanza uno de los siguientes conjuros, sin componentes de conjuro y usando Sabiduría como aptitud mágica:
+A voluntad: Mano de mago (la mano es invisible).
+1/día: Ver invisibilidad.
+
+ACCIONES ADICIONALES
+Salto potenciado psiónicamente (2/día). El githzerai lanza Salto, sin componentes de conjuro y usando la misma aptitud mágica que Lanzamiento de conjuros.
+
+REACCIONES
+Defensa psiónica (2/día). El githzerai lanza Caída de pluma o Escudo en respuesta al desencadenante del conjuro, sin componentes de conjuro y usando la misma aptitud mágica que Lanzamiento de conjuros.
