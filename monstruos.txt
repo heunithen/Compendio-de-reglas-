@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 390 de 503 monstruos incorporados (77,5 %).
+Avance: 396 de 503 monstruos incorporados (78,7 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -14518,3 +14518,228 @@ Tridente abrasador. Ataque cuerpo a cuerpo: +10, alcance 10 pies. Impacto: 15 (2
 Lanzar llama. Ataque a distancia: +8, alcance 150 pies. Impacto: 26 (5d8 + 4) de daño de fuego. Si el objetivo es un objeto inflamable que nadie lleva puesto ni transporta, comienza a arder.
 
 Cola infernal. Tirada de salvación de Destreza: CD 17, una criatura que el diablo pueda ver a 10 pies o menos. Fallo: 10 (1d8 + 6) de daño necrótico, y el objetivo recibe una herida infernal si no tiene ya una. Mientras esté herido, pierde 10 (3d6) puntos de golpe al comienzo de cada uno de sus turnos. La herida se cierra después de 1 minuto, cuando un conjuro restaura puntos de golpe al objetivo o cuando el objetivo u otra criatura a 5 pies o menos usa una acción para detener la herida y supera una prueba de Sabiduría (Medicina) CD 17.
+
+
+============================================================
+391. HIDRA
+============================================================
+Grupo: Monstruosidad
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 178
+Página impresa: 175
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +4 (14)
+Puntos de golpe: 184 (16d12 + 80)
+Velocidad: 40 pies, nadar 40 pies
+
+FUE: 20 (+5); salvación +5
+DES: 12 (+1); salvación +1
+CON: 20 (+5); salvación +5
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +6
+Inmunidades: Cegado, Hechizado, Ensordecido, Asustado, Aturdido, Inconsciente
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 16
+Idiomas: ninguno
+
+RASGOS
+Contener la respiración. La hidra puede contener la respiración durante 1 hora.
+
+Múltiples cabezas. La hidra tiene cinco cabezas. Siempre que recibe 25 puntos de daño o más en un mismo turno, una de sus cabezas muere. La hidra muere si todas sus cabezas están muertas. Al final de cada uno de sus turnos, si tiene al menos una cabeza viva, la hidra desarrolla dos cabezas por cada una de las que haya muerto desde su último turno, a menos que haya recibido daño de fuego desde entonces. La hidra recupera 20 puntos de golpe cuando desarrolla nuevas cabezas.
+
+Cabezas reactivas. Por cada cabeza que la hidra tenga por encima de una, obtiene una reacción adicional que solo puede utilizar para realizar ataques de oportunidad.
+
+ACCIONES
+Ataque múltiple. La hidra realiza tantos ataques de Mordisco como cabezas tenga.
+
+Mordisco. Ataque cuerpo a cuerpo: +8, alcance 10 pies. Impacto: 10 (1d10 + 5) de daño perforante.
+
+============================================================
+392. HIENA
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 366
+Página impresa: 363
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 5 (1d8 + 1)
+Velocidad: 50 pies
+
+FUE: 11 (+0); salvación +0
+DES: 13 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 5 (-3); salvación -3
+
+Habilidades: Percepción +3
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+
+RASGOS
+Tácticas de manada. La hiena tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados se encuentra a 5 pies o menos de ella y el aliado no tiene la condición Incapacitado.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +2, alcance 5 pies. Impacto: 3 (1d6) de daño perforante.
+
+============================================================
+393. DIABLO GÉLIDO
+============================================================
+Grupo: Infernal (diablo)
+Desafío: 14 (11.500 PX; bonificador de competencia +5)
+Página del documento: 179
+Página impresa: 176
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +7 (17)
+Puntos de golpe: 228 (24d10 + 96)
+Velocidad: 40 pies
+
+FUE: 21 (+5); salvación +5
+DES: 14 (+2); salvación +7
+CON: 18 (+4); salvación +9
+INT: 18 (+4); salvación +4
+SAB: 15 (+2); salvación +7
+CAR: 18 (+4); salvación +9
+
+Habilidades: Perspicacia +7, Percepción +7, Persuasión +9
+Inmunidades: frío, fuego, veneno; Envenenado
+Sentidos: visión ciega 120 pies; Percepción pasiva 17
+Idiomas: infernal; telepatía 120 pies
+
+RASGOS
+Restauración diabólica. Si el diablo muere fuera de los Nueve Infiernos, su cuerpo desaparece en humo sulfuroso y obtiene un cuerpo nuevo al instante, reviviendo con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.
+
+Resistencia mágica. El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El diablo realiza tres ataques de Lanza de hielo. Puede sustituir uno de ellos por un ataque de Cola.
+
+Lanza de hielo. Ataque cuerpo a cuerpo o a distancia: +10, alcance 5 pies o alcance 30/120 pies. Impacto: 14 (2d8 + 5) de daño perforante más 10 (3d6) de daño de frío. Hasta el final de su siguiente turno, el objetivo no puede realizar acciones adicionales ni reacciones, su velocidad se reduce en 10 pies y, durante su turno, puede moverse o realizar una acción, pero no ambas cosas. Impacte o falle: la lanza regresa mágicamente a la mano del diablo inmediatamente después de un ataque a distancia.
+
+Cola. Ataque cuerpo a cuerpo: +10, alcance 10 pies. Impacto: 15 (3d6 + 5) de daño contundente más 18 (4d8) de daño de frío.
+
+Muro de hielo (recarga 6). El diablo lanza Muro de hielo (versión de nivel 8), sin componentes de conjuro y usando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuro 17).
+
+============================================================
+394. MEPHIT DE HIELO
+============================================================
+Grupo: Elemental
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 209
+Página impresa: 206
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 21 (6d6)
+Velocidad: 30 pies, volar 30 pies
+
+FUE: 7 (-2); salvación -2
+DES: 13 (+1); salvación +1
+CON: 10 (+0); salvación +0
+INT: 9 (-1); salvación -1
+SAB: 11 (+0); salvación +0
+CAR: 12 (+1); salvación +1
+
+Habilidades: Percepción +2, Sigilo +3
+Vulnerabilidades: fuego
+Inmunidades: frío, veneno; Agotamiento, Envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: primordial (acuano, aurano)
+
+RASGOS
+Explosión mortal. El mephit explota cuando muere. Tirada de salvación de Constitución: CD 10, cada criatura en una emanación de 5 pies originada en el mephit. Fallo: 5 (2d4) de daño de frío. Éxito: la mitad del daño.
+
+ACCIONES
+Garra. Ataque cuerpo a cuerpo: +3, alcance 5 pies. Impacto: 3 (1d4 + 1) de daño cortante más 2 (1d4) de daño de frío.
+
+Nube de niebla (1/día). El mephit lanza Nube de niebla, sin componentes de conjuro y usando Carisma como característica para lanzar conjuros.
+
+Aliento gélido (recarga 6). Tirada de salvación de Constitución: CD 10, cada criatura en un cono de 15 pies. Fallo: 7 (3d4) de daño de frío. Éxito: la mitad del daño.
+
+============================================================
+395. DIABLILLO
+============================================================
+Grupo: Infernal (diablo)
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 180
+Página impresa: 177
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 21 (6d4 + 6)
+Velocidad: 20 pies, volar 40 pies
+
+FUE: 6 (-2); salvación -2
+DES: 17 (+3); salvación +3
+CON: 13 (+1); salvación +1
+INT: 11 (+0); salvación +0
+SAB: 12 (+1); salvación +1
+CAR: 14 (+2); salvación +2
+
+Habilidades: Engaño +4, Perspicacia +3, Sigilo +5
+Resistencias: frío
+Inmunidades: fuego, veneno; Envenenado
+Sentidos: visión en la oscuridad 120 pies (no impedida por oscuridad mágica); Percepción pasiva 11
+Idiomas: común, infernal
+
+RASGOS
+Resistencia mágica. El diablillo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Aguijón. Ataque cuerpo a cuerpo: +5, alcance 5 pies. Impacto: 6 (1d6 + 3) de daño perforante más 7 (2d6) de daño de veneno.
+
+Invisibilidad. El diablillo se vuelve invisible mediante el conjuro Invisibilidad, sin componentes de conjuro y usando Carisma como característica para lanzar conjuros.
+
+Cambio de forma. El diablillo cambia de forma para adoptar la apariencia de una rata (velocidad 20 pies), un cuervo (velocidad 20 pies, volar 60 pies) o una araña (velocidad 20 pies, trepar 20 pies), o vuelve a su forma verdadera. Sus estadísticas de juego son las mismas en cada forma, excepto por su velocidad. El equipo que lleve puesto o transporte no se transforma.
+
+============================================================
+396. ÍNCUBO
+============================================================
+Grupo: Infernal
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 181
+Página impresa: 178
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +3 (13)
+Puntos de golpe: 66 (12d8 + 12)
+Velocidad: 30 pies, volar 60 pies
+
+FUE: 8 (-1); salvación -1
+DES: 17 (+3); salvación +3
+CON: 13 (+1); salvación +1
+INT: 15 (+2); salvación +2
+SAB: 12 (+1); salvación +1
+CAR: 20 (+5); salvación +5
+
+Habilidades: Engaño +9, Perspicacia +5, Percepción +5, Persuasión +9, Sigilo +7
+Resistencias: frío, fuego, veneno, psíquico
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: abisal, común, infernal; telepatía 60 pies
+
+RASGOS
+Forma de súcubo. Cuando el íncubo termina un descanso largo, puede cambiar de forma y convertirse en un súcubo, usando en su lugar el bloque de estadísticas de este. El equipo que lleve puesto o transporte no se transforma.
+
+ACCIONES
+Ataque múltiple. El íncubo realiza dos ataques de Toque inquietante.
+
+Toque inquietante. Ataque cuerpo a cuerpo: +7, alcance 5 pies. Impacto: 15 (3d6 + 5) de daño psíquico, y el objetivo queda maldito durante 24 horas o hasta que el íncubo muera. Mientras dure la maldición, el objetivo no obtiene ningún beneficio al terminar descansos cortos.
+
+Conjuros. El íncubo lanza uno de los siguientes conjuros, sin componentes materiales y usando Carisma como característica para lanzar conjuros (CD de salvación de conjuro 15):
+A voluntad: Disfrazarse, Etéreo.
+1/día cada uno: Ensueño, Patrón hipnótico.
+
+ACCIONES ADICIONALES
+Pesadilla (recarga 6). Tirada de salvación de Sabiduría: CD 15, una criatura que el íncubo pueda ver a 60 pies o menos. Fallo: si el objetivo tiene 20 puntos de golpe o menos, queda con la condición Inconsciente durante 1 hora, hasta que reciba daño o hasta que una criatura a 5 pies o menos use una acción para despertarlo. De lo contrario, el objetivo recibe 18 (4d8) de daño psíquico.
