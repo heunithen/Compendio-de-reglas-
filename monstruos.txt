@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 452 de 503 monstruos incorporados (89,9 %).
+Avance: 458 de 503 monstruos incorporados (91,1 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -16810,3 +16810,208 @@ Pasar volando. El pteranodon no provoca ataques de oportunidad cuando vuela para
 
 ACCIONES
 Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño perforante.
+
+============================================================
+453. GUSANO PÚRPURA
+============================================================
+Grupo: Monstruosidad gargantuesca
+Desafío: 15 (13.000 PX; bonificador de competencia +5)
+Página del documento: 253
+Página impresa: 250
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +3 (13)
+Puntos de golpe: 247 (15d20 + 90)
+Velocidad: 50 pies, excavar 50 pies
+
+FUE: 28 (+9); salvación +9
+DES: 7 (-2); salvación -2
+CON: 22 (+6); salvación +11
+INT: 1 (-5); salvación -5
+SAB: 8 (-1); salvación +4
+CAR: 4 (-3); salvación -3
+
+Sentidos: visión ciega 30 pies, sentido de las vibraciones 60 pies; Percepción pasiva 9
+Idiomas: ninguno
+Desafío: 15 (13.000 PX; bonificador de competencia +5)
+
+RASGOS
+Excavador. El gusano puede excavar a través de roca sólida a la mitad de su velocidad de excavación y deja a su paso un túnel de 10 pies de diámetro.
+
+ACCIONES
+Ataque múltiple. El gusano realiza un ataque de mordisco y uno de aguijón de cola.
+Mordisco. Ataque cuerpo a cuerpo: +14 al ataque; alcance 10 pies. Impacto: 22 (3d8 + 9) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, queda agarrada (CD 19 para escapar) y restringida hasta que termine el agarre.
+Aguijón de cola. Ataque cuerpo a cuerpo: +14 al ataque; alcance 10 pies. Impacto: 16 (2d6 + 9) de daño perforante más 35 (10d6) de daño de veneno.
+
+ACCIONES ADICIONALES
+Engullir. Salvación de Fuerza: CD 19; una criatura Grande o más pequeña agarrada por el gusano (puede tener hasta tres criaturas engullidas a la vez). Fallo: el objetivo es engullido por el gusano y termina el estado de agarrado. Una criatura engullida tiene los estados de cegada y restringida, tiene cobertura total contra ataques y otros efectos del exterior del gusano y recibe 17 (5d6) de daño de ácido al comienzo de cada turno del gusano. Si el gusano recibe 30 puntos de daño o más en un solo turno de una criatura que esté dentro de él, debe superar una salvación de Constitución CD 21 al final de ese turno o regurgitar a todas las criaturas engullidas. Cada una cae en un espacio a 5 pies o menos del gusano y queda tumbada. Si el gusano muere, las criaturas engullidas dejan de estar restringidas y pueden escapar del cadáver usando 20 pies de movimiento; salen tumbadas.
+
+============================================================
+454. CABALLERO ANDANTE
+============================================================
+Grupo: Humanoide Mediano o Pequeño
+Desafío: 12 (8.400 PX; bonificador de competencia +4)
+Página del documento: 187
+Página impresa: 184
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +7 (17)
+Puntos de golpe: 202 (27d8 + 81)
+Velocidad: 30 pies
+
+FUE: 20 (+5); salvación +9
+DES: 16 (+3); salvación +3
+CON: 16 (+3); salvación +7
+INT: 11 (+0); salvación +0
+SAB: 12 (+1); salvación +5
+CAR: 18 (+4); salvación +8
+
+Habilidades: Atletismo +9, Percepción +5, Persuasión +8
+Inmunidades: hechizado, asustado
+Equipo: espadón, arco largo, armadura de placas
+Sentidos: Percepción pasiva 15
+Idiomas: común más otro idioma
+Desafío: 12 (8.400 PX; bonificador de competencia +4)
+
+RASGOS
+Aura de valentía. Las criaturas a elección del caballero en una emanación de 30 pies que se origina en él tienen inmunidad a los estados de asustadas y hechizadas mientras permanezcan en ella.
+
+ACCIONES
+Ataque múltiple. El caballero realiza tres ataques con su arco largo o su espadón en cualquier combinación.
+Espadón. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 12 (2d6 + 5) de daño cortante más 22 (5d8) de daño radiante.
+Arco largo. Ataque a distancia: +7 al ataque; alcance 150/600 pies. Impacto: 12 (2d8 + 3) de daño perforante más 22 (5d8) de daño radiante.
+Lanzamiento de conjuros. El caballero lanza uno de los siguientes conjuros, que utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 16): una vez al día cada uno: corcel fantasma, disipar el bien y el mal, luz del día, restablecimiento mayor.
+
+============================================================
+455. CUERVO
+============================================================
+Grupo: Bestia diminuta
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 371
+Página impresa: 368
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 2 (1d4)
+Velocidad: 10 pies, volar 50 pies
+
+FUE: 2 (-4); salvación -4
+DES: 14 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 5 (-3); salvación -3
+SAB: 13 (+1); salvación +1
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +3
+Sentidos: Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Mimetismo. El cuervo puede imitar sonidos sencillos que haya oído, como un susurro o un graznido. Quien lo oiga puede discernir que los sonidos son imitaciones si supera una prueba de Sabiduría (Perspicacia) CD 10.
+
+ACCIONES
+Pico. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 1 de daño perforante.
+
+============================================================
+456. DRAGÓN ROJO CRÍA
+============================================================
+Grupo: Dragón cromático mediano
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 257
+Página impresa: 254
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +2 (12)
+Puntos de golpe: 75 (10d8 + 30)
+Velocidad: 30 pies, trepar 30 pies, volar 60 pies
+
+FUE: 19 (+4); salvación +4
+DES: 10 (+0); salvación +2
+CON: 17 (+3); salvación +3
+INT: 12 (+1); salvación +1
+SAB: 11 (+0); salvación +2
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +4, Sigilo +2
+Inmunidades: fuego
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: dracónico
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El dragón realiza dos ataques de desgarro.
+Desgarro. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 9 (1d10 + 4) de daño cortante más 3 (1d6) de daño de fuego.
+Aliento de fuego (recarga 5–6). Salvación de Destreza: CD 13; todas las criaturas en un cono de 15 pies. Fallo: 24 (7d6) de daño de fuego. Éxito: la mitad del daño.
+
+============================================================
+457. SLAAD ROJO
+============================================================
+Grupo: Aberración grande
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 288
+Página impresa: 285
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +1 (11)
+Puntos de golpe: 93 (11d10 + 33)
+Velocidad: 30 pies
+
+FUE: 16 (+3); salvación +3
+DES: 12 (+1); salvación +1
+CON: 16 (+3); salvación +3
+INT: 6 (-2); salvación -2
+SAB: 6 (-2); salvación -2
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +1
+Resistencias: ácido, frío, fuego, relámpago, trueno
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: slaad; telepatía 60 pies
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Resistencia mágica. El slaad tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+Regeneración. El slaad recupera 10 puntos de golpe al comienzo de cada uno de sus turnos si tiene al menos 1 punto de golpe.
+
+ACCIONES
+Ataque múltiple. El slaad realiza tres ataques de garra inyectadora.
+Garra inyectadora. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 10 (2d6 + 3) de daño perforante. Si el objetivo es un humanoide que no esté maldito por un slaad, queda sometido al siguiente efecto. Salvación de Constitución: CD 14. Fallo: el objetivo queda maldito sin saberlo y se le implanta un diminuto huevo de slaad. Eliminar la maldición destruye el huevo. El huevo se desarrolla durante 2d4 × 10 días. Durante las últimas 24 horas, el objetivo maldito se siente indispuesto; su velocidad se reduce a la mitad y tiene desventaja en las pruebas de d20. Al final de este periodo, el huevo se convierte en un renacuajo slaad, que sale royendo el cuerpo del huésped y lo mata.
+
+============================================================
+458. TIBURÓN DE ARRECIFE
+============================================================
+Grupo: Bestia mediana
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 371
+Página impresa: 368
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 22 (4d8 + 4)
+Velocidad: 5 pies, nadar 30 pies
+
+FUE: 14 (+2); salvación +2
+DES: 15 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 1 (-5); salvación -5
+SAB: 10 (+0); salvación +0
+CAR: 4 (-3); salvación -3
+
+Habilidades: Percepción +2
+Sentidos: visión ciega 30 pies; Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Tácticas de manada. El tiburón tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies de la criatura y el aliado no tiene el estado de incapacitado.
+Respirar bajo el agua. El tiburón solo puede respirar bajo el agua.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (2d4 + 2) de daño perforante.
