@@ -2193,3 +2193,30 @@ RESULTADO DEL BLOQUE
 - 14 entradas del tramo D–H revisadas sin nuevos defectos estructurales confirmados.
 - data/rules.json permanece intacto. Los hallazgos quedan pendientes de corrección y verificación con la fuente española.
 
+
+
+============================================================
+AUDITORÍA DE PRESENTACIÓN — TABLAS CODIFICADAS COMO FILAS
+14-12-2026
+============================================================
+
+[G3 — FORMATO DE TABLA NO INTERPRETADO POR EL RENDERIZADOR]
+- Se localizaron 58 fichas de data/rules.json que contienen instrucciones estructurales como «TABLA:», «COLUMNAS:», «FILA:», «ENCABEZADO DE GRUPO:» y «FIN DE TABLA».
+- El renderizador de index.html (funciones normaliseLines() y paragraphs()) solo reconoce como tabla las líneas que contienen separadores verticales «|». No interpreta los marcadores «COLUMNAS» y «FILA» como filas de una tabla.
+- Por tanto, esas fichas se muestran como texto/encabezados en lugar de una tabla estructurada. Es un defecto de presentación reproducible por el código, no una suposición basada únicamente en el contenido.
+
+Distribución:
+- 53 fichas de objetos y equipo.
+- 5 fichas de reglas: registro 236 «COMPETENCIA»; 806 «Ejemplos de pruebas de característica»; 809 «Tamaño y espacio de las criaturas»; 814 «Dividir el movimiento, tirarse al suelo y moverse entre criaturas»; 817 «Viajar, orden de marcha y ritmo de viaje».
+- El registro 808 «Movimiento y posición» contiene marcadores de extracción de página/recuadro, ya documentados en el bloque anterior; no forma parte del recuento de 58 tablas.
+
+Acción recomendada:
+- Ampliar normaliseLines() para reconocer el formato TABLA/COLUMNAS/FILA/FIN DE TABLA y convertirlo al mismo bloque de tabla HTML que ya utiliza el formato con «|».
+- Reconocer también «ENCABEZADO DE GRUPO» en las tablas que lo utilicen.
+- Probar las 58 fichas después del cambio, comprobando encabezados, filas, celdas y tablas con más de dos columnas.
+- No modificar los textos de las fichas para adaptarlos al renderizador antes de decidir una solución común; los datos deben conservarse.
+
+RESULTADO
+--------
+- 58 fichas afectadas por una incompatibilidad entre el formato de los datos y el renderizador actual.
+- No se modificó data/rules.json ni index.html. El hallazgo queda pendiente de corrección y prueba visual.
