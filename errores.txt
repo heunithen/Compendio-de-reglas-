@@ -2009,3 +2009,66 @@ La comparación automática todavía detecta diferencias o fichas que no se pudi
 - Se actualizaron en rules.json las denominaciones de las tablas para que coincidan con los nombres españoles existentes en items.json cuando correspondía.
 - Resultado del cruce: 0 ausencias reales entre las 20 tablas O64 y items.json; 4 fichas nuevas incorporadas. La Varita de conducción aparece en dos tablas, pero solo requiere una ficha de catálogo.
 - Fuentes de contraste: D&D Beyond, «Magic Items A–Z» (reglas 2024); Roll20 Compendium, «Wand of Conducting».
+
+
+============================================================
+AUDITORÍA AUTOMÁTICA DE REGLAS — 14-12-2026
+============================================================
+
+Alcance y método
+----------------
+- Se revisó en modo de solo lectura data/rules.json (846 registros; SHA revisado: 62039d7ddcb10c61782779bc7908d00e5cf386a6).
+- Se comprobó la validez del JSON, presencia de campos, nombres normalizados, descripciones repetidas y longitud de los textos.
+- Se inspeccionó index.html para verificar cómo se distribuyen las reglas entre las portadas General, Combate y Objetos.
+- No se modificó data/rules.json ni ningún otro catálogo.
+
+Inventario actual
+-----------------
+- Equipo: 482
+- General: 116
+- Estado: 15
+- Armas: 73
+- Actitud: 3
+- Armaduras y escudos: 39
+- Peligro: 5
+- Acción: 12
+- Abreviatura: 33
+- Área de efecto: 6
+- Objetos: 40
+- Reglas de combate: 11
+- Reglas generales: 11
+- Total: 846 registros.
+- Campos esenciales name, category y description: sin ausencias.
+- Nombres duplicados normalizados: 1 grupo, «CUBO» (registro 253, categoría Área de efecto) y «Cubo» (registro 758, categoría Equipo). Son entradas distintas; no se propone eliminar ninguna.
+
+Hallazgos confirmados por la comprobación automática
+----------------------------------------------------
+[REVISAR — DESCRIPCIÓN GENÉRICA REPETIDA]
+- 23 fichas de la categoría Armas comparten exactamente el mismo texto: «Tipo: Arma / Precio: — / Peso: — / Consulta las propiedades y el perfil de daño específico en las reglas de armas».
+- Registros: Arma +1, +2 o +3; Arma adamantina; Arma de advertencia; Arma de plata; Arma feroz; Daga de la ponzoña; Espada danzarina; Espada de hoja afilada; Espada de Kas; Espada de la venganza; Espada hiriente; Espada ladrona de vida; Espada solar; Espada tocada por la luna; Espada vorpal; Guja; Hacha de guerra; Hacha de los señores enanos; Hacha de verdugo; Jabalina del relámpago; Lucero del alba; Maza a dos manos; Maza castigadora; Maza del terror; Maza disruptiva; Munición asesina; Munición poderosa.
+- Esta coincidencia no demuestra por sí sola que las 23 fichas estén mal: puede ser un enlace deliberado a la ficha del objeto. Sin embargo, no contiene las propiedades mágicas específicas y no permite usar esas armas desde la portada de reglas. Debe cotejarse cada ficha con la descripción correspondiente de la Guía del Dungeon Master 2024 y decidir si se incorpora el efecto completo o si la ficha remite de forma intencional a data/items.json.
+- Cruce preliminar con data/items.json: 27 de 27 nombres tienen una ficha homónima. Esto no valida que la descripción de esa ficha sea completa; requiere cotejo textual.
+
+[REVISAR — COINCIDENCIA DE NOMBRE ENTRE CATEGORÍAS]
+- «CUBO» (Área de efecto) y «Cubo» (Equipo) comparten nombre al ignorar mayúsculas. No son duplicados idénticos: describen conceptos distintos. Mantener ambos y verificar que la búsqueda y filtros los distingan correctamente.
+
+[REVISAR — REGISTROS CORTOS]
+- Se detectaron 48 descripciones de menos de 80 caracteres. La mayoría son abreviaturas, valores de armaduras o fichas cuyo contenido principal está en los campos Tipo/Precio/Peso; por tanto, el umbral no constituye error automático.
+- Casos que merecen comprobación prioritaria: «Anillo de escudo mental» y «Broche escudo» (solo presentan Tipo/Precio/Peso); «Emblema (en tela o en escudo)» (solo presenta datos de equipo). También deben verificarse los textos breves de reglas generales como «DAÑO» e «INMUNIDAD» contra el manual, aunque su brevedad puede ser legítima.
+- No se deben ampliar ni borrar automáticamente las descripciones breves.
+
+Distribución entre portadas (index.html)
+----------------------------------------
+- General incluye las categorías General y Reglas generales.
+- Combate incluye Reglas de combate, Estado, Acción y Peligro.
+- Objetos combina data/items.json con las entradas de rules.json cuya categoría es Objetos.
+- Las demás categorías de rules.json (Equipo, Armas, Armaduras y escudos, Actitud, Abreviatura, Área de efecto) no se muestran como portadas independientes de reglas; algunas se muestran en Objetos y otras quedan fuera de General/Combate. Hay que decidir si esa distribución es intencional.
+- Los filtros de General y Combate están alineados con estas categorías; no se detectó una duplicación automática de los mismos registros entre ambas portadas.
+
+Limitaciones
+------------
+- Esta pasada no cotejó cada una de las 846 descripciones con el Manual del Jugador 2024 y la Guía del Dungeon Master 2024. Por tanto, no puede confirmar que todos los textos estén completos ni detectar todos los errores de traducción o de reglas.
+- Las frases genéricas repetidas y las descripciones cortas son candidatos a revisión, no correcciones autorizadas.
+- La auditoría semántica debe continuar por bloques, empezando por las 23 fichas de Armas y las entradas de reglas generales/combate, comparando cada texto con su fuente.
+
+Estado: primera pasada automática completada. No se alteraron datos del catálogo.
