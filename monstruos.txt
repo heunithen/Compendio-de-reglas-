@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 488 de 503 monstruos incorporados (97,0 %).
+Avance: 494 de 503 monstruos incorporados (98,2 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -18058,3 +18058,225 @@ ACCIONES
 Ataque múltiple. El dragón realiza tres ataques de Desgarro.
 Desgarro. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 9 (2d4 + 4) de daño cortante más 2 (1d4) de daño de frío.
 Aliento frío (recarga 5–6). Salvación de Constitución: CD 15; cada criatura en un cono de 30 pies. Fallo: 40 (9d8) de daño de frío. Éxito: mitad del daño.
+
+============================================================
+489. ARAKOCRA AEROMANTE
+============================================================
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 13
+Página impresa: 10
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +3 (13)
+Puntos de golpe: 66 (12d8 + 12)
+Velocidad: 20 pies, volar 50 pies
+
+FUE: 10 (+0); salvación +0
+DES: 16 (+3); salvación +5
+CON: 12 (+1); salvación +1
+INT: 13 (+1); salvación +1
+SAB: 17 (+3); salvación +5
+CAR: 12 (+1); salvación +1
+
+Habilidades: Arcanos +3, Naturaleza +5, Percepción +7
+Sentidos: Percepción pasiva 17
+Idiomas: aarakocra, primordial (aurano)
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El aarakocra realiza dos ataques con Bastón de viento y puede utilizar Lanzar ráfaga de viento mediante Lanzamiento de conjuros.
+Bastón de viento. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o alcance 120 pies. Impacto: 7 (1d8 + 3) de daño contundente más 11 (2d10) de daño de relámpago.
+Lanzamiento de conjuros. El aarakocra lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación 13):
+A voluntad: Elementalismo, Lanzar ráfaga de viento, Mano de mago, Mensaje.
+1/día: Relámpago.
+
+REACCIONES
+Caída de pluma (1/día). El aarakocra lanza Caída de pluma en respuesta al desencadenante de ese conjuro, utilizando la misma característica para lanzar conjuros que Lanzamiento de conjuros.
+
+============================================================
+490. ARAKOCRA HOSTIGADOR
+============================================================
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 13
+Página impresa: 10
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 20 pies, volar 50 pies
+
+FUE: 10 (+0); salvación +0
+DES: 14 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 11 (+0); salvación +0
+SAB: 12 (+1); salvación +1
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +5
+Sentidos: Percepción pasiva 15
+Idiomas: aarakocra, primordial (aurano)
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Garras. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño cortante, o 9 (3d4 + 2) de daño cortante si el aarakocra se desplazó 30 pies o más en línea recta hacia el objetivo inmediatamente antes del impacto.
+Jabalina de viento. Ataque cuerpo a cuerpo o a distancia: +4 al ataque; alcance 5 pies o alcance 30/120 pies. Impacto: 5 (1d6 + 2) de daño perforante más 2 (1d4) de daño de trueno. Impacte o falle: la jabalina regresa mágicamente a la mano del aarakocra inmediatamente después de un ataque a distancia.
+
+============================================================
+491. CULTISTA ABERRANTE
+============================================================
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 89
+Página impresa: 86
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +7 (17)
+Puntos de golpe: 137 (25d8 + 25)
+Velocidad: 30 pies
+
+FUE: 10 (+0); salvación +0
+DES: 19 (+4); salvación +4
+CON: 12 (+1); salvación +1
+INT: 16 (+3); salvación +6
+SAB: 18 (+4); salvación +7
+CAR: 15 (+2); salvación +2
+
+Habilidades: Arcanos +6, Percepción +7, Religión +6
+Sentidos: visión en la oscuridad 90 pies; Percepción pasiva 17
+Idiomas: común, habla profunda; telepatía 30 pies
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El cultista realiza dos ataques de Latigazo tentacular. Puede sustituir cualquier ataque por un uso de Podredumbre mental.
+Latigazo tentacular. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 7 (1d6 + 4) de daño cortante más 14 (4d6) de daño psíquico. Si el objetivo es una criatura Grande o más pequeña, queda apresado por uno de los dos tentáculos (CD 14 para escapar) y también queda neutralizado mientras dure el apresamiento.
+Podredumbre mental. Salvación de Sabiduría: CD 15; una criatura que el cultista pueda ver a 90 pies o menos. Fallo: 27 (6d8) de daño psíquico y el objetivo queda envenenado hasta el comienzo del siguiente turno del cultista. Éxito: solo la mitad del daño.
+Lanzamiento de conjuros. El cultista lanza uno de los siguientes conjuros utilizando Sabiduría como característica para lanzar conjuros (CD de salvación 15):
+A voluntad: Detectar pensamientos, Ilusión menor.
+
+REACCIONES
+Contrahechizo (2/día). El cultista lanza Contrahechizo en respuesta al desencadenante de ese conjuro, utilizando la misma característica para lanzar conjuros que Lanzamiento de conjuros.
+
+============================================================
+492. YETI ABOMINABLE
+============================================================
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Página del documento: 343
+Página impresa: 340
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +4 (14)
+Puntos de golpe: 137 (11d12 + 66)
+Velocidad: 40 pies, trepar 40 pies
+
+FUE: 24 (+7); salvación +7
+DES: 10 (+0); salvación +0
+CON: 22 (+6); salvación +6
+INT: 9 (-1); salvación -1
+SAB: 13 (+1); salvación +1
+CAR: 9 (-1); salvación -1
+
+Habilidades: Percepción +9, Sigilo +8
+Inmunidades: frío
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 19
+Idiomas: yeti
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+
+RASGOS
+Miedo al fuego. Si el yeti recibe daño de fuego, tiene desventaja en las tiradas de ataque y pruebas de característica hasta el final de su siguiente turno.
+
+ACCIONES
+Ataque múltiple. El yeti puede utilizar Mirada gélida y realiza dos ataques, en cualquier combinación de Garra o Lanzamiento de hielo.
+Garra. Ataque cuerpo a cuerpo: +11 al ataque; alcance 5 pies. Impacto: 14 (2d6 + 7) de daño cortante más 7 (2d6) de daño de frío.
+Lanzamiento de hielo. Ataque a distancia: +11 al ataque; alcance 60/240 pies. Impacto: 12 (2d4 + 7) de daño contundente más 7 (2d6) de daño de frío.
+Mirada gélida. Salvación de Constitución: CD 18; una criatura que el yeti pueda ver a 30 pies o menos. Fallo: 21 (6d6) de daño de frío y el objetivo queda paralizado hasta el comienzo del siguiente turno del yeti, a menos que tenga inmunidad al daño de frío. Éxito: el objetivo es inmune a la Mirada gélida de este yeti durante 1 hora.
+Aliento frío (recarga 6). Salvación de Constitución: CD 18; cada criatura en un cono de 30 pies. Fallo: 45 (10d8) de daño de frío. Éxito: mitad del daño.
+
+============================================================
+493. DRAGÓN NEGRO ADULTO
+============================================================
+Desafío: 14 (11.500 PX, o 13.000 en guarida; bonificador de competencia +5)
+Página del documento: 42
+Página impresa: 39
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +12 (22)
+Puntos de golpe: 195 (17d12 + 85)
+Velocidad: 40 pies, volar 80 pies, nadar 40 pies
+
+FUE: 23 (+6); salvación +6
+DES: 14 (+2); salvación +7
+CON: 21 (+5); salvación +5
+INT: 14 (+2); salvación +2
+SAB: 13 (+1); salvación +6
+CAR: 19 (+4); salvación +4
+
+Habilidades: Percepción +11, Sigilo +7
+Inmunidades: ácido
+Sentidos: visión ciega 60 pies, visión en la oscuridad 120 pies; Percepción pasiva 21
+Idiomas: común, dracónico
+Desafío: 14 (11.500 PX, o 13.000 en guarida; bonificador de competencia +5)
+
+RASGOS
+Anfibio. El dragón puede respirar aire y agua.
+Resistencia legendaria (3/día, o 4/día en guarida). Si el dragón falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar Flecha ácida de Melf (versión de nivel 3).
+Desgarro. Ataque cuerpo a cuerpo: +11 al ataque; alcance 10 pies. Impacto: 13 (2d6 + 6) de daño cortante más 4 (1d8) de daño de ácido.
+Aliento ácido (recarga 5–6). Salvación de Destreza: CD 18; cada criatura en una línea de 60 pies de largo y 5 pies de ancho. Fallo: 54 (12d8) de daño de ácido. Éxito: mitad del daño.
+Lanzamiento de conjuros. El dragón lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación 17, +9 al ataque con conjuros):
+A voluntad: Detectar magia, Miedo, Flecha ácida de Melf (versión de nivel 3).
+1/día cada uno: Hablar con los muertos, Esfera vitriólica.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en guarida). Inmediatamente después del turno de otra criatura, el dragón puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+Nube de insectos. Salvación de Destreza: CD 17; una criatura que el dragón pueda ver a 120 pies o menos. Fallo: 22 (4d10) de daño de veneno y el objetivo tiene desventaja en las salvaciones para mantener la concentración hasta el final de su siguiente turno. Tanto si tiene éxito como si falla: el dragón no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+Presencia aterradora. El dragón utiliza Lanzamiento de conjuros para lanzar Miedo. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+Ataque en picado. El dragón se desplaza hasta la mitad de su velocidad y realiza un ataque de Desgarro.
+
+============================================================
+494. DRAGÓN AZUL ADULTO
+============================================================
+Desafío: 16 (15.000 PX, o 18.000 en guarida; bonificador de competencia +5)
+Página del documento: 52
+Página impresa: 49
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +10 (20)
+Puntos de golpe: 212 (17d12 + 102)
+Velocidad: 40 pies, excavar 30 pies, volar 80 pies
+
+FUE: 25 (+7); salvación +7
+DES: 10 (+0); salvación +5
+CON: 23 (+6); salvación +6
+INT: 16 (+3); salvación +3
+SAB: 15 (+2); salvación +7
+CAR: 20 (+5); salvación +5
+
+Habilidades: Percepción +12, Sigilo +5
+Inmunidades: relámpago
+Sentidos: visión ciega 60 pies, visión en la oscuridad 120 pies; Percepción pasiva 22
+Idiomas: común, dracónico
+Desafío: 16 (15.000 PX, o 18.000 en guarida; bonificador de competencia +5)
+
+RASGOS
+Resistencia legendaria (3/día, o 4/día en guarida). Si el dragón falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Desgarro. Puede sustituir un ataque por un uso de Lanzamiento de conjuros para lanzar Fragmentar.
+Desgarro. Ataque cuerpo a cuerpo: +12 al ataque; alcance 10 pies. Impacto: 16 (2d8 + 7) de daño cortante más 5 (1d10) de daño de relámpago.
+Aliento de relámpago (recarga 5–6). Salvación de Destreza: CD 19; cada criatura en una línea de 90 pies de largo y 5 pies de ancho. Fallo: 60 (11d10) de daño de relámpago. Éxito: mitad del daño.
+Lanzamiento de conjuros. El dragón lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación 18):
+A voluntad: Detectar magia, Invisibilidad, Mano de mago, Fragmentar.
+1/día cada uno: Escudriñar, Envío.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en guarida). Inmediatamente después del turno de otra criatura, el dragón puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+Vuelo encubierto. El dragón utiliza Lanzamiento de conjuros para lanzarse Invisibilidad y puede volar hasta la mitad de su velocidad de vuelo. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+Estallido sónico. El dragón utiliza Lanzamiento de conjuros para lanzar Fragmentar. No puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+Coletazo. El dragón realiza un ataque de Desgarro.
