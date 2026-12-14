@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 470 de 503 monstruos incorporados (93,4 %).
+Avance: 476 de 503 monstruos incorporados (94,6 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -17438,3 +17438,223 @@ Lanzamiento de roca (recarga 6). El simio lanza una roca a un punto que pueda ve
 
 ACCIONES ADICIONALES
 Salto. El simio salta hasta 30 pies gastando 10 pies de movimiento.
+
+
+============================================================
+471. TRICERATOPS
+============================================================
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 375
+Página impresa: 372
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: -1 (9)
+Puntos de golpe: 114 (12d12 + 36)
+Velocidad: 50 pies
+
+FUE: 22 (+6); salvación +6
+DES: 9 (-1); salvación -1
+CON: 17 (+3); salvación +3
+INT: 2 (-4); salvación -4
+SAB: 11 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El triceratops realiza dos ataques de cornada.
+Cornada. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 19 (2d12 + 6) de daño perforante. Si el objetivo es una criatura Enorme o más pequeña y el triceratops se ha movido al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, el objetivo recibe 9 (2d8) de daño perforante adicional y queda tumbado.
+
+============================================================
+472. FAMILIAR VAMPÍRICO
+============================================================
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 8
+Página impresa: 5
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +5 (15)
+Puntos de golpe: 65 (10d8 + 20)
+Velocidad: 30 pies, trepar 30 pies
+
+FUE: 17 (+3); salvación +3
+DES: 16 (+3); salvación +5
+CON: 15 (+2); salvación +2
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +2
+CAR: 14 (+2); salvación +2
+
+Habilidades: Percepción +4, Persuasión +4, Sigilo +7
+Resistencias: necrótico
+Inmunidades: hechizado (excepto por parte de su amo vampiro)
+Equipo: 10 dagas
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: común y otro idioma
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Vínculo vampírico. Mientras el familiar y su amo vampiro estén en el mismo plano de existencia, el vampiro puede comunicarse telepáticamente con el familiar y percibir a través de sus sentidos.
+
+ACCIONES
+Ataque múltiple. El familiar realiza dos ataques con daga umbría.
+Daga umbría. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o alcance a distancia 20/60 pies. Impacto: 5 (1d4 + 3) de daño perforante más 7 (3d4) de daño necrótico. Si el objetivo queda reducido a 0 puntos de golpe por este ataque, queda estabilizado, pero adquiere el estado de envenenado durante 1 hora. Mientras esté envenenado, también queda paralizado.
+
+ACCIONES ADICIONALES
+Agilidad imperecedera. El familiar realiza la acción de correr o destrabarse.
+
+============================================================
+473. VAMPIRO PORTADOR DE LA NOCHE
+============================================================
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 319
+Página impresa: 316
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +4 (14)
+Puntos de golpe: 142 (19d8 + 57)
+Velocidad: 30 pies, volar 30 pies (flota)
+
+FUE: 16 (+3); salvación +3
+DES: 18 (+4); salvación +7
+CON: 16 (+3); salvación +3
+INT: 13 (+1); salvación +1
+SAB: 14 (+2); salvación +5
+CAR: 15 (+2); salvación +2
+
+Habilidades: Percepción +5, Sigilo +7
+Inmunidades: necrótico, frío; hechizado, cansancio, asustado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 15
+Idiomas: común y otro idioma
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+RASGOS
+Hipersensibilidad a la luz solar. El vampiro recibe 10 de daño radiante si comienza su turno bajo la luz del sol. Mientras está bajo la luz del sol, tiene desventaja en las tiradas de ataque y las pruebas de característica.
+
+ACCIONES
+Ataque múltiple. El vampiro realiza un ataque de mordisco y un ataque de golpe sombrío.
+Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 7 (1d6 + 4) de daño perforante más 10 (3d6) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico recibido y el vampiro recupera puntos de golpe iguales a esa cantidad.
+Golpe sombrío. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 7 (1d6 + 4) de daño cortante más 14 (4d6) de daño de frío.
+
+ACCIONES ADICIONALES
+Sigilo sombrío. Mientras está en luz tenue u oscuridad, el vampiro realiza la acción de esconderse.
+
+============================================================
+474. VAMPIRO SEÑOR UMBRÍO
+============================================================
+Desafío: 15 (13.000 PX, o 15.000 en guarida; bonificador de competencia +5)
+Página del documento: 321
+Página impresa: 318
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +14 (24)
+Puntos de golpe: 187 (22d8 + 88)
+Velocidad: 40 pies, trepar 40 pies, volar 40 pies (flota)
+
+FUE: 20 (+5); salvación +10
+DES: 18 (+4); salvación +9
+CON: 18 (+4); salvación +4
+INT: 19 (+4); salvación +4
+SAB: 16 (+3); salvación +8
+CAR: 21 (+5); salvación +10
+
+Habilidades: Arcanos +9, Percepción +13, Sigilo +9
+Inmunidades: frío, necrótico; hechizado, cansancio
+Sentidos: visión ciega 120 pies; Percepción pasiva 23
+Idiomas: común y otros tres idiomas
+Desafío: 15 (13.000 PX, o 15.000 en guarida; bonificador de competencia +5)
+
+RASGOS
+Resistencia legendaria (3/día, o 4/día en guarida). Si el vampiro falla una tirada de salvación, puede elegir tener éxito en su lugar.
+Escape sombrío. Si el vampiro queda reducido a 0 puntos de golpe fuera de su lugar de descanso, se teletransporta a dicho lugar, a menos que esté en agua corriente o bajo la luz del sol. Si no puede teletransportarse, queda destruido. Una vez dentro de su lugar de descanso, queda paralizado durante 1 hora, tras la cual recupera 1 punto de golpe.
+Debilidades vampíricas. El vampiro tiene las siguientes debilidades:
+Prohibición. El vampiro no puede entrar en una vivienda sin una invitación de uno de sus ocupantes.
+Agua corriente. El vampiro recibe 20 de daño de ácido si termina su turno en agua corriente.
+Estaca en el corazón. Si se clava un arma que inflija daño perforante en el corazón del vampiro mientras está incapacitado en su lugar de descanso, el vampiro queda paralizado hasta que se retire el arma.
+Luz solar. El vampiro recibe 20 de daño radiante si comienza su turno bajo la luz del sol. Mientras está bajo la luz del sol, tiene desventaja en las tiradas de ataque y las pruebas de característica.
+
+ACCIONES
+Ataque múltiple. El vampiro realiza dos ataques, utilizando golpe sepulcral o rayo nauseabundo en cualquier combinación.
+Golpe sepulcral. Ataque cuerpo a cuerpo: +10 al ataque; alcance 5 pies. Impacto: 9 (1d8 + 5) de daño cortante más 13 (3d8) de daño necrótico.
+Rayo nauseabundo. Ataque a distancia: +10 al ataque; alcance a distancia 120 pies. Impacto: 16 (2d10 + 5) de daño necrótico y el objetivo queda envenenado hasta el comienzo del siguiente turno del vampiro.
+Hambre de Hadar (recarga 5–6). El vampiro lanza hambre de Hadar (versión de nivel 5), sin necesitar componentes de conjuro y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 18).
+
+ACCIONES ADICIONALES
+Drenaje sanguíneo. Salvación de Constitución: CD 18; una criatura que el vampiro pueda ver a 30 pies o menos y que no sea un autómata ni un muerto viviente. Fallo: 14 (4d6) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño recibido y el vampiro recupera puntos de golpe iguales a esa cantidad.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en guarida). Inmediatamente después del turno de otra criatura, el vampiro puede gastar un uso para realizar una de las siguientes acciones. El vampiro recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+Engañar. El vampiro lanza ordenar, sin necesitar componentes de conjuro y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 18). El vampiro no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+Golpe umbrío. El vampiro se mueve hasta la mitad de su velocidad y realiza un ataque de golpe sepulcral o rayo nauseabundo.
+
+============================================================
+475. VROCK
+============================================================
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 322
+Página impresa: 319
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 152 (16d10 + 64)
+Velocidad: 40 pies, volar 60 pies
+
+FUE: 17 (+3); salvación +3
+DES: 15 (+2); salvación +5
+CON: 18 (+4); salvación +4
+INT: 8 (-1); salvación -1
+SAB: 13 (+1); salvación +4
+CAR: 8 (-1); salvación +2
+
+Resistencias: frío, fuego, relámpago
+Inmunidades: veneno; envenenado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 11
+Idiomas: abisal; telepatía 120 pies
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+RASGOS
+Restauración demoníaca. Si el vrock muere fuera del Abismo, su cuerpo se disuelve en icor y obtiene un cuerpo nuevo al instante, reviviendo con todos sus puntos de golpe en algún lugar del Abismo.
+Resistencia mágica. El vrock tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El vrock realiza dos ataques de desgarro.
+Desgarro. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño perforante más 10 (3d6) de daño de veneno.
+Esporas (recarga 6). Salvación de Constitución: CD 15; cada criatura en un aura de 20 pies que se origina en el vrock. Fallo: el objetivo queda envenenado y repite la salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Mientras esté envenenado, el objetivo recibe 5 (1d10) de daño de veneno al comienzo de cada uno de sus turnos. Vaciar un frasco de agua bendita sobre el objetivo termina el efecto antes de tiempo.
+Chillido aturdidor (1/día). Salvación de Constitución: CD 15; cada criatura en un aura de 20 pies que se origina en el vrock (los demonios tienen éxito automáticamente). Fallo: 10 (3d6) de daño de trueno y el objetivo queda aturdido hasta el final del siguiente turno del vrock.
+
+============================================================
+476. BUITRE
+============================================================
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 375
+Página impresa: 372
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 5 (1d8 + 1)
+Velocidad: 10 pies, volar 50 pies
+
+FUE: 7 (-2); salvación -2
+DES: 10 (+0); salvación +0
+CON: 13 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 4 (-3); salvación -3
+
+Habilidades: Percepción +3
+Sentidos: Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Tácticas de manada. El buitre tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies o menos de la criatura y el aliado no tiene el estado de incapacitado.
+
+ACCIONES
+Pico. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 2 (1d4) de daño perforante.
