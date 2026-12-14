@@ -13688,3 +13688,189 @@ Ataque múltiple. El grell realiza un ataque de Pico y un ataque de Tentáculos 
 Pico. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 11 (2d8 + 2) de daño perforante.
 
 Tentáculos paralizantes. Ataque cuerpo a cuerpo: +4, alcance 10 pies. Impacto: 7 (1d10 + 2) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, tiene la condición Agarrado (CD de escape 12) por dos de los diez tentáculos. El objetivo también se ve sometido al siguiente efecto. Tirada de salvación de Constitución: CD 11. Fallo: el objetivo tiene la condición Envenenado y repite la tirada de salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente. Mientras esté Envenenado, el objetivo tiene la condición Paralizado.
+
+============================================================
+367. GRICK
+============================================================
+Grupo: Aberración
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 161
+Página impresa: 158
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 54 (12d8)
+Velocidad: 30 pies, trepar 30 pies
+
+FUE: 14 (+2); salvación +2
+DES: 14 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 3 (-4); salvación -4
+SAB: 14 (+2); salvación +2
+CAR: 5 (-3); salvación -3
+
+Habilidades: Sigilo +4
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: ninguno
+
+ACCIONES
+Ataque múltiple. El grick realiza un ataque con su Pico y uno con sus Tentáculos.
+
+Pico. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 9 (2d6 + 2) de daño perforante.
+
+Tentáculos. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 7 (1d10 + 2) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, tiene la condición Agarrado (CD de escape 12) por los cuatro tentáculos.
+
+============================================================
+368. GRICK ANCIANO
+============================================================
+Grupo: Aberración
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+Página del documento: 161
+Página impresa: 158
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +3 (13)
+Puntos de golpe: 135 (18d10 + 36)
+Velocidad: 30 pies, trepar 30 pies
+
+FUE: 18 (+4); salvación +4
+DES: 16 (+3); salvación +3
+CON: 15 (+2); salvación +2
+INT: 4 (-3); salvación -3
+SAB: 14 (+2); salvación +2
+CAR: 9 (-1); salvación -1
+
+Habilidades: Sigilo +6
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: ninguno
+
+ACCIONES
+Ataque múltiple. El grick realiza un ataque con su Pico, uno con su Golpetazo y uno con sus Tentáculos.
+
+Pico. Ataque cuerpo a cuerpo: +7, alcance 10 pies. Impacto: 22 (4d8 + 4) de daño perforante.
+
+Golpetazo. Ataque cuerpo a cuerpo: +7, alcance 10 pies. Impacto: 7 (1d6 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tiene la condición Derribado.
+
+Tentáculos. Ataque cuerpo a cuerpo: +7, alcance 10 pies. Impacto: 15 (2d10 + 4) de daño cortante. Si el objetivo es una criatura Grande o más pequeña, tiene la condición Agarrado (CD de escape 14) por los cuatro tentáculos.
+
+============================================================
+369. GRIFO
+============================================================
+Grupo: Monstruosidad
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 162
+Página impresa: 159
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 59 (7d10 + 21)
+Velocidad: 30 pies, volar 80 pies
+
+FUE: 18 (+4); salvación +4
+DES: 15 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 2 (-4); salvación -4
+SAB: 13 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: ninguno
+
+ACCIONES
+Ataque múltiple. El grifo realiza dos ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +6, alcance 5 pies. Impacto: 8 (1d8 + 4) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, tiene la condición Agarrado (CD de escape 14) por las dos garras delanteras del grifo.
+
+============================================================
+370. GRIMLOCK
+============================================================
+Grupo: Aberración
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 163
+Página impresa: 160
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 30 pies, trepar 30 pies
+
+FUE: 16 (+3); salvación +3
+DES: 12 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 9 (-1); salvación -1
+SAB: 8 (-1); salvación -1
+CAR: 6 (-2); salvación -2
+
+Habilidades: Atletismo +5, Percepción +3, Sigilo +5
+Sentidos: visión ciega 30 pies; Percepción pasiva 13
+Idiomas: ninguno
+
+ACCIONES
+Garrote de hueso. Ataque cuerpo a cuerpo: +5, alcance 5 pies. Impacto: 6 (1d6 + 3) de daño contundente más 2 (1d4) de daño psíquico.
+
+============================================================
+371. GUARDIA
+============================================================
+Grupo: Humanoide
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 165
+Página impresa: 162
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +1 (11)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 30 pies
+
+FUE: 13 (+1); salvación +1
+DES: 12 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 10 (+0); salvación +0
+SAB: 11 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +2
+Equipo: camisa de malla, escudo, lanza
+Sentidos: Percepción pasiva 12
+Idiomas: común
+
+ACCIONES
+Lanza. Ataque cuerpo a cuerpo o a distancia: +3, alcance 5 pies o 20/60 pies. Impacto: 4 (1d6 + 1) de daño perforante.
+
+============================================================
+372. CAPITÁN DE LA GUARDIA
+============================================================
+Grupo: Humanoide
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 165
+Página impresa: 162
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +4 (14)
+Puntos de golpe: 75 (10d8 + 30)
+Velocidad: 30 pies
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 12 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 13 (+1); salvación +1
+
+Habilidades: Atletismo +6, Percepción +4
+Equipo: coraza, jabalinas (6), espada larga, escudo
+Sentidos: Percepción pasiva 14
+Idiomas: común
+
+ACCIONES
+Ataque múltiple. El guardia realiza dos ataques, utilizando Jabalina o Espada larga en cualquier combinación.
+
+Jabalina. Ataque cuerpo a cuerpo o a distancia: +6, alcance 5 pies o 30/120 pies. Impacto: 14 (3d6 + 4) de daño perforante.
+
+Espada larga. Ataque cuerpo a cuerpo: +6, alcance 5 pies. Impacto: 15 (2d10 + 4) de daño cortante.
