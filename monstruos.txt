@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 434 de 503 monstruos incorporados (86,3 %).
+Avance: 440 de 503 monstruos incorporados (87,5 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -16143,3 +16143,215 @@ Ataque múltiple. El guardia realiza dos ataques con su espada larga o sus jabal
 Espada larga. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 15 (2d10 + 4) de daño cortante.
 
 Jabalina. Ataque cuerpo a cuerpo o a distancia: +6 al ataque; alcance 5 pies o 30/120 pies a distancia. Impacto: 14 (3d6 + 4) de daño perforante.
+
+
+============================================================
+435. SEMIDRAGÓN
+============================================================
+Grupo: Dragón
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 166
+Página impresa: 163
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +5 (15)
+Puntos de golpe: 105 (14d8 + 42)
+Velocidad: 40 pies
+
+FUE: 19 (+4); salvación +4
+DES: 14 (+2); salvación +5
+CON: 16 (+3); salvación +3
+INT: 10 (+0); salvación +0
+SAB: 15 (+2); salvación +5
+CAR: 14 (+2); salvación +2
+
+Habilidades: Atletismo +7, Percepción +5, Sigilo +5
+Resistencias: tipo de daño elegido para el rasgo Origen dracónico
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: común, dracónico
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Origen dracónico. El semidragón está relacionado con un tipo de dragón asociado con uno de los siguientes tipos de daño (a elección del DM): ácido, frío, fuego, relámpago o veneno. Esta elección afecta a otros aspectos del perfil.
+
+ACCIONES
+Ataque múltiple. El semidragón realiza dos ataques con sus garras.
+
+Garra. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 6 (1d4 + 4) de daño cortante más 7 (2d6) de daño del tipo elegido para el rasgo Origen dracónico.
+
+Aliento de dragón (recarga 5–6). Tirada de salvación de Destreza: CD 14, todas las criaturas en un cono de 30 pies. Fallo: 28 (8d6) de daño del tipo elegido para el rasgo Origen dracónico. Éxito: la mitad del daño.
+
+ACCIONES ADICIONALES
+Salto. El semidragón gasta 10 pies de movimiento para saltar hasta 30 pies.
+
+============================================================
+436. HALCÓN
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 365
+Página impresa: 362
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 1 (1d4 - 1)
+Velocidad: 10 pies, volar 60 pies
+
+FUE: 5 (-3); salvación -3
+DES: 16 (+3); salvación +3
+CON: 8 (-1); salvación -1
+INT: 2 (-4); salvación -4
+SAB: 14 (+2); salvación +2
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +6
+Sentidos: Percepción pasiva 16
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+ACCIONES
+Garras. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 1 de daño cortante.
+
+============================================================
+437. SABUESO INFERNAL
+============================================================
+Grupo: Infernal
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 168
+Página impresa: 165
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +1 (11)
+Puntos de golpe: 58 (9d8 + 18)
+Velocidad: 50 pies
+
+FUE: 17 (+3); salvación +3
+DES: 12 (+1); salvación +1
+CON: 14 (+2); salvación +2
+INT: 6 (-2); salvación -2
+SAB: 13 (+1); salvación +1
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +5
+Inmunidades: fuego
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: entiende infernal, pero no puede hablar
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Atacar en manada. El sabueso tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del sabueso se encuentra a 5 pies o menos de la criatura y no tiene la condición Incapacitado.
+
+ACCIONES
+Ataque múltiple. El sabueso realiza dos ataques de mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante más 3 (1d6) de daño de fuego.
+
+Aliento de fuego (recarga 5–6). Tirada de salvación de Destreza: CD 12, todas las criaturas en un cono de 15 pies. Fallo: 17 (5d6) de daño de fuego. Éxito: la mitad del daño.
+
+============================================================
+438. HORROR ACORAZADO
+============================================================
+Grupo: Autómata
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 169
+Página impresa: 166
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +3 (13)
+Puntos de golpe: 67 (9d8 + 27)
+Velocidad: 30 pies, volar 30 pies (levitar)
+
+FUE: 18 (+4); salvación +4
+DES: 13 (+1); salvación +1
+CON: 16 (+3); salvación +3
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +4
+Inmunidades: necrótico, veneno; Cegado, Hechizado, Ensordecido, Cansancio, Asustado, Paralizado, Petrificado, Envenenado, Aturdido
+Equipo: escudo
+Sentidos: visión ciega 60 pies; Percepción pasiva 14
+Idiomas: entiende común y otro idioma, pero no puede hablar
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+RASGOS
+Resistencia mágica. El horror acorazado tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Inmunidad a conjuros. El horror acorazado es inmune a tres conjuros elegidos por su creador. Las opciones habituales incluyen metal candente, relámpago y proyectil mágico.
+
+ACCIONES
+Ataque múltiple. El horror acorazado realiza dos ataques con su espada arcana.
+
+Espada arcana. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 8 (1d8 + 4) de daño cortante más 5 (1d10) de daño de fuerza.
+
+============================================================
+439. GIGANTE DE LAS COLINAS
+============================================================
+Grupo: Gigante
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 171
+Página impresa: 168
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 105 (10d12 + 40)
+Velocidad: 40 pies
+
+FUE: 21 (+5); salvación +5
+DES: 8 (-1); salvación -1
+CON: 19 (+4); salvación +4
+INT: 5 (-3); salvación -3
+SAB: 9 (-1); salvación -1
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +2
+Sentidos: Percepción pasiva 12
+Idiomas: gigante
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El gigante realiza dos ataques con su árbol garrote o su lanzamiento de basura, en cualquier combinación.
+
+Árbol garrote. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 18 (3d8 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, tendrá la condición Derribado.
+
+Lanzamiento de basura. Ataque a distancia: +8 al ataque; alcance 60/240 pies. Impacto: 16 (2d10 + 5) de daño contundente y el objetivo tendrá la condición Envenenado hasta el final de su siguiente turno.
+
+============================================================
+440. HIPOGRIFO
+============================================================
+Grupo: Monstruosidad
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 172
+Página impresa: 169
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 26 (4d10 + 4)
+Velocidad: 40 pies, volar 60 pies
+
+FUE: 17 (+3); salvación +3
+DES: 13 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +5
+Sentidos: Percepción pasiva 15
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Pasar volando. El hipogrifo no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.
+
+ACCIONES
+Ataque múltiple. El hipogrifo realiza dos ataques de desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño cortante.
