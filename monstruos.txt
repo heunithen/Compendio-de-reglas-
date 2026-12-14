@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 422 de 503 monstruos incorporados (83,9 %).
+Avance: 428 de 503 monstruos incorporados (85,1 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -15702,3 +15702,221 @@ Desafío: 1/4 (50 PX; bonificador de competencia +2)
 
 ACCIONES
 Mordisco. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 6 (1d4 + 4) de daño perforante más 4 (1d8) de daño de veneno.
+
+
+============================================================
+423. BOCÓN BARBOTANTE
+============================================================
+Grupo: Aberración
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 136
+Página impresa: 133
+
+ESTADÍSTICAS
+Clase de Armadura: 9
+Iniciativa: -1 (9)
+Puntos de golpe: 52 (7d8 + 21)
+Velocidad: 20 pies, nadar 20 pies
+
+FUE: 10 (+0); salvación +0
+DES: 8 (-1); salvación -1
+CON: 16 (+3); salvación +3
+INT: 3 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 6 (-2); salvación -2
+
+Inmunidades: Derribado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Barbotar. El bocón no cesa de balbucear incoherencias mientras no tenga la condición Incapacitado. Tirada de salvación de Sabiduría: CD 10, cualquier criatura que empiece su turno a 20 pies o menos del bocón mientras balbucea. Fallo: el objetivo tira 1d8 para determinar lo que hace durante ese turno.
+1–4: el objetivo no hará nada.
+5–6: el objetivo no realizará ninguna acción ni acción adicional y utilizará todo su movimiento para desplazarse en una dirección aleatoria.
+7–8: el objetivo realizará un ataque cuerpo a cuerpo contra una criatura determinada al azar dentro de su alcance, o no hará nada si no puede ejecutar este ataque.
+
+Suelo aberrante. El suelo en una emanación de 10 pies que se origina en el bocón es terreno difícil.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 7 (2d6) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña, tendrá la condición Derribado. El objetivo muere si este ataque reduce sus puntos de golpe a 0. Luego, el bocón absorberá su cuerpo, dejando atrás solo su equipo.
+
+Baba cegadora (recarga 5–6). Tirada de salvación de Destreza: CD 10, todas las criaturas en una esfera de 10 pies de radio centrada en un punto a 30 pies o menos. Fallo: 7 (2d6) de daño radiante y el objetivo tendrá la condición Cegado hasta el final del siguiente turno del bocón.
+
+============================================================
+424. GLADIADOR
+============================================================
+Grupo: Humanoide
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 142
+Página impresa: 139
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +5 (15)
+Puntos de golpe: 112 (15d8 + 45)
+Velocidad: 30 pies
+
+FUE: 18 (+4); salvación +7
+DES: 15 (+2); salvación +5
+CON: 16 (+3); salvación +6
+INT: 10 (+0); salvación +0
+SAB: 12 (+1); salvación +4
+CAR: 15 (+2); salvación +2
+
+Habilidades: Atletismo +10, Interpretación +5
+Equipo: escudo, lanzas (3), armadura de cuero tachonado
+Sentidos: Percepción pasiva 11
+Idiomas: común
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El gladiador realiza tres ataques con sus lanzas. Puede sustituir un ataque por un uso de su golpe con escudo.
+
+Lanza. Ataque cuerpo a cuerpo o a distancia: +7 al ataque; alcance 5 pies o 20/60 pies a distancia. Impacto: 11 (2d6 + 4) de daño perforante.
+
+Golpe con escudo. Tirada de salvación de Fuerza: CD 15, una criatura a 5 pies o menos que el gladiador pueda ver. Fallo: 9 (2d4 + 4) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, tendrá la condición Derribado.
+
+REACCIONES
+Parada. Desencadenante: una tirada de ataque cuerpo a cuerpo acierta al gladiador mientras sostiene un arma. Respuesta: el gladiador suma 3 a su CA contra ese ataque, lo que puede hacer que falle.
+
+============================================================
+425. GNOLL GUERRERO
+============================================================
+Grupo: Infernal
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 143
+Página impresa: 140
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +1 (11)
+Puntos de golpe: 27 (6d8)
+Velocidad: 30 pies
+
+FUE: 14 (+2); salvación +2
+DES: 12 (+1); salvación +1
+CON: 11 (+0); salvación +0
+INT: 6 (-2); salvación -2
+SAB: 10 (+0); salvación +0
+CAR: 7 (-2); salvación -2
+
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: gnoll
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Desgarro. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante.
+
+Arco óseo. Ataque a distancia: +3 al ataque; alcance 150/600 pies. Impacto: 6 (1d10 + 1) de daño perforante.
+
+ACCIONES ADICIONALES
+Rabia (1/día). Inmediatamente después de hacer daño a una criatura que ya esté maltrecha, el gnoll se moverá hasta la mitad de su velocidad y realizará un ataque de desgarro.
+
+============================================================
+426. GOBLIN JEFE
+============================================================
+Grupo: Feérico (trasgo)
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 146
+Página impresa: 143
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +2 (12)
+Puntos de golpe: 21 (6d6)
+Velocidad: 30 pies
+
+FUE: 10 (+0); salvación +0
+DES: 15 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 10 (+0); salvación +0
+SAB: 8 (-1); salvación -1
+CAR: 10 (+0); salvación +0
+
+Habilidades: Sigilo +6
+Equipo: camisa de malla, cimitarra, escudo, arco corto
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: común, goblin
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El goblin realiza dos ataques con su arco corto o su cimitarra en cualquier combinación.
+
+Cimitarra. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño cortante más 2 (1d4) de daño cortante si la tirada de ataque tenía ventaja.
+
+Arco corto. Ataque a distancia: +4 al ataque; alcance 80/320 pies. Impacto: 5 (1d6 + 2) de daño perforante más 2 (1d4) de daño perforante si la tirada de ataque tenía ventaja.
+
+ACCIONES ADICIONALES
+Huida veloz. El goblin realiza las acciones de Destrabarse o Esconderse.
+
+REACCIONES
+Redirigir ataque. Desencadenante: una criatura que el goblin pueda ver hace una tirada de ataque contra él. Respuesta: el goblin elige a un aliado Pequeño o Mediano a 5 pies o menos de él. El goblin y ese aliado intercambian su posición y el aliado se convierte en el objetivo del ataque.
+
+============================================================
+427. GOBLIN SECUAZ
+============================================================
+Grupo: Feérico (trasgo)
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 145
+Página impresa: 142
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 7 (2d6)
+Velocidad: 30 pies
+
+FUE: 8 (-1); salvación -1
+DES: 15 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 10 (+0); salvación +0
+SAB: 8 (-1); salvación -1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Sigilo +6
+Equipo: dagas (3)
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: común, goblin
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+ACCIONES
+Daga. Ataque cuerpo a cuerpo o a distancia: +4 al ataque; alcance 5 pies o 20/60 pies a distancia. Impacto: 4 (1d4 + 2) de daño perforante.
+
+ACCIONES ADICIONALES
+Huida veloz. El goblin realiza las acciones de Destrabarse o Esconderse.
+
+============================================================
+428. GOBLIN GUERRERO
+============================================================
+Grupo: Feérico (trasgo)
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 145
+Página impresa: 142
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 10 (3d6)
+Velocidad: 30 pies
+
+FUE: 8 (-1); salvación -1
+DES: 15 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 10 (+0); salvación +0
+SAB: 8 (-1); salvación -1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Sigilo +6
+Equipo: armadura de cuero, cimitarra, escudo, arco corto
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: común, goblin
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Cimitarra. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño cortante más 2 (1d4) de daño cortante si la tirada de ataque tenía ventaja.
+
+Arco corto. Ataque a distancia: +4 al ataque; alcance 80/320 pies. Impacto: 5 (1d6 + 2) de daño perforante más 2 (1d4) de daño perforante si la tirada de ataque tenía ventaja.
+
+ACCIONES ADICIONALES
+Huida veloz. El goblin realiza las acciones de Destrabarse o Esconderse.
