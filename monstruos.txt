@@ -10595,3 +10595,304 @@ ACCIONES ADICIONALES
 Fantasmas (recarga tras un descanso corto o largo). El manto lanza el conjuro Imagen múltiple, sin necesitar componentes de conjuro y utilizando Sabiduría como característica para lanzar conjuros. El conjuro termina antes si el manto comienza o termina su turno bajo luz brillante.
 
 Gemido. Salvación de Sabiduría: CD 13, cada criatura en un aura de 60 pies que se origine en el manto. Fallo: el objetivo queda asustado hasta el final del siguiente turno del manto. Éxito: el objetivo es inmune al Gemido de este manto durante las siguientes 24 horas.
+
+============================================================
+285. GIGANTE DE LAS NUBES
+============================================================
+Grupo: Gigante
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+Página del documento: 77
+Página impresa: 74
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +4 (14)
+Puntos de golpe: 200 (16d12 + 96)
+Velocidad: 40 pies, volar 20 pies (levitar).
+
+FUE: 27 (+8); salvación +8
+DES: 10 (+0); salvación +0
+CON: 22 (+6); salvación +10
+INT: 12 (+1); salvación +1
+SAB: 16 (+3); salvación +7
+CAR: 16 (+3); salvación +3
+
+Habilidades: Perspicacia +7, Percepción +11
+Sentidos: Percepción pasiva 21
+Idiomas: común, gigante
+Desafío: 9 (5.000 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El gigante realiza dos ataques, utilizando Maza atronadora o Nube de tormenta en cualquier combinación. Puede sustituir un ataque por el uso de Lanzamiento de conjuros para lanzar Nube de oscurecimiento.
+
+Maza atronadora. Ataque cuerpo a cuerpo: +12 al ataque; alcance 10 pies. Impacto: 21 (3d8 + 8) de daño contundente más 7 (2d6) de daño de trueno.
+
+Nube de tormenta. Ataque a distancia: +12 al ataque; alcance 240 pies. Impacto: 18 (3d6 + 8) de daño de trueno y el objetivo queda incapacitado hasta el final de su siguiente turno.
+
+Lanzamiento de conjuros. El gigante lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: detectar magia, nube de oscurecimiento, luz.
+1/día cada uno: controlar el clima, forma gaseosa, telequinesis.
+
+ACCIONES ADICIONALES
+Paso brumoso. El gigante lanza el conjuro Paso brumoso, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+============================================================
+286. COCATRIZ
+============================================================
+Grupo: Monstruosidad
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 78
+Página impresa: 75
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 22 (5d6 + 5)
+Velocidad: 20 pies, volar 40 pies.
+
+FUE: 6 (-2); salvación -2
+DES: 12 (+1); salvación +1
+CON: 12 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 13 (+1); salvación +1
+CAR: 5 (-3); salvación -3
+
+Inmunidades: petrificado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco petrificador. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 3 (1d4 + 1) de daño perforante. Si el objetivo es una criatura, queda sometido al siguiente efecto.
+Salvación de Constitución: CD 11. Primer fallo: el objetivo queda apresado. Si continúa apresado, repite la salvación al final de su siguiente turno y termina el efecto sobre sí mismo si tiene éxito. Segundo fallo: el objetivo queda petrificado durante 24 horas en lugar de apresado.
+
+============================================================
+287. COCATRIZ REGENTE
+============================================================
+Grupo: Monstruosidad
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+Página del documento: 78
+Página impresa: 75
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 136 (16d10 + 48)
+Velocidad: 30 pies, volar 60 pies.
+
+FUE: 19 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 3 (-4); salvación -4
+SAB: 16 (+3); salvación +6
+CAR: 5 (-3); salvación -3
+
+Inmunidades: petrificado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 8 (3.900 PX; bonificador de competencia +3)
+
+RASGOS
+Pasar volando. La cocatriz no provoca ataques de oportunidad cuando vuela fuera del alcance de un enemigo.
+
+ACCIONES
+Ataque múltiple. La cocatriz realiza un ataque de Mordisco petrificador y dos ataques de Garras.
+
+Mordisco petrificador. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño perforante. Si el objetivo es una criatura, queda sometido al siguiente efecto.
+Salvación de Constitución: CD 14. Primer fallo: el objetivo queda apresado y repite la salvación al final de su siguiente turno si continúa apresado; termina el efecto sobre sí mismo si tiene éxito. Segundo fallo: el objetivo queda petrificado en lugar de apresado.
+
+Garras. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 18 (4d6 + 4) de daño cortante.
+
+REACCIONES
+Reacción mágica. Desencadenante: una criatura a 120 pies o menos de la cocatriz le inflige daño. Respuesta: salvación de Destreza CD 14, la criatura desencadenante. Fallo: 13 (3d6 + 3) de daño de fuerza.
+
+============================================================
+288. COLOSO
+============================================================
+Grupo: Autómata (titán)
+Desafío: 25 (75.000 PX; bonificador de competencia +8)
+Página del documento: 79
+Página impresa: 76
+
+ESTADÍSTICAS
+Clase de Armadura: 23
+Iniciativa: +16 (26)
+Puntos de golpe: 553 (27d20 + 270)
+Velocidad: 60 pies.
+
+FUE: 30 (+10); salvación +10
+DES: 11 (+0); salvación +8
+CON: 30 (+10); salvación +10
+INT: 3 (-4); salvación -4
+SAB: 11 (+0); salvación +8
+CAR: 8 (-1); salvación -1
+
+Resistencias: necrótico, radiante
+Inmunidades: veneno, psíquico; hechizado, agotamiento, asustado, paralizado, petrificado, envenenado, aturdido, inconsciente
+Sentidos: visión verdadera 300 pies; Percepción pasiva 10
+Idiomas: entiende celestial y común, pero no puede hablar
+Desafío: 25 (75.000 PX; bonificador de competencia +8)
+
+RASGOS
+Forma inmutable. El coloso no puede cambiar de forma.
+
+Resistencia legendaria (4/día). Si el coloso falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Resistencia mágica. El coloso tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Monstruo de asedio. El coloso inflige el doble de daño a objetos y estructuras.
+
+ACCIONES
+Ataque múltiple. El coloso realiza tres ataques, utilizando Golpe o Rayo radiante en cualquier combinación.
+
+Golpe. Ataque cuerpo a cuerpo: +18 al ataque; alcance 20 pies. Impacto: 32 (4d10 + 10) de daño contundente y el coloso empuja al objetivo hasta 20 pies en línea recta alejándolo de sí mismo.
+
+Rayo radiante. Ataque a distancia: +18 al ataque; alcance 300 pies. Impacto: 22 (4d10) de daño radiante. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
+
+Haz divino (recarga 5-6). Salvación de Destreza: CD 26, cada criatura en una línea de 300 pies de largo y 10 pies de ancho. Fallo: 65 (10d12) de daño radiante. Éxito: la mitad del daño. Tanto si tiene éxito como si falla, una criatura reducida a 0 puntos de golpe por este haz se desintegra y se convierte en polvo, dejando atrás cualquier objeto mágico que llevara puesto o transportara.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3. Inmediatamente después del turno de otra criatura, el coloso puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Castigo. El coloso realiza un ataque de Rayo radiante.
+
+Pisotón. El coloso se mueve hasta la mitad de su velocidad sin provocar ataques de oportunidad y puede realizar un ataque de Golpe en cualquier momento durante ese movimiento.
+
+============================================================
+289. PLEBEYO
+============================================================
+Grupo: Humanoide
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 80
+Página impresa: 77
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 4 (1d8)
+Velocidad: 30 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 10 (+0); salvación +0
+CON: 10 (+0); salvación +0
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Equipo: Garrote
+Sentidos: Percepción pasiva 10
+Idiomas: común
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+RASGOS
+Entrenamiento. El plebeyo tiene competencia en una habilidad a elección del DM y tiene ventaja siempre que realice una prueba de característica utilizando esa habilidad.
+
+ACCIONES
+Garrote. Ataque cuerpo a cuerpo: +2 al ataque; alcance 5 pies. Impacto: 2 (1d4) de daño contundente.
+
+============================================================
+290. SERPIENTE CONSTRICTORA
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 354
+Página impresa: 351
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 13 (2d10 + 2)
+Velocidad: 30 pies, nadar 30 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 14 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 1 (-5); salvación -5
+SAB: 10 (+0); salvación +0
+CAR: 3 (-4); salvación -4
+
+Habilidades: Percepción +2, Sigilo +4
+Sentidos: visión ciega 10 pies; Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño perforante.
+
+Constreñir. Salvación de Fuerza: CD 12, una criatura Mediana o más pequeña que la serpiente pueda ver a 5 pies o menos. Fallo: 7 (3d4) de daño contundente y el objetivo queda agarrado (CD 12 para escapar).
+
+============================================================
+291. DRAGÓN DE COBRE CRÍA
+============================================================
+Grupo: Dragón (metálico)
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 81
+Página impresa: 78
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +3 (13)
+Puntos de golpe: 22 (4d8 + 4)
+Velocidad: 30 pies, trepar 30 pies, volar 60 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 12 (+1); salvación +3
+CON: 13 (+1); salvación +1
+INT: 14 (+2); salvación +2
+SAB: 11 (+0); salvación +2
+CAR: 13 (+1); salvación +1
+
+Habilidades: Percepción +4, Sigilo +3
+Inmunidades: ácido
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: dracónico
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+ACCIONES
+Desgarrar. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (1d10 + 2) de daño cortante.
+
+Aliento ácido (recarga 5-6). Salvación de Destreza: CD 11, cada criatura en una línea de 20 pies de largo y 5 pies de ancho. Fallo: 18 (4d8) de daño de ácido. Éxito: la mitad del daño.
+
+Aliento ralentizador. Salvación de Constitución: CD 11, cada criatura en un cono de 15 pies. Fallo: el objetivo no puede realizar reacciones, su velocidad se reduce a la mitad y en su turno solo puede realizar una acción o una acción adicional, no ambas. Este efecto dura hasta el final de su siguiente turno.
+
+============================================================
+292. COUATL
+============================================================
+Grupo: Celestial
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 85
+Página impresa: 82
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +5 (15)
+Puntos de golpe: 60 (8d8 + 24)
+Velocidad: 30 pies, volar 90 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 20 (+5); salvación +5
+CON: 17 (+3); salvación +5
+INT: 18 (+4); salvación +4
+SAB: 20 (+5); salvación +7
+CAR: 18 (+4); salvación +4
+
+Resistencias: contundente, perforante, cortante
+Inmunidades: psíquico, radiante
+Sentidos: visión verdadera 120 pies; Percepción pasiva 15
+Idiomas: todos; telepatía 120 pies
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+RASGOS
+Mente protegida. Los pensamientos del couatl no pueden leerse por ningún medio, y otras criaturas solo pueden comunicarse telepáticamente con él si lo permite.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 11 (1d12 + 5) de daño perforante y el objetivo queda envenenado hasta el final del siguiente turno del couatl.
+
+Constreñir. Salvación de Fuerza: CD 15, una criatura Mediana o más pequeña que el couatl pueda ver a 5 pies o menos. Fallo: 8 (1d6 + 5) de daño contundente. El objetivo queda agarrado (CD 13 para escapar) y apresado hasta que termine el agarre.
+
+Lanzamiento de conjuros. El couatl lanza uno de los siguientes conjuros, sin necesitar componentes de conjuro y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: detectar el bien y el mal, detectar magia, detectar pensamientos, cambiar de forma (solo forma de Bestia o Humanoide; no obtiene puntos de golpe temporales del conjuro y no necesita concentración ni puntos de golpe temporales para mantenerlo).
+1/día cada uno: crear comida y agua, ensueño, restauración mayor, escudriñar, dormir.
+
+ACCIONES ADICIONALES
+Ayuda divina (2/día). El couatl lanza Bendecir, Restauración menor o Santuario, sin necesitar componentes de conjuro y utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
