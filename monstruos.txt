@@ -13159,7 +13159,6 @@ Resistencias: Frío, Fuego, Relámpago
 Inmunidades: Veneno; Envenenado
 Sentidos: Visión verdadera 120 pies; Percepción pasiva 17
 Idiomas: Abisal; telepatía 120 ft.
-CR 9 (XP 5,000; PB +4)
 
 RASGOS
 Restauración demoníaca. Si el glabrezu muere fuera del Abismo, su cuerpo se disuelve en icor y obtiene un cuerpo nuevo al instante, reviviendo con todos sus puntos de golpe en algún lugar del Abismo.
@@ -13196,7 +13195,6 @@ Habilidades: Atletismo +10, Interpretación +5
 Equipo: Escudo, Lanzas (3), Armadura de cuero tachonado
 Sentidos: Percepción pasiva 11
 Idiomas: Común
-CR 5 (XP 1,800; PB +3)
 
 ACCIONES
 Ataque múltiple. El gladiador realiza tres ataques de Lanza. Puede reemplazar un ataque por un uso de Golpe con escudo.
@@ -13227,7 +13225,6 @@ SAB 11 (+0); Salvación +2
 CAR 13 (+1); Salvación +3
 Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 10
 Idiomas: Abisal, Gnoll
-CR 4 (XP 1,100; PB +2)
 
 ACCIONES
 Ataque múltiple. El gnoll realiza un ataque de Mordisco y dos ataques de Mayal de hueso.
@@ -13259,7 +13256,6 @@ CAR 17 (+3); Salvación +6
 Habilidades: Percepción +5
 Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 15
 Idiomas: Abisal, Común, Gnoll
-CR 8 (XP 3,900; PB +3)
 
 ACCIONES
 Ataque múltiple. El gnoll realiza dos ataques de Golpe abisal.
@@ -13290,7 +13286,6 @@ SAB 10 (+0); Salvación +0
 CAR 7 (-2); Salvación -2
 Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 10
 Idiomas: Gnoll
-CR 1/2 (XP 100; PB +2)
 
 ACCIONES
 Desgarrar. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante.
@@ -13320,7 +13315,6 @@ SAB 11 (+0); Salvación +0
 CAR 9 (-1); Salvación -1
 Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 10
 Idiomas: Gnoll
-CR 2 (XP 450; PB +2)
 
 ACCIONES
 Ataque múltiple. El gnoll realiza dos ataques, usando Látigo de hueso o Jabalina de hueso en cualquier combinación, y usa Incitar arremetida si está disponible.
@@ -13353,7 +13347,6 @@ CAR 10 (+0); Salvación +0
 Habilidades: Juego de manos +5, Sigilo +7
 Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 10
 Idiomas: Común, Goblin
-CR 3 (XP 700; PB +2)
 
 ACCIONES
 Ataque múltiple. El goblin realiza dos ataques de Bastón maldito. Puede reemplazar un ataque por un uso de Lanzamiento de conjuros.
@@ -13388,7 +13381,6 @@ Habilidades: Sigilo +6
 Equipo: Camisote de malla, Cimitarra, Escudo, Arco corto
 Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 9
 Idiomas: Común, Goblin
-CR 1 (XP 200; PB +2)
 
 ACCIONES
 Ataque múltiple. El goblin realiza dos ataques, usando Cimitarra o Arco corto en cualquier combinación.
@@ -13424,7 +13416,6 @@ Habilidades: Sigilo +6
 Equipo: Dagas (3)
 Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 9
 Idiomas: Común, Goblin
-CR 1/8 (XP 25; PB +2)
 
 ACCIONES
 Daga. Ataque cuerpo a cuerpo o a distancia: +4, alcance 5 pies o alcance 20/60 pies. Impacto: 4 (1d4 + 2) de daño perforante.
@@ -13455,7 +13446,6 @@ Habilidades: Sigilo +6
 Equipo: Armadura de cuero, Cimitarra, Escudo, Arco corto
 Sentidos: Visión en la oscuridad 60 pies; Percepción pasiva 9
 Idiomas: Común, Goblin
-CR 1/4 (XP 50; PB +2)
 
 ACCIONES
 Cimitarra. Ataque cuerpo a cuerpo: +4, alcance 5 pies. Impacto: 5 (1d6 + 2) de daño cortante, más 2 (1d4) de daño cortante si la tirada de ataque tuvo ventaja.
