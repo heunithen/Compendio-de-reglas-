@@ -11539,3 +11539,344 @@ Tácticas de manada. El lobo tiene ventaja en una tirada de ataque contra una cr
 
 ACCIONES
 Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 8 (1d10 + 3) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
+
+============================================================
+309. DJINN
+============================================================
+Grupo: Elemental
+Desafío: 11 (7200 PX; bonificador de competencia +4)
+Página del documento: 102
+Página impresa: 99
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +2 (12)
+Puntos de golpe: 218 (19d10 + 114)
+Velocidad: 30 pies; vuelo 90 pies (flota)
+
+FUE: 21 (+5); salvación +5
+DES: 15 (+2); salvación +6
+CON: 22 (+6); salvación +6
+INT: 15 (+2); salvación +2
+SAB: 16 (+3); salvación +7
+CAR: 20 (+5); salvación +5
+
+Inmunidades: relámpago, trueno
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 13
+Idiomas: primordial (aurano)
+Desafío: 11 (7200 PX; bonificador de competencia +4)
+
+RASGOS
+Restauración elemental. Si el djinn muere fuera del Plano Elemental del Aire, su cuerpo se disuelve en niebla y obtiene un cuerpo nuevo en 1d4 días, reviviendo con todos sus puntos de golpe en algún lugar del Plano del Aire.
+
+Resistencia mágica. El djinn tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Deseos. El djinn tiene un 30 por ciento de probabilidad de conocer el conjuro Deseo. Si lo conoce, solo puede lanzarlo en nombre de una criatura que no sea un genio y que comunique un deseo de una forma que el djinn pueda entender. Si lanza el conjuro para esa criatura, el djinn no sufre ninguno de los efectos del esfuerzo del conjuro. Después de lanzarlo tres veces, no puede volver a hacerlo durante 365 días.
+
+ACCIONES
+Ataque múltiple. El djinn realiza tres ataques, utilizando Hoja de tormenta o Rayo de tormenta en cualquier combinación.
+
+Hoja de tormenta. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 12 (2d6 + 5) de daño cortante más 7 (2d6) de daño de relámpago.
+
+Rayo de tormenta. Ataque a distancia: +9 al ataque; alcance 120 pies. Impacto: 13 (3d8) de daño de trueno. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
+
+Crear torbellino. El djinn conjura un torbellino en un punto que pueda ver a 120 pies o menos. El torbellino llena un Cilindro de 20 pies de radio y 60 pies de altura centrado en ese punto. El torbellino dura hasta que termina la concentración del djinn. El djinn puede mover el torbellino hasta 20 pies al comienzo de cada uno de sus turnos.
+Cuando el torbellino entra en el espacio de una criatura o una criatura entra en el torbellino, esa criatura queda sometida al siguiente efecto. Salvación de Fuerza: CD 17 (una criatura realiza esta salvación solo una vez por turno; el djinn no se ve afectado). Fallo: mientras esté dentro del torbellino, el objetivo tiene el estado de apresado y se mueve con el torbellino. Al comienzo de cada uno de sus turnos, el objetivo apresado recibe 21 (6d6) de daño de trueno. Al final de cada uno de sus turnos, repite la salvación y el efecto termina sobre sí mismo si tiene éxito.
+
+Lanzamiento de conjuros. El djinn lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 17):
+A voluntad: detectar el bien y el mal, detectar magia.
+2/día cada uno: crear comida y agua (puede crear vino en lugar de agua), idiomas, caminar con el viento.
+1/día cada uno: creación, forma gaseosa, invisibilidad, imagen mayor, cambio de plano.
+
+============================================================
+310. DOPPELGANGER
+============================================================
+Grupo: Monstruosidad
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 103
+Página impresa: 100
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +4 (14)
+Puntos de golpe: 52 (8d8 + 16)
+Velocidad: 30 pies.
+
+FUE: 11 (+0); salvación +0
+DES: 18 (+4); salvación +4
+CON: 14 (+2); salvación +2
+INT: 11 (+0); salvación +0
+SAB: 12 (+1); salvación +1
+CAR: 14 (+2); salvación +2
+
+Habilidades: Engaño +6, Perspicacia +3
+Inmunidades: hechizado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: común y otros tres idiomas
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El doppelganger realiza dos ataques de Golpe y utiliza Rostro inquietante si está disponible.
+
+Golpe. Ataque cuerpo a cuerpo: +6 al ataque (con ventaja durante el primer asalto de cada combate); alcance 5 pies. Impacto: 11 (2d6 + 4) de daño contundente.
+
+Leer pensamientos. El doppelganger lanza detectar pensamientos, sin necesitar componentes de conjuro y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 12).
+
+Rostro inquietante (recarga 6). Salvación de Sabiduría: CD 12; cada criatura que pueda ver al doppelganger y se encuentre en una emanación de 15 pies originada en él. Fallo: el objetivo tiene el estado de asustado y repite la salvación al final de cada uno de sus turnos; el efecto termina sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+
+ACCIONES ADICIONALES
+Cambiar de forma. El doppelganger cambia de forma para adoptar la de un Humanoide Mediano o Pequeño, o recupera su forma verdadera. Sus estadísticas de juego, salvo por su tamaño, son las mismas en cada forma. Cualquier equipo que vista o lleve no se transforma.
+
+============================================================
+311. DRACOLICHE
+============================================================
+Grupo: Muerto viviente
+Desafío: 17 (18 000 PX, o 20 000 en su guarida; bonificador de competencia +6)
+Página del documento: 105
+Página impresa: 102
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +12 (22)
+Puntos de golpe: 225 (18d12 + 108)
+Velocidad: 40 pies; excavar 30 pies; vuelo 80 pies
+
+FUE: 25 (+7); salvación +7
+DES: 10 (+0); salvación +6
+CON: 23 (+6); salvación +6
+INT: 19 (+4); salvación +4
+SAB: 15 (+2); salvación +8
+CAR: 21 (+5); salvación +5
+
+Habilidades: Percepción +14, Sigilo +6
+Inmunidades: necrótico, veneno; hechizado, cansancio, asustado, paralizado, envenenado
+Sentidos: visión ciega 60 pies, visión en la oscuridad 120 pies; Percepción pasiva 24
+Idiomas: común, dracónico
+Desafío: 17 (18 000 PX, o 20 000 en su guarida; bonificador de competencia +6)
+
+RASGOS
+Resistencia legendaria (3/día, o 4/día en su guarida). Si el dracoliche falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Supresión de vida. Las criaturas a 60 pies o menos del dracoliche no pueden recuperar puntos de golpe.
+
+Resistencia mágica. El dracoliche tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Gema del alma. El dracoliche tiene una gema mágica. Si el dracoliche es destruido mientras la gema se encuentra en el mismo plano de existencia que él, obtiene un cuerpo nuevo en 1d20 días, recupera todos sus puntos de golpe y aparece a 5 pies o menos de la gema.
+La gema es un objeto Diminuto que tiene CA 20, 50 puntos de golpe e inmunidad al daño necrótico, de veneno y psíquico. La gema recupera todos sus puntos de golpe al final de cada turno, pero se convierte en polvo si sus puntos de golpe se reducen a 0. Si la gema es destruida, el dracoliche puede crear otra completando un ritual de 8 horas, utilizando una gema que valga al menos 1000 po y gastando 5000 po, que el ritual consume.
+
+ACCIONES
+Ataque múltiple. El dracoliche realiza tres ataques de Desgarro. Puede reemplazar uno de los ataques por el uso de Lanzamiento de conjuros para lanzar rayo enfermizo (versión de nivel 2).
+
+Desgarro. Ataque cuerpo a cuerpo: +13 al ataque; alcance 10 pies. Impacto: 18 (2d10 + 7) de daño cortante más 4 (1d8) de daño necrótico.
+
+Aliento necrótico (recarga 5–6). Salvación de Constitución: CD 20; cada criatura en un Cono de 60 pies. Fallo: 52 (8d12) de daño necrótico. Éxito: la mitad del daño.
+
+Lanzamiento de conjuros. El dracoliche lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 19, +11 al ataque con conjuros):
+A voluntad: detectar magia, rayo enfermizo (versión de nivel 2).
+1/día cada uno: crear muerto viviente (versión de nivel 8), dedo de la muerte.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el dracoliche puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Abalanzarse. El dracoliche se mueve hasta la mitad de su velocidad y realiza un ataque de Desgarro.
+
+Rayo enfermizo. El dracoliche utiliza Lanzamiento de conjuros para lanzar rayo enfermizo (versión de nivel 2). El dracoliche no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Presencia aterradora. Salvación de Sabiduría: CD 19; cada criatura en una emanación de 30 pies originada en el dracoliche. Fallo: 11 (2d10) de daño psíquico y el objetivo tiene el estado de asustado hasta el final de su siguiente turno. Tanto si tiene éxito como si falla, el dracoliche no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+============================================================
+312. DRAGÓN TORTUGA
+============================================================
+Grupo: Dragón
+Desafío: 17 (18 000 PX; bonificador de competencia +6)
+Página del documento: 106
+Página impresa: 103
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +6 (16)
+Puntos de golpe: 356 (23d20 + 115)
+Velocidad: 20 pies; nado 50 pies
+
+FUE: 25 (+7); salvación +7
+DES: 10 (+0); salvación +0
+CON: 20 (+5); salvación +11
+INT: 10 (+0); salvación +0
+SAB: 12 (+1); salvación +7
+CAR: 12 (+1); salvación +1
+
+Resistencias: fuego
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 11
+Idiomas: dracónico, primordial (acuano)
+Desafío: 17 (18 000 PX; bonificador de competencia +6)
+
+RASGOS
+Anfibio. El dragón puede respirar aire y agua.
+
+ACCIONES
+Ataque múltiple. El dragón realiza tres ataques de Mordisco. Puede reemplazar uno de los ataques por un ataque de Cola.
+
+Mordisco. Ataque cuerpo a cuerpo: +13 al ataque; alcance 15 pies. Impacto: 23 (3d10 + 7) de daño perforante más 7 (2d6) de daño de fuego. Estar bajo el agua no otorga resistencia a este daño de fuego.
+
+Cola. Ataque cuerpo a cuerpo: +13 al ataque; alcance 15 pies. Impacto: 18 (2d10 + 7) de daño contundente. Si el objetivo es una criatura Enorme o más pequeña, queda derribada.
+
+Aliento de vapor (recarga 5–6). Salvación de Constitución: CD 19; cada criatura en un Cono de 60 pies. Fallo: 56 (16d6) de daño de fuego. Éxito: la mitad del daño. Tanto si tiene éxito como si falla, estar bajo el agua no otorga resistencia a este daño de fuego.
+
+============================================================
+313. DRETCH
+============================================================
+Grupo: Infernal
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 107
+Página impresa: 104
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +0 (10)
+Puntos de golpe: 18 (4d6 + 4)
+Velocidad: 20 pies
+
+FUE: 12 (+1); salvación +1
+DES: 11 (+0); salvación +0
+CON: 12 (+1); salvación +1
+INT: 5 (-3); salvación -3
+SAB: 8 (-1); salvación -1
+CAR: 3 (-4); salvación -4
+
+Resistencias: frío, fuego, relámpago
+Inmunidades: veneno; envenenado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 9
+Idiomas: abisal; telepatía 60 pies (solo funciona con criaturas que entienden abisal)
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Desgarro. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 4 (1d6 + 1) de daño cortante.
+
+Nube fétida (1/día). Salvación de Constitución: CD 11; cada criatura en una emanación de 10 pies originada en el dretch. Fallo: el objetivo tiene el estado de envenenado hasta el final de su siguiente turno. Mientras esté envenenada, la criatura solo puede realizar una acción o una acción adicional en su turno, no ambas, y no puede realizar reacciones.
+
+============================================================
+314. DRAÑA
+============================================================
+Grupo: Monstruosidad
+Desafío: 6 (2300 PX; bonificador de competencia +3)
+Página del documento: 108
+Página impresa: 105
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +4 (14)
+Puntos de golpe: 123 (13d10 + 52)
+Velocidad: 30 pies; trepar 30 pies
+
+FUE: 16 (+3); salvación +3
+DES: 19 (+4); salvación +4
+CON: 18 (+4); salvación +4
+INT: 13 (+1); salvación +1
+SAB: 16 (+3); salvación +3
+CAR: 12 (+1); salvación +1
+
+Habilidades: Percepción +6, Sigilo +10
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 16
+Idiomas: élfico, infracomún
+Desafío: 6 (2300 PX; bonificador de competencia +3)
+
+RASGOS
+Trepar cual arácnido. La draña puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar una prueba de característica.
+
+Sensibilidad a la luz solar. Mientras esté bajo la luz del sol, la draña tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+Caminante de telarañas. La draña ignora las restricciones al movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura en contacto con la misma telaraña.
+
+ACCIONES
+Ataque múltiple. La draña realiza tres ataques, utilizando Pata delantera o Estallido venenoso en cualquier combinación.
+
+Pata delantera. Ataque cuerpo a cuerpo: +7 al ataque; alcance 10 pies. Impacto: 13 (2d8 + 4) de daño perforante.
+
+Estallido venenoso. Ataque a distancia: +6 al ataque; alcance 120 pies. Impacto: 13 (3d6 + 3) de daño de veneno.
+
+ACCIONES ADICIONALES
+Magia de la Reina Araña (recarga 5–6). La draña lanza oscuridad, fuego feérico o telaraña, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 14).
+
+============================================================
+315. DRÍADE
+============================================================
+Grupo: Feérico
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 110
+Página impresa: 107
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +1 (11)
+Puntos de golpe: 22 (5d8)
+Velocidad: 30 pies
+
+FUE: 10 (+0); salvación +0
+DES: 12 (+1); salvación +1
+CON: 11 (+0); salvación +0
+INT: 14 (+2); salvación +2
+SAB: 15 (+2); salvación +2
+CAR: 18 (+4); salvación +4
+
+Habilidades: Percepción +4, Sigilo +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: élfico, silvano
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Resistencia mágica. La dríade tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Hablar con bestias y plantas. La dríade puede comunicarse con Bestias y Plantas como si compartieran un idioma.
+
+ACCIONES
+Ataque múltiple. La dríade realiza un ataque de Latigazo de enredadera o Estallido de espinas y puede utilizar Lanzamiento de conjuros para lanzar hechizar monstruo.
+
+Latigazo de enredadera. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 8 (1d8 + 4) de daño cortante.
+
+Estallido de espinas. Ataque a distancia: +6 al ataque; alcance 60 pies. Impacto: 7 (1d6 + 4) de daño perforante.
+
+Lanzamiento de conjuros. La dríade lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 14):
+A voluntad: amistad animal, hechizar monstruo (dura 24 horas; termina antes si la dríade vuelve a lanzar el conjuro), druidismo.
+1/día cada uno: enmarañar, pasar sin dejar rastro.
+
+ACCIONES ADICIONALES
+Paso arbóreo. Si está a 5 pies o menos de un árbol Grande o más grande, la dríade se teletransporta a un espacio desocupado a 5 pies o menos de otro árbol Grande o más grande que esté a 60 pies o menos del árbol anterior.
+
+============================================================
+316. DRUIDA
+============================================================
+Grupo: Humanoide
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 109
+Página impresa: 106
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +1 (11)
+Puntos de golpe: 44 (8d8 + 8)
+Velocidad: 30 pies
+
+FUE: 10 (+0); salvación +0
+DES: 12 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 12 (+1); salvación +1
+SAB: 16 (+3); salvación +3
+CAR: 11 (+0); salvación +0
+
+Habilidades: Medicina +5, Naturaleza +3, Percepción +5
+Equipo: armadura de cuero tachonado
+Sentidos: Percepción pasiva 15
+Idiomas: común, druídico, silvano
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El druida realiza dos ataques, utilizando Bastón de enredaderas o Fuego fatuo verdoso en cualquier combinación.
+
+Bastón de enredaderas. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño contundente más 2 (1d4) de daño de veneno.
+
+Fuego fatuo verdoso. Ataque a distancia: +5 al ataque; alcance 90 pies. Impacto: 10 (3d6) de daño radiante.
+
+Lanzamiento de conjuros. El druida lanza uno de los siguientes conjuros, utilizando Sabiduría como característica para lanzar conjuros (CD de salvación de conjuros 13):
+A voluntad: druidismo, hablar con los animales.
+2/día cada uno: enmarañar, onda atronadora.
+1/día cada uno: mensajero animal, zancada prodigiosa, rayo lunar.
