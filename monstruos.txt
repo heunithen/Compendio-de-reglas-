@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 440 de 503 monstruos incorporados (87,5 %).
+Avance: 446 de 503 monstruos incorporados (88,7 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -16355,3 +16355,245 @@ ACCIONES
 Ataque múltiple. El hipogrifo realiza dos ataques de desgarro.
 
 Desgarro. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño cortante.
+
+============================================================
+441. KENKU
+============================================================
+Grupo: Monstruosidad
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 186
+Página impresa: 183
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 13 (3d8)
+Velocidad: 30 pies
+
+FUE: 10 (+0); salvación +0
+DES: 16 (+3); salvación +3
+CON: 10 (+0); salvación +0
+INT: 11 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Engaño +4, Percepción +2, Sigilo +5
+Sentidos: visión en la oscuridad 60 pies, Percepción pasiva 12
+Idiomas: común, primordial (aurano)
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Imitación. El kenku puede imitar cualquier sonido que haya oído, incluidas voces. Una criatura que oiga los sonidos puede reconocer que son imitaciones con una prueba de Sabiduría (Perspicacia) CD 14.
+
+ACCIONES
+Hoja sombría. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o distancia 60 pies. Impacto: 6 (1d6 + 3) de daño necrótico. Impacte o falle: la hoja regresa mágicamente a la mano del kenku inmediatamente después de un ataque a distancia.
+
+ACCIONES ADICIONALES
+Linterna sobrenatural (recarga 4–6). El kenku lanza fuego feérico, usando Inteligencia como aptitud mágica (CD de salvación de conjuros 10).
+
+============================================================
+442. HOMBRE CHACAL
+============================================================
+Grupo: Infernal
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 185
+Página impresa: 182
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 18 (4d6 + 4)
+Velocidad: 40 pies
+
+FUE: 11 (+0); salvación +0
+DES: 15 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 13 (+1); salvación +1
+SAB: 11 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Engaño +4, Percepción +4, Sigilo +4
+Sentidos: visión en la oscuridad 90 pies, Percepción pasiva 14
+Idiomas: común
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+RASGOS
+Atacar en manada. El hombre chacal tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados se encuentra a 5 pies o menos de la criatura y no tiene el estado de incapacitado.
+
+ACCIONES
+Ataque múltiple. El hombre chacal realiza dos ataques de desgarro o golpe.
+
+Desgarro (solo en forma de chacal o híbrida). Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante.
+
+Golpe (solo en forma híbrida o humana). Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño contundente.
+
+Mirada somnífera (recarga 5–6). Tirada de salvación de Sabiduría: CD 10, una criatura que el hombre chacal pueda ver a 30 pies o menos (los autómatas y muertos vivientes tienen éxito automáticamente). Fallo: el objetivo tiene el estado de inconsciente durante 10 minutos o hasta que reciba daño o una criatura a 5 pies o menos use una acción para despertarlo. Éxito: el objetivo será inmune a la mirada somnífera de este hombre chacal durante 24 horas.
+
+ACCIONES ADICIONALES
+Cambio de forma. El hombre chacal cambia a la forma de un humano Mediano o un híbrido humano-chacal Mediano, o regresa a su forma auténtica (un chacal Pequeño). Salvo por su tamaño, sus estadísticas de juego son iguales en cada forma. El equipo que lleve no se transforma.
+
+============================================================
+443. NALFESHNEE
+============================================================
+Grupo: Infernal (demonio)
+Desafío: 13 (10.000 PX; bonificador de competencia +5)
+Página del documento: 227
+Página impresa: 224
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +5 (15)
+Puntos de golpe: 184 (16d10 + 96)
+Velocidad: 20 pies, volar 30 pies
+
+FUE: 21 (+5); salvación +5
+DES: 10 (+0); salvación +0
+CON: 22 (+6); salvación +11
+INT: 19 (+4); salvación +9
+SAB: 12 (+1); salvación +6
+CAR: 15 (+2); salvación +7
+
+Resistencias: frío, fuego, relámpago
+Inmunidades: veneno; asustado, envenenado
+Sentidos: visión verdadera 120 pies, Percepción pasiva 11
+Idiomas: abisal; telepatía 120 pies
+Desafío: 13 (10.000 PX; bonificador de competencia +5)
+
+RASGOS
+Recuperación demoníaca. Si el nalfeshnee muere fuera del Abismo, su cuerpo se disuelve en icor, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Abismo.
+
+Resistencia mágica. El nalfeshnee tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El nalfeshnee realiza tres ataques de desgarro.
+
+Desgarro. Ataque cuerpo a cuerpo: +10 al ataque; alcance 10 pies. Impacto: 16 (2d10 + 5) de daño cortante más 11 (2d10) de daño de fuerza.
+
+Teletransporte. El nalfeshnee se teletransporta hasta 120 pies a un espacio sin ocupar que pueda ver.
+
+ACCIONES ADICIONALES
+Nimbo horrible (recarga 5–6). Tirada de salvación de Sabiduría: CD 15, cada criatura en una emanación de 15 pies que se origina en el nalfeshnee. Fallo: 28 (8d6) de daño psíquico y el objetivo tendrá el estado de asustado durante 1 minuto, hasta que reciba daño o termine su turno con el nalfeshnee fuera de su línea de visión. Éxito: el objetivo será inmune al nimbo horrible de este nalfeshnee durante 24 horas.
+
+REACCIONES
+Persecución. Desencadenante: otra criatura que el nalfeshnee pueda ver termina su movimiento a 120 pies o menos de él. Respuesta: el nalfeshnee usa Teletransporte, pero el espacio de destino debe estar a 10 pies o menos de la criatura desencadenante.
+
+============================================================
+444. PESADILLA
+============================================================
+Grupo: Infernal
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 229
+Página impresa: 226
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 68 (8d10 + 24)
+Velocidad: 60 pies, volar 90 pies (levitar)
+
+FUE: 18 (+4); salvación +4
+DES: 15 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 10 (+0); salvación +0
+SAB: 13 (+1); salvación +1
+CAR: 15 (+2); salvación +2
+
+Inmunidades: fuego
+Sentidos: Percepción pasiva 11
+Idiomas: entiende abisal, común e infernal, pero no puede hablar
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Conferir resistencia al fuego. La pesadilla puede otorgar resistencia al daño de fuego a un jinete que esté montado en ella.
+
+Iluminación. La pesadilla emite luz brillante en un radio de 10 pies y luz tenue en 10 pies adicionales.
+
+ACCIONES
+Cascos. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño contundente más 10 (3d6) de daño de fuego.
+
+Paso etéreo. La pesadilla y hasta tres criaturas voluntarias a 5 pies o menos de ella se teletransportan al Plano Etéreo desde el Plano Material o viceversa.
+
+============================================================
+445. PERYTON
+============================================================
+Grupo: Monstruosidad
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 241
+Página impresa: 238
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 33 (6d8 + 6)
+Velocidad: 20 pies, volar 60 pies
+
+FUE: 16 (+3); salvación +3
+DES: 12 (+1); salvación +1
+CON: 13 (+1); salvación +1
+INT: 9 (-1); salvación -1
+SAB: 12 (+1); salvación +1
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +5, Sigilo +3
+Sentidos: Percepción pasiva 15
+Idiomas: entiende común y elfo, pero no puede hablar
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Pasar volando. El peryton no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.
+
+ACCIONES
+Ataque múltiple. El peryton realiza un ataque de cornada y un ataque de garras.
+
+Cornada. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante. Si el peryton se movió 30 pies o más en línea recta hacia el objetivo inmediatamente antes del impacto, el objetivo recibe 9 (2d8) de daño perforante adicional.
+
+Garras. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 8 (2d4 + 3) de daño perforante. Si el ataque reduce a 0 puntos de golpe a un objetivo humanoide, el peryton lo mata arrancándole el corazón.
+
+============================================================
+446. PLANETAR
+============================================================
+Grupo: Celestial (ángel)
+Desafío: 16 (15.000 PX; bonificador de competencia +5)
+Página del documento: 248
+Página impresa: 245
+
+ESTADÍSTICAS
+Clase de Armadura: 19
+Iniciativa: +10 (20)
+Puntos de golpe: 262 (21d10 + 147)
+Velocidad: 40 pies, volar 120 pies (levitar)
+
+FUE: 24 (+7); salvación +12
+DES: 20 (+5); salvación +5
+CON: 24 (+7); salvación +12
+INT: 19 (+4); salvación +4
+SAB: 22 (+6); salvación +11
+CAR: 25 (+7); salvación +12
+
+Habilidades: Percepción +11
+Resistencias: radiante
+Inmunidades: hechizado, cansancio, asustado
+Sentidos: visión verdadera 120 pies, Percepción pasiva 21
+Idiomas: todos; telepatía 120 pies
+Desafío: 16 (15.000 PX; bonificador de competencia +5)
+
+RASGOS
+Percepción divina. El planetar reconoce cualquier mentira que escuche.
+
+Recuperación exaltada. Si el planetar muere fuera del Monte Celestia, su cuerpo desaparece, obtiene un cuerpo nuevo al instante y revive con todos sus puntos de golpe en algún lugar del Monte Celestia.
+
+Resistencia mágica. El planetar tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El planetar realiza tres ataques con su espada radiante o emplea su estallido sagrado dos veces.
+
+Espada radiante. Ataque cuerpo a cuerpo: +12 al ataque; alcance 10 pies. Impacto: 14 (2d6 + 7) de daño cortante más 18 (4d8) de daño radiante.
+
+Estallido sagrado. Tirada de salvación de Destreza: CD 20, cada enemigo en una esfera de 20 pies de radio centrada en un punto que el planetar pueda ver a 120 pies o menos. Fallo: 24 (7d6) de daño radiante. Éxito: la mitad del daño.
+
+Lanzamiento de conjuros. El planetar lanza uno de los siguientes conjuros, que no requiere componentes materiales y utiliza el Carisma como aptitud mágica (CD de salvación de conjuros 20):
+A voluntad: detectar el bien y el mal
+1/día cada uno: comunión, controlar el clima, disipar el bien y el mal, alzar a los muertos
+
+ACCIONES ADICIONALES
+Auxilio divino (2/día). El planetar lanza curar heridas, invisibilidad, restablecimiento menor o quitar maldición usando la misma aptitud mágica que para su lanzamiento de conjuros.
