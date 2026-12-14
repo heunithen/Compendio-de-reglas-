@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 464 de 503 monstruos incorporados (92,2 %).
+Avance: 470 de 503 monstruos incorporados (93,4 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -17218,3 +17218,223 @@ Desgarro. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 11 (2d6
 
 ACCIONES ADICIONALES
 Huida veloz. El tigre realiza las acciones de destrabarse o esconderse.
+
+
+============================================================
+465. REDIVIVO DE CEMENTERIO
+============================================================
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+Página del documento: 263
+Página impresa: 260
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 161 (14d12 + 70)
+Velocidad: 40 pies
+
+FUE: 20 (+5); salvación +8
+DES: 14 (+2); salvación +2
+CON: 20 (+5); salvación +8
+INT: 13 (+1); salvación +1
+SAB: 16 (+3); salvación +6
+CAR: 18 (+4); salvación +7
+
+Resistencias: necrótico, psíquico
+Inmunidades: veneno; hechizado, cansancio, asustado, paralizado, petrificado, envenenado, aturdido, inconsciente
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 13
+Idiomas: común y otros dos idiomas
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+
+RASGOS
+Restauración de muerto viviente. Si el redivivo muere, revive 24 horas después, a menos que se lance disipar el bien y el mal sobre sus restos. Si revive, anima otro grupo de cadáveres en otro lugar del mismo plano de existencia; ahora tiene un aspecto diferente, pero utiliza el mismo bloque de estadísticas y recupera todos sus puntos de golpe.
+
+ACCIONES
+Ataque múltiple. El redivivo realiza dos ataques de asfixia.
+Asfixia. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 10 (1d10 + 5) de daño contundente más 10 (3d6) de daño necrótico. Si el objetivo es una criatura Grande o más pequeña, queda agarrado (CD 15 para escapar). Mientras dure el agarre, el objetivo se está asfixiando. El redivivo puede tener agarrados hasta dos objetivos de esta manera.
+Mirada aterradora (recarga 5–6). Salvación de Sabiduría: CD 15; cada criatura en un aura de 30 pies que se origina en el redivivo. Fallo: el objetivo queda paralizado y repite la salvación al final de cada uno de sus turnos, terminando el efecto sobre sí mismo si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+
+============================================================
+466. REDIVIVO ATORMENTADOR
+============================================================
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 263
+Página impresa: 260
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +5 (15)
+Puntos de golpe: 203 (14d20 + 56)
+Velocidad: 30 pies
+
+FUE: 20 (+5); salvación +5
+DES: 12 (+1); salvación +1
+CON: 18 (+4); salvación +8
+INT: 16 (+3); salvación +3
+SAB: 18 (+4); salvación +8
+CAR: 20 (+5); salvación +5
+
+Resistencias: necrótico, psíquico
+Inmunidades: veneno; hechizado, cansancio, asustado, agarrado, paralizado, petrificado, envenenado, tumbado, apresado, inconsciente
+Sentidos: visión verdadera 60 pies; Percepción pasiva 14
+Idiomas: común y otros dos idiomas
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+
+RASGOS
+Zona encantada. Salvación de Constitución: CD 17; cualquier criatura que lance un conjuro mientras está dentro del espacio del redivivo. Fallo: el conjuro falla y se desperdicia.
+Restauración de muerto viviente. Si el redivivo muere, revive 24 horas después, a menos que se lance disipar el bien y el mal sobre sus restos. Si revive, anima otro objeto o estructura Gargantuesco en otro lugar del mismo plano de existencia; ahora tiene un aspecto diferente, pero utiliza el mismo bloque de estadísticas y recupera todos sus puntos de golpe.
+
+ACCIONES
+Ataque múltiple. El redivivo realiza dos ataques de golpe con objeto y usa invitación.
+Golpe con objeto. Ataque cuerpo a cuerpo o a distancia: +9 al ataque (con ventaja si el objetivo está dentro del espacio del redivivo); alcance 10 pies o alcance a distancia 30/90 pies. Impacto: 27 (5d8 + 5) de daño contundente.
+Invitación. Salvación de Carisma: CD 17; cada criatura en un cono de 60 pies. Fallo: el objetivo se teletransporta al interior del espacio del redivivo y es engullido. Una criatura engullida tiene cobertura total contra ataques y otros efectos del exterior del redivivo. Mientras el redivivo tenga puntos de golpe, una criatura engullida solo puede salir de su espacio utilizando magia que permita viajar entre planos, como el conjuro desplazamiento entre planos.
+
+============================================================
+467. REMORHAZ JOVEN
+============================================================
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 261
+Página impresa: 258
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +1 (11)
+Puntos de golpe: 93 (11d10 + 33)
+Velocidad: 30 pies, excavar 20 pies
+
+FUE: 18 (+4); salvación +4
+DES: 13 (+1); salvación +1
+CON: 17 (+3); salvación +3
+INT: 3 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 4 (-3); salvación -3
+
+Inmunidades: frío, fuego
+Sentidos: visión en la oscuridad 60 pies, sentido de las vibraciones 60 pies; Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Aura de calor. Al final de cada uno de los turnos del remorhaz, cada criatura en un aura de 5 pies que se origina en él recibe 11 (2d10) de daño de fuego.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 15 (2d10 + 4) de daño perforante más 13 (3d8) de daño de fuego.
+
+============================================================
+468. SAGA DE LA NOCHE
+============================================================
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 228
+Página impresa: 225
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +5 (15)
+Puntos de golpe: 112 (15d8 + 45)
+Velocidad: 30 pies
+
+FUE: 18 (+4); salvación +4
+DES: 15 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 16 (+3); salvación +3
+SAB: 14 (+2); salvación +2
+CAR: 16 (+3); salvación +3
+
+Habilidades: Engaño +6, Perspicacia +5, Percepción +5, Sigilo +5
+Resistencias: frío, fuego
+Inmunidades: hechizado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 15
+Idiomas: abisal, común, infernal, primordial
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Magia de aquelarre. Mientras esté a 30 pies o menos de al menos dos aliadas sagas, la saga puede lanzar uno de los siguientes conjuros, sin necesitar componentes materiales, utilizando el tiempo de lanzamiento normal del conjuro e Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 14): augurio, encontrar familiar, identificar, localizar objeto, escudriñar o sirviente invisible. La saga debe terminar un descanso largo antes de volver a utilizar este rasgo para lanzar ese conjuro.
+Resistencia mágica. La saga tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+Bolsa de almas. La saga tiene una bolsa de almas. Mientras sostenga o lleve la bolsa, puede utilizar su acción Pesadilla embrujadora. La bolsa tiene CA 15, 20 puntos de golpe y resistencia a todo el daño. La bolsa se convierte en polvo si sus puntos de golpe se reducen a 0. Si la bolsa es destruida, las almas que contenga quedan liberadas. La saga puede crear una bolsa nueva después de 7 días.
+
+ACCIONES
+Ataque múltiple. La saga realiza dos ataques de garra.
+Garra. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño cortante.
+Pesadilla embrujadora (1/día; requiere bolsa de almas). Mientras está en el Plano Etéreo, la saga lanza sueño, utilizando la misma característica para lanzar conjuros que lanzamiento de conjuros. Solo la saga puede actuar como mensajera del conjuro y el objetivo debe ser una criatura que pueda ver en el Plano Material. El conjuro falla y se desperdicia si el objetivo está bajo el efecto del conjuro protección contra el bien y el mal o dentro del conjuro círculo mágico.
+Si el objetivo recibe daño del conjuro sueño, sus puntos de golpe máximos se reducen en una cantidad igual a ese daño. Si el conjuro mata al objetivo, su alma queda atrapada en la bolsa de almas de la saga y no puede ser devuelto a la vida hasta que su alma sea liberada.
+Lanzamiento de conjuros. La saga lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 14):
+A voluntad: detectar magia, eterealidad, proyectil mágico (versión de nivel 4).
+2/día cada uno: asesino fantasmal, desplazamiento entre planos (solo sobre sí misma).
+
+ACCIONES ADICIONALES
+Cambio de forma. La saga cambia de forma para adoptar la de un humanoide Pequeño o Mediano, o vuelve a su forma verdadera. Aparte de su tamaño, sus estadísticas de juego son las mismas en cada forma. Cualquier equipo que lleve puesto o transporte no se transforma.
+
+============================================================
+469. SIERVO VAMPÍRICO
+============================================================
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 318
+Página impresa: 315
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +3 (13)
+Puntos de golpe: 90 (12d8 + 36)
+Velocidad: 30 pies
+
+FUE: 16 (+3); salvación +3
+DES: 16 (+3); salvación +6
+CON: 16 (+3); salvación +3
+INT: 11 (+0); salvación +0
+SAB: 10 (+0); salvación +3
+CAR: 12 (+1); salvación +1
+
+Habilidades: Percepción +3, Sigilo +6
+Resistencias: necrótico
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: común y otro idioma
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Trepar cual arácnido. El vampiro puede trepar por superficies difíciles, incluso recorrer techos, sin tener que realizar pruebas de característica.
+Debilidades vampíricas. El vampiro tiene las siguientes debilidades:
+Prohibición. El vampiro no puede entrar en una vivienda sin una invitación de uno de sus ocupantes.
+Agua corriente. El vampiro recibe 20 de daño de ácido si termina su turno en agua corriente.
+Estaca en el corazón. El vampiro queda destruido si se clava un arma que inflija daño perforante en su corazón mientras tiene el estado de incapacitado.
+Luz solar. El vampiro recibe 20 de daño radiante si comienza su turno bajo la luz del sol. Mientras está bajo la luz del sol, tiene desventaja en las tiradas de ataque y las pruebas de característica.
+
+ACCIONES
+Ataque múltiple. El vampiro realiza dos ataques de garra y usa mordisco.
+Garra. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 8 (2d4 + 3) de daño cortante. Si el objetivo es una criatura Mediana o más pequeña, queda agarrado (CD 13 para escapar) por una de las dos garras.
+Mordisco. Salvación de Constitución: CD 14; una criatura a 5 pies o menos que esté dispuesta o que tenga el estado de agarrado, incapacitado o apresado. Fallo: 5 (1d4 + 3) de daño perforante más 10 (3d6) de daño necrótico. Los puntos de golpe máximos del objetivo se reducen en una cantidad igual al daño necrótico recibido y el vampiro recupera puntos de golpe iguales a esa cantidad.
+
+ACCIONES ADICIONALES
+Agilidad imperecedera. El vampiro realiza la acción de correr o destrabarse.
+
+============================================================
+470. SIMIO GIGANTE
+============================================================
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+Página del documento: 357
+Página impresa: 354
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +5 (15)
+Puntos de golpe: 168 (16d12 + 64)
+Velocidad: 40 pies, trepar 40 pies
+
+FUE: 23 (+6); salvación +6
+DES: 14 (+2); salvación +2
+CON: 18 (+4); salvación +4
+INT: 5 (-3); salvación -3
+SAB: 12 (+1); salvación +1
+CAR: 7 (-2); salvación -2
+
+Habilidades: Atletismo +9, Percepción +4, Supervivencia +4
+Sentidos: Percepción pasiva 14
+Idiomas: ninguno
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El simio realiza dos ataques de puñetazo.
+Puñetazo. Ataque cuerpo a cuerpo: +9 al ataque; alcance 10 pies. Impacto: 22 (3d10 + 6) de daño contundente.
+Lanzamiento de roca (recarga 6). El simio lanza una roca a un punto que pueda ver a 90 pies o menos. Salvación de Destreza: CD 17; cada criatura en una esfera de 5 pies de radio centrada en ese punto. Fallo: 24 (7d6) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, queda tumbada. Éxito: solo recibe la mitad del daño.
+
+ACCIONES ADICIONALES
+Salto. El simio salta hasta 30 pies gastando 10 pies de movimiento.
