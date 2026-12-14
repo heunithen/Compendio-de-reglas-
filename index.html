@@ -352,6 +352,23 @@ footer{border-color:var(--line);color:#877761}
  .rule-entry .detail-body .text-field strong{display:block;max-width:none;margin-bottom:3px}
  .rule-entry .detail-body .text-field span{display:block}
 }
+
+/* Reportes de errores de fichas */
+.report-entry-button{display:block;width:calc(100% - 28px);margin:0 14px 13px;padding:8px 11px;border:1px solid #b9a889;border-radius:8px;background:#eee2cc;color:#7d2924;text-align:center;font-size:11px;font-weight:750}
+.report-entry-button:hover{background:#e5d4b7}
+.report-modal{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:18px;background:#21180f99;backdrop-filter:blur(4px)}
+.report-modal[hidden]{display:none}
+.report-panel{width:min(520px,100%);max-height:calc(100dvh - 36px);overflow:auto;padding:18px;border:1px solid #b9a889;border-radius:15px;background:#f3ead8;color:#30271f;box-shadow:0 20px 60px #0006}
+.report-panel h2{margin:0 0 5px;font:700 22px Georgia,serif}
+.report-context{margin:0 0 14px;color:#75634c;font-size:12px;overflow-wrap:anywhere}
+.report-panel label{display:block;margin:12px 0 5px;font-size:12px;font-weight:750}
+.report-panel textarea{display:block;width:100%;min-height:130px;resize:vertical;padding:11px;border:1px solid #b9a889;border-radius:8px;background:#fffaf0;color:#30271f;font:13px/1.5 system-ui}
+.report-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
+.report-actions button{padding:9px 13px;border:1px solid #b9a889;border-radius:8px;background:#eadfc9;color:#493d30;font-size:12px;font-weight:700}
+.report-actions .report-send{border-color:#8f3028;background:#8f3028;color:#fff8e9}
+.report-note{margin:12px 0 0;color:#786a56;font-size:10px;line-height:1.45}
+@media(max-width:600px){.report-modal{padding:10px}.report-panel{max-height:calc(100dvh - 20px);padding:16px}}
+
 </style>
 </head>
 <body>
@@ -393,6 +410,21 @@ footer{border-color:var(--line);color:#877761}
   <div class="quick-search-results" id="quickSearchResults" aria-live="polite"><div class="quick-search-empty">Escribe una pregunta para consultar el compendio.</div></div>
  </div>
 </section>
+
+<section class="report-modal" id="reportModal" hidden>
+ <form class="report-panel" id="reportForm" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <h2 id="reportTitle">Reportar un error</h2>
+  <p class="report-context" id="reportContext"></p>
+  <label for="reportDescription">Describe el problema</label>
+  <textarea id="reportDescription" required maxlength="5000" placeholder="Indica qué dato está incorrecto, qué falta o qué debería revisarse."></textarea>
+  <div class="report-actions">
+   <button type="button" id="reportCancel">Cancelar</button>
+   <button type="submit" class="report-send">Continuar al reporte</button>
+  </div>
+  <p class="report-note">Se abrirá GitHub para enviar el reporte. Necesitarás una cuenta de GitHub y confirmar allí el envío. El reporte quedará registrado como incidencia del proyecto.</p>
+ </form>
+</section>
+
 <script>
 const names={all:'Consulta rápida',general:'Reglas generales',combat:'Reglas de combate',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos'};
 const paths={general:'data/rules.json',combat:'data/rules.json',traits:'data/traits.json',spells:'data/spells.json',items:'data/items.json',monsters:'data/monsters-es.json'};
@@ -711,9 +743,65 @@ function render(){
   const cl=getClassAndLevel(x),sub=(x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();
   return '<article class="entry trait-entry"><div class="trait-heading"><span class="tag">'+esc(x.category||'Rasgo')+'</span><h3>'+esc(name)+'</h3></div><div class="trait-facts">'+[cl.className,sub,cl.level!==null?'Nivel '+cl.level:null].filter(Boolean).map(v=>'<span>'+esc(v)+'</span>').join('')+'</div><div class="detail-body">'+paragraphs((x.description||'').replace(/^Clase:[^\n]*\n|^Subclase:[^\n]*\n|^Nivel:\s*\d+\n/gm,'').trim())+'</div><div class="source" style="padding:0 16px 12px">'+esc(source)+'</div></article>';
  }).join('');
+ // Cada ficha recibe su propio botón de reporte, independientemente de su categoría.
+ [...$('entries').children].forEach((entry,index)=>{
+  const record=list[index];
+  if(!record)return;
+  const button=document.createElement('button');
+  button.type='button';
+  button.className='report-entry-button';
+  button.textContent='⚑ Reportar un error';
+  button.addEventListener('click',()=>openReportModal(category,record));
+  entry.appendChild(button);
+ });
  $('entries').style.display=list.length?'block':'none';$('empty').style.display=list.length?'none':'block';
  $('count').textContent=list.length+' '+(list.length===1?'resultado':'resultados');$('resultTitle').textContent=names[category];
 }
+
+let reportRecord=null;
+function reportSectionLabel(id){
+ return ({general:'Reglas generales',combat:'Reglas de combate',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos'})[id]||id;
+}
+function openReportModal(section,record){
+ reportRecord={section,record};
+ $('reportContext').textContent=reportSectionLabel(section)+' · '+(record.name||record.title||'Ficha sin nombre');
+ $('reportDescription').value='';
+ $('reportModal').hidden=false;
+ setTimeout(()=>$('reportDescription').focus(),30);
+}
+function closeReportModal(){
+ $('reportModal').hidden=true;
+ reportRecord=null;
+}
+$('reportCancel').addEventListener('click',closeReportModal);
+$('reportModal').addEventListener('click',e=>{if(e.target===$('reportModal'))closeReportModal();});
+$('reportForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ if(!reportRecord)return;
+ const {section,record}=reportRecord;
+ const name=record.name||record.title||'Ficha sin nombre';
+ const description=$('reportDescription').value.trim();
+ if(!description){$('reportDescription').focus();return;}
+ const title='Reporte: '+name+' ('+reportSectionLabel(section)+')';
+ const body=[
+  '## Reporte de error del compendio',
+  '',
+  '**Sección:** '+reportSectionLabel(section),
+  '**Ficha:** '+name,
+  '**Fuente indicada:** '+(record.source||'No especificada'),
+  '**Página impresa:** '+(record.printedPage||'No indicada'),
+  '',
+  '### Descripción del problema',
+  description,
+  '',
+  '---',
+  'Enviado desde el formulario de reportes del Compendio D&D 2024.'
+ ].join('\n');
+ const url='https://github.com/heunithen/Compendio-de-reglas-/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body);
+ window.location.href=url;
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('reportModal').hidden)closeReportModal();});
+
 function openCategory(id){if(!Object.prototype.hasOwnProperty.call(names,id))return;category=id;filtersState={};searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';$('resultTitle').textContent=names[id];$('monsterLanguageControl').style.display=id==='monsters'?'inline-flex':'none';$('count').style.marginLeft=id==='monsters'?'0':'auto';render();}
 function goHome(){$('resultsView').classList.remove('visible');$('homeView').classList.remove('hidden');}
 const carousel=$('categories');
