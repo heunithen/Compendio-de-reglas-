@@ -8275,3 +8275,419 @@ Desafío: 1/2 (100 PX; bonificador de competencia +2)
 
 ACCIONES
 Cascos. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 7 (1d6 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña y el esqueleto se movió al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, el objetivo queda tumbado.
+
+============================================================
+219. COMANDANTE GUERRERO
+============================================================
+Grupo: —
+Desafío: 10 (XP 5,900; PB +4)
+Página del documento: 324
+Página impresa: 321
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +9 (19)
+Puntos de golpe: 161 (19d8 + 76)
+Velocidad: 30 pies.
+
+FUE: 21 (+5); salvación +9
+DES: 20 (+5); salvación +9
+CON: 18 (+4); salvación +8
+INT: 14 (+2); salvación +2
+SAB: 16 (+3); salvación +7
+CAR: 14 (+2); salvación +2
+
+Habilidades: Atletismo +9, Perspicacia +7, Percepción +7
+Equipo: espadón, arco largo, armadura de placas
+Sentidos: Percepción pasiva 17
+Idiomas: común y otro idioma
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El guerrero realiza tres ataques con Espadón o Arco largo, en cualquier combinación.
+
+Espadón. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 19 (4d6 + 5) de daño cortante. Además, el guerrero provoca uno de los siguientes efectos:
+Debilitar. El objetivo tiene desventaja en su siguiente tirada de ataque antes del comienzo del siguiente turno del guerrero.
+Maniobra. Un aliado que pueda ver u oír al guerrero puede utilizar su reacción para moverse hasta la mitad de su velocidad sin provocar ataques de oportunidad.
+
+Arco largo. Ataque a distancia: +9 al ataque; alcance 150/600 pies. Impacto: 18 (3d8 + 5) de daño perforante, y la velocidad del objetivo se reduce en 10 pies hasta el final de su siguiente turno.
+
+ACCIONES ADICIONALES
+Carga táctica. El guerrero se mueve hasta la mitad de su velocidad en línea recta hacia un enemigo que pueda ver, sin provocar ataques de oportunidad.
+
+REACCIONES
+Contraataque. Desencadenante: el guerrero recibe el impacto de una tirada de ataque. Respuesta: el guerrero suma 4 a su CA contra ese ataque, lo que posiblemente haga que falle. Si el ataque falla, el guerrero puede realizar un ataque con Espadón o Arco largo contra el atacante.
+
+============================================================
+220. INFANTE GUERRERO
+============================================================
+Grupo: —
+Desafío: 1/8 (XP 25; PB +2)
+Página del documento: 323
+Página impresa: 320
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +0 (10)
+Puntos de golpe: 9 (2d8)
+Velocidad: 30 pies.
+
+FUE: 13 (+1); salvación +1
+DES: 11 (+0); salvación +0
+CON: 11 (+0); salvación +0
+INT: 8 (-1); salvación -1
+SAB: 11 (+0); salvación +0
+CAR: 8 (-1); salvación -1
+
+Equipo: camisa de malla, lanza
+Sentidos: Percepción pasiva 10
+Idiomas: común
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+RASGOS
+Tácticas de manada. El guerrero tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies de ella y ese aliado no tiene la condición incapacitado.
+
+ACCIONES
+Lanza. Ataque cuerpo a cuerpo o a distancia: +3 al ataque; alcance 5 pies o distancia 20/60 pies. Impacto: 4 (1d6 + 1) de daño perforante.
+
+============================================================
+221. VETERANO GUERRERO
+============================================================
+Grupo: —
+Desafío: 3 (XP 700; PB +2)
+Página del documento: 323
+Página impresa: 320
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +3 (13)
+Puntos de golpe: 65 (10d8 + 20)
+Velocidad: 30 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 13 (+1); salvación +1
+CON: 14 (+2); salvación +2
+INT: 10 (+0); salvación +0
+SAB: 11 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Atletismo +5, Percepción +2
+Equipo: espadón, ballesta pesada, armadura de escamas
+Sentidos: Percepción pasiva 12
+Idiomas: común y otro idioma
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El guerrero realiza dos ataques con Espadón o Ballesta pesada.
+
+Espadón. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante.
+
+Ballesta pesada. Ataque a distancia: +3 al ataque; alcance 100/400 pies. Impacto: 12 (2d10 + 1) de daño perforante.
+
+REACCIONES
+Parada. Desencadenante: el guerrero recibe el impacto de una tirada de ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: el guerrero suma 2 a su CA contra ese ataque, lo que posiblemente haga que falle.
+
+============================================================
+222. ELEMENTAL DE AGUA
+============================================================
+Grupo: —
+Desafío: 5 (XP 1,800; PB +3)
+Página del documento: 325
+Página impresa: 322
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 114 (12d10 + 48)
+Velocidad: 30 pies, nadar 90 pies.
+
+FUE: 18 (+4); salvación +4
+DES: 14 (+2); salvación +2
+CON: 18 (+4); salvación +4
+INT: 5 (-3); salvación -3
+SAB: 10 (+0); salvación +0
+CAR: 8 (-1); salvación -1
+
+Resistencias al daño: ácido, fuego
+Inmunidades al daño: veneno
+Inmunidades a estados: agotamiento, agarrado, paralizado, petrificado, envenenado, tumbado, apresado, inconsciente
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 10
+Idiomas: primordial (acuano)
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Congelación. Si el elemental recibe daño de frío, su velocidad se reduce en 20 pies hasta el final de su siguiente turno.
+
+Forma de agua. El elemental puede entrar en el espacio de un enemigo y detenerse allí. Puede moverse por espacios de apenas 1 pulgada de ancho sin gastar movimiento adicional.
+
+ACCIONES
+Ataque múltiple. El elemental realiza dos ataques de Golpe.
+
+Golpe. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, queda tumbada.
+
+Sumergir (recarga 4-6). Tirada de salvación de Fuerza: CD 15, cada criatura en el espacio del elemental. Fallo: 22 (4d8 + 4) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, queda agarrada (CD 14 para escapar). Mientras el agarre no termine, el objetivo queda apresado, se asfixia salvo que pueda respirar bajo el agua y recibe 9 (2d8) de daño contundente al comienzo de cada turno del elemental. El elemental puede agarrar a una criatura Grande o hasta dos criaturas Medianas o más pequeñas al mismo tiempo con esta acción. Como acción, una criatura a 5 pies del elemental puede sacar a otra criatura de su interior si supera una prueba de Fuerza (Atletismo) CD 14. Éxito: solo recibe la mitad del daño.
+
+============================================================
+223. EXTRAÑO DEL AGUA
+============================================================
+Grupo: —
+Desafío: 3 (XP 700; PB +2)
+Página del documento: 326
+Página impresa: 323
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 65 (10d10 + 10)
+Velocidad: 5 pies, nadar 60 pies.
+
+FUE: 17 (+3); salvación +3
+DES: 16 (+3); salvación +3
+CON: 13 (+1); salvación +1
+INT: 11 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Resistencias al daño: fuego
+Inmunidades al daño: veneno
+Inmunidades a estados: agotamiento, agarrado, paralizado, petrificado, envenenado, tumbado, apresado, inconsciente
+Sentidos: sentido ciego 30 pies; Percepción pasiva 10
+Idiomas: comprende primordial, pero no puede hablar
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Invisible en el agua. El extraño del agua tiene la condición invisible mientras está completamente sumergido en agua.
+
+Vinculado al agua. El extraño del agua muere si abandona el agua a la que está vinculado o si esa agua es destruida.
+
+ACCIONES
+Oleada. Ataque cuerpo a cuerpo: +5 al ataque; alcance 10 pies. Impacto: 13 (3d6 + 3) de daño de frío. Si el objetivo es una criatura Mediana o más pequeña, queda agarrada (CD 13 para escapar) y apresada hasta que termine el agarre.
+
+============================================================
+224. COMADREJA
+============================================================
+Grupo: —
+Desafío: 0 (XP 10; PB +2)
+Página del documento: 376
+Página impresa: 373
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 1 (1d4 - 1)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 3 (-4); salvación -4
+DES: 16 (+3); salvación +3
+CON: 8 (-1); salvación -1
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 3 (-4); salvación -4
+
+Habilidades: Acrobacias +5, Percepción +3, Sigilo +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 1 de daño perforante.
+
+============================================================
+225. HOMBRE OSO
+============================================================
+Grupo: —
+Desafío: 5 (XP 1,800; PB +3)
+Página del documento: 327
+Página impresa: 324
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +3 (13)
+Puntos de golpe: 135 (18d8 + 54)
+Velocidad: 30 pies, 40 pies (solo en forma de oso), trepar 30 pies (solo en forma de oso).
+
+FUE: 19 (+4); salvación +4
+DES: 10 (+0); salvación +0
+CON: 17 (+3); salvación +3
+INT: 11 (+0); salvación +0
+SAB: 12 (+1); salvación +1
+CAR: 12 (+1); salvación +1
+
+Habilidades: Percepción +7
+Equipo: hachas de mano (4)
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 17
+Idiomas: común (no puede hablar en forma de oso)
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El hombre oso realiza dos ataques con Hacha de mano o Desgarrar, en cualquier combinación. Puede sustituir uno de ellos por un ataque de Mordisco.
+
+Mordisco (solo forma de oso o híbrida). Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 17 (2d12 + 4) de daño perforante. Si el objetivo es un humanoide, queda sujeto al siguiente efecto. Tirada de salvación de Constitución: CD 14. Fallo: el objetivo queda maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en su lugar se transforma en un hombre oso bajo el control del DM y tiene 10 puntos de golpe. Éxito: el objetivo es inmune a la maldición de este hombre oso durante 24 horas.
+
+Hacha de mano (solo forma humanoide o híbrida). Ataque cuerpo a cuerpo o a distancia: +7 al ataque; alcance 5 pies o distancia 20/60 pies. Impacto: 14 (3d6 + 4) de daño cortante.
+
+Desgarrar (solo forma de oso o híbrida). Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño cortante.
+
+ACCIONES ADICIONALES
+Cambio de forma. El hombre oso cambia a una forma híbrida de oso-humanoide Grande o a un oso Grande, o recupera su verdadera forma humanoide. Sus estadísticas de juego, salvo su tamaño, son las mismas en todas las formas. El equipo que lleva puesto o transporta no se transforma.
+
+============================================================
+226. HOMBRE JABALÍ
+============================================================
+Grupo: —
+Desafío: 4 (XP 1,100; PB +2)
+Página del documento: 328
+Página impresa: 325
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +2 (12)
+Puntos de golpe: 97 (15d8 + 30)
+Velocidad: 30 pies, 40 pies (solo en forma de jabalí).
+
+FUE: 17 (+3); salvación +3
+DES: 10 (+0); salvación +0
+CON: 15 (+2); salvación +2
+INT: 10 (+0); salvación +0
+SAB: 11 (+0); salvación +0
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +2
+Equipo: jabalinas (6)
+Sentidos: Percepción pasiva 12
+Idiomas: común (no puede hablar en forma de jabalí)
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El hombre jabalí realiza dos ataques con Jabalina o Colmillo, en cualquier combinación. Puede sustituir uno de ellos por un ataque de Cornada.
+
+Cornada (solo forma de jabalí o híbrida). Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 12 (2d8 + 3) de daño perforante. Si el objetivo es un humanoide, queda sujeto al siguiente efecto. Tirada de salvación de Constitución: CD 12. Fallo: el objetivo queda maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en su lugar se transforma en un hombre jabalí bajo el control del DM y tiene 10 puntos de golpe. Éxito: el objetivo es inmune a la maldición de este hombre jabalí durante 24 horas.
+
+Jabalina (solo forma humanoide o híbrida). Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o distancia 30/120 pies. Impacto: 13 (3d6 + 3) de daño perforante.
+
+Colmillo (solo forma de jabalí o híbrida). Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño perforante. Si el objetivo es una criatura Mediana o más pequeña y el hombre jabalí se movió al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, el objetivo recibe 7 (2d6) de daño perforante adicional y queda tumbado.
+
+ACCIONES ADICIONALES
+Cambio de forma. El hombre jabalí cambia a una forma híbrida de jabalí-humanoide Mediana o a un jabalí Pequeño, o recupera su verdadera forma humanoide. Sus estadísticas de juego, salvo su tamaño, son las mismas en todas las formas. El equipo que lleva puesto o transporta no se transforma.
+
+============================================================
+227. HOMBRE RATA
+============================================================
+Grupo: —
+Desafío: 2 (XP 450; PB +2)
+Página del documento: 328
+Página impresa: 325
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 60 (11d8 + 11)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 10 (+0); salvación +0
+DES: 16 (+3); salvación +3
+CON: 12 (+1); salvación +1
+INT: 11 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +4, Sigilo +5
+Equipo: ballesta de mano
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: común (no puede hablar en forma de rata)
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El hombre rata realiza dos ataques con Arañazo o Ballesta de mano, en cualquier combinación. Puede sustituir uno de ellos por un ataque de Mordisco.
+
+Mordisco (solo forma de rata o híbrida). Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 8 (2d4 + 3) de daño perforante. Si el objetivo es un humanoide, queda sujeto al siguiente efecto. Tirada de salvación de Constitución: CD 11. Fallo: el objetivo queda maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en su lugar se transforma en un hombre rata bajo el control del DM y tiene 10 puntos de golpe. Éxito: el objetivo es inmune a la maldición de este hombre rata durante 24 horas.
+
+Arañazo. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño cortante.
+
+Ballesta de mano (solo forma humanoide o híbrida). Ataque a distancia: +5 al ataque; alcance 30/120 pies. Impacto: 6 (1d6 + 3) de daño perforante.
+
+ACCIONES ADICIONALES
+Cambio de forma. El hombre rata cambia a una forma híbrida de rata-humanoide Mediana o a una rata Pequeña, o recupera su verdadera forma humanoide. Sus estadísticas de juego, salvo su tamaño, son las mismas en todas las formas. El equipo que lleva puesto o transporta no se transforma.
+
+============================================================
+228. HOMBRE TIGRE
+============================================================
+Grupo: —
+Desafío: 4 (XP 1,100; PB +2)
+Página del documento: 329
+Página impresa: 326
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 120 (16d8 + 48)
+Velocidad: 30 pies, 40 pies (solo en forma de tigre).
+
+FUE: 17 (+3); salvación +3
+DES: 15 (+2); salvación +2
+CON: 16 (+3); salvación +3
+INT: 10 (+0); salvación +0
+SAB: 13 (+1); salvación +1
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +5, Sigilo +4
+Equipo: arco largo
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: común (no puede hablar en forma de tigre)
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El hombre tigre realiza dos ataques con Arañazo o Arco largo, en cualquier combinación. Puede sustituir uno de ellos por un ataque de Mordisco.
+
+Mordisco (solo forma de tigre o híbrida). Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 12 (2d8 + 3) de daño perforante. Si el objetivo es un humanoide, queda sujeto al siguiente efecto. Tirada de salvación de Constitución: CD 13. Fallo: el objetivo queda maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en su lugar se transforma en un hombre tigre bajo el control del DM y tiene 10 puntos de golpe. Éxito: el objetivo es inmune a la maldición de este hombre tigre durante 24 horas.
+
+Arañazo. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante.
+
+Arco largo (solo forma humanoide o híbrida). Ataque a distancia: +4 al ataque; alcance 150/600 pies. Impacto: 11 (2d8 + 2) de daño perforante.
+
+ACCIONES ADICIONALES
+Acechar (solo forma de tigre o híbrida). El hombre tigre se mueve hasta su velocidad sin provocar ataques de oportunidad. Al final de este movimiento, puede realizar la acción Esconderse.
+
+Cambio de forma. El hombre tigre cambia a una forma híbrida de tigre-humanoide Grande o a un tigre Grande, o recupera su verdadera forma humanoide. Sus estadísticas de juego, salvo su tamaño, son las mismas en todas las formas. El equipo que lleva puesto o transporta no se transforma.
+
+============================================================
+229. HOMBRE LOBO
+============================================================
+Grupo: —
+Desafío: 3 (XP 700; PB +2)
+Página del documento: 330
+Página impresa: 327
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +4 (14)
+Puntos de golpe: 71 (11d8 + 22)
+Velocidad: 30 pies, 40 pies (solo en forma de lobo).
+
+FUE: 16 (+3); salvación +3
+DES: 14 (+2); salvación +2
+CON: 14 (+2); salvación +2
+INT: 10 (+0); salvación +0
+SAB: 11 (+0); salvación +0
+CAR: 10 (+0); salvación +0
+
+Habilidades: Percepción +4, Sigilo +4
+Equipo: arco largo
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: común (no puede hablar en forma de lobo)
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Tácticas de manada. El hombre lobo tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a 5 pies de ella y ese aliado no tiene la condición incapacitado.
+
+ACCIONES
+Ataque múltiple. El hombre lobo realiza dos ataques con Arañazo o Arco largo, en cualquier combinación. Puede sustituir uno de ellos por un ataque de Mordisco.
+
+Mordisco (solo forma de lobo o híbrida). Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 12 (2d8 + 3) de daño perforante. Si el objetivo es un humanoide, queda sujeto al siguiente efecto. Tirada de salvación de Constitución: CD 12. Fallo: el objetivo queda maldito. Si los puntos de golpe del objetivo maldito se reducen a 0, en su lugar se transforma en un hombre lobo bajo el control del DM y tiene 10 puntos de golpe. Éxito: el objetivo es inmune a la maldición de este hombre lobo durante 24 horas.
+
+Arañazo. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño cortante.
+
+Arco largo (solo forma humanoide o híbrida). Ataque a distancia: +4 al ataque; alcance 150/600 pies. Impacto: 11 (2d8 + 2) de daño perforante.
+
+ACCIONES ADICIONALES
+Cambio de forma. El hombre lobo cambia a una forma híbrida de lobo-humanoide Grande o a un lobo Mediano, o recupera su verdadera forma humanoide. Sus estadísticas de juego, salvo su tamaño, son las mismas en todas las formas. El equipo que lleva puesto o transporta no se transforma.
