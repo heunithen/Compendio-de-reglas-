@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 446 de 503 monstruos incorporados (88,7 %).
+Avance: 452 de 503 monstruos incorporados (89,9 %).
 
 ============================================================
 1. AARAKOCRA AEROMANTE
@@ -16597,3 +16597,216 @@ A voluntad: detectar el bien y el mal
 
 ACCIONES ADICIONALES
 Auxilio divino (2/día). El planetar lanza curar heridas, invisibilidad, restablecimiento menor o quitar maldición usando la misma aptitud mágica que para su lanzamiento de conjuros.
+
+============================================================
+447. POLTERGEIST
+============================================================
+Grupo: Muerto viviente
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 249
+Página impresa: 246
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 22 (5d8)
+Velocidad: 5 pies, volar 50 pies (levitar)
+
+FUE: 1 (-5); salvación -5
+DES: 14 (+2); salvación +2
+CON: 11 (+0); salvación +0
+INT: 10 (+0); salvación +0
+SAB: 10 (+0); salvación +0
+CAR: 14 (+2); salvación +2
+
+Resistencias: ácido, contundente, frío, fuego, relámpago, perforante, cortante, trueno
+Inmunidades: necrótico, veneno; hechizado, cansancio, agarrado, paralizado, petrificado, envenenado, derribado, apresado, inconsciente
+Sentidos: visión en la oscuridad 60 pies, Percepción pasiva 10
+Idiomas: común y otro idioma
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Movimiento incorpóreo. El poltergeist puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si termina su turno dentro de un objeto.
+
+ACCIONES
+Ataque múltiple. El poltergeist realiza un ataque de golpe con objeto y usa Empujón telequinético.
+
+Golpe con objeto. Ataque cuerpo a cuerpo o a distancia: +4 al ataque; alcance 5 pies o distancia 30 pies. Impacto: 7 (2d4 + 2) de daño contundente.
+
+Empujón telequinético. Tirada de salvación de Fuerza: CD 12, una criatura que el poltergeist pueda ver a 30 pies o menos. Fallo: 9 (2d6 + 2) de daño de fuerza y el objetivo es empujado hasta 30 pies en línea recta alejándose del poltergeist.
+
+ACCIONES ADICIONALES
+Desvanecerse. El poltergeist obtiene el estado de invisible o termina ese estado sobre sí mismo.
+
+============================================================
+448. PONI
+============================================================
+Grupo: Bestia
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 370
+Página impresa: 367
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 40 pies
+
+FUE: 15 (+2); salvación +4
+DES: 10 (+0); salvación +0
+CON: 13 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 11 (+0); salvación +0
+CAR: 7 (-2); salvación -2
+
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+ACCIONES
+Cascos. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño contundente.
+
+============================================================
+449. SACERDOTE ACÓLITO
+============================================================
+Grupo: Humanoide (clérigo)
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 250
+Página impresa: 247
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +0 (10)
+Puntos de golpe: 11 (2d8 + 2)
+Velocidad: 30 pies
+
+FUE: 14 (+2); salvación +2
+DES: 10 (+0); salvación +0
+CON: 12 (+1); salvación +1
+INT: 10 (+0); salvación +0
+SAB: 14 (+2); salvación +2
+CAR: 11 (+0); salvación +0
+
+Habilidades: Medicina +4, Religión +2
+Equipamiento: camisa de malla, símbolo sagrado, maza
+Sentidos: Percepción pasiva 12
+Idiomas: común
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Maza. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño contundente más 2 (1d4) de daño radiante.
+
+Llama radiante. Ataque a distancia: +4 al ataque; alcance 60 pies. Impacto: 7 (2d6) de daño radiante.
+
+Lanzamiento de conjuros. El sacerdote lanza uno de los siguientes conjuros, usando Sabiduría como aptitud mágica:
+A voluntad: luz, taumaturgia.
+
+ACCIONES ADICIONALES
+Auxilio divino (1/día). El sacerdote lanza bendición, palabra de curación o santuario usando la misma aptitud mágica que para su lanzamiento de conjuros.
+
+============================================================
+450. OSO LECHUZA PRIMIGENIO
+============================================================
+Grupo: Monstruosidad
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+Página del documento: 237
+Página impresa: 234
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +5 (15)
+Puntos de golpe: 126 (12d12 + 48)
+Velocidad: 40 pies, trepar 40 pies, volar 5 pies
+
+FUE: 22 (+6); salvación +6
+DES: 14 (+2); salvación +2
+CON: 19 (+4); salvación +7
+INT: 8 (-1); salvación -1
+SAB: 15 (+2); salvación +5
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +8
+Sentidos: visión en la oscuridad 120 pies, Percepción pasiva 18
+Idiomas: ninguno
+Desafío: 7 (2.900 PX; bonificador de competencia +3)
+
+RASGOS
+Resistencia mágica. El oso lechuza tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El oso lechuza realiza dos ataques de destrozo.
+
+Destrozo. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 15 (2d8 + 6) de daño cortante. Si el objetivo es una criatura Enorme o más pequeña y el oso lechuza se movió 20 pies o más en línea recta hacia él inmediatamente antes del impacto, el objetivo recibe 9 (2d8) de daño cortante adicional y tiene el estado de derribado.
+
+Chillido (recarga 5–6). Tirada de salvación de Constitución: CD 15, cada criatura en una emanación de 30 pies que se origina en el oso lechuza. Fallo: 27 (6d8) de daño de trueno y el objetivo tiene el estado de incapacitado hasta el final de su siguiente turno. Éxito: solo la mitad del daño.
+
+============================================================
+451. CIENO GRIS PSÍQUICO
+============================================================
+Grupo: Cieno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 154
+Página impresa: 151
+
+ESTADÍSTICAS
+Clase de Armadura: 9
+Iniciativa: -1 (9)
+Puntos de golpe: 37 (5d8 + 15)
+Velocidad: 10 pies, trepar 10 pies
+
+FUE: 12 (+1); salvación +1
+DES: 8 (-1); salvación -1
+CON: 16 (+3); salvación +3
+INT: 10 (+0); salvación +0
+SAB: 6 (-2); salvación -2
+CAR: 2 (-4); salvación -4
+
+Habilidades: Sigilo +3
+Resistencias: ácido, frío, fuego, psíquico
+Inmunidades: cegado, hechizado, ensordecido, cansancio, asustado, agarrado, derribado, apresado
+Sentidos: visión ciega 60 pies, Percepción pasiva 8
+Idiomas: ninguno
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Amorfo. El cieno puede moverse a través de un espacio de tan solo 1 pulgada de ancho sin gastar movimiento adicional.
+
+ACCIONES
+Pseudópodo. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 11 (3d6 + 1) de daño de ácido y el objetivo tiene desventaja en las tiradas de salvación de Inteligencia hasta el final del siguiente turno del cieno.
+
+Aplastamiento psíquico. Tirada de salvación de Inteligencia: CD 10, una criatura que el cieno pueda ver a 60 pies o menos. Fallo: 13 (3d8) de daño psíquico.
+
+REACCIONES
+Corrosión mental. Desencadenante: el cieno falla una tirada de salvación contra un conjuro u otro efecto mágico creado por una criatura. Respuesta: la criatura desencadenante recibe 3 (1d6) de daño psíquico.
+
+============================================================
+452. PTERANODON
+============================================================
+Grupo: Bestia (dinosaurio)
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 370
+Página impresa: 367
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 13 (3d8)
+Velocidad: 10 pies, volar 60 pies
+
+FUE: 12 (+1); salvación +1
+DES: 15 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 2 (-4); salvación -4
+SAB: 9 (-1); salvación -1
+CAR: 5 (-3); salvación -3
+
+Habilidades: Percepción +1
+Sentidos: Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+RASGOS
+Pasar volando. El pteranodon no provoca ataques de oportunidad cuando vuela para ponerse fuera del alcance de un enemigo.
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 6 (1d8 + 2) de daño perforante.
