@@ -11880,3 +11880,316 @@ Lanzamiento de conjuros. El druida lanza uno de los siguientes conjuros, utiliza
 A voluntad: druidismo, hablar con los animales.
 2/día cada uno: enmarañar, onda atronadora.
 1/día cada uno: mensajero animal, zancada prodigiosa, rayo lunar.
+
+============================================================
+317. ÁGUILA
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 356
+Página impresa: 353
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 4 (1d6 + 1)
+Velocidad: 10 pies; vuelo 60 pies
+
+FUE: 6 (-2); salvación -2
+DES: 15 (+2); salvación +2
+CON: 12 (+1); salvación +1
+INT: 2 (-4); salvación -4
+SAB: 14 (+2); salvación +2
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +6
+Sentidos: Percepción pasiva 16
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+ACCIONES
+Garras. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 4 (1d4 + 2) de daño cortante.
+
+============================================================
+318. ALCE
+============================================================
+Grupo: Bestia
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 356
+Página impresa: 353
+
+ESTADÍSTICAS
+Clase de Armadura: 10
+Iniciativa: +0 (10)
+Puntos de golpe: 11 (2d10)
+Velocidad: 50 pies
+
+FUE: 16 (+3); salvación +3
+DES: 10 (+0); salvación +0
+CON: 11 (+0); salvación +0
+INT: 2 (-4); salvación -4
+SAB: 10 (+0); salvación +0
+CAR: 6 (-2); salvación -2
+
+Habilidades: Percepción +2
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 12
+Idiomas: ninguno
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Embestida. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 6 (1d6 + 3) de daño contundente. Si el objetivo es una criatura Grande o más pequeña y el alce se ha movido al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, el objetivo recibe 3 (1d6) de daño contundente adicional y queda derribado.
+
+============================================================
+319. ELEMENTAL DE TIERRA
+============================================================
+Grupo: Elemental
+Desafío: 5 (1800 PX; bonificador de competencia +3)
+Página del documento: 111
+Página impresa: 108
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: -1 (9)
+Puntos de golpe: 147 (14d10 + 70)
+Velocidad: 30 pies; excavar 30 pies
+
+FUE: 20 (+5); salvación +5
+DES: 8 (-1); salvación -1
+CON: 20 (+5); salvación +5
+INT: 5 (-3); salvación -3
+SAB: 10 (+0); salvación +0
+CAR: 5 (-3); salvación -3
+
+Vulnerabilidades: trueno
+Inmunidades: veneno; cansancio, paralizado, petrificado, envenenado, inconsciente
+Sentidos: visión en la oscuridad 60 pies, sentido de las vibraciones 60 pies; Percepción pasiva 10
+Idiomas: primordial (terrano)
+Desafío: 5 (1800 PX; bonificador de competencia +3)
+
+RASGOS
+Deslizarse por la tierra. El elemental puede excavar a través de tierra y piedra no mágicas y que no hayan sido trabajadas. Al hacerlo, no desplaza ni perturba el material por el que se mueve.
+
+Monstruo de asedio. El elemental inflige el doble de daño a objetos y estructuras.
+
+ACCIONES
+Ataque múltiple. El elemental realiza dos ataques, utilizando Golpe o Lanzamiento de rocas en cualquier combinación.
+
+Golpe. Ataque cuerpo a cuerpo: +8 al ataque; alcance 10 pies. Impacto: 14 (2d8 + 5) de daño contundente.
+
+Lanzamiento de rocas. Ataque a distancia: +8 al ataque; alcance 60 pies. Impacto: 8 (1d6 + 5) de daño contundente. Si el objetivo es una criatura Grande o más pequeña, queda derribada.
+
+============================================================
+320. ELEFANTE
+============================================================
+Grupo: Bestia
+Desafío: 4 (1100 PX; bonificador de competencia +2)
+Página del documento: 356
+Página impresa: 353
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: -1 (9)
+Puntos de golpe: 76 (8d12 + 24)
+Velocidad: 40 pies
+
+FUE: 22 (+6); salvación +6
+DES: 9 (-1); salvación -1
+CON: 17 (+3); salvación +3
+INT: 3 (-4); salvación -4
+SAB: 11 (+0); salvación +0
+CAR: 6 (-2); salvación -2
+
+Sentidos: Percepción pasiva 10
+Idiomas: ninguno
+Desafío: 4 (1100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El elefante realiza dos ataques de Cornada.
+
+Cornada. Ataque cuerpo a cuerpo: +8 al ataque; alcance 5 pies. Impacto: 15 (2d8 + 6) de daño perforante. Si el objetivo es una criatura Enorme o más pequeña y el elefante se ha movido al menos 20 pies en línea recta hacia él inmediatamente antes del impacto, el objetivo queda derribado.
+
+ACCIONES ADICIONALES
+Pisotear. Salvación de Destreza: CD 16; una criatura a 5 pies o menos que tenga el estado de derribada. Fallo: 17 (2d10 + 6) de daño contundente. Éxito: la mitad del daño.
+
+============================================================
+321. EMPÍREO
+============================================================
+Grupo: Celestial o infernal (titán)
+Desafío: 23 (50 000 PX; bonificador de competencia +7)
+Página del documento: 116
+Página impresa: 113
+
+ESTADÍSTICAS
+Clase de Armadura: 22
+Iniciativa: +19 (29)
+Puntos de golpe: 346 (21d12 + 210)
+Velocidad: 50 pies; vuelo 50 pies (flota); nado 50 pies
+
+FUE: 30 (+10); salvación +17
+DES: 21 (+5); salvación +5
+CON: 30 (+10); salvación +10
+INT: 21 (+5); salvación +5
+SAB: 22 (+6); salvación +13
+CAR: 27 (+8); salvación +8
+
+Habilidades: Perspicacia +13, Percepción +13
+Resistencias: contundente, perforante, cortante
+Inmunidades: necrótico, radiante
+Sentidos: visión verdadera 120 pies; Percepción pasiva 23
+Idiomas: todos
+Desafío: 23 (50 000 PX; bonificador de competencia +7)
+
+RASGOS
+Resistencia legendaria (4/día). Si el empíreo falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+Resistencia mágica. El empíreo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El empíreo realiza dos ataques, utilizando Arma sagrada o Rayo divino en cualquier combinación.
+
+Arma sagrada. Ataque cuerpo a cuerpo: +17 al ataque; alcance 10 pies. Impacto: 31 (6d6 + 10) de daño de fuerza y el objetivo tiene el estado de aturdido hasta el comienzo del siguiente turno del empíreo. El objetivo puede elegir no quedar aturdido; si lo hace, recibe 21 de daño de fuerza adicional que ignora las resistencias y las inmunidades.
+
+Rayo divino. Ataque a distancia: +15 al ataque; alcance 600 pies. Impacto: 35 (6d8 + 8) de daño necrótico o radiante (a elección del empíreo).
+
+Lanzamiento de conjuros. El empíreo lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 23):
+A voluntad: calmar emociones, restauración mayor, pasar sin dejar rastro, respirar bajo el agua.
+1/día cada uno: comunión, disipar el bien y el mal, cambio de plano.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3. Inmediatamente después del turno de otra criatura, el empíreo puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Levantar la moral. El empíreo obtiene 10 puntos de golpe temporales, y el empíreo y cada aliado a 30 pies o menos de él obtienen ventaja en las pruebas D20 hasta el final del siguiente turno del empíreo. El empíreo no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Onda de choque gloriosa. Salvación de Constitución: CD 23; cada criatura en una emanación de 30 pies originada en el empíreo. Fallo: 27 (6d8) de daño de fuerza y el objetivo queda derribado. Éxito: la mitad del daño. Tanto si tiene éxito como si falla, el empíreo no puede volver a realizar esta acción hasta el comienzo de su siguiente turno.
+
+Castigo. El empíreo realiza un ataque de Rayo divino.
+
+============================================================
+322. EMPÍREO ÁPICE
+============================================================
+Grupo: Celestial o infernal (titán)
+Desafío: 1 (200 PX; bonificador de competencia +2)
+Página del documento: 115
+Página impresa: 112
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 22 (5d8)
+Velocidad: 5 pies; vuelo 30 pies (flota)
+
+FUE: 1 (-5); salvación -5
+DES: 14 (+2); salvación +2
+CON: 10 (+0); salvación +0
+INT: 15 (+2); salvación +2
+SAB: 16 (+3); salvación +3
+CAR: 16 (+3); salvación +3
+
+Habilidades: Historia +4, Perspicacia +5, Percepción +5
+Resistencias: contundente, perforante, cortante
+Inmunidades: derribado
+Sentidos: visión verdadera 30 pies; Percepción pasiva 15
+Idiomas: todos
+Desafío: 1 (200 PX; bonificador de competencia +2)
+
+RASGOS
+Movimiento incorpóreo. El empíreo puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si termina su turno dentro de un objeto.
+
+Resistencia mágica. El empíreo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Golpe sobrenatural. Ataque cuerpo a cuerpo o a distancia: +5 al ataque; alcance 5 pies o alcance 30 pies. Impacto: 7 (1d8 + 3) de daño necrótico o radiante (a elección del empíreo).
+
+Lanzamiento de conjuros. El empíreo lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Sabiduría como característica para lanzar conjuros:
+1/día cada uno: bendecir, restauración menor (como acción).
+
+ACCIONES ADICIONALES
+Palabra curativa (1/día). El empíreo lanza palabra curativa, utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+============================================================
+323. ERINIA
+============================================================
+Grupo: Infernal (diablo)
+Desafío: 12 (8400 PX; bonificador de competencia +4)
+Página del documento: 117
+Página impresa: 114
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +7 (17)
+Puntos de golpe: 178 (21d8 + 84)
+Velocidad: 30 pies; vuelo 60 pies
+
+FUE: 18 (+4); salvación +4
+DES: 16 (+3); salvación +7
+CON: 18 (+4); salvación +8
+INT: 14 (+2); salvación +2
+SAB: 14 (+2); salvación +2
+CAR: 18 (+4); salvación +8
+
+Habilidades: Percepción +6, Persuasión +8
+Resistencias: frío
+Inmunidades: fuego, veneno; envenenado
+Sentidos: visión verdadera 120 pies; Percepción pasiva 16
+Idiomas: infernal; telepatía 120 pies
+Desafío: 12 (8400 PX; bonificador de competencia +4)
+
+RASGOS
+Restauración diabólica. Si la erinia muere fuera de los Nueve Infiernos, su cuerpo desaparece en humo sulfuroso y obtiene un cuerpo nuevo al instante, reviviendo con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.
+
+Resistencia mágica. La erinia tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+Cuerda mágica. La erinia tiene una cuerda mágica. Mientras la lleva, puede utilizar la acción Cuerda constrictora. La cuerda tiene CA 20, 90 puntos de golpe e inmunidad al daño de veneno y psíquico. La cuerda se convierte en polvo si sus puntos de golpe se reducen a 0, si se encuentra a 5 pies o más de la erinia durante 1 hora o más, o si la erinia muere. Si la cuerda recibe daño o es destruida, la erinia puede restaurarla por completo al terminar un descanso corto o largo.
+
+ACCIONES
+Ataque múltiple. La erinia realiza tres ataques de Espada infernal y puede utilizar Cuerda constrictora.
+
+Espada marchitadora. Ataque cuerpo a cuerpo: +8 al ataque; alcance 5 pies. Impacto: 13 (2d8 + 4) de daño cortante más 11 (2d10) de daño necrótico.
+
+Cuerda constrictora (requiere cuerda mágica). Salvación de Fuerza: CD 16; una criatura que la erinia pueda ver a 120 pies o menos. Fallo: 14 (4d6) de daño de fuerza y el objetivo tiene el estado de apresado hasta que la cuerda sea destruida, la erinia libere al objetivo mediante una acción adicional o la erinia vuelva a utilizar Cuerda constrictora.
+
+REACCIONES
+Parada. Desencadenante: la erinia recibe un impacto de una tirada de ataque cuerpo a cuerpo mientras sostiene un arma. Respuesta: la erinia suma 4 a su CA contra ese ataque, lo que podría hacer que falle.
+
+============================================================
+324. ETTERCAP
+============================================================
+Grupo: Monstruosidad
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 118
+Página impresa: 115
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 44 (8d8 + 8)
+Velocidad: 30 pies; trepar 30 pies
+
+FUE: 14 (+2); salvación +2
+DES: 15 (+2); salvación +2
+CON: 13 (+1); salvación +1
+INT: 7 (-2); salvación -2
+SAB: 12 (+1); salvación +1
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +3, Sigilo +4, Supervivencia +3
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 13
+Idiomas: ninguno
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Trepar cual arácnido. El ettercap puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar una prueba de característica.
+
+Caminante de telarañas. El ettercap ignora las restricciones al movimiento causadas por las telarañas y conoce la ubicación de cualquier otra criatura en contacto con la misma telaraña.
+
+ACCIONES
+Ataque múltiple. El ettercap realiza un ataque de Mordisco y uno de Garra.
+
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño perforante más 2 (1d4) de daño de veneno, y el objetivo tiene el estado de envenenado hasta el comienzo del siguiente turno del ettercap.
+
+Garra. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 7 (2d4 + 2) de daño cortante.
+
+Hebra de telaraña (recarga 5–6). Salvación de Destreza: CD 12; una criatura Grande o más pequeña que el ettercap pueda ver a 30 pies o menos. Fallo: el objetivo tiene el estado de apresado hasta que se destruya la telaraña (CA 10; 5 puntos de golpe; vulnerabilidad al daño de fuego; inmunidad al daño contundente, de veneno y psíquico).
+
+ACCIONES ADICIONALES
+Atraer. El ettercap atrae hasta 25 pies en línea recta hacia sí a una criatura a 30 pies o menos que esté apresada por su Hebra de telaraña.
