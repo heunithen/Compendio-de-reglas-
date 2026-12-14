@@ -2079,3 +2079,67 @@ Estado: primera pasada automática completada. No se alteraron datos del catálo
 - 23 fichas de armas mágicas comparten exactamente la descripción genérica, sin sus propiedades específicas en rules.json. Son las 23 enumeradas en el hallazgo anterior.
 - Las otras cuatro son armas normales (Guja, Hacha de guerra, Lucero del alba y Maza a dos manos). También contienen la frase de referencia, pero después sí incluyen daño, propiedades y maestría; no se consideran parte del grupo de 23 descripciones idénticas ni se marcan como incompletas por este motivo.
 - Las 27 fichas tienen un registro homónimo en data/items.json. Esto confirma que existe una ficha paralela, pero no sustituye el cotejo de sus textos.
+
+
+============================================================
+AUDITORÍA SEMÁNTICA — REGLAS GENERALES Y DE COMBATE (BLOQUE 1)
+14-12-2026
+============================================================
+
+Alcance
+-------
+Se revisaron las 18 fichas de las categorías «Reglas generales» y «Reglas de combate», junto con sus entradas relacionadas del glosario «General». Se compararon textos normalizados para detectar duplicaciones exactas o contenido íntegro repetido. Se consultó D&D Beyond Basic Rules 2024 como referencia pública para contrastar la estructura del capítulo «Playing the Game».
+
+HALLAZGOS CONFIRMADOS
+---------------------
+
+[R1 — INCOMPLETA: INICIO DE TEXTO CORTADO]
+- Registro 807: «Interacción con objetos» (categoría Reglas generales).
+- La descripción comienza directamente con «interactuar con un objeto o un elemento del entorno...», en minúscula y a mitad de una construcción gramatical. Falta el inicio de la oración y el sujeto/verbo que introduce la interacción.
+- La regla correspondiente del capítulo «Playing the Game» contiene el apartado «Interacting with Things» y explica que se puede interactuar gratuitamente con un objeto o elemento del entorno durante el movimiento o la acción; las interacciones adicionales requieren la acción Utilizar, salvo reglas especiales.
+- Acción recomendada: recuperar la oración completa desde el Manual del Jugador 2024 en español. No completar por intuición ni alterar el resto del texto.
+- Referencia de contraste: D&D Beyond Basic Rules 2024, «Playing the Game», apartado «Your Turn», líneas 600–613: https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game
+
+[R2 — DUPLICACIÓN DE TABLA]
+- Registros 168 «BÚSQUEDA» (General) y 819 «Tabla: Búsqueda» (Reglas generales).
+- Las cuatro filas de habilidades y objetos de detección del registro 819 están contenidas íntegramente en la descripción del registro 168. El registro 168 añade el encabezado «Habilidad | Objeto de detección».
+- Acción recomendada: decidir cuál ficha será la fuente única de la tabla y evitar que ambas se presenten como reglas independientes en la portada General.
+
+[R3 — DUPLICACIÓN DE TABLA]
+- Registros 70 «ÁREAS DE CONOCIMIENTO» (General) y 820 «Tabla: Áreas de conocimiento» (Reglas generales).
+- Las cinco filas de la tabla del registro 820 están contenidas íntegramente en el registro 70, que además incluye el encabezado de columnas.
+- Acción recomendada: mantener una sola presentación de la tabla en la portada General.
+
+[R4 — DUPLICACIÓN DE TABLA]
+- Registros 609 «PRUEBAS DE INFLUENCIA» (General) y 821 «Tabla: Pruebas de influencia» (Reglas generales).
+- Las cinco filas de la tabla del registro 821 están contenidas íntegramente en el registro 609, que además contiene el encabezado de columnas.
+- Acción recomendada: mantener una sola presentación de la tabla en la portada General.
+
+[R5 — CONTENIDO REPETIDO DENTRO DE COMBATE]
+- Registros 801 «Estabilizar a un personaje» y 816 «Daño y curación» (ambos en Reglas de combate).
+- La descripción completa del registro 801 aparece también, palabra por palabra tras normalizar saltos de línea, dentro de la ficha extensa 816.
+- Acción recomendada: evitar mostrar el mismo bloque dos veces en la misma portada. Si se conserva la ficha independiente como acceso directo, debería presentarse como referencia/enlace y no como segunda copia del texto.
+
+[R6 — CONTENIDO REPETIDO DENTRO DE COMBATE]
+- Registros 814 «Dividir el movimiento, tirarse al suelo y moverse entre criaturas» y 808 «Movimiento y posición» (ambos en Reglas de combate).
+- El contenido completo de 814 está contenido dentro de 808, incluyendo el bloque sobre dividir el movimiento, tirarse al suelo, tamaño y moverse alrededor de otras criaturas.
+- Acción recomendada: consolidar la información o convertir la ficha secundaria en referencia a la sección correspondiente; no mostrar ambas copias completas.
+
+[R7 — RESIDUOS DE EXTRACCIÓN PDF]
+- Se encontraron marcadores editoriales dentro de descripciones destinadas al usuario:
+  - Registro 802 «Combate montado»: FIN PÁGINA PDF 28, INICIO PÁGINA PDF 29 y PÁGINA IMPRESA 27.
+  - Registro 808 «Movimiento y posición»: FIN PÁGINA PDF 26, INICIO PÁGINA PDF 27 y PÁGINA IMPRESA 25.
+  - Registro 815 «Combate paso a paso y turno del combatiente»: CAPÍTULO 1, FIN PÁGINA PDF 25, INICIO PÁGINA PDF 26 y PÁGINA IMPRESA 24.
+  - Registro 816 «Daño y curación»: marcadores de inicio/fin de recuadros, capítulo y cambios de página.
+- Estos marcadores no son reglas. Deben eliminarse de las descripciones visibles, conservando los títulos y el contenido de los recuadros que sí forman parte de las reglas.
+- Los marcadores FIN DE TABLA e INICIO/FIN RECUADRO son marcas estructurales de extracción; no se deben borrar sin transformar antes el contenido a tablas/recuadros legibles.
+
+RESULTADO DEL BLOQUE
+--------------------
+- 1 inicio de descripción confirmado como truncado.
+- 3 duplicaciones de tablas entre fichas del glosario y «Reglas generales».
+- 2 bloques de texto repetidos dentro de «Reglas de combate».
+- 4 fichas con residuos de paginación/capítulo o marcadores de extracción que requieren limpieza de presentación.
+- No se modificó data/rules.json. Todos los hallazgos quedan pendientes de corrección y verificación final.
+
+Nota de alcance: la comparación detecta coincidencias y problemas estructurales; no certifica todavía la exactitud de todas las reglas frente al manual. Las correcciones deben realizarse después de cotejar cada ficha con su fuente en español.
