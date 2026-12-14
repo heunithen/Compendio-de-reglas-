@@ -1,0 +1,7 @@
+REGISTRO DE REPORTES — COMPENDIO D&D 2024
+
+Este archivo recibe automáticamente los reportes enviados desde los botones «Reportar un error».
+Cada reporte se incorpora mediante GitHub Actions cuando se crea la incidencia correspondiente.
+Los reportes nuevos se añaden al final de este archivo.
+
+============================================================
