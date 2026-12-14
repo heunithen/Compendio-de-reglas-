@@ -17123,217 +17123,217 @@ Aliento frío (recarga 5–6). Salvación de Constitución: CD 15; cada criatura
 ===================================================
 460. SEÑOR DE LOS ANIMALES
 ===================================================
-Desafío: 20 (XP 25,000; PB +6)
+Desafío: 20 (PX 25,000; PB +6)
 Página del documento: 18
 Página impresa: 15
 
 Clase de Armadura: 19 Iniciativa +19 (29)
 Puntos de golpe: 323 (34d8 + 170)
-Speed 60 pies, Vuelo 60 pies (vuela), Nado 60 pies
-FUE: 24 (+7); Salvación +7
-DES: 25 (+7); Salvación +7
-CON: 20 (+5); Salvación +11
-INT: 19 (+4); Salvación +4
-SAB: 23 (+6); Salvación +12
-CAR: 22 (+6); Salvación +6
-Habilidades Acrobatics +13, Athletics +13, Perception +18,
-Stealth +13
-Resistencias Cold, Fire, Necrotic, Psychic, Radiant
+Velocidad: 60 pies, Vuelo 60 pies (vuela), Nado 60 pies
+FUE: 24 (+7); SalvCAión +7
+DES: 25 (+7); SalvCAión +7
+CON: 20 (+5); SalvCAión +11
+INT: 19 (+4); SalvCAión +4
+SAB: 23 (+6); SalvCAión +12
+CAR: 22 (+6); SalvCAión +6
+Habilidades CArobatics +13, Atletismo +13, Percepción +18,
+Sigilo +13
+Resistencias frío, fuego, neDesafíoótico, psíquico, radiante
 Inmunidades hechizado, asustado, aturdido
 Sentidos Truesight 120 pies; Percepción pasiva 28
 Idiomas todos
-Desafío 20 (PX 25,000; PB +6)
+Desafío: 20 (PX 25,000; PB +6)
 RASGOS
 Señorío animal. An señor de los animales represents a Recolector,
-Cazador, or Sabio (DM’s choice), which determines certain traits in this stat block.
+Cazador, or Sabio (DM’s choice), which determines certain RASGOS in this stat block.
 Resistencia legendaria (4/Day). If the señor de los animales fails a
-saving throw, it can choose to succeed instead.
-Presencia señorial. Wisdom tirada de salvación: DC 20, any enemy that starts its turn in a 30-foot Emanation originating from the señor de los animales. Fallo: El objetivo suffers one
+tirada de salvCAión, it can choose to succeed instead.
+Presencia señorial. SABdom tirada de salvCAión: DC 20, any enemy that comienza su turno in a 30-foot Emanation originating from the señor de los animales. Ftodoso: El objetivo suffers one
 of the following effects:
 Fascinado (Recolector Only). El objetivo has the hechizado
-condition until the end of its next turn. While
-hechizado, el objetivo has the incapacitado condition.
+condición until the final de su siguiente turno. While
+hechizado, el objetivo has the incapCAitado condición.
 Atemorizado (Cazador Only). El objetivo has the asustado
-condition until the end of its next turn.
-Desconcertado (Sabio Only). El objetivo takes 10 (3d6) Psychic
-damage, and el objetivo is magically bewildered until
-the end of its next turn. While bewildered, el objetivo
-subtracts 1d4 from its saving throws.
+condición until the final de su siguiente turno.
+DesCONcertado (Sabio Only). El objetivo takes 10 (3d6) psíquico
+daño, and el objetivo is magictodosy bewildered until
+the final de su siguiente turno. While bewildered, el objetivo
+subtrCAts 1d4 from its tirada de salvCAións.
 Resistencia mágica. The señor de los animales has ventaja on
-saving throws against spells and other magical effects.
-ACCIONES
-Ataque múltiple. The señor de los animales makes two attacks, using
-Desgarrar or Rayo radiante in any combination, and uses Espíritu animal.
-Desgarrar. ataque cuerpo a cuerpo: +13, alcance 5 pies Impacto: 14 (2d6
+tirada de salvCAións against spells and other magical effects.
+CACIONES
+Ataque múltiple. The señor de los animales makes two attCAks, using
+Desgarrar or Rayo radiantee in any combination, and uses Espíritu animal.
+Desgarrar. ataque cuerpo a cuerpo: +13, alcance 5 pies ImpCAto: 14 (2d6
 + 7) de daño cortante plus 7 (2d6) de daño de fuerza.
-Rayo radiante. ataque a distancia: +12, alcance 120 pies Impacto:
-20 (4d6 + 6) de daño radiante.
-Espíritu animal. The señor de los animales conjures an animal spirit
-that strikes at a creature and then disappears. Dexterity
-tirada de salvación: DC 20, una criatura the señor de los animales can
-see within 120 pies. Fallo: 28 (4d10 + 6) de daño radiante. Éxito: Half damage. Con fallo o éxito: One of
+Rayo radiantee. ataque a distancia: +12, alcance 120 pies ImpCAto:
+20 (4d6 + 6) de daño radiantee.
+Espíritu animal. The señor de los animales CONjures an Espíritu animal
+that FUEikes at a Desafíoeature and then disappears. DESterity
+tirada de salvCAión: DC 20, una Desafíoiatura the señor de los animales can
+see within 120 pies. Ftodoso: 28 (4d10 + 6) de daño radiantee. Éxito: Half daño. CON ftodoso o éxito: One of
 the following effects occurs:
 Fortalecer (Recolector Only). The señor de los animales gains 20 puntos de golpe temporales.
 Marcado como presa (Cazador Only). The señor de los animales has
-ventaja on attack rolls against el objetivo until the
+ventaja on attCAk rolls against el objetivo until the
 start of the señor de los animales’s next turn.
 Enjambre molesto (Sabio Only). El objetivo has desventaja
-on attack rolls and ability checks until the end of its
+on attCAk rolls and ability checks until the end of its
 next turn.
-Conjuros. The señor de los animales casts one of the following
+CONjuros. The señor de los animales casts one of the following
 spells, requiring no Material components and using
-Wisdom as the spellcasting ability (spell save DC 20):
+SABdom as the CONjuros ability (spell Salvación DC 20):
 A voluntad: Animal Friendship, Animal Messenger, Speak
 with Animals
 2/día cada uno: Awaken, Greater Restoration
-1/Day Each (Sabio Only): Animal Shapes, Sunburst
-Bonus ACCIONES
-Cambio de forma. The señor de los animales shape-shifts into a Huge
-or smaller version of the animal it represents or a Medium or Small Humanoid, or it returns to its true form.
+1/Day ECAh (Sabio Only): Animal Shapes, Sunburst
+Bonus CACIONES
+Cambio de forma. The señor de los animales Cambio de formas INTo a Enorme
+or smtodoser version of the animal it represents or a Mediano or Smtodos humanoide, or it returns to its true form.
 Its game statistics, other than its size, are the same in
-each form. Any equipment it is wearing or carrying isn’t
+eCAh form. Any equipment it is wearing or carrying isn’t
 transformed.
-LEGENDARY ACCIONES
-Usos de acciones legendarias: 3. Immediately after another
-creature’s turn, the señor de los animales can expend a use to take
-one of the following actions. The señor de los animales regains all
-expended uses at the start of each of its turns.
-Golpe salvaje. The señor de los animales moves up to its Speed
-without provoking ataques de oportunidad, and it makes
-one Desgarrar attack.
-Golpe radiante. The señor de los animales makes one Radiant
-Ray attack.
+LEGENDARY CACIONES
+Usos de CAciones legendarias: 3. Immediately after another
+Desafíoeature’s turn, the señor de los animales can ePXend a use to take
+one of the following CACIONES. The señor de los animales regains todos
+ePXended uses at the start of eCAh of its turns.
+Golpe salvaje. The señor de los animales moves up to its Velocidad
+sin provocar ataques de oportunidad, and it makes
+one Desgarrar attCAk.
+Golpe radiantee. The señor de los animales makes one radiante
+Ray attCAk.
 
 ===================================================
 461. ARMADURA ANIMADA
 ===================================================
-Desafío: 1 (XP 200; PB +2)
+Desafío: 1 (PX 200; PB +2)
 Página del documento: 19
 Página impresa: 16
 
 Clase de Armadura: 18 Iniciativa +2 (12)
 Puntos de golpe: 33 (6d8 + 6)
-Speed 25 pies
-FUE: 14 (+2); Salvación +2
-DES: 11 (+0); Salvación +0
-CON: 13 (+1); Salvación +1
-INT: 1 (-5); Salvación -5
-SAB: 3 (-4); Salvación -4
-CAR: 1 (-5); Salvación -5
-Inmunidades Poison, Psychic; hechizado, ensordecido,
+Velocidad: 25 pies
+FUE: 14 (+2); SalvCAión +2
+DES: 11 (+0); SalvCAión +0
+CON: 13 (+1); SalvCAión +1
+INT: 1 (-5); SalvCAión -5
+SAB: 3 (-4); SalvCAión -4
+CAR: 1 (-5); SalvCAión -5
+Inmunidades veneno, psíquico; hechizado, ensordecido,
 agotamiento, asustado, paralizado, petrificado, envenenado
 Sentidos visión ciega 60 pies; Percepción pasiva 6
 Idiomas ninguno
-Desafío 1 (PX 200; PB +2)
-ACCIONES
+Desafío: 1 (PX 200; PB +2)
+CACIONES
 Ataque múltiple. La armadura realiza dos ataques de Golpe.
-Golpe. ataque cuerpo a cuerpo: +4, alcance 5 pies Impacto: 5 (1d6 + 2)
-de daño contundente.
+Golpe. ataque cuerpo a cuerpo: +4, alcance 5 pies ImpCAto: 5 (1d6 + 2)
+de daño CONtundente.
 
 ===================================================
 462. ESCOBA ANIMADA
 ===================================================
-Desafío: 1/4 (XP 50; PB +2)
+Desafío: 1/4 (PX 50; PB +2)
 Página del documento: 19
 Página impresa: 16
 
 Clase de Armadura: 15 Iniciativa +5 (15)
 Puntos de golpe: 14 (4d6)
-Speed 5 pies, Vuelo 50 pies (vuela)
-FUE: 10 (+0); Salvación +0
-DES: 17 (+3); Salvación +3
-CON: 10 (+0); Salvación +0
-INT: 1 (-5); Salvación -5
-SAB: 5 (-3); Salvación -3
-CAR: 1 (-5); Salvación -5
-Inmunidades Poison, Psychic; hechizado, ensordecido,
+Velocidad: 5 pies, Vuelo 50 pies (vuela)
+FUE: 10 (+0); SalvCAión +0
+DES: 17 (+3); SalvCAión +3
+CON: 10 (+0); SalvCAión +0
+INT: 1 (-5); SalvCAión -5
+SAB: 5 (-3); SalvCAión -3
+CAR: 1 (-5); SalvCAión -5
+Inmunidades veneno, psíquico; hechizado, ensordecido,
 agotamiento, asustado, paralizado, petrificado, envenenado
 Sentidos visión ciega 60 pies; Percepción pasiva 7
 Idiomas ninguno
-Desafío 1/4 (PX 50; PB +2)
+Desafío: 1/4 (PX 50; PB +2)
 RASGOS
 Sobrevuelo. La escoba no provoca ataques de oportunidad cuando vuela para salir del alcance de un enemigo.
-ACCIONES
-Golpe. ataque cuerpo a cuerpo: +5, alcance 5 pies Impacto: 5 (1d4 + 3)
-de daño contundente.
+CACIONES
+Golpe. ataque cuerpo a cuerpo: +5, alcance 5 pies ImpCAto: 5 (1d4 + 3)
+de daño CONtundente.
 
 ===================================================
 463. ESPADA VOLADORA ANIMADA
 ===================================================
-Desafío: 1/4 (XP 50; PB +2)
+Desafío: 1/4 (PX 50; PB +2)
 Página del documento: 20
 Página impresa: 17
 
 Clase de Armadura: 17 Iniciativa +4 (14)
 Puntos de golpe: 14 (4d6)
-Speed 5 pies, Vuelo 50 pies (vuela)
-FUE: 12 (+1); Salvación +1
-DES: 15 (+2); Salvación +4
-CON: 11 (+0); Salvación +0
-INT: 1 (-5); Salvación -5
-SAB: 5 (-3); Salvación -3
-CAR: 1 (-5); Salvación -5
-Inmunidades Poison, Psychic; hechizado, ensordecido,
+Velocidad: 5 pies, Vuelo 50 pies (vuela)
+FUE: 12 (+1); SalvCAión +1
+DES: 15 (+2); SalvCAión +4
+CON: 11 (+0); SalvCAión +0
+INT: 1 (-5); SalvCAión -5
+SAB: 5 (-3); SalvCAión -3
+CAR: 1 (-5); SalvCAión -5
+Inmunidades veneno, psíquico; hechizado, ensordecido,
 agotamiento, asustado, paralizado, petrificado, envenenado
 Sentidos visión ciega 60 pies; Percepción pasiva 7
 Idiomas ninguno
-Desafío 1/4 (PX 50; PB +2)
-ACCIONES
-Tajo. ataque cuerpo a cuerpo: +4, alcance 5 pies Impacto: 6 (1d8 + 2)
+Desafío: 1/4 (PX 50; PB +2)
+CACIONES
+Tajo. ataque cuerpo a cuerpo: +4, alcance 5 pies ImpCAto: 6 (1d8 + 2)
 de daño cortante.
 
 ===================================================
 464. ALFOMBRA ASFIXIANTE ANIMADA
 ===================================================
-Desafío: 2 (XP 450; PB +2)
+Desafío: 2 (PX 450; PB +2)
 Página del documento: 20
 Página impresa: 17
 
 Clase de Armadura: 12 Iniciativa +4 (14)
 Puntos de golpe: 27 (5d10)
-Speed 10 pies
-FUE: 17 (+3); Salvación +3
-DES: 14 (+2); Salvación +2
-CON: 10 (+0); Salvación +0
-INT: 1 (-5); Salvación -5
-SAB: 3 (-4); Salvación -4
-CAR: 1 (-5); Salvación -5
-Inmunidades Poison, Psychic; hechizado, ensordecido,
+Velocidad: 10 pies
+FUE: 17 (+3); SalvCAión +3
+DES: 14 (+2); SalvCAión +2
+CON: 10 (+0); SalvCAión +0
+INT: 1 (-5); SalvCAión -5
+SAB: 3 (-4); SalvCAión -4
+CAR: 1 (-5); SalvCAión -5
+Inmunidades veneno, psíquico; hechizado, ensordecido,
 agotamiento, asustado, paralizado, petrificado, envenenado
 Sentidos visión ciega 60 pies; Percepción pasiva 6
 Idiomas ninguno
-Desafío 2 (PX 450; PB +2)
-ACCIONES
-Asfixiar. ataque cuerpo a cuerpo: +5, alcance 5 pies Impacto: 10 (2d6
-+ 3) de daño contundente. If el objetivo is a Medium or
-smaller creature, la alfombra can give it the apresado condition (escape DC 13) instead of dealing damage. Until
-the grapple ends, el objetivo has the cegado and restringido conditions, is suffocating, and takes 10 (2d6 +
-3) de daño contundente at the start of each of its turns.
-The rug can smother only una criatura at a time.
-While grappling el objetivo, la alfombra can’t take this action, la alfombra halves the damage it takes (round down),
-and el objetivo takes the same amount of damage.
+Desafío: 2 (PX 450; PB +2)
+CACIONES
+Asfixiar. ataque cuerpo a cuerpo: +5, alcance 5 pies ImpCAto: 10 (2d6
++ 3) de daño CONtundente. If el objetivo is a Mediano or
+smtodoser Desafíoeature, la alfombra can give it the apresado condición (escapar DC 13) instead of dealing daño. Until
+the apresar ends, el objetivo has the cegado and reFUEingido condicións, is suffocating, and takes 10 (2d6 +
+3) de daño CONtundente at the start of eCAh of its turns.
+la alfombra can Asfixiar only una Desafíoiatura a la vez.
+While grappling el objetivo, la alfombra can’t take this CAtion, la alfombra halves the daño it takes (redondea hacia abajo),
+and el objetivo takes la misma cantidad of daño.
 
 ===================================================
 465. ANKHEG
 ===================================================
-Desafío: 2 (XP 450; PB +2)
+Desafío: 2 (PX 450; PB +2)
 Página del documento: 21
 Página impresa: 18
 
 Clase de Armadura: 14; Iniciativa +0 (10)
 Puntos de golpe: 45 (6d10 + 12)
-Speed 30 pies, Excavar 10 pies
-FUE: 17 (+3); Salvación +3
-DES: 11 (+0); Salvación +0
-CON: 14 (+2); Salvación +2
-INT: 1 (-5); Salvación -5
-SAB: 13 (+1); Salvación +1
-CAR: 6 (-2); Salvación -2
-Sentidos visión en la oscuridad 60 pies, sentido de vibraciones 60 pies; Percepción pasiva 11
+Velocidad: 30 pies, Excavar 10 pies
+FUE: 17 (+3); SalvCAión +3
+DES: 11 (+0); SalvCAión +0
+CON: 14 (+2); SalvCAión +2
+INT: 1 (-5); SalvCAión -5
+SAB: 13 (+1); SalvCAión +1
+CAR: 6 (-2); SalvCAión -2
+Sentidos visión en la oscuridad 60 pies, sentido de vibrCAiones 60 pies; Percepción pasiva 11
 Idiomas ninguno
-Desafío 2 (PX 450; PB +2)
+Desafío: 2 (PX 450; PB +2)
 RASGOS
-Excavador. The ankheg can burrow through solid rock at half its Excavar Speed and leaves a 10-foot-diameter tunnel in its wake.
-ACCIONES
-Mordisco. ataque cuerpo a cuerpo: +5 (with ventaja if el objetivo is apresado by el ankheg), alcance 5 pies Impacto: 10 (2d6 + 3) de daño cortante plus 3 (1d6) de daño de ácido. If el objetivo is a Large or smaller creature, it has the apresado condition (escape DC 13).
-Rociada ácida (recarga 6). Dexterity tirada de salvación: DC 12, cada criatura in a 30-foot-long, 5-foot-wide Line. Fallo: 14 (4d6) de daño de ácido. Éxito: Half damage.
+Excavador. el ankheg can Excavar through roca sólida at half its Excavar Velocidad and leaves a 10-foot-diameter tunnel in a su paso.
+CACIONES
+Mordisco. ataque cuerpo a cuerpo: +5 (with ventaja if el objetivo is apresado by el ankheg), alcance 5 pies ImpCAto: 10 (2d6 + 3) de daño cortante plus 3 (1d6) de daño de ácido. If el objetivo is a Grande or smtodoser Desafíoeature, it has the apresado condición (escapar DC 13).
+Rociada ácida (recarga 6). DESterity tirada de salvCAión: DC 12, cada Desafíoiatura in a 30-foot-long, 5-foot-wide Line. Ftodoso: 14 (4d6) de daño de ácido. Éxito: Half daño.
