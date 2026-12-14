@@ -2,7 +2,7 @@ COMPENDIO DE MONSTRUOS — TRADUCCIÓN AL ESPAÑOL
 Repositorio: heunithen/Compendio-de-reglas-
 Fuente principal de contraste: AideDD, Monstruos D&D 5.5 (2024).
 Criterio: se conservan los valores, dados, CD, bonificadores y reglas del registro original. Este archivo no modifica los datos originales.
-Avance: 483 de 503 monstruos incorporados (96,0 %).
+Avance: 489 de 503 monstruos incorporados (97,2 %).
 
 ===================================================
 1. AARAKOCRA AEROMANTE
@@ -17968,3 +17968,231 @@ Polvo feérico. Ataque cuerpo a cuerpo o a distancia: +4 al ataque, alcance 5 pi
 Lanzamiento de conjuros. La pixie lanza uno de los siguientes conjuros, sin necesidad de componentes materiales y usando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 12):
 A voluntad: Luces danzantes, Druídismo, Invisibilidad (solo sobre sí misma).
 1/día cada uno: Detectar pensamientos, Volar, Dormir.
+
+===================================================
+484. HUARGO TERRIBLE
+===================================================
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 338
+Página impresa: 335
+
+ESTADÍSTICAS
+Clase de Armadura: 16
+Iniciativa: +2 (12)
+Puntos de golpe: 147 (14d12 + 56)
+Velocidad: 50 pies.
+
+FUE: 22 (+6); salvación +6
+DES: 14 (+2); salvación +6
+CON: 18 (+4); salvación +4
+INT: 7 (-2); salvación -2
+SAB: 16 (+3); salvación +7
+CAR: 8 (-1); salvación -1
+
+Habilidades: Percepción +11
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 21
+Idiomas: goblin, silvano, huargo
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+
+RASGOS
+Resistencia mágica. El huargo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El huargo realiza tres ataques de Mordisco.
+
+Mordisco. Ataque cuerpo a cuerpo: +10 al ataque; alcance 5 pies. Impacto: 15 (2d8 + 6) de daño perforante más 7 (2d6) de daño de veneno, y el objetivo queda envenenado hasta el comienzo del siguiente turno del huargo. Mientras esté envenenado, el objetivo no puede recuperar puntos de golpe.
+
+Aullido pavoroso (recarga 5–6). Tirada de salvación de Sabiduría: CD 16, cada criatura que no sea un huargo a 30 pies o menos. Fallo: 36 (8d8) de daño psíquico y el objetivo queda asustado hasta el comienzo del siguiente turno del huargo. Éxito: solo recibe la mitad del daño.
+
+ACCIONES ADICIONALES
+Paso distorsionador. El huargo se teletransporta, junto con una criatura voluntaria de su elección que esté a 5 pies o menos de él, hasta 30 pies a un espacio desocupado que pueda ver.
+
+===================================================
+485. FANTASMA
+===================================================
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 134
+Página impresa: 131
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 45 (10d8)
+Velocidad: 5 pies, vuelo 40 pies (levitar).
+
+FUE: 7 (-2); salvación -2
+DES: 13 (+1); salvación +1
+CON: 10 (+0); salvación +0
+INT: 10 (+0); salvación +0
+SAB: 12 (+1); salvación +1
+CAR: 17 (+3); salvación +3
+
+Resistencias: ácido, contundente, frío, fuego, relámpago, perforante, cortante, trueno
+Inmunidades: necrótico, veneno; hechizado, agotamiento, asustado, agarrado, paralizado, petrificado, envenenado, tumbado, apresado
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 11
+Idiomas: común y otro idioma
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+RASGOS
+Vista etérea. El fantasma puede ver hasta 60 pies en el Plano Etéreo cuando se encuentra en el Plano Material.
+
+Movimiento incorpóreo. El fantasma puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Si termina su turno dentro de un objeto, recibe 5 (1d10) de daño de fuerza.
+
+ACCIONES
+Ataque múltiple. El fantasma realiza dos ataques de Toque marchitante.
+
+Toque marchitante. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 19 (3d10 + 3) de daño necrótico.
+
+Etereidad. El fantasma lanza el conjuro etereidad, sin necesitar componentes y utilizando Carisma como característica para lanzar conjuros. El fantasma es visible en el Plano Material mientras está en la Frontera Etérea, y viceversa, pero no puede afectar ni ser afectado por nada del otro plano.
+
+Apariencia horripilante. Tirada de salvación de Sabiduría: CD 13, cada criatura en un cono de 60 pies que pueda ver al fantasma y que no sea un muerto viviente. Fallo: 10 (2d6 + 3) de daño psíquico y el objetivo queda asustado hasta el comienzo del siguiente turno del fantasma. Éxito: el objetivo es inmune a la Apariencia horripilante de este fantasma durante 24 horas.
+
+Posesión (recarga 6). Tirada de salvación de Carisma: CD 13, un humanoide que el fantasma pueda ver a 5 pies o menos. Fallo: el objetivo queda poseído por el fantasma; este desaparece, y el objetivo queda incapacitado y pierde el control de su cuerpo. El fantasma controla ahora el cuerpo, pero el objetivo conserva la consciencia. El fantasma no puede ser objetivo de ataques, conjuros ni otros efectos, excepto aquellos que tengan como objetivo específicamente a muertos vivientes. Las estadísticas de juego del fantasma no cambian, salvo que utiliza la velocidad del objetivo poseído y los modificadores de Fuerza, Destreza y Constitución de este.
+
+La posesión dura hasta que el cuerpo quede reducido a 0 puntos de golpe o hasta que el fantasma salga de él como acción adicional. Cuando termina la posesión, el fantasma aparece en un espacio desocupado a 5 pies o menos del objetivo, y este es inmune a la Posesión de este fantasma durante 24 horas. Éxito: el objetivo es inmune a la Posesión de este fantasma durante 24 horas.
+
+===================================================
+486. GITHZERAI PSIÓNICO
+===================================================
+Desafío: 12 (8.400 PX; bonificador de competencia +4)
+Página del documento: 140
+Página impresa: 137
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +8 (18)
+Puntos de golpe: 169 (26d8 + 52)
+Velocidad: 40 pies, vuelo 40 pies (levitar).
+
+FUE: 12 (+1); salvación +5
+DES: 18 (+4); salvación +8
+CON: 15 (+2); salvación +2
+INT: 19 (+4); salvación +8
+SAB: 18 (+4); salvación +8
+CAR: 14 (+2); salvación +2
+
+Habilidades: Arcanos +8, Perspicacia +8, Percepción +8
+Sentidos: Percepción pasiva 18
+Idiomas: común, gith
+Desafío: 12 (8.400 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El githzerai realiza tres ataques de Distorsión psíquica.
+
+Distorsión psíquica. Ataque cuerpo a cuerpo o a distancia: +8 al ataque; alcance 5 pies o alcance a distancia 120 pies. Impacto: 26 (4d10 + 4) de daño psíquico, y el objetivo queda, a elección del githzerai, (A) hechizado hasta el comienzo del siguiente turno del githzerai o (B) tumbado, siempre que sea una criatura Grande o más pequeña.
+
+Lanzamiento de conjuros. El githzerai lanza uno de los siguientes conjuros, sin necesitar componentes y utilizando Inteligencia como característica para lanzar conjuros (CD de salvación de conjuros 16):
+A voluntad: mano de mago (la mano es invisible).
+1/día cada uno: cambio de plano, ver invisibilidad.
+
+REACCIONES
+Defensa psiónica. El githzerai lanza caída de pluma o escudo en respuesta al desencadenante del conjuro, sin necesitar componentes y utilizando la misma característica para lanzar conjuros que en Lanzamiento de conjuros.
+
+===================================================
+487. GUERRERO KOBOLD
+===================================================
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+Página del documento: 188
+Página impresa: 185
+
+ESTADÍSTICAS
+Clase de Armadura: 14
+Iniciativa: +2 (12)
+Puntos de golpe: 7 (3d6 - 3)
+Velocidad: 30 pies.
+
+FUE: 7 (-2); salvación -2
+DES: 15 (+2); salvación +2
+CON: 9 (-1); salvación -1
+INT: 8 (-1); salvación -1
+SAB: 7 (-2); salvación -2
+CAR: 8 (-1); salvación -1
+
+Equipo: 3 dagas
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 8
+Idiomas: común, dracónico
+Desafío: 1/8 (25 PX; bonificador de competencia +2)
+
+RASGOS
+Tácticas de grupo. El kobold tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del kobold está a 5 pies o menos de la criatura y ese aliado no está incapacitado.
+
+Sensibilidad a la luz solar. Mientras está bajo la luz del sol, el kobold tiene desventaja en las pruebas de característica y las tiradas de ataque.
+
+ACCIONES
+Daga. Ataque cuerpo a cuerpo o a distancia: +4 al ataque; alcance 5 pies o alcance a distancia 20/60 pies. Impacto: 4 (1d4 + 2) de daño perforante.
+
+===================================================
+488. LEYENDA DEL ESPECTÁCULO
+===================================================
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+Página del documento: 240
+Página impresa: 237
+
+ESTADÍSTICAS
+Clase de Armadura: 20
+Iniciativa: +9 (19)
+Puntos de golpe: 162 (25d8 + 50)
+Velocidad: 30 pies.
+
+FUE: 12 (+1); salvación +1
+DES: 20 (+5); salvación +9
+CON: 14 (+2); salvación +2
+INT: 15 (+2); salvación +6
+SAB: 16 (+3); salvación +7
+CAR: 20 (+5); salvación +9
+
+Habilidades: Acrobacias +13, Atletismo +5, Percepción +7, Interpretación +13, Sigilo +9
+Sentidos: Percepción pasiva 17
+Idiomas: común y otros dos idiomas
+Desafío: 10 (5.900 PX; bonificador de competencia +4)
+
+ACCIONES
+Ataque múltiple. El artista realiza tres ataques de Bastón enjoyado.
+
+Bastón enjoyado. Ataque cuerpo a cuerpo: +9 al ataque; alcance 5 pies. Impacto: 10 (2d4 + 5) de daño contundente más 10 (3d6) de daño psíquico.
+
+Canción majestuosa. Tirada de salvación de Sabiduría: CD 17, cada criatura en una esfera de 20 pies de radio centrada en un punto a 120 pies o menos. Fallo: 22 (4d8 + 4) de daño psíquico, y el objetivo queda hechizado o asustado (a elección del artista) hasta el final del siguiente turno del artista. Éxito: solo recibe la mitad del daño.
+
+Lanzamiento de conjuros. El artista lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 17):
+A voluntad: mano de mago, ilusión menor, prestidigitación.
+1/día cada uno: imagen mayor, imagen proyectada.
+
+REACCIONES
+Amuleto protector. Desencadenante: una criatura impacta al artista con una tirada de ataque. Respuesta — Tirada de salvación de Sabiduría: CD 17, la criatura desencadenante. Fallo: la tirada de ataque falla contra el artista y el objetivo queda hechizado hasta el final del siguiente turno del artista.
+
+===================================================
+489. MAESTRO DEL ESPECTÁCULO
+===================================================
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+Página del documento: 240
+Página impresa: 237
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +7 (17)
+Puntos de golpe: 110 (17d8 + 34)
+Velocidad: 30 pies.
+
+FUE: 12 (+1); salvación +1
+DES: 18 (+4); salvación +7
+CON: 14 (+2); salvación +2
+INT: 13 (+1); salvación +1
+SAB: 14 (+2); salvación +2
+CAR: 19 (+4); salvación +7
+
+Habilidades: Acrobacias +10, Atletismo +4, Percepción +5, Interpretación +10, Sigilo +7
+Equipo: estoque
+Sentidos: Percepción pasiva 15
+Idiomas: común y otro idioma
+Desafío: 6 (2.300 PX; bonificador de competencia +3)
+
+ACCIONES
+Ataque múltiple. El artista realiza tres ataques de Estoque.
+
+Estoque. Ataque cuerpo a cuerpo: +7 al ataque; alcance 5 pies. Impacto: 8 (1d8 + 4) de daño perforante más 7 (2d6) de daño psíquico.
+
+Canción embelesadora. Tirada de salvación de Sabiduría: CD 15, cada criatura en una esfera de 20 pies de radio centrada en un punto a 120 pies o menos. Fallo: 20 (3d10 + 4) de daño psíquico, y el objetivo queda hechizado hasta el final del siguiente turno del artista. Éxito: solo recibe la mitad del daño.
+
+Lanzamiento de conjuros. El artista lanza uno de los siguientes conjuros, sin necesitar componentes materiales y utilizando Carisma como característica para lanzar conjuros (CD de salvación de conjuros 15):
+A voluntad: ilusión menor, prestidigitación.
+1/día: risa espantosa de Tasha (versión de nivel 3).
