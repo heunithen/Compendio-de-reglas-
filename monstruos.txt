@@ -9387,3 +9387,320 @@ Fortaleza de los no muertos. Si el daño reduce al zombi a 0 puntos de golpe, re
 
 ACCIONES
 Golpetazo. Ataque cuerpo a cuerpo: +3 al ataque; alcance 5 pies. Impacto: 5 (1d8 + 1) de daño contundente.
+
+============================================================
+253. DIABLO BARBADO
+============================================================
+Grupo: Infernal (diablo)
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+Página del documento: 33
+Página impresa: 30
+
+ESTADÍSTICAS
+Clase de Armadura: 15
+Iniciativa: +3 (13)
+Puntos de golpe: 110 (13d8 + 52)
+Velocidad: 30 pies, trepar 30 pies.
+
+FUE: 16 (+3); salvación +6
+DES: 17 (+3); salvación +3
+CON: 18 (+4); salvación +7
+INT: 12 (+1); salvación +1
+SAB: 14 (+2); salvación +5
+CAR: 14 (+2); salvación +5
+
+Habilidades: Engaño +5, Perspicacia +5, Percepción +8
+Resistencias: frío
+Inmunidades: fuego, veneno; envenenado
+Sentidos: visión en la oscuridad 120 pies (no obstaculizada por oscuridad mágica); Percepción pasiva 18
+Idiomas: infernal; telepatía 120 pies
+Desafío: 5 (1.800 PX; bonificador de competencia +3)
+
+RASGOS
+Piel espinosa. Al comienzo de cada uno de sus turnos, el diablo inflige 5 (1d10) de daño perforante a cualquier criatura a la que esté agarrando o que lo esté agarrando.
+
+Restauración diabólica. Si el diablo muere fuera de los Nueve Infiernos, su cuerpo desaparece en un humo sulfuroso y obtiene instantáneamente un cuerpo nuevo, reviviendo con todos sus puntos de golpe en algún lugar de los Nueve Infiernos.
+
+Resistencia mágica. El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El diablo realiza un ataque de Garras y uno de Cola, o realiza dos ataques de Lanzar llama.
+
+Garras. Ataque cuerpo a cuerpo: +6 al ataque; alcance 5 pies. Impacto: 10 (2d6 + 3) de daño perforante. Si el objetivo es una criatura Grande o más pequeña, queda agarrada (CD 13 para escapar) por ambas garras.
+
+Cola. Ataque cuerpo a cuerpo: +6 al ataque; alcance 10 pies. Impacto: 14 (2d10 + 3) de daño cortante.
+
+Lanzar llama. Ataque a distancia: +5 al ataque; alcance 150 pies. Impacto: 17 (5d6) de daño de fuego. Si el objetivo es un objeto inflamable que no esté siendo vestido ni transportado, comienza a arder.
+
+============================================================
+254. MURCIÉLAGO
+============================================================
+Grupo: Bestia
+Desafío: 0 (10 PX; bonificador de competencia +2)
+Página del documento: 352
+Página impresa: 349
+
+ESTADÍSTICAS
+Clase de Armadura: 12
+Iniciativa: +2 (12)
+Puntos de golpe: 1 (1d4 - 1)
+Velocidad: 5 pies, volar 30 pies.
+
+FUE: 2 (-4); salvación -4
+DES: 15 (+2); salvación +2
+CON: 8 (-1); salvación -1
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 4 (-3); salvación -3
+
+Sentidos: visión ciega 60 pies; Percepción pasiva 11
+Idiomas: ninguno
+Desafío: 0 (10 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 1 de daño perforante.
+
+============================================================
+255. DIABLO BARBUDO
+============================================================
+Grupo: Infernal (diablo)
+Desafío: 3 (700 PX; bonificador de competencia +2)
+Página del documento: 36
+Página impresa: 33
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +2 (12)
+Puntos de golpe: 58 (9d8 + 18)
+Velocidad: 30 pies.
+
+FUE: 16 (+3); salvación +5
+DES: 15 (+2); salvación +2
+CON: 15 (+2); salvación +4
+INT: 9 (-1); salvación -1
+SAB: 11 (+0); salvación +0
+CAR: 14 (+2); salvación +4
+
+Resistencias: frío
+Inmunidades: fuego, veneno; asustado, envenenado
+Sentidos: visión en la oscuridad 120 pies (no obstaculizada por oscuridad mágica); Percepción pasiva 10
+Idiomas: infernal; telepatía 120 pies
+Desafío: 3 (700 PX; bonificador de competencia +2)
+
+RASGOS
+Resistencia mágica. El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+ACCIONES
+Ataque múltiple. El diablo realiza un ataque de Barba y uno de Guja infernal.
+
+Barba. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 7 (1d8 + 3) de daño perforante, y el objetivo queda envenenado hasta el comienzo del siguiente turno del diablo. Mientras dure este envenenamiento, el objetivo no puede recuperar puntos de golpe.
+
+Guja infernal. Ataque cuerpo a cuerpo: +5 al ataque; alcance 10 pies. Impacto: 8 (1d10 + 3) de daño cortante. Si el objetivo es una criatura y todavía no tiene una herida infernal, queda sometido al siguiente efecto. Salvación de Constitución: CD 12. Fallo: el objetivo recibe una herida infernal. Mientras esté herido, pierde 5 (1d10) puntos de golpe al comienzo de cada uno de sus turnos. La herida se cierra después de 1 minuto, cuando un conjuro restaura puntos de golpe al objetivo o cuando el objetivo u otra criatura a 5 pies o menos utiliza una acción para detener la hemorragia y supera una prueba de Sabiduría (Medicina) CD 12.
+
+============================================================
+256. CONTEMPLADOR
+============================================================
+Grupo: Aberración
+Desafío: 13 (10.000 PX, o 11.500 en su guarida; bonificador de competencia +5)
+Página del documento: 39
+Página impresa: 36
+
+ESTADÍSTICAS
+Clase de Armadura: 18
+Iniciativa: +12 (22)
+Puntos de golpe: 190 (20d10 + 80)
+Velocidad: 5 pies, volar 40 pies (flotar).
+
+FUE: 16 (+3); salvación +3
+DES: 14 (+2); salvación +2
+CON: 18 (+4); salvación +9
+INT: 17 (+3); salvación +3
+SAB: 15 (+2); salvación +7
+CAR: 17 (+3); salvación +3
+
+Habilidades: Percepción +12
+Inmunidades: derribado
+Sentidos: visión en la oscuridad 120 pies; Percepción pasiva 22
+Idiomas: habla de las profundidades, infracomún
+Desafío: 13 (10.000 PX, o 11.500 en su guarida; bonificador de competencia +5)
+
+RASGOS
+Resistencia legendaria (3/día, o 4/día en su guarida). Si el contemplador falla una tirada de salvación, puede elegir tener éxito en su lugar.
+
+ACCIONES
+Ataque múltiple. El contemplador utiliza sus Rayos oculares tres veces.
+
+Mordisco. Ataque cuerpo a cuerpo: +8 al ataque; alcance 5 pies. Impacto: 13 (3d6 + 3) de daño perforante.
+
+Rayos oculares. El contemplador dispara al azar uno de los siguientes rayos mágicos contra un objetivo que pueda ver a 120 pies o menos de él ( tira 1d10; repite la tirada si el contemplador ya ha utilizado ese rayo durante este turno):
+
+1: Rayo de encanto. Salvación de Sabiduría: CD 16. Fallo: 13 (3d8) de daño psíquico y el objetivo queda hechizado durante 1 hora o hasta que reciba daño. Éxito: solo recibe la mitad del daño.
+
+2: Rayo paralizante. Salvación de Constitución: CD 16. Fallo: el objetivo queda paralizado y repite la salvación al final de cada uno de sus turnos; el efecto termina si tiene éxito. Después de 1 minuto, tiene éxito automáticamente.
+
+3: Rayo de miedo. Salvación de Sabiduría: CD 16. Fallo: 14 (4d6) de daño psíquico y el objetivo queda asustado hasta el final de su siguiente turno. Éxito: solo recibe la mitad del daño.
+
+4: Rayo ralentizador. Salvación de Constitución: CD 16. Fallo: 18 (4d8) de daño necrótico. Hasta el final del siguiente turno del objetivo, su velocidad se reduce a la mitad, no puede realizar reacciones y, durante su turno, solo puede realizar una acción o una acción adicional, no ambas. Éxito: solo recibe la mitad del daño.
+
+5: Rayo de debilitamiento. Salvación de Constitución: CD 16. Fallo: 13 (3d8) de daño de veneno y el objetivo queda envenenado hasta el final de su siguiente turno. Mientras esté envenenado, no puede recuperar puntos de golpe. Éxito: solo recibe la mitad del daño.
+
+6: Rayo telequinético. Salvación de Fuerza: CD 16 (el objetivo tiene éxito automáticamente si es Gargantuesco). Fallo: el contemplador mueve al objetivo hasta 30 pies en cualquier dirección. El objetivo queda apresado hasta el comienzo del siguiente turno del contemplador o hasta que este quede incapacitado. El contemplador también puede ejercer un control preciso sobre objetos con este rayo, por ejemplo, manipular una herramienta o abrir una puerta o recipiente.
+
+7: Rayo de sueño. Salvación de Sabiduría: CD 16 (el objetivo tiene éxito automáticamente si es un autómata o un muerto viviente). Fallo: el objetivo queda inconsciente durante 1 minuto. El efecto termina si el objetivo recibe daño o si una criatura a 5 pies o menos utiliza una acción para despertarlo.
+
+8: Rayo de petrificación. Salvación de Constitución: CD 16. Primer fallo: el objetivo queda apresado y repite la salvación al final de su siguiente turno si todavía está apresado; el efecto termina si tiene éxito. Segundo fallo: el objetivo queda petrificado en lugar de apresado.
+
+9: Rayo desintegrador. Salvación de Destreza: CD 16. Fallo: 36 (8d8) de daño de fuerza. Si el objetivo es un objeto no mágico o una creación de fuerza mágica, un Cubo de 10 pies de este se desintegra y queda reducido a polvo. Éxito: la mitad del daño. Fallo o éxito: si el objetivo es una criatura y este daño la reduce a 0 puntos de golpe, se desintegra y queda reducida a polvo.
+
+10: Rayo mortal. Salvación de Destreza: CD 16. Fallo: 55 (10d10) de daño necrótico. Éxito: la mitad del daño. Fallo o éxito: el objetivo muere si el rayo lo reduce a 0 puntos de golpe.
+
+ACCIONES ADICIONALES
+Cono antimagia. El ojo central del contemplador emite una onda antimagia en un Cono de 150 pies. Hasta el comienzo del siguiente turno del contemplador, esa área funciona como el conjuro Campo antimagia y también afecta a los propios Rayos oculares del contemplador.
+
+ACCIONES LEGENDARIAS
+Usos de acciones legendarias: 3 (4 en su guarida). Inmediatamente después del turno de otra criatura, el contemplador puede gastar un uso para realizar una de las siguientes acciones. Recupera todos los usos gastados al comienzo de cada uno de sus turnos.
+
+Mordisco. El contemplador realiza dos ataques de Mordisco.
+
+Mirada. El contemplador utiliza Rayos oculares.
+
+============================================================
+257. OSO NEGRO
+============================================================
+Grupo: Bestia
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+Página del documento: 352
+Página impresa: 349
+
+ESTADÍSTICAS
+Clase de Armadura: 11
+Iniciativa: +1 (11)
+Puntos de golpe: 19 (3d8 + 6)
+Velocidad: 30 pies, trepar 30 pies, nadar 30 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 12 (+1); salvación +1
+CON: 14 (+2); salvación +2
+INT: 2 (-4); salvación -4
+SAB: 12 (+1); salvación +1
+CAR: 7 (-2); salvación -2
+
+Habilidades: Percepción +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: ninguno
+Desafío: 1/2 (100 PX; bonificador de competencia +2)
+
+ACCIONES
+Ataque múltiple. El oso realiza dos ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño cortante.
+
+============================================================
+258. DRAGÓN NEGRO CRÍA
+============================================================
+Grupo: Dragón
+Desafío: 2 (450 PX; bonificador de competencia +2)
+Página del documento: 41
+Página impresa: 38
+
+ESTADÍSTICAS
+Clase de Armadura: 17
+Iniciativa: +4 (14)
+Puntos de golpe: 33 (6d8 + 6)
+Velocidad: 30 pies, volar 60 pies, nadar 30 pies.
+
+FUE: 15 (+2); salvación +2
+DES: 14 (+2); salvación +4
+CON: 13 (+1); salvación +1
+INT: 10 (+0); salvación +0
+SAB: 11 (+0); salvación +2
+CAR: 13 (+1); salvación +1
+
+Habilidades: Percepción +4, Sigilo +4
+Inmunidades: ácido
+Sentidos: visión ciega 10 pies, visión en la oscuridad 60 pies; Percepción pasiva 14
+Idiomas: dracónico
+Desafío: 2 (450 PX; bonificador de competencia +2)
+
+RASGOS
+Anfibio. El dragón puede respirar aire y agua.
+
+ACCIONES
+Ataque múltiple. El dragón realiza dos ataques de Desgarrar.
+
+Desgarrar. Ataque cuerpo a cuerpo: +4 al ataque; alcance 5 pies. Impacto: 5 (1d6 + 2) de daño cortante más 2 (1d4) de daño de ácido.
+
+Aliento ácido (recarga 5-6). Salvación de Destreza: CD 11, cada criatura en una Línea de 15 pies de largo y 5 pies de ancho. Fallo: 22 (5d8) de daño de ácido. Éxito: la mitad del daño.
+
+============================================================
+259. CIENO NEGRO
+============================================================
+Grupo: Cieno
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+Página del documento: 45
+Página impresa: 42
+
+ESTADÍSTICAS
+Clase de Armadura: 7
+Iniciativa: -3 (7)
+Puntos de golpe: 68 (8d10 + 24)
+Velocidad: 20 pies, trepar 20 pies.
+
+FUE: 16 (+3); salvación +3
+DES: 5 (-3); salvación -3
+CON: 16 (+3); salvación +3
+INT: 1 (-5); salvación -5
+SAB: 6 (-2); salvación -2
+CAR: 1 (-5); salvación -5
+
+Inmunidades: ácido, frío, relámpago, cortante; hechizado, ensordecido, agotamiento, asustado, agarrado, derribado, apresado
+Sentidos: visión ciega 60 pies; Percepción pasiva 8
+Idiomas: ninguno
+Desafío: 4 (1.100 PX; bonificador de competencia +2)
+
+RASGOS
+Amorfo. El cieno puede moverse por un espacio de apenas 1 pulgada de ancho sin gastar movimiento adicional.
+
+Forma corrosiva. Una criatura que impacte al cieno con una tirada de ataque cuerpo a cuerpo recibe 4 (1d8) de daño de ácido. La munición no mágica se destruye inmediatamente después de impactar al cieno e infligirle daño. Cualquier arma no mágica recibe una penalización acumulativa de -1 a las tiradas de ataque inmediatamente después de infligir daño al cieno y entrar en contacto con él. El arma se destruye si la penalización alcanza -5. La penalización puede eliminarse lanzando el conjuro Remendar sobre el arma.
+
+En 1 minuto, el cieno puede corroer 2 pies de madera o metal no mágico.
+
+Trepar como araña. El cieno puede trepar por superficies difíciles, incluso por techos, sin necesidad de realizar una prueba de característica.
+
+ACCIONES
+Seudópodo disolvente. Ataque cuerpo a cuerpo: +5 al ataque; alcance 10 pies. Impacto: 17 (4d6 + 3) de daño de ácido. La armadura no mágica que vista el objetivo recibe una penalización de -1 a la CA que proporciona. La armadura se destruye si la penalización reduce su CA a 10. La penalización puede eliminarse lanzando el conjuro Remendar sobre la armadura.
+
+REACCIONES
+Dividirse. Desencadenante: mientras el cieno sea Grande o Mediano, tenga 10 o más puntos de golpe y quede maltrecho, o reciba daño de relámpago o cortante. Respuesta: el cieno se divide en dos cienos negros nuevos. Cada cieno nuevo es una categoría de tamaño menor que el original y actúa en la misma iniciativa. Los puntos de golpe del cieno original se dividen equitativamente entre los cienos nuevos (redondeando hacia abajo).
+
+============================================================
+260. PERRO INTERMITENTE
+============================================================
+Grupo: Feérico
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+Página del documento: 49
+Página impresa: 46
+
+ESTADÍSTICAS
+Clase de Armadura: 13
+Iniciativa: +3 (13)
+Puntos de golpe: 22 (4d8 + 4)
+Velocidad: 40 pies.
+
+FUE: 12 (+1); salvación +1
+DES: 17 (+3); salvación +3
+CON: 12 (+1); salvación +1
+INT: 10 (+0); salvación +0
+SAB: 13 (+1); salvación +1
+CAR: 11 (+0); salvación +0
+
+Habilidades: Percepción +5, Sigilo +5
+Sentidos: visión en la oscuridad 60 pies; Percepción pasiva 15
+Idiomas: perro intermitente; comprende élfico y silvano, pero no puede hablarlos
+Desafío: 1/4 (50 PX; bonificador de competencia +2)
+
+ACCIONES
+Mordisco. Ataque cuerpo a cuerpo: +5 al ataque; alcance 5 pies. Impacto: 5 (1d4 + 3) de daño perforante.
+
+ACCIONES ADICIONALES
+Teletransporte (recarga 4-6). El perro se teletransporta hasta 40 pies a un espacio desocupado que pueda ver.
