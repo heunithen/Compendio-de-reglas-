@@ -2148,3 +2148,48 @@ Nota de alcance: la comparación detecta coincidencias y problemas estructurales
 [CORRECCIÓN DE ALCANCE — BLOQUE 1]
 - En el encabezado «AUDITORÍA SEMÁNTICA — REGLAS GENERALES Y DE COMBATE» se indicó por error que se revisaron 18 fichas.
 - El recuento correcto es 22 fichas: 11 de «Reglas generales» y 11 de «Reglas de combate». Los hallazgos R1–R7 no cambian.
+
+
+
+============================================================
+AUDITORÍA SEMÁNTICA — GLOSARIO GENERAL (BLOQUE 2: C–H)
+14-12-2026
+============================================================
+
+Alcance
+-------
+- Revisión de las entradas del glosario «General» desde «Competencia» y de las entradas comprendidas entre D y H.
+- Se comprobaron inicios y finales de descripciones, encabezados residuales, marcadores de extracción y estructura de tablas.
+- Se contrastó la definición de competencia con D&D Beyond Basic Rules 2024, «Playing the Game», apartado «Proficiency».
+- No se modificó data/rules.json.
+
+HALLAZGOS CONFIRMADOS
+---------------------
+
+[G1 — INICIO DE TEXTO TRUNCADO Y EXTRACCIÓN DEFECTUOSA]
+- Registro 236: «COMPETENCIA» (categoría General).
+- La descripción comienza con «y los monstruos se les dan bien diversas cosas», por lo que falta el comienzo de la primera oración. La sección equivalente de las reglas 2024 comienza explicando que los personajes y monstruos tienen distintas aptitudes y que el bonificador por competencia refleja el efecto del entrenamiento.
+- La ficha también contiene marcadores editoriales de extracción: «CAPÍTULO 1», «FIN PÁGINA PDF», «INICIO PÁGINA PDF», «PÁGINA IMPRESA», «FIN DE TABLA» e «INICIO/FIN RECUADRO».
+- Incluye tablas de bonificador por competencia y habilidades, además de un recuadro sobre habilidades con características diferentes. Esos contenidos son reglas útiles y no deben eliminarse; deben conservarse en una estructura legible al limpiar los marcadores.
+- Acción recomendada: recuperar el inicio completo desde el Manual del Jugador 2024 en español y reconstruir las tablas/recuadro antes de retirar las marcas de extracción.
+- Referencia de contraste: D&D Beyond Basic Rules 2024, «Playing the Game», sección «Proficiency»: https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game
+
+[G2 — ENCABEZADO RESIDUAL AL FINAL DE LA FICHA]
+- Registro 614: «PUNTOS DE GOLPE TEMPORALES» (categoría General).
+- Después de la definición completa aparece una línea aislada: «PUNTUACIÓN DE CARACTERÍSTICA».
+- Esa línea corresponde al encabezado de la ficha siguiente, «PUNTUACIÓN DE CARACTERÍSTICA Y MODIFICADOR» (registro 615), y no forma parte de la definición de puntos de golpe temporales.
+- Acción recomendada: retirar únicamente el encabezado residual de la descripción 614, manteniendo intacta la ficha 615.
+
+REVISIÓN SIN HALLAZGOS ADICIONALES
+----------------------------------
+- Se revisaron 14 entradas del tramo D–H: «Dados de puntos de golpe», «Daño», «Descanso corto», «Descanso largo», «Desventaja», «Efecto mágico», «Efectos simultáneos», «Enemigo», «Entrenamiento con armaduras», «Espacio ocupado», «Espacio sin ocupar», «Estable», «Estado» y «Habilidad».
+- En esta pasada no se confirmó otro inicio truncado, encabezado ajeno ni residuo de extracción en esas entradas.
+- La revisión estructural no equivale a una certificación línea por línea de todas las reglas.
+
+RESULTADO DEL BLOQUE
+--------------------
+- 1 descripción con inicio truncado y contenido estructural de tablas/recuadro que requiere reconstrucción.
+- 1 encabezado residual al final de una ficha.
+- 14 entradas del tramo D–H revisadas sin nuevos defectos estructurales confirmados.
+- data/rules.json permanece intacto. Los hallazgos quedan pendientes de corrección y verificación con la fuente española.
+
