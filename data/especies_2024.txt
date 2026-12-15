@@ -15,7 +15,7 @@ CRITERIO DE NORMALIZACIÓN
 - Se conservan cifras, alcance, duración, acciones, usos, recuperación, salvaciones, escalado y demás condiciones mecánicas.
 - Las opciones que producen efectos mecánicos diferentes se separan en entradas independientes para poder valorarlas por separado. Las reglas comunes de activación, duración, usos y recuperación se indican en cada entrada o en una nota compartida claramente vinculada.
 - Los conjuros se identifican por su nombre; sus reglas son las del conjuro correspondiente.
-- No se asignan puntuaciones ni costes en esta fase.
+- Las puntuaciones incluidas en la sección final son provisionales y podrán ajustarse al comparar todos los rasgos. No se asignan costes de compra todavía.
 - No se añaden efectos ni se crean rasgos nuevos.
 
 RASGOS
@@ -184,7 +184,7 @@ Manual cubierto: Player's Handbook 2024.
 Especies de origen revisadas: 10 de 10.
 Los nombres de las especies de origen se omiten en las fichas para que los rasgos puedan compararse sin asociarlos a una especie concreta.
 Las diferencias mecánicas entre variantes se conservan dentro de cada rasgo.
-Las notas y costes quedan pendientes.
+Las notas tienen una primera valoración provisional; los costes de compra quedan pendientes.
 
 ================================================
 METODOLOGÍA DE VALORACIÓN DE RASGOS
@@ -278,7 +278,7 @@ PROCESO DE TRABAJO
 6. Revisar la coherencia de las notas comparando los rasgos entre especies y ediciones.
 7. Probar el resultado reconstruyendo las especies de referencia mediante la futura compra de rasgos y detectar posibles desequilibrios.
 
-No se asignan notas ni costes en esta fase. Primero se documenta y acuerda el método; la valoración numérica se realizará después, rasgo por rasgo.
+Las notas siguientes constituyen una primera valoración provisional del catálogo 2024. Se revisarán mediante comparación entre rasgos y podrán cambiar. Los costes de compra todavía no se han definido.
 
 REFERENCIAS DE CONSULTA
 ----------------------
@@ -290,3 +290,77 @@ Se han considerado como referencias orientativas, no como reglas oficiales ni co
 - The Roleplayers Guild, guía de especies de D&D 2024: referencia adicional para comparar las especies del manual.
 
 Estas fuentes sirven para contrastar criterios y detectar aspectos que conviene evaluar. Sus puntuaciones, conclusiones o sistemas no se trasladan automáticamente a este proyecto.
+
+
+================================================
+VALORACIÓN PROVISIONAL — D&D 2024
+================================================
+
+Estas notas son una primera estimación según la metodología anterior. Priorizan el impacto en combate, pero no representan una equivalencia matemática ni un coste de compra. Se revisarán al comparar el catálogo completo y al probar la reconstrucción de especies.
+
+Las entradas que dependen de reglas comunes se valoran como el paquete completo que recibe el personaje. En particular:
+- Las opciones de Linaje dracónico incluyen el Ataque de aliento común y la resistencia del tipo elegido. La nota de cada opción es la del paquete completo; no se suma a la nota de referencia del Ataque de aliento.
+- Las opciones de Revelación celestial incluyen el daño adicional común de la transformación.
+- Las opciones de Legado y Linaje élfico incluyen sus conjuros y las reglas comunes de lanzamiento.
+- Las opciones de Linaje gigante incluyen sus usos y recuperación comunes.
+
+ESCALA Y NOTAS
+--------------
+
+| Rasgo | Nota provisional | Motivo principal |
+|---|---:|---|
+| Aguante enano | 7 | Aumento permanente y acumulativo de puntos de golpe; mejora la supervivencia durante toda la progresión. |
+| Aguante incansable | 4 | Puede evitar quedar fuera de combate, pero solo recupera 1 PG y se usa una vez por descanso largo. |
+| Agilidad de mediano | 2 | Permite atravesar espacios ocupados por criaturas mayores; utilidad táctica situacional. |
+| Afinidad con la piedra | 2 | Detección limitada al contacto con piedra o líquido; principalmente exploratoria y muy dependiente del entorno. |
+| Astucia gnoma | 8 | Ventaja en tres categorías de salvaciones mentales, con gran potencial defensivo frente a efectos mágicos. |
+| Ataque de aliento — base común | 6 | Daño de área que escala con el nivel y puede sustituir un ataque; limitado por usos y salvación para mitad de daño. Es una referencia común, no una puntuación adicional para sumar a las opciones dracónicas. |
+| Constitución poderosa | 3 | Ayuda a escapar de agarres, pero su efecto directo en combate es limitado. |
+| Descarga de adrenalina | 7 | Correr como acción adicional y obtener PG temporales; combina movilidad y supervivencia, con recuperación en descanso corto. |
+| Diestro | 2 | Competencia en una habilidad; su valor es principalmente fuera del combate. |
+| Fortuna | 5 | Permite repetir resultados naturales de 1 en pruebas con d20; beneficio amplio, pero activado por una situación concreta. |
+| Forma grande | 4 | Aumenta velocidad y mejora pruebas de Fuerza durante la transformación; útil para maniobras, aunque no mejora directamente ataques o daño. |
+| Ingenioso | 4 | Inspiración heroica tras un descanso largo; recurso flexible, pero no garantiza por sí mismo una mejora de combate. |
+| Legado abisal | 6 | Resistencia al veneno y acceso progresivo a conjuros ofensivos y de control; parte de su valor depende de los enemigos y de las salvaciones. |
+| Legado ctónico | 5 | Resistencia necrótica y conjuros con utilidad defensiva y ofensiva; impacto moderado y dependiente del contexto. |
+| Legado infernal | 7 | Resistencia al fuego y acceso a Descarga de fuego, Reprensión infernal y Oscuridad; buen conjunto ofensivo y defensivo. |
+| Linaje dracónico: ácido | 6 | Paquete de Ataque de aliento de área y resistencia al ácido; el tipo de daño condiciona su utilidad frente a enemigos concretos. |
+| Linaje dracónico: frío | 6 | Paquete de Ataque de aliento de área y resistencia al frío; valor sólido, condicionado por la frecuencia del tipo de daño. |
+| Linaje dracónico: fuego | 7 | Paquete de Ataque de aliento de área y resistencia al fuego; combinación generalmente útil en combate. |
+| Linaje dracónico: relámpago | 6 | Paquete de Ataque de aliento de área y resistencia al relámpago; efecto ofensivo útil y defensa específica. |
+| Linaje dracónico: veneno | 5 | Paquete de Ataque de aliento de área y resistencia al veneno; la resistencia y el daño pueden ser menos fiables frente a criaturas inmunes o resistentes. |
+| Linaje élfico: alto elfo | 7 | Conjuros que incluyen Detectar magia y Paso brumoso; este último aporta movilidad táctica importante. |
+| Linaje élfico: drow | 6 | Visión en la oscuridad ampliada y acceso a Fuego feérico y Oscuridad; Fuego feérico puede mejorar la eficacia del grupo. |
+| Linaje élfico: elfo de los bosques | 5 | Mayor velocidad y conjuros útiles para movilidad y sigilo; buena utilidad general, con impacto de combate menos directo. |
+| Linaje gigante: fuego — Abrasión del fuego | 8 | Añade 1d10 de daño a un impacto sin consumir una acción; buen daño adicional y escalado en usos por competencia. |
+| Linaje gigante: colinas — Caída de las colinas | 8 | Puede derribar con un impacto sin una salvación indicada; control directo que puede facilitar ataques posteriores. |
+| Linaje gigante: nubes — Excursión de las nubes | 8 | Teletransporte de hasta 9 m como acción adicional; movilidad táctica potente para entrar, salir o reposicionarse. |
+| Linaje gigante: escarcha — Frío de la escarcha | 7 | Daño adicional y reducción de velocidad; combina daño y control de movimiento. |
+| Linaje gigante: piedra — Resistencia de la piedra | 8 | Reacción que reduce daño mediante 1d12 más Constitución; defensa relevante frente a impactos, limitada por usos. |
+| Linaje gigante: tormentas — Trueno de la tormenta | 6 | Reacción que devuelve daño a una criatura que ha causado daño; depende de que se produzca el desencadenante y del alcance. |
+| Linaje gnomo: gnomo de las rocas | 2 | Trucos y dispositivos con efectos utilitarios; poca contribución directa al combate. |
+| Linaje gnomo: gnomo de los bosques | 2 | Ilusión menor y lanzamiento limitado de Hablar con los animales; utilidad principalmente no combativa. |
+| Manos curativas | 4 | Curación de una cantidad variable como acción; puede recuperar a un aliado, pero tiene un uso por descanso largo. |
+| Portador de luz | 1 | Acceso al truco Luz; utilidad principalmente práctica y exploratoria. |
+| Presencia sobrenatural | 1 | Acceso al truco Taumaturgia; utilidad principalmente narrativa y situacional. |
+| Resistencia celestial | 7 | Resistencia a dos tipos de daño; defensa pasiva que puede reducir considerablemente el daño recibido. |
+| Resistencia enana | 7 | Resistencia al veneno y ventaja contra el estado envenenado; defensa doble frente a una amenaza concreta. |
+| Revelación celestial: alas celestiales | 8 | Vuelo durante la transformación y daño adicional común una vez por turno; gran movilidad táctica. |
+| Revelación celestial: fulgor interior | 7 | Daño radiante repetido a criaturas cercanas y daño adicional común; potente a corta distancia, aunque exige proximidad. |
+| Revelación celestial: mortaja necrótica | 7 | Puede asustar a enemigos cercanos y añade daño una vez por turno; combina control y daño. |
+| Sentidos agudos | 2 | Competencia en una habilidad; utilidad amplia, pero principalmente fuera del combate. |
+| Sigiloso por naturaleza | 2 | Facilita esconderse tras criaturas mayores; uso táctico ocasional y dependiente de la posición. |
+| Trance | 1 | Reduce el tiempo necesario para completar un descanso largo y evita el sueño mágico; no aporta una ventaja directa habitual en combate. |
+| Valiente | 5 | Ventaja contra el estado asustado; defensa útil, aunque depende de que se aplique ese estado. |
+| Versátil | 6 | Concede una dote de origen; su valor real depende de la dote elegida, por lo que esta nota es solo una referencia media provisional. |
+| Visión en la oscuridad | 2 | Permite ver en oscuridad en condiciones específicas; útil en ciertos entornos, pero no mejora directamente la eficacia en combate cuando hay iluminación suficiente. |
+| Vuelo dracónico | 8 | Vuelo durante 10 minutos desde nivel 5; gran ventaja de movilidad y posicionamiento, aunque con un uso por descanso largo. |
+
+OBSERVACIONES PARA LA SIGUIENTE REVISIÓN
+----------------------------------------
+
+- Versátil no tiene un valor completamente fijo: la dote de origen elegida puede cambiar mucho su rendimiento. Conviene decidir más adelante si se mantiene una nota media o si cada dote se valora por separado.
+- Los rasgos de resistencia dependen de los tipos de daño que aparezcan en la campaña. La nota refleja su valor general, no una garantía de utilidad en todos los encuentros.
+- Las opciones de Linaje dracónico se han puntuado como paquetes completos. No se debe sumar la nota de Ataque de aliento —base común— a la nota de una opción dracónica.
+- Las notas más altas corresponden a efectos que ofrecen daño adicional eficiente, control fiable, reducción de daño o movilidad táctica importante.
+- Ninguna de estas notas constituye todavía un coste de compra.
