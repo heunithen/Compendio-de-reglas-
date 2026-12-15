@@ -297,3 +297,108 @@ Sección de especies del capítulo 4, páginas impresas 186–197.
 NOTA PARA EL FUTURO SISTEMA DE COMPRA
 -------------------------------------
 Este documento es únicamente el inventario de referencia. No contiene costes ni presupuestos. Las opciones internas de Linaje dracónico, Linaje élfico, Linaje gnomo, Linaje gigante, Revelación celestial y Legado infernal permanecen ligadas a sus rasgos originales y deben valorarse respetando sus reglas y dependencias.
+
+================================================
+METODOLOGÍA DE VALORACIÓN DE RASGOS
+================================================
+
+OBJETIVO DEL PROYECTO
+---------------------
+Estamos construyendo un sistema para valorar y, más adelante, comprar rasgos oficiales de especies de D&D. La intención es poder comparar rasgos procedentes de distintas especies y ediciones usando un mismo criterio: el valor de un rasgo depende de lo que hace mecánicamente, no de la especie que lo concede ni de la edición en la que apareció.
+
+El catálogo de este archivo sigue limitado a las diez especies del Player's Handbook 2024. La metodología se plantea para poder aplicarse también a los rasgos oficiales del Player's Handbook 2014 cuando se incorpore ese catálogo. No se incorporan aquí especies de 2014 ni de otros libros en esta fase.
+
+La valoración no consiste en decidir qué especie es mejor en conjunto. Consiste en identificar y valorar cada rasgo oficial por separado, respetando sus efectos, condiciones, opciones y dependencias originales. Las opciones de linaje o ascendencia continúan formando parte del rasgo oficial al que pertenecen; no se convierten arbitrariamente en rasgos nuevos.
+
+PRINCIPIO GENERAL
+-----------------
+D&D es, principalmente, un juego en el que el combate tiene un peso mecánico importante. Por eso, la nota principal debe dar prioridad a cuánto contribuye un rasgo a la eficacia y a la supervivencia de un personaje durante un combate.
+
+Esto no significa que la exploración, la interacción social o las demás utilidades carezcan de valor. Significa que se registran por separado para no equiparar automáticamente una ventaja situacional fuera de combate con una mejora directa de supervivencia o eficacia en combate.
+
+ESCALA PRINCIPAL: 1 A 10
+------------------------
+Cada rasgo recibirá una nota de 1 a 10. La nota representa su valor mecánico general, con prioridad en su impacto en combate.
+
+- 1–2: impacto mecánico mínimo o muy circunstancial.
+- 3–4: beneficio menor, pero útil en determinadas situaciones.
+- 5–6: beneficio significativo y aprovechable con cierta regularidad.
+- 7–8: beneficio muy potente, con un impacto claro en el combate.
+- 9: beneficio excepcional, capaz de influir notablemente en un combate.
+- 10: beneficio extraordinario, situado entre los efectos más poderosos del catálogo.
+
+La escala es una herramienta comparativa, no una afirmación de que exista una medida oficial de poder en D&D. Las notas se asignarán mediante comparación razonada entre rasgos. No se asignarán puntos por intuición aislada ni se copiarán directamente las puntuaciones de guías externas.
+
+ASPECTOS DEL IMPACTO EN COMBATE
+-------------------------------
+Al valorar un rasgo se examinarán estas dimensiones:
+
+1. SUPERVIVENCIA
+   Su capacidad para evitar daño, reducirlo, resistir tipos de daño o estados, recuperar puntos de golpe, obtener puntos de golpe temporales o evitar quedar fuera de combate o morir.
+
+2. DAÑO
+   Su capacidad para aumentar el daño, añadir daño, permitir ataques o efectos dañinos adicionales, o mejorar de forma relevante la capacidad de afectar a los enemigos.
+
+3. CONTROL
+   Su capacidad para imponer estados, limitar acciones o movimiento, derribar, asustar, desplazar o alterar la posición de enemigos.
+
+4. MOVILIDAD TÁCTICA
+   Su capacidad para mejorar el desplazamiento durante el combate, volar, teletransportarse, escapar de amenazas o alcanzar posiciones ventajosas.
+
+5. VENTAJA TÁCTICA
+   Su capacidad para mejorar ataques, salvaciones, iniciativa, pruebas relevantes o las oportunidades de actuar eficazmente durante un combate.
+
+No es obligatorio que un rasgo contribuya a todas estas dimensiones. Se valorará lo que realmente hace, sin atribuirle efectos que no aparecen en sus reglas.
+
+FACTORES QUE MODIFICAN LA VALORACIÓN
+------------------------------------
+Además del efecto principal, se tendrán en cuenta los siguientes factores para determinar la nota:
+
+- POTENCIA: magnitud del beneficio o del efecto que produce.
+- FRECUENCIA: si está disponible constantemente, varias veces o solo una vez por descanso u otra condición.
+- ECONOMÍA DE ACCIONES: si requiere una acción, acción adicional, reacción, parte de otra acción o no consume acción.
+- DURACIÓN: cuánto tiempo permanece activo el efecto.
+- ESCALADO: si mejora con el nivel, el bonificador por competencia u otra progresión del personaje.
+- FIABILIDAD: si el efecto se produce automáticamente o depende de una tirada, una salvación, una condición o una situación concreta.
+
+Estos factores no son puntos adicionales ni una fórmula automática. Sirven para juzgar el valor real del rasgo en juego. Por ejemplo, dos rasgos que producen un efecto parecido pueden tener distinto valor si uno es constante y el otro tiene un único uso por descanso, o si uno requiere una acción y el otro puede activarse sin consumirla.
+
+UTILIDAD FUERA DEL COMBATE Y CARÁCTER CIRCUNSTANCIAL
+----------------------------------------------------
+Junto a la nota principal se describirá, cuando corresponda:
+
+- UTILIDAD: beneficios para exploración, interacción social, investigación, desplazamiento no relacionado con combate u otras situaciones.
+- CIRCUNSTANCIALIDAD: cuánto depende el rasgo de que aparezca una situación, enemigo, entorno o condición específica.
+
+Estas observaciones complementan la nota principal. No sustituyen ni alteran automáticamente el valor de combate.
+
+VALOR INTRÍNSECO E INDEPENDENCIA
+-------------------------------
+La nota pertenece al rasgo y a su efecto mecánico oficial. Debe mantenerse igual aunque el rasgo aparezca en otra especie o se combine con una clase diferente.
+
+Si una combinación con una clase concreta produce una sinergia especialmente relevante, se podrá dejar anotada como observación. Esa sinergia no cambiará el coste base del rasgo según quién lo elija.
+
+Cuando un mismo nombre de rasgo tenga versiones con efectos distintos entre ediciones, se comprobará y describirá cada versión oficial. La comparación se hará atendiendo a sus efectos reales; no se supondrá que dos versiones tienen idéntico valor solo por compartir nombre.
+
+PROCESO DE TRABAJO
+------------------
+1. Reunir los rasgos oficiales de las especies jugables incluidas en el alcance acordado.
+2. Comprobar cada descripción contra el manual correspondiente, sin inventar, añadir ni simplificar efectos de forma que cambien sus reglas.
+3. Analizar cada rasgo con las dimensiones y factores descritos en esta metodología.
+4. Comparar rasgos entre sí y asignar una nota de 1 a 10 con una justificación breve.
+5. Registrar aparte la utilidad fuera del combate y las condiciones circunstanciales relevantes.
+6. Revisar la coherencia de las notas comparando los rasgos entre especies y ediciones.
+7. Probar el resultado reconstruyendo las especies de referencia mediante la futura compra de rasgos y detectar posibles desequilibrios.
+
+No se asignan notas ni costes en esta fase. Primero se documenta y acuerda el método; la valoración numérica se realizará después, rasgo por rasgo.
+
+REFERENCIAS DE CONSULTA
+----------------------
+Se han considerado como referencias orientativas, no como reglas oficiales ni como autoridad definitiva:
+
+- Treantmonk, "Player's Handbook Tier Ranks: Dnd Races 5e": ejemplo de una escala comparativa subjetiva para valorar rasgos de especies.
+- Karl David Brown, "Building New Races & Feats for 5th Edition": método de comparación y estimación del valor mecánico de rasgos y dotes.
+- Dungeon Mister, guía de especies jugables de D&D 2024: análisis comparativo de rasgos y sus funciones mecánicas.
+- The Roleplayers Guild, guía de especies de D&D 2024: referencia adicional para comparar las especies del manual.
+
+Estas fuentes sirven para contrastar criterios y detectar aspectos que conviene evaluar. Sus puntuaciones, conclusiones o sistemas no se trasladan automáticamente a este proyecto.
