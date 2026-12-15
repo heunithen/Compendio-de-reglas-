@@ -1,0 +1,299 @@
+CATÁLOGO DE ESPECIES Y RASGOS — D&D 2024
+================================================
+
+FUENTE DE VERIFICACIÓN
+---------------------
+Repositorio: heunithen/Compendio-de-reglas-
+Manual utilizado: DND_2024_Reglas_del_Manual_del_Jugador.txt
+Sección del manual: Capítulo 4, Especies.
+Este catálogo se ha contrastado con el texto del manual almacenado en el propio repositorio.
+Las páginas indicadas son las páginas impresas del manual; el archivo fuente también contiene marcadores de página PDF.
+
+ALCANCE
+-------
+- Incluye únicamente las diez especies jugables del Player's Handbook 2024.
+- Incluye los rasgos especiales y las elecciones oficiales incluidas dentro de esos rasgos.
+- No incluye especies ni rasgos de suplementos, Unearthed Arcana o terceros.
+- No asigna puntos, costes ni valoraciones.
+- No añade rasgos genéricos ni modifica los efectos oficiales.
+- Tipo de criatura, tamaño y velocidad se registran aparte: son atributos de especie, no rasgos especiales.
+- Los incrementos de característica no se incluyen: en las reglas de 2024 se eligen mediante el trasfondo.
+- Las descripciones están resumidas en español para consulta; no sustituyen el texto íntegro del manual.
+
+CRITERIO DE CATÁLOGO
+--------------------
+Cada rasgo se describe bajo la especie que lo concede. Las opciones de linaje o ascendencia se mantienen dentro del rasgo al que pertenecen; no se convierten artificialmente en rasgos independientes. Si una capacidad aparece en más de una especie, conserva el mismo efecto oficial, aunque aquí se documente en cada ficha de especie.
+
+================================================
+1. AASIMAR
+Página impresa: 186
+================================================
+Atributos de especie:
+- Tipo de criatura: Humanoide.
+- Tamaño: Mediano o Pequeño, a elección al seleccionar la especie.
+- Velocidad: 9 m.
+
+Rasgos:
+
+MANOS CURATIVAS
+Como acción de magia, tocas a una criatura y tiras una cantidad de d4 igual a tu bonificador por competencia. La criatura recupera puntos de golpe iguales al total obtenido. Se recupera tras un descanso largo.
+
+PORTADOR DE LUZ
+Conoces el truco Luz. Carisma es tu aptitud mágica para lanzarlo.
+
+RESISTENCIA CELESTIAL
+Tienes resistencia al daño necrótico y radiante.
+
+VISIÓN EN LA OSCURIDAD
+Tienes visión en la oscuridad hasta 18 m.
+
+REVELACIÓN CELESTIAL
+A partir del nivel 3, como acción adicional te transformas durante 1 minuto o hasta que termines la transformación. Se recupera tras un descanso largo. Una vez por turno, mientras dura, cuando haces daño a un objetivo con un ataque o conjuro, puedes infligir daño adicional igual a tu bonificador por competencia. El tipo de daño depende de la opción elegida:
+- ALAS CELESTIALES: obtienes una velocidad volando igual a tu velocidad.
+- FULGOR INTERIOR: emites luz brillante en un radio de 3 m y luz tenue 3 m más allá. Al final de cada uno de tus turnos, cada criatura a 3 m o menos recibe daño radiante igual a tu bonificador por competencia.
+- MORTAJA NECRÓTICA: aparecen alas espectrales que no permiten volar. Las criaturas que no sean tus aliados y estén a 3 m o menos deben superar una salvación de Carisma (CD 8 + modificador de Carisma + bonificador por competencia) o quedan asustadas hasta el final de tu siguiente turno. El daño adicional de esta opción es necrótico; el de las otras dos es radiante.
+
+================================================
+2. DRACÓNIDO
+Página impresa: 187
+================================================
+Atributos de especie:
+- Tipo de criatura: Humanoide.
+- Tamaño: Mediano.
+- Velocidad: 9 m.
+
+Rasgos:
+
+LINAJE DRACÓNICO
+Eliges un ancestro dracónico. La elección determina el tipo de daño de Ataque de aliento y Resistencia al daño, además de influir en tu aspecto:
+- Azul: relámpago.
+- Blanco: frío.
+- Bronce: relámpago.
+- Cobre: ácido.
+- Negro: ácido.
+- Oro: fuego.
+- Oropel: fuego.
+- Plata: frío.
+- Rojo: fuego.
+- Verde: veneno.
+
+ATAQUE DE ALIENTO
+Al realizar la acción de Atacar, puedes sustituir uno de tus ataques por una exhalación mágica. Elige cono de 4,5 m o línea de 9 m de largo y 1,5 m de ancho. Las criaturas en el área hacen una salvación de Destreza (CD 8 + modificador de Constitución + bonificador por competencia). Si fallan, reciben 1d10 de daño del tipo determinado por Linaje dracónico; si tienen éxito, reciben la mitad. El daño aumenta a 2d10 en nivel 5, 3d10 en nivel 11 y 4d10 en nivel 17. Puedes usarlo un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo.
+
+RESISTENCIA AL DAÑO
+Tienes resistencia al tipo de daño determinado por Linaje dracónico.
+
+VISIÓN EN LA OSCURIDAD
+Tienes visión en la oscuridad hasta 18 m.
+
+VUELO DRACÓNICO
+A partir del nivel 5, como acción adicional manifiestas alas espectrales durante 10 minutos. Obtienes una velocidad volando igual a tu velocidad. El efecto termina antes si repliegas las alas o quedas incapacitado. Se recupera tras un descanso largo.
+
+================================================
+3. ELFO
+Página impresa: 189
+================================================
+Atributos de especie:
+- Tipo de criatura: Humanoide.
+- Tamaño: Mediano.
+- Velocidad: 9 m.
+
+Rasgos:
+
+LINAJE ÉLFICO
+Eliges uno de los siguientes linajes y obtienes su beneficio de nivel 1. En niveles 3 y 5 aprendes los conjuros indicados. Siempre tienes esos conjuros preparados; puedes lanzar cada uno una vez sin gastar espacio de conjuro y recuperas ese uso tras un descanso largo. También puedes lanzarlos usando espacios de conjuro apropiados. Al elegir el linaje, eliges Inteligencia, Sabiduría o Carisma como aptitud mágica para estos conjuros.
+- ALTO ELFO: en nivel 1 conoces el truco Prestidigitación. Tras un descanso largo puedes sustituirlo por otro truco de la lista de mago. En nivel 3 aprendes Detectar magia; en nivel 5, Paso brumoso.
+- DROW: tu visión en la oscuridad aumenta a 36 m y conoces el truco Luces danzantes. En nivel 3 aprendes Fuego feérico; en nivel 5, Oscuridad.
+- ELFO DE LOS BOSQUES: tu velocidad aumenta a 10,5 m y conoces el truco Saber druídico. En nivel 3 aprendes Zancada prodigiosa; en nivel 5, Pasar sin rastro.
+
+LINAJE FEÉRICO
+Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado hechizado.
+
+SENTIDOS AGUDOS
+Tienes competencia en una de estas habilidades, a tu elección: Percepción, Perspicacia o Supervivencia.
+
+TRANCE
+No necesitas dormir y la magia no puede dormirte. Puedes completar un descanso largo en 4 horas de meditación similar a un trance, durante la cual conservas la consciencia.
+
+VISIÓN EN LA OSCURIDAD
+Tienes visión en la oscuridad hasta 18 m, salvo que el linaje drow aumenta su alcance a 36 m.
+
+================================================
+4. ENANO
+Página impresa: 190
+================================================
+Atributos de especie:
+- Tipo de criatura: Humanoide.
+- Tamaño: Mediano.
+- Velocidad: 9 m.
+
+Rasgos:
+
+AFINIDAD CON LA PIEDRA
+Como acción adicional, obtienes la capacidad de sentir vibraciones a 18 m durante 10 minutos mientras estés sobre una superficie de piedra o en contacto con ella, natural o labrada. Puedes usarla un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo.
+
+AGUANTE ENANO
+Tus puntos de golpe máximos aumentan en 1 y aumentan en 1 adicional cada vez que subes un nivel.
+
+RESISTENCIA ENANA
+Tienes resistencia al daño de veneno y ventaja en las tiradas de salvación para evitar o poner fin al estado envenenado.
+
+VISIÓN EN LA OSCURIDAD
+Tienes visión en la oscuridad hasta 36 m.
+
+================================================
+5. GNOMO
+Página impresa: 191
+================================================
+Atributos de especie:
+- Tipo de criatura: Humanoide.
+- Tamaño: Pequeño.
+- Velocidad: 9 m.
+
+Rasgos:
+
+ASTUCIA GNOMA
+Tienes ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carisma.
+
+LINAJE GNOMO
+Eliges uno de los siguientes linajes. Inteligencia, Sabiduría o Carisma es tu aptitud mágica para los conjuros de este rasgo.
+- GNOMO DE LAS ROCAS: conoces los trucos Prestidigitación y Reparar. Puedes pasar 10 minutos lanzando Prestidigitación para crear un dispositivo mecánico Diminuto (CA 5, 1 PG). Al crearlo eliges un efecto de Prestidigitación que producirá cuando una criatura lo active con un toque como acción adicional. Si el efecto tiene varias opciones, eliges una al crear el dispositivo. Puedes tener hasta tres dispositivos activos. Cada dispositivo se desarma 8 horas después de crearlo o cuando lo desmontas con un toque como acción de Utilizar.
+- GNOMO DE LOS BOSQUES: conoces el truco Ilusión menor. Siempre tienes Hablar con los animales preparado. Puedes lanzarlo sin gastar espacio de conjuro un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo. También puedes lanzarlo usando espacios de conjuro.
+
+VISIÓN EN LA OSCURIDAD
+Tienes visión en la oscuridad hasta 18 m.
+
+================================================
+6. GOLIAT
+Página impresa: 192
+================================================
+Atributos de especie:
+- Tipo de criatura: Humanoide.
+- Tamaño: Mediano.
+- Velocidad: 10,5 m.
+
+Rasgos:
+
+CONSTITUCIÓN PODEROSA
+Tienes ventaja en las pruebas de característica para poner fin al estado agarrado. Al determinar tu capacidad de carga, cuentas como si tuvieras un tamaño una categoría superior.
+
+FORMA GRANDE
+A partir del nivel 5, si hay espacio suficiente, puedes cambiar a tamaño Grande como acción adicional. Dura 10 minutos o hasta que termines la transformación. Mientras dura, tienes ventaja en las pruebas de Fuerza y tu velocidad aumenta en 3 m. Se recupera tras un descanso largo.
+
+LINAJE GIGANTE
+Eliges uno de los siguientes beneficios. Puedes usar el beneficio elegido un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo:
+- GIGANTE DE FUEGO — ABRASIÓN DEL FUEGO: cuando aciertas a un objetivo con un ataque y le causas daño, también puedes causarle 1d10 de daño de fuego.
+- GIGANTE DE LAS COLINAS — CAÍDA DE LAS COLINAS: cuando aciertas a una criatura Grande o más pequeña con un ataque y le causas daño, también puedes infligirle el estado derribado.
+- GIGANTE DE LAS NUBES — EXCURSIÓN DE LAS NUBES: como acción adicional, te teletransportas mágicamente hasta 9 m a un espacio desocupado que puedas ver.
+- GIGANTE DE ESCARCHA — FRÍO DE LA ESCARCHA: cuando aciertas a un objetivo con un ataque y le causas daño, también puedes causarle 1d6 de daño de frío y reducir su velocidad en 3 m hasta el principio de tu siguiente turno.
+- GIGANTE DE PIEDRA — RESISTENCIA DE LA PIEDRA: cuando recibes daño, puedes usar una reacción para tirar 1d12, sumar tu modificador de Constitución y reducir el daño en ese total.
+- GIGANTE DE LAS TORMENTAS — TRUENO DE LA TORMENTA: cuando una criatura a 18 m o menos te causa daño, puedes usar una reacción para infligirle 1d8 de daño de trueno.
+
+================================================
+7. HUMANO
+Página impresa: 193
+================================================
+Atributos de especie:
+- Tipo de criatura: Humanoide.
+- Tamaño: Mediano o Pequeño, a elección al seleccionar la especie.
+- Velocidad: 9 m.
+
+Rasgos:
+
+DIESTRO
+Ganas competencia en una habilidad de tu elección.
+
+INGENIOSO
+Obtienes Inspiración heroica tras finalizar un descanso largo.
+
+VERSÁTIL
+Obtienes una dote de origen de tu elección. El manual recomienda Habilidoso.
+
+================================================
+8. MEDIANO
+Página impresa: 194
+================================================
+Atributos de especie:
+- Tipo de criatura: Humanoide.
+- Tamaño: Pequeño.
+- Velocidad: 9 m.
+
+Rasgos:
+
+AGILIDAD DE MEDIANO
+Puedes moverte a través del espacio ocupado por cualquier criatura de tamaño superior al tuyo, pero no puedes terminar allí tu movimiento.
+
+FORTUNA
+Cuando sacas un 1 en una prueba con d20, puedes repetir la tirada y debes utilizar el nuevo resultado.
+
+SIGILOSO POR NATURALEZA
+Puedes llevar a cabo la acción de Esconderte incluso tras una criatura cuyo tamaño sea al menos una categoría superior al tuyo.
+
+VALIENTE
+Tienes ventaja en las tiradas de salvación para evitar o poner fin al estado asustado.
+
+================================================
+9. ORCO
+Página impresa: 195
+================================================
+Atributos de especie:
+- Tipo de criatura: Humanoide.
+- Tamaño: Mediano.
+- Velocidad: 9 m.
+
+Rasgos:
+
+AGUANTE INCANSABLE
+Cuando tus puntos de golpe se reducen a 0 pero no mueres inmediatamente, puedes recuperar 1 punto de golpe. Se recupera tras un descanso largo.
+
+DESCARGA DE ADRENALINA
+Puedes llevar a cabo la acción de Correr como acción adicional. Cuando lo haces, obtienes puntos de golpe temporales iguales a tu bonificador por competencia. Puedes usar este rasgo un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso corto o largo.
+
+VISIÓN EN LA OSCURIDAD
+Tienes visión en la oscuridad hasta 36 m.
+
+================================================
+10. TIEFLING
+Página impresa: 197
+================================================
+Atributos de especie:
+- Tipo de criatura: Humanoide.
+- Tamaño: Mediano o Pequeño, a elección al seleccionar la especie.
+- Velocidad: 9 m.
+
+Rasgos:
+
+LEGADO INFERNAL
+Eliges uno de los siguientes legados y obtienes su beneficio de nivel 1. En niveles 3 y 5 aprendes los conjuros indicados. Siempre tienes esos conjuros preparados; puedes lanzar cada uno una vez sin gastar espacio de conjuro y recuperas ese uso tras un descanso largo. También puedes lanzarlos usando espacios de conjuro apropiados. Al elegir el legado, eliges Inteligencia, Sabiduría o Carisma como aptitud mágica para estos conjuros.
+- ABISAL: resistencia al daño de veneno y conoces el truco Rociada venenosa. En nivel 3 aprendes Rayo nauseabundo; en nivel 5, Inmovilizar persona.
+- CTÓNICO: resistencia al daño necrótico y conoces el truco Toque helado. En nivel 3 aprendes Falsa vida; en nivel 5, Rayo debilitador.
+- INFERNAL: resistencia al daño de fuego y conoces el truco Descarga de fuego. En nivel 3 aprendes Reprensión infernal; en nivel 5, Oscuridad.
+
+PRESENCIA SOBRENATURAL
+Conoces el truco Taumaturgia. Al lanzarlo mediante este rasgo, utiliza la misma aptitud mágica elegida para Legado infernal.
+
+VISIÓN EN LA OSCURIDAD
+Tienes visión en la oscuridad hasta 18 m.
+
+================================================
+ÍNDICE DE ESPECIES Y COMPROBACIÓN
+================================================
+Especies del manual: 10 de 10.
+1. Aasimar — verificado.
+2. Dracónido — verificado.
+3. Elfo — verificado.
+4. Enano — verificado.
+5. Gnomo — verificado.
+6. Goliat — verificado.
+7. Humano — verificado.
+8. Mediano — verificado.
+9. Orco — verificado.
+10. Tiefling — verificado.
+
+Verificación realizada contra:
+DND_2024_Reglas_del_Manual_del_Jugador.txt
+Sección de especies del capítulo 4, páginas impresas 186–197.
+
+NOTA PARA EL FUTURO SISTEMA DE COMPRA
+-------------------------------------
+Este documento es únicamente el inventario de referencia. No contiene costes ni presupuestos. Las opciones internas de Linaje dracónico, Linaje élfico, Linaje gnomo, Linaje gigante, Revelación celestial y Legado infernal permanecen ligadas a sus rasgos originales y deben valorarse respetando sus reglas y dependencias.
