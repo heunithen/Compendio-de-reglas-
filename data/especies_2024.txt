@@ -13,7 +13,7 @@ CRITERIO DE NORMALIZACIÓN
 - Se elimina la descripción física, cultural o narrativa de las especies.
 - La redacción se presenta de forma genérica, sin asociar el rasgo a una especie concreta.
 - Se conservan cifras, alcance, duración, acciones, usos, recuperación, salvaciones, escalado y demás condiciones mecánicas.
-- Las elecciones y variantes oficiales permanecen dentro del rasgo al que pertenecen.
+- Las opciones que producen efectos mecánicos diferentes se separan en entradas independientes para poder valorarlas por separado. Las reglas comunes de activación, duración, usos y recuperación se indican en cada entrada o en una nota compartida claramente vinculada.
 - Los conjuros se identifican por su nombre; sus reglas son las del conjuro correspondiente.
 - No se asignan puntuaciones ni costes en esta fase.
 - No se añaden efectos ni se crean rasgos nuevos.
@@ -57,39 +57,77 @@ A partir del nivel 5, si hay espacio suficiente, se puede cambiar a tamaño Gran
 INGENIOSO
 Se obtiene Inspiración heroica tras finalizar un descanso largo.
 
+LEGADO INFERNAL — REGLAS COMUNES
+Para cada una de las opciones siguientes, se elige Inteligencia, Sabiduría o Carisma como aptitud mágica. En nivel 1 se obtiene el beneficio indicado. En niveles 3 y 5 se aprenden los conjuros indicados, que siempre están preparados. Cada conjuro se puede lanzar una vez sin gastar espacio de conjuro y se recupera ese uso tras un descanso largo. También se pueden lanzar usando espacios de conjuro apropiados.
+
+LEGADO ABISAL
+Resistencia al daño de veneno y conocimiento del truco Rociada venenosa. En nivel 3 se aprende Rayo nauseabundo. En nivel 5 se aprende Inmovilizar persona.
+
+LEGADO CTÓNICO
+Resistencia al daño necrótico y conocimiento del truco Toque helado. En nivel 3 se aprende Falsa vida. En nivel 5 se aprende Rayo debilitador.
+
 LEGADO INFERNAL
-Se elige una de las siguientes opciones. Inteligencia, Sabiduría o Carisma se elige como aptitud mágica para los conjuros de este rasgo. En nivel 1 se obtiene el beneficio indicado. En niveles 3 y 5 se aprenden los conjuros indicados, que siempre están preparados. Cada conjuro se puede lanzar una vez sin gastar espacio de conjuro y se recupera ese uso tras un descanso largo. También se pueden lanzar usando espacios de conjuro apropiados.
-- ABISAL: resistencia al daño de veneno y el truco Rociada venenosa. En nivel 3: Rayo nauseabundo. En nivel 5: Inmovilizar persona.
-- CTÓNICO: resistencia al daño necrótico y el truco Toque helado. En nivel 3: Falsa vida. En nivel 5: Rayo debilitador.
-- INFERNAL: resistencia al daño de fuego y el truco Descarga de fuego. En nivel 3: Reprensión infernal. En nivel 5: Oscuridad.
+Resistencia al daño de fuego y conocimiento del truco Descarga de fuego. En nivel 3 se aprende Reprensión infernal. En nivel 5 se aprende Oscuridad.
 
-LINAJE DRACÓNICO
-Se elige un tipo de daño, que determina el daño de Ataque de aliento y el tipo de daño de Resistencia al daño:
-- Ácido.
-- Frío.
-- Fuego.
-- Relámpago.
-- Veneno.
+LINAJE DRACÓNICO — REGLA COMÚN
+Cada opción determina el tipo de daño de Ataque de aliento y el tipo de daño de Resistencia al daño.
 
-LINAJE ÉLFICO
-Se elige una de las siguientes opciones. Inteligencia, Sabiduría o Carisma se elige como aptitud mágica para los conjuros de este rasgo. Se obtiene el beneficio de nivel 1. En niveles 3 y 5 se aprenden los conjuros indicados y siempre están preparados. Cada uno se puede lanzar una vez sin gastar espacio de conjuro y se recupera ese uso tras un descanso largo. También se pueden lanzar usando espacios de conjuro apropiados.
-- ALTO ELFO: se conoce el truco Prestidigitación. Tras un descanso largo se puede sustituir por otro truco de la lista de mago. En nivel 3: Detectar magia. En nivel 5: Paso brumoso.
-- DROW: la visión en la oscuridad aumenta a 36 m y se conoce el truco Luces danzantes. En nivel 3: Fuego feérico. En nivel 5: Oscuridad.
-- ELFO DE LOS BOSQUES: la velocidad aumenta a 10,5 m y se conoce el truco Saber druídico. En nivel 3: Zancada prodigiosa. En nivel 5: Pasar sin rastro.
+LINAJE DRACÓNICO: ÁCIDO
+El Ataque de aliento inflige daño de ácido. La Resistencia al daño concede resistencia al ácido.
 
-LINAJE GIGANTE
-Se elige uno de los siguientes beneficios. Se puede usar un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo:
-- GIGANTE DE FUEGO — ABRASIÓN DEL FUEGO: cuando se acierta a un objetivo con un ataque y se le causa daño, también se le puede causar 1d10 de daño de fuego.
-- GIGANTE DE LAS COLINAS — CAÍDA DE LAS COLINAS: cuando se acierta a una criatura Grande o más pequeña con un ataque y se le causa daño, también se le puede infligir el estado derribado.
-- GIGANTE DE LAS NUBES — EXCURSIÓN DE LAS NUBES: como acción adicional, se puede teletransportar mágicamente hasta 9 m a un espacio desocupado que se pueda ver.
-- GIGANTE DE ESCARCHA — FRÍO DE LA ESCARCHA: cuando se acierta a un objetivo con un ataque y se le causa daño, también se le puede causar 1d6 de daño de frío y reducir su velocidad en 3 m hasta el principio del siguiente turno.
-- GIGANTE DE PIEDRA — RESISTENCIA DE LA PIEDRA: cuando se recibe daño, se puede usar una reacción para tirar 1d12, sumar el modificador de Constitución y reducir el daño en ese total.
-- GIGANTE DE LAS TORMENTAS — TRUENO DE LA TORMENTA: cuando una criatura a 18 m o menos causa daño, se puede usar una reacción para infligirle 1d8 de daño de trueno.
+LINAJE DRACÓNICO: FRÍO
+El Ataque de aliento inflige daño de frío. La Resistencia al daño concede resistencia al frío.
 
-LINAJE GNOMO
-Se elige una de las siguientes opciones. Inteligencia, Sabiduría o Carisma se elige como aptitud mágica para los conjuros de este rasgo.
-- GNOMO DE LAS ROCAS: se conocen los trucos Prestidigitación y Reparar. Se pueden dedicar 10 minutos a lanzar Prestidigitación para crear un dispositivo mecánico Diminuto (CA 5, 1 PG). Al crearlo, se elige el efecto de Prestidigitación que producirá cada vez que otra criatura o el creador lo active tocándolo como acción adicional. Si el efecto tiene varias opciones, se elige una al crear el dispositivo. Se pueden tener hasta tres dispositivos activos. Cada dispositivo se desarma 8 horas después de crearlo o cuando se desmonta con un toque como acción de Utilizar.
-- GNOMO DE LOS BOSQUES: se conoce el truco Ilusión menor. Siempre se tiene Hablar con los animales preparado. Se puede lanzar sin gastar espacio de conjuro un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo. También se puede lanzar usando espacios de conjuro.
+LINAJE DRACÓNICO: FUEGO
+El Ataque de aliento inflige daño de fuego. La Resistencia al daño concede resistencia al fuego.
+
+LINAJE DRACÓNICO: RELÁMPAGO
+El Ataque de aliento inflige daño de relámpago. La Resistencia al daño concede resistencia al relámpago.
+
+LINAJE DRACÓNICO: VENENO
+El Ataque de aliento inflige daño de veneno. La Resistencia al daño concede resistencia al veneno.
+
+LINAJE ÉLFICO — REGLAS COMUNES
+Para cada opción se elige Inteligencia, Sabiduría o Carisma como aptitud mágica. Se obtiene el beneficio indicado en nivel 1. En niveles 3 y 5 se aprenden los conjuros indicados y siempre están preparados. Cada uno se puede lanzar una vez sin gastar espacio de conjuro y se recupera ese uso tras un descanso largo. También se pueden lanzar usando espacios de conjuro apropiados.
+
+LINAJE ÉLFICO: ALTO ELFO
+Se conoce el truco Prestidigitación. Tras un descanso largo se puede sustituir por otro truco de la lista de mago. En nivel 3 se aprende Detectar magia. En nivel 5 se aprende Paso brumoso.
+
+LINAJE ÉLFICO: DROW
+La visión en la oscuridad aumenta a 36 m y se conoce el truco Luces danzantes. En nivel 3 se aprende Fuego feérico. En nivel 5 se aprende Oscuridad.
+
+LINAJE ÉLFICO: ELFO DE LOS BOSQUES
+La velocidad aumenta a 10,5 m y se conoce el truco Saber druídico. En nivel 3 se aprende Zancada prodigiosa. En nivel 5 se aprende Pasar sin rastro.
+
+LINAJE GIGANTE — REGLAS COMUNES
+Se elige una de las opciones siguientes. La opción elegida se puede usar un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo.
+
+LINaje GIGANTE: FUEGO — ABRASIÓN DEL FUEGO
+Cuando se acierta a un objetivo con un ataque y se le causa daño, también se le puede causar 1d10 de daño de fuego.
+
+LINaje GIGANTE: COLINAS — CAÍDA DE LAS COLINAS
+Cuando se acierta a una criatura Grande o más pequeña con un ataque y se le causa daño, también se le puede infligir el estado derribado.
+
+LINaje GIGANTE: NUBES — EXCURSIÓN DE LAS NUBES
+Como acción adicional, se puede teletransportar mágicamente hasta 9 m a un espacio desocupado que se pueda ver.
+
+LINaje GIGANTE: ESCARCHA — FRÍO DE LA ESCARCHA
+Cuando se acierta a un objetivo con un ataque y se le causa daño, también se le puede causar 1d6 de daño de frío y reducir su velocidad en 3 m hasta el principio del siguiente turno.
+
+LINaje GIGANTE: PIEDRA — RESISTENCIA DE LA PIEDRA
+Cuando se recibe daño, se puede usar una reacción para tirar 1d12, sumar el modificador de Constitución y reducir el daño en ese total.
+
+LINaje GIGANTE: TORMENTAS — TRUENO DE LA TORMENTA
+Cuando una criatura a 18 m o menos causa daño, se puede usar una reacción para infligirle 1d8 de daño de trueno.
+
+LINAJE GNOMO — REGLA COMÚN
+Para las opciones que incluyen conjuros, se elige Inteligencia, Sabiduría o Carisma como aptitud mágica.
+
+LINAJE GNOMO: GNOMO DE LAS ROCAS
+Se conocen los trucos Prestidigitación y Reparar. Se pueden dedicar 10 minutos a lanzar Prestidigitación para crear un dispositivo mecánico Diminuto (CA 5, 1 PG). Al crearlo, se elige el efecto de Prestidigitación que producirá cada vez que otra criatura o el creador lo active tocándolo como acción adicional. Si el efecto tiene varias opciones, se elige una al crear el dispositivo. Se pueden tener hasta tres dispositivos activos. Cada dispositivo se desarma 8 horas después de crearlo o cuando se desmonta con un toque como acción de Utilizar.
+
+LINAJE GNOMO: GNOMO DE LOS BOSQUES
+Se conoce el truco Ilusión menor. Siempre se tiene Hablar con los animales preparado. Se puede lanzar sin gastar espacio de conjuro un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo. También se puede lanzar usando espacios de conjuro.
 
 MANOS CURATIVAS
 Como acción de magia, se toca a una criatura y se tira una cantidad de d4 igual al bonificador por competencia. La criatura recupera puntos de golpe iguales al total obtenido. Se recupera tras un descanso largo.
@@ -109,11 +147,17 @@ Se obtiene resistencia al daño necrótico y radiante.
 RESISTENCIA ENANA
 Se obtiene resistencia al daño de veneno y ventaja en las tiradas de salvación para evitar o poner fin al estado envenenado.
 
-REVELACIÓN CELESTIAL
-A partir del nivel 3, como acción adicional se puede adoptar una de las siguientes formas. La transformación dura 1 minuto o hasta que se le ponga fin (no requiere acción). Una vez transformado, no se puede volver a usar este rasgo hasta finalizar un descanso largo. Una vez en cada uno de los turnos mientras dura la transformación, se puede infligir daño adicional a un objetivo cuando se le cause daño con un ataque o un conjuro. El daño adicional es igual al bonificador por competencia. La opción elegida determina el tipo y los efectos adicionales:
-- ALAS CELESTIALES: se obtiene una velocidad volando igual a la velocidad.
-- FULGOR INTERIOR: se emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. Al final de cada turno, cada criatura a 3 m o menos recibe daño radiante igual al bonificador por competencia.
-- MORTAJA NECRÓTICA: aparecen alas espectrales que no permiten volar. Las criaturas que no sean aliadas y estén a 3 m o menos deben superar una salvación de Carisma (CD 8 + modificador de Carisma + bonificador por competencia) o quedan asustadas hasta el final del siguiente turno.
+REVELACIÓN CELESTIAL — REGLAS COMUNES
+A partir del nivel 3, se puede activar una de las tres formas siguientes como acción adicional. La transformación dura 1 minuto o hasta que se le ponga fin (no requiere acción). Después de usar una forma, no se puede volver a usar este rasgo hasta finalizar un descanso largo. Una vez en cada uno de los turnos mientras dura la transformación, se puede infligir daño adicional a un objetivo cuando se le cause daño con un ataque o un conjuro. El daño adicional es igual al bonificador por competencia. Cada forma conserva las reglas comunes de activación, duración, recuperación y daño adicional.
+
+REVELACIÓN CELESTIAL: ALAS CELESTIALES
+Se obtiene una velocidad volando igual a la velocidad.
+
+REVELACIÓN CELESTIAL: FULGOR INTERIOR
+Se emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. Al final de cada turno, cada criatura a 3 m o menos recibe daño radiante igual al bonificador por competencia.
+
+REVELACIÓN CELESTIAL: MORTAJA NECRÓTICA
+Aparecen alas espectrales que no permiten volar. Las criaturas que no sean aliadas y estén a 3 m o menos deben superar una salvación de Carisma (CD 8 + modificador de Carisma + bonificador por competencia) o quedan asustadas hasta el final del siguiente turno.
 
 SENTIDOS AGUDOS
 Se obtiene competencia en una de estas habilidades, a elección: Percepción, Perspicacia o Supervivencia.
@@ -155,7 +199,7 @@ Estamos construyendo un sistema para valorar y, más adelante, comprar rasgos of
 
 El catálogo de este archivo sigue limitado a las diez especies del Player's Handbook 2024. La metodología se plantea para poder aplicarse también a los rasgos oficiales del Player's Handbook 2014 cuando se incorpore ese catálogo. No se incorporan aquí especies de 2014 ni de otros libros en esta fase.
 
-La valoración no consiste en decidir qué especie es mejor en conjunto. Consiste en identificar y valorar cada rasgo oficial por separado, respetando sus efectos, condiciones, opciones y dependencias originales. Las opciones de linaje o ascendencia continúan formando parte del rasgo oficial al que pertenecen; no se convierten arbitrariamente en rasgos nuevos.
+La valoración no consiste en decidir qué especie es mejor en conjunto. Consiste en identificar y valorar cada unidad mecánica oficial por separado, respetando sus efectos, condiciones y dependencias originales. Cuando un rasgo ofrece varias opciones con efectos mecánicos distintos —como los legados tiefling, los linajes élficos o las opciones de gigante— cada opción tendrá su propia entrada y podrá recibir su propia nota. Las reglas compartidas de activación, duración, usos y recuperación se documentarán como reglas comunes vinculadas a esas entradas, sin contarlas como beneficios independientes adicionales.
 
 PRINCIPIO GENERAL
 -----------------
