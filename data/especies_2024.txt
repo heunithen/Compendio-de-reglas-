@@ -30,7 +30,7 @@ Página impresa: 186
 ================================================
 Atributos de especie:
 - Tipo de criatura: Humanoide.
-- Tamaño: Mediano o Pequeño, a elección al seleccionar la especie.
+- Tamaño: Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 60 cm y 1,2 m de altura), a elección al seleccionar la especie.
 - Velocidad: 9 m.
 
 Rasgos:
@@ -59,7 +59,7 @@ Página impresa: 187
 ================================================
 Atributos de especie:
 - Tipo de criatura: Humanoide.
-- Tamaño: Mediano.
+- Tamaño: Mediano (entre 1,5 y 2,1 m de altura).
 - Velocidad: 9 m.
 
 Rasgos:
@@ -95,7 +95,7 @@ Página impresa: 189
 ================================================
 Atributos de especie:
 - Tipo de criatura: Humanoide.
-- Tamaño: Mediano.
+- Tamaño: Mediano (entre 1,5 y 1,8 m de altura).
 - Velocidad: 9 m.
 
 Rasgos:
@@ -124,13 +124,13 @@ Página impresa: 190
 ================================================
 Atributos de especie:
 - Tipo de criatura: Humanoide.
-- Tamaño: Mediano.
+- Tamaño: Mediano (entre 1,2 y 1,5 m de altura).
 - Velocidad: 9 m.
 
 Rasgos:
 
 AFINIDAD CON LA PIEDRA
-Como acción adicional, obtienes la capacidad de sentir vibraciones a 18 m durante 10 minutos mientras estés sobre una superficie de piedra o en contacto con ella, natural o labrada. Puedes localizar criaturas y objetos en movimiento dentro de ese alcance solo si tú y lo que detectas estáis en contacto con la misma superficie o el mismo líquido; no puedes detectar cosas en el aire. Puedes usarla un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo.
+Como acción adicional, obtienes la capacidad de sentir vibraciones a 18 m durante 10 minutos mientras estés sobre una superficie de piedra o en contacto con ella, natural o labrada. Puedes localizar criaturas y objetos en movimiento dentro de ese alcance solo si tú y lo que detectas estáis en contacto con la misma superficie (por ejemplo, el suelo, una pared o un techo) o con el mismo líquido. No puedes detectar criaturas u objetos en el aire; esta capacidad tampoco cuenta como una forma de visión. Puedes usarla un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo.
 
 AGUANTE ENANO
 Tus puntos de golpe máximos aumentan en 1 y aumentan en 1 adicional cada vez que subes un nivel.
@@ -147,7 +147,7 @@ Página impresa: 191
 ================================================
 Atributos de especie:
 - Tipo de criatura: Humanoide.
-- Tamaño: Pequeño.
+- Tamaño: Pequeño (entre 90 cm y 1,2 m de altura).
 - Velocidad: 9 m.
 
 Rasgos:
@@ -169,7 +169,7 @@ Página impresa: 192
 ================================================
 Atributos de especie:
 - Tipo de criatura: Humanoide.
-- Tamaño: Mediano.
+- Tamaño: Mediano (entre 2,1 y 2,4 m de altura).
 - Velocidad: 10,5 m.
 
 Rasgos:
@@ -195,7 +195,7 @@ Página impresa: 193
 ================================================
 Atributos de especie:
 - Tipo de criatura: Humanoide.
-- Tamaño: Mediano o Pequeño, a elección al seleccionar la especie.
+- Tamaño: Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 60 cm y 1,2 m de altura), a elección al seleccionar la especie.
 - Velocidad: 9 m.
 
 Rasgos:
@@ -215,7 +215,7 @@ Página impresa: 194
 ================================================
 Atributos de especie:
 - Tipo de criatura: Humanoide.
-- Tamaño: Pequeño.
+- Tamaño: Pequeño (entre 60 y 90 cm de altura).
 - Velocidad: 9 m.
 
 Rasgos:
@@ -238,7 +238,7 @@ Página impresa: 195
 ================================================
 Atributos de especie:
 - Tipo de criatura: Humanoide.
-- Tamaño: Mediano.
+- Tamaño: Mediano (entre 1,8 y 2,1 m de altura).
 - Velocidad: 9 m.
 
 Rasgos:
@@ -258,7 +258,7 @@ Página impresa: 197
 ================================================
 Atributos de especie:
 - Tipo de criatura: Humanoide.
-- Tamaño: Mediano o Pequeño, a elección al seleccionar la especie.
+- Tamaño: Mediano (entre 1,2 y 2,1 m de altura) o Pequeño (entre 90 cm y 1,2 m de altura), a elección al seleccionar la especie.
 - Velocidad: 9 m.
 
 Rasgos:
