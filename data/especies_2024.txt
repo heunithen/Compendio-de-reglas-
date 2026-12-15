@@ -70,7 +70,7 @@ LEGADO INFERNAL
 Resistencia al daño de fuego y conocimiento del truco Descarga de fuego. En nivel 3 se aprende Reprensión infernal. En nivel 5 se aprende Oscuridad.
 
 LINAJE DRACÓNICO — REGLA COMÚN
-Cada opción determina el tipo de daño de Ataque de aliento y el tipo de daño de Resistencia al daño.
+Cada opción determina conjuntamente el tipo de daño de Ataque de aliento y el tipo de daño de la resistencia correspondiente. Ambos efectos forman un único paquete mecánico de linaje y deben valorarse juntos, sin volver a contabilizar la resistencia como un rasgo independiente. Las reglas de uso, alcance, forma, salvación y escalado del Ataque de aliento se describen en su entrada común.
 
 LINAJE DRACÓNICO: ÁCIDO
 El Ataque de aliento inflige daño de ácido. La Resistencia al daño concede resistencia al ácido.
@@ -102,22 +102,22 @@ La velocidad aumenta a 10,5 m y se conoce el truco Saber druídico. En nivel 3 s
 LINAJE GIGANTE — REGLAS COMUNES
 Se elige una de las opciones siguientes. La opción elegida se puede usar un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo.
 
-LINaje GIGANTE: FUEGO — ABRASIÓN DEL FUEGO
+LINAJE GIGANTE: FUEGO — ABRASIÓN DEL FUEGO
 Cuando se acierta a un objetivo con un ataque y se le causa daño, también se le puede causar 1d10 de daño de fuego.
 
-LINaje GIGANTE: COLINAS — CAÍDA DE LAS COLINAS
+LINAJE GIGANTE: COLINAS — CAÍDA DE LAS COLINAS
 Cuando se acierta a una criatura Grande o más pequeña con un ataque y se le causa daño, también se le puede infligir el estado derribado.
 
-LINaje GIGANTE: NUBES — EXCURSIÓN DE LAS NUBES
+LINAJE GIGANTE: NUBES — EXCURSIÓN DE LAS NUBES
 Como acción adicional, se puede teletransportar mágicamente hasta 9 m a un espacio desocupado que se pueda ver.
 
-LINaje GIGANTE: ESCARCHA — FRÍO DE LA ESCARCHA
+LINAJE GIGANTE: ESCARCHA — FRÍO DE LA ESCARCHA
 Cuando se acierta a un objetivo con un ataque y se le causa daño, también se le puede causar 1d6 de daño de frío y reducir su velocidad en 3 m hasta el principio del siguiente turno.
 
-LINaje GIGANTE: PIEDRA — RESISTENCIA DE LA PIEDRA
+LINAJE GIGANTE: PIEDRA — RESISTENCIA DE LA PIEDRA
 Cuando se recibe daño, se puede usar una reacción para tirar 1d12, sumar el modificador de Constitución y reducir el daño en ese total.
 
-LINaje GIGANTE: TORMENTAS — TRUENO DE LA TORMENTA
+LINAJE GIGANTE: TORMENTAS — TRUENO DE LA TORMENTA
 Cuando una criatura a 18 m o menos causa daño, se puede usar una reacción para infligirle 1d8 de daño de trueno.
 
 LINAJE GNOMO — REGLA COMÚN
@@ -137,9 +137,6 @@ Se conoce el truco Luz. Carisma es la aptitud mágica para lanzarlo mediante est
 
 PRESENCIA SOBRENATURAL
 Se conoce el truco Taumaturgia. Al lanzarlo mediante este rasgo, se utiliza la misma aptitud mágica elegida para el rasgo Legado infernal.
-
-RESISTENCIA AL DAÑO
-Se obtiene resistencia al tipo de daño elegido mediante el rasgo Linaje dracónico.
 
 RESISTENCIA CELESTIAL
 Se obtiene resistencia al daño necrótico y radiante.
