@@ -2220,3 +2220,12 @@ RESULTADO
 --------
 - 58 fichas afectadas por una incompatibilidad entre el formato de los datos y el renderizador actual.
 - No se modificó data/rules.json ni index.html. El hallazgo queda pendiente de corrección y prueba visual.
+
+
+[CORRECCIÓN — G3: FORMATO DE TABLAS]
+- Corregido en index.html: normaliseLines() ahora interpreta TABLA, COLUMNAS, FILA, ENCABEZADO DE GRUPO y FIN DE TABLA.
+- paragraphs() convierte los bloques en tablas HTML con encabezados, filas de datos y encabezados de grupo; admite varias tablas dentro de una misma ficha y títulos de tabla.
+- Validación automatizada sobre las 846 reglas: las 58 fichas afectadas generan 66 tablas; se detectaron 66 filas de encabezado, 518 filas de datos y 1 encabezado de grupo. No quedaron marcadores estructurales sin interpretar, tablas vacías ni filas con cantidad irregular de celdas.
+- Compatibilidad anterior: las 15 fichas que usan tablas con separadores «|» siguen generando tablas.
+- data/rules.json no se modificó.
+- Estado: corrección de código y validación automatizada completadas; pendiente de comprobación visual en el sitio publicado.
