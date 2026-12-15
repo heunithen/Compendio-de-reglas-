@@ -48,7 +48,7 @@ VISIÓN EN LA OSCURIDAD
 Tienes visión en la oscuridad hasta 18 m.
 
 REVELACIÓN CELESTIAL
-A partir del nivel 3, como acción adicional te transformas durante 1 minuto o hasta que termines la transformación. Se recupera tras un descanso largo. Una vez por turno, mientras dura, cuando haces daño a un objetivo con un ataque o conjuro, puedes infligir daño adicional igual a tu bonificador por competencia. El tipo de daño depende de la opción elegida:
+A partir del nivel 3, puedes transformarte como acción adicional y elegir una de las opciones disponibles cada vez que lo haces. La transformación dura 1 minuto o hasta que le pongas fin (no requiere acción). Cuando te transformas, no puedes volver a hacerlo hasta que finalices un descanso largo. Una vez en cada uno de tus turnos mientras dure la transformación, puedes infligir daño adicional a un objetivo cuando le causes daño con un ataque o un conjuro. El daño adicional es igual a tu bonificador por competencia: necrótico con Mortaja necrótica y radiante con Alas celestiales o Fulgor interior. Las opciones son:
 - ALAS CELESTIALES: obtienes una velocidad volando igual a tu velocidad.
 - FULGOR INTERIOR: emites luz brillante en un radio de 3 m y luz tenue 3 m más allá. Al final de cada uno de tus turnos, cada criatura a 3 m o menos recibe daño radiante igual a tu bonificador por competencia.
 - MORTAJA NECRÓTICA: aparecen alas espectrales que no permiten volar. Las criaturas que no sean tus aliados y estén a 3 m o menos deben superar una salvación de Carisma (CD 8 + modificador de Carisma + bonificador por competencia) o quedan asustadas hasta el final de tu siguiente turno. El daño adicional de esta opción es necrótico; el de las otras dos es radiante.
@@ -78,7 +78,7 @@ Eliges un ancestro dracónico. La elección determina el tipo de daño de Ataque
 - Verde: veneno.
 
 ATAQUE DE ALIENTO
-Al realizar la acción de Atacar, puedes sustituir uno de tus ataques por una exhalación mágica. Elige cono de 4,5 m o línea de 9 m de largo y 1,5 m de ancho. Las criaturas en el área hacen una salvación de Destreza (CD 8 + modificador de Constitución + bonificador por competencia). Si fallan, reciben 1d10 de daño del tipo determinado por Linaje dracónico; si tienen éxito, reciben la mitad. El daño aumenta a 2d10 en nivel 5, 3d10 en nivel 11 y 4d10 en nivel 17. Puedes usarlo un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo.
+Cuando lleves a cabo la acción de Atacar en tu turno, puedes sustituir uno de tus ataques por una exhalación de energía mágica. Elige la forma cada vez que uses este rasgo: un cono de 4,5 m o una línea de 9 m de largo y 1,5 m de ancho. Las criaturas en el área hacen una salvación de Destreza (CD 8 + modificador de Constitución + bonificador por competencia). Si fallan, reciben 1d10 de daño del tipo determinado por Linaje dracónico; si tienen éxito, reciben la mitad. El daño aumenta a 2d10 en nivel 5, 3d10 en nivel 11 y 4d10 en nivel 17. Puedes usarlo un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo.
 
 RESISTENCIA AL DAÑO
 Tienes resistencia al tipo de daño determinado por Linaje dracónico.
@@ -101,7 +101,7 @@ Atributos de especie:
 Rasgos:
 
 LINAJE ÉLFICO
-Eliges uno de los siguientes linajes y obtienes su beneficio de nivel 1. En niveles 3 y 5 aprendes los conjuros indicados. Siempre tienes esos conjuros preparados; puedes lanzar cada uno una vez sin gastar espacio de conjuro y recuperas ese uso tras un descanso largo. También puedes lanzarlos usando espacios de conjuro apropiados. Al elegir el linaje, eliges Inteligencia, Sabiduría o Carisma como aptitud mágica para estos conjuros.
+Eliges uno de los siguientes linajes y obtienes su beneficio de nivel 1. Al alcanzar los niveles 3 y 5, aprendes los conjuros indicados y siempre los tienes preparados. Puedes lanzar cada uno una vez sin gastar un espacio de conjuro; recuperas esa capacidad tras finalizar un descanso largo. También puedes lanzarlos usando cualquier espacio de conjuro que tengas del nivel apropiado. Al elegir el linaje, eliges Inteligencia, Sabiduría o Carisma como aptitud mágica para estos conjuros.
 - ALTO ELFO: en nivel 1 conoces el truco Prestidigitación. Tras un descanso largo puedes sustituirlo por otro truco de la lista de mago. En nivel 3 aprendes Detectar magia; en nivel 5, Paso brumoso.
 - DROW: tu visión en la oscuridad aumenta a 36 m y conoces el truco Luces danzantes. En nivel 3 aprendes Fuego feérico; en nivel 5, Oscuridad.
 - ELFO DE LOS BOSQUES: tu velocidad aumenta a 10,5 m y conoces el truco Saber druídico. En nivel 3 aprendes Zancada prodigiosa; en nivel 5, Pasar sin rastro.
@@ -157,7 +157,7 @@ Tienes ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carism
 
 LINAJE GNOMO
 Eliges uno de los siguientes linajes. Inteligencia, Sabiduría o Carisma es tu aptitud mágica para los conjuros de este rasgo.
-- GNOMO DE LAS ROCAS: conoces los trucos Prestidigitación y Reparar. Puedes pasar 10 minutos lanzando Prestidigitación para crear un dispositivo mecánico Diminuto (CA 5, 1 PG). Al crearlo eliges un efecto de Prestidigitación que producirá cuando una criatura lo active con un toque como acción adicional. Si el efecto tiene varias opciones, eliges una al crear el dispositivo. Puedes tener hasta tres dispositivos activos. Cada dispositivo se desarma 8 horas después de crearlo o cuando lo desmontas con un toque como acción de Utilizar.
+- GNOMO DE LAS ROCAS: conoces los trucos Prestidigitación y Reparar. Puedes pasar 10 minutos lanzando Prestidigitación para crear un dispositivo mecánico Diminuto (CA 5, 1 PG). Al crearlo, eliges el efecto de Prestidigitación que producirá cada vez que otra criatura o tú lo activéis tocándolo como acción adicional. Si el efecto tiene varias opciones, eliges una al crear el dispositivo. Puedes tener hasta tres dispositivos activos. Cada dispositivo se desarma 8 horas después de crearlo o cuando lo desmontas con un toque como acción de Utilizar.
 - GNOMO DE LOS BOSQUES: conoces el truco Ilusión menor. Siempre tienes Hablar con los animales preparado. Puedes lanzarlo sin gastar espacio de conjuro un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo. También puedes lanzarlo usando espacios de conjuro.
 
 VISIÓN EN LA OSCURIDAD
