@@ -87,7 +87,7 @@ VISIÓN EN LA OSCURIDAD
 Tienes visión en la oscuridad hasta 18 m.
 
 VUELO DRACÓNICO
-A partir del nivel 5, como acción adicional manifiestas alas espectrales durante 10 minutos. Obtienes una velocidad volando igual a tu velocidad. El efecto termina antes si repliegas las alas o quedas incapacitado. Se recupera tras un descanso largo.
+A partir del nivel 5, como acción adicional haces que broten de tu espalda alas espectrales durante 10 minutos. Obtienes una velocidad volando igual a tu velocidad. El efecto termina antes si repliegas las alas (no requiere acción) o quedas incapacitado. Se recupera tras un descanso largo.
 
 ================================================
 3. ELFO
@@ -130,7 +130,7 @@ Atributos de especie:
 Rasgos:
 
 AFINIDAD CON LA PIEDRA
-Como acción adicional, obtienes la capacidad de sentir vibraciones a 18 m durante 10 minutos mientras estés sobre una superficie de piedra o en contacto con ella, natural o labrada. Puedes usarla un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo.
+Como acción adicional, obtienes la capacidad de sentir vibraciones a 18 m durante 10 minutos mientras estés sobre una superficie de piedra o en contacto con ella, natural o labrada. Puedes localizar criaturas y objetos en movimiento dentro de ese alcance solo si tú y lo que detectas estáis en contacto con la misma superficie o el mismo líquido; no puedes detectar cosas en el aire. Puedes usarla un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo.
 
 AGUANTE ENANO
 Tus puntos de golpe máximos aumentan en 1 y aumentan en 1 adicional cada vez que subes un nivel.
@@ -178,7 +178,7 @@ CONSTITUCIÓN PODEROSA
 Tienes ventaja en las pruebas de característica para poner fin al estado agarrado. Al determinar tu capacidad de carga, cuentas como si tuvieras un tamaño una categoría superior.
 
 FORMA GRANDE
-A partir del nivel 5, si hay espacio suficiente, puedes cambiar a tamaño Grande como acción adicional. Dura 10 minutos o hasta que termines la transformación. Mientras dura, tienes ventaja en las pruebas de Fuerza y tu velocidad aumenta en 3 m. Se recupera tras un descanso largo.
+A partir del nivel 5, si hay espacio suficiente, puedes cambiar a tamaño Grande como acción adicional. La transformación dura 10 minutos o hasta que le pongas fin (no requiere acción). Mientras dura, tienes ventaja en las pruebas de Fuerza y tu velocidad aumenta en 3 m. Cuando usas este rasgo, no puedes volver a hacerlo hasta que finalices un descanso largo.
 
 LINAJE GIGANTE
 Eliges uno de los siguientes beneficios. Puedes usar el beneficio elegido un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo:
