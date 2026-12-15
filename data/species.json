@@ -1,0 +1,786 @@
+{
+  "schema_version": 1,
+  "title": "Catálogo de especies y rasgos — D&D 2024",
+  "edition": "Player's Handbook 2024",
+  "language": "es",
+  "status": "catalogo_sin_costes",
+  "description": "Inventario de las diez especies jugables del Manual del Jugador 2024 y sus rasgos mecánicos. No contiene costes, puntos ni reglas de compra.",
+  "scope": {
+    "included": [
+      "Las diez especies del Player's Handbook 2024",
+      "Rasgos especiales de especie",
+      "Elecciones de linaje y ascendencia que forman parte de esos rasgos",
+      "Tamaño y velocidad base, registrados por separado"
+    ],
+    "excluded": [
+      "Material de otros suplementos",
+      "Unearthed Arcana",
+      "Contenido de terceros",
+      "Rasgos caseros",
+      "Costes o puntuaciones de compra",
+      "Aumentos de características de especie: en 2024 se eligen mediante el trasfondo"
+    ]
+  },
+  "reference": {
+    "book": "Manual del Jugador 2024",
+    "chapter": "Capítulo 4: Orígenes de personaje — Especies",
+    "official_index": "https://www.dndbeyond.com/species"
+  },
+  "notes": [
+    "Los nombres y efectos están resumidos en español para consulta; no son transcripciones literales del manual.",
+    "Los rasgos repetidos se registran una sola vez en el catálogo maestro y cada especie referencia el mismo identificador.",
+    "Una elección dentro de un rasgo compuesto se conserva como opción del rasgo, no como un rasgo independiente añadido.",
+    "Las distancias se expresan en metros siguiendo la conversión utilizada en el texto español del manual.",
+    "Tamaño, tipo de criatura y velocidad se registran como datos de especie, separados de los rasgos especiales."
+  ],
+  "traits": [
+    {
+      "id": "darkvision_18m",
+      "name": "Visión en la oscuridad (18 m)",
+      "category": "sentidos",
+      "description": "Puedes ver en la oscuridad hasta 18 metros.",
+      "mechanics": {
+        "range_m": 18
+      }
+    },
+    {
+      "id": "darkvision_36m",
+      "name": "Visión en la oscuridad (36 m)",
+      "category": "sentidos",
+      "description": "Puedes ver en la oscuridad hasta 36 metros.",
+      "mechanics": {
+        "range_m": 36
+      }
+    },
+    {
+      "id": "celestial_resistance",
+      "name": "Resistencia celestial",
+      "category": "resistencias",
+      "description": "Tienes resistencia al daño necrótico y radiante.",
+      "mechanics": {
+        "damage_resistances": [
+          "necrótico",
+          "radiante"
+        ]
+      }
+    },
+    {
+      "id": "healing_hands",
+      "name": "Manos curativas",
+      "category": "curacion",
+      "description": "Como acción de magia, tocas a una criatura y la curas una cantidad de puntos de golpe igual a la suma de una cantidad de d4 igual a tu bonificador por competencia. Se recupera tras un descanso largo.",
+      "mechanics": {
+        "action": "acción de magia",
+        "dice": "d4",
+        "dice_count": "bonificador por competencia",
+        "uses": 1,
+        "recovery": "descanso largo"
+      }
+    },
+    {
+      "id": "light_bearer",
+      "name": "Portador de luz",
+      "category": "magia",
+      "description": "Conoces el truco Luz. Carisma es tu aptitud mágica para lanzarlo.",
+      "mechanics": {
+        "spell": "Luz",
+        "spell_level": 0,
+        "ability": "Carisma"
+      }
+    },
+    {
+      "id": "celestial_revelation",
+      "name": "Revelación celestial",
+      "category": "transformacion",
+      "description": "Desde nivel 3, como acción adicional te transformas durante 1 minuto. Una vez por turno, al dañar a un objetivo con un ataque o conjuro, le infliges daño adicional igual a tu bonificador por competencia. El tipo depende de la forma elegida. Se recupera tras un descanso largo.",
+      "mechanics": {
+        "level_requirement": 3,
+        "action": "acción adicional",
+        "duration": "1 minuto",
+        "uses": 1,
+        "recovery": "descanso largo",
+        "bonus_damage": {
+          "amount": "bonificador por competencia",
+          "frequency": "una vez por turno",
+          "trigger": "dañar con un ataque o conjuro"
+        },
+        "options": [
+          {
+            "id": "celestial_wings",
+            "name": "Alas celestiales",
+            "damage_type": "radiante",
+            "effect": "Te brotan alas espectrales y obtienes una velocidad volando igual a tu velocidad durante la transformación."
+          },
+          {
+            "id": "inner_radiance",
+            "name": "Fulgor interior",
+            "damage_type": "radiante",
+            "effect": "Emites luz brillante en 3 m y luz tenue 3 m más allá. Al final de cada uno de tus turnos, las criaturas a 3 m o menos reciben daño radiante igual a tu bonificador por competencia."
+          },
+          {
+            "id": "necrotic_shroud",
+            "name": "Mortaja necrótica",
+            "damage_type": "necrótico",
+            "effect": "No puedes volar con las alas que aparecen. Las criaturas que no sean tus aliados y estén a 3 m o menos deben superar una salvación de Carisma (CD 8 + modificador de Carisma + bonificador por competencia) o quedan asustadas hasta el final de tu siguiente turno."
+          }
+        ]
+      }
+    },
+    {
+      "id": "draconic_ancestry",
+      "name": "Linaje dracónico",
+      "category": "eleccion_de_ascendencia",
+      "description": "Eliges un ancestro dracónico. La elección determina el tipo de daño del Ataque de aliento y de Resistencia al daño, además de influir en tu apariencia.",
+      "mechanics": {
+        "choices": [
+          {
+            "name": "Azul",
+            "damage_type": "relámpago"
+          },
+          {
+            "name": "Blanco",
+            "damage_type": "frío"
+          },
+          {
+            "name": "Bronce",
+            "damage_type": "relámpago"
+          },
+          {
+            "name": "Cobre",
+            "damage_type": "ácido"
+          },
+          {
+            "name": "Negro",
+            "damage_type": "ácido"
+          },
+          {
+            "name": "Oro",
+            "damage_type": "fuego"
+          },
+          {
+            "name": "Oropel",
+            "damage_type": "fuego"
+          },
+          {
+            "name": "Plata",
+            "damage_type": "frío"
+          },
+          {
+            "name": "Rojo",
+            "damage_type": "fuego"
+          },
+          {
+            "name": "Verde",
+            "damage_type": "veneno"
+          }
+        ],
+        "affects": [
+          "breath_weapon",
+          "damage_resistance"
+        ]
+      }
+    },
+    {
+      "id": "breath_weapon",
+      "name": "Ataque de aliento",
+      "category": "ataque",
+      "description": "Al realizar la acción de Atacar, sustituyes uno de tus ataques por una exhalación mágica. Eliges un cono de 4,5 m o una línea de 9 m de largo y 1,5 m de ancho. Las criaturas en el área hacen una salvación de Destreza (CD 8 + modificador de Constitución + bonificador por competencia); reciben 1d10 del tipo determinado por tu Linaje dracónico si fallan, o la mitad si tienen éxito. El daño aumenta a 2d10 en nivel 5, 3d10 en nivel 11 y 4d10 en nivel 17. Usos iguales al bonificador por competencia; se recuperan con descanso largo.",
+      "mechanics": {
+        "action": "sustituye uno de los ataques de la acción Atacar",
+        "area_options": [
+          {
+            "shape": "cono",
+            "length_m": 4.5
+          },
+          {
+            "shape": "línea",
+            "length_m": 9,
+            "width_m": 1.5
+          }
+        ],
+        "save": {
+          "ability": "Destreza",
+          "dc": "8 + modificador de Constitución + bonificador por competencia"
+        },
+        "damage": "1d10",
+        "damage_type_from": "draconic_ancestry",
+        "success": "mitad del daño",
+        "scaling": [
+          {
+            "level": 5,
+            "damage": "2d10"
+          },
+          {
+            "level": 11,
+            "damage": "3d10"
+          },
+          {
+            "level": 17,
+            "damage": "4d10"
+          }
+        ],
+        "uses": "bonificador por competencia",
+        "recovery": "descanso largo"
+      }
+    },
+    {
+      "id": "damage_resistance",
+      "name": "Resistencia al daño (linaje dracónico)",
+      "category": "resistencias",
+      "description": "Tienes resistencia al tipo de daño determinado por tu Linaje dracónico.",
+      "mechanics": {
+        "damage_type_from": "draconic_ancestry"
+      }
+    },
+    {
+      "id": "draconic_flight",
+      "name": "Vuelo dracónico",
+      "category": "movimiento",
+      "description": "Desde nivel 5, como acción adicional manifiestas alas espectrales durante 10 minutos. Obtienes velocidad volando igual a tu velocidad. El efecto termina antes si repliegas las alas o quedas incapacitado. Se recupera tras un descanso largo.",
+      "mechanics": {
+        "level_requirement": 5,
+        "action": "acción adicional",
+        "duration": "10 minutos",
+        "fly_speed": "igual a tu velocidad",
+        "ends_early": [
+          "replegar las alas",
+          "estado incapacitado"
+        ],
+        "uses": 1,
+        "recovery": "descanso largo"
+      }
+    },
+    {
+      "id": "stonecunning",
+      "name": "Afinidad con la piedra",
+      "category": "sentidos",
+      "description": "Como acción adicional, percibes vibraciones en un radio de 18 m durante 10 minutos mientras estés sobre una superficie de piedra o en contacto con ella. Puedes usarla un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo.",
+      "mechanics": {
+        "action": "acción adicional",
+        "sense": "sentir vibraciones",
+        "range_m": 18,
+        "duration": "10 minutos",
+        "requirement": "estar sobre una superficie de piedra o en contacto con ella",
+        "uses": "bonificador por competencia",
+        "recovery": "descanso largo"
+      }
+    },
+    {
+      "id": "dwarven_toughness",
+      "name": "Aguante enano",
+      "category": "supervivencia",
+      "description": "Tus puntos de golpe máximos aumentan en 1 y aumentan en 1 adicional cada vez que subes de nivel.",
+      "mechanics": {
+        "hit_points_max": "+1",
+        "per_level": "+1"
+      }
+    },
+    {
+      "id": "dwarven_resilience",
+      "name": "Resistencia enana",
+      "category": "resistencias",
+      "description": "Tienes resistencia al daño de veneno y ventaja en las tiradas de salvación para evitar o terminar el estado envenenado.",
+      "mechanics": {
+        "damage_resistances": [
+          "veneno"
+        ],
+        "saving_throw_advantage": {
+          "against": "estado envenenado",
+          "applies_to": [
+            "evitar",
+            "terminar"
+          ]
+        }
+      }
+    },
+    {
+      "id": "elven_lineage",
+      "name": "Linaje élfico",
+      "category": "magia",
+      "description": "Eliges un linaje y obtienes su beneficio inicial. En niveles 3 y 5 aprendes los conjuros indicados; siempre están preparados y puedes lanzar cada uno una vez sin espacio de conjuro, recuperando ese uso con descanso largo. También puedes lanzarlos con espacios de conjuro apropiados. Eliges Inteligencia, Sabiduría o Carisma como aptitud mágica.",
+      "mechanics": {
+        "spellcasting_ability_choice": [
+          "Inteligencia",
+          "Sabiduría",
+          "Carisma"
+        ],
+        "spell_rules": "Los conjuros de nivel 3 y 5 siempre están preparados; cada uno puede lanzarse una vez sin espacio de conjuro por descanso largo y también mediante espacios de conjuro apropiados.",
+        "choices": [
+          {
+            "name": "Alto elfo",
+            "level_1": "Conoces el truco Prestidigitación. Tras un descanso largo puedes sustituirlo por otro truco de la lista de mago.",
+            "level_3": "Detectar magia",
+            "level_5": "Paso brumoso"
+          },
+          {
+            "name": "Drow",
+            "level_1": "Tu visión en la oscuridad aumenta a 36 m y conoces el truco Luces danzantes.",
+            "level_3": "Fuego feérico",
+            "level_5": "Oscuridad"
+          },
+          {
+            "name": "Elfo de los bosques",
+            "level_1": "Tu velocidad aumenta a 10,5 m y conoces el truco Saber druídico.",
+            "level_3": "Zancada prodigiosa",
+            "level_5": "Pasar sin rastro"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fey_ancestry",
+      "name": "Linaje feérico",
+      "category": "defensa",
+      "description": "Tienes ventaja en las tiradas de salvación para evitar o terminar el estado hechizado.",
+      "mechanics": {
+        "saving_throw_advantage": {
+          "against": "estado hechizado",
+          "applies_to": [
+            "evitar",
+            "terminar"
+          ]
+        }
+      }
+    },
+    {
+      "id": "keen_senses",
+      "name": "Sentidos agudos",
+      "category": "competencias",
+      "description": "Obtienes competencia en una de estas habilidades: Percepción, Perspicacia o Supervivencia.",
+      "mechanics": {
+        "proficiency_choice": [
+          "Percepción",
+          "Perspicacia",
+          "Supervivencia"
+        ]
+      }
+    },
+    {
+      "id": "trance",
+      "name": "Trance",
+      "category": "descanso",
+      "description": "No necesitas dormir y la magia no puede hacerte dormir. Puedes completar un descanso largo en 4 horas de meditación similar a un trance, durante la cual permaneces consciente.",
+      "mechanics": {
+        "sleep_required": false,
+        "immune_to_magical_sleep": true,
+        "long_rest_hours": 4,
+        "activity": "meditación consciente"
+      }
+    },
+    {
+      "id": "gnomish_cunning",
+      "name": "Astucia gnoma",
+      "category": "defensa",
+      "description": "Tienes ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carisma.",
+      "mechanics": {
+        "saving_throw_advantage": {
+          "abilities": [
+            "Inteligencia",
+            "Sabiduría",
+            "Carisma"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gnomish_lineage",
+      "name": "Linaje gnomo",
+      "category": "magia",
+      "description": "Eliges entre el linaje de las rocas y el de los bosques. Inteligencia, Sabiduría o Carisma es tu aptitud mágica para los conjuros de este rasgo.",
+      "mechanics": {
+        "spellcasting_ability_choice": [
+          "Inteligencia",
+          "Sabiduría",
+          "Carisma"
+        ],
+        "choices": [
+          {
+            "name": "Gnomo de las rocas",
+            "effects": [
+              "Conoces los trucos Prestidigitación y Reparar.",
+              "Tras 10 minutos lanzando Prestidigitación, creas un dispositivo mecánico Diminuto (CA 5, 1 PG) con un efecto de Prestidigitación elegido.",
+              "Una criatura puede activarlo con una acción adicional y un toque.",
+              "Puedes tener hasta tres dispositivos activos. Cada uno se desarma 8 horas después de crearlo o cuando lo desmontas con un toque como acción de Utilizar."
+            ]
+          },
+          {
+            "name": "Gnomo de los bosques",
+            "effects": [
+              "Conoces el truco Ilusión menor.",
+              "Siempre tienes Hablar con los animales preparado; puedes lanzarlo sin espacio de conjuro un número de veces igual a tu bonificador por competencia, recuperando todos los usos tras un descanso largo.",
+              "También puedes lanzar Hablar con los animales usando espacios de conjuro."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "powerful_build",
+      "name": "Constitución poderosa",
+      "category": "fisico",
+      "description": "Tienes ventaja en las pruebas de característica para terminar el estado agarrado. Al calcular tu capacidad de carga, cuentas como si fueras de una categoría de tamaño superior.",
+      "mechanics": {
+        "advantage_on_checks": "terminar el estado agarrado",
+        "carrying_capacity_size_increase": 1
+      }
+    },
+    {
+      "id": "large_form",
+      "name": "Forma grande",
+      "category": "transformacion",
+      "description": "Desde nivel 5, si hay espacio suficiente, como acción adicional puedes aumentar tu tamaño a Grande durante 10 minutos. Mientras dura, tienes ventaja en pruebas de Fuerza y tu velocidad aumenta 3 m. Se recupera tras un descanso largo.",
+      "mechanics": {
+        "level_requirement": 5,
+        "action": "acción adicional",
+        "size_change": "Grande",
+        "duration": "10 minutos",
+        "requirement": "espacio suficiente",
+        "effects": [
+          "ventaja en pruebas de Fuerza",
+          "velocidad +3 m"
+        ],
+        "uses": 1,
+        "recovery": "descanso largo"
+      }
+    },
+    {
+      "id": "giant_ancestry",
+      "name": "Linaje gigante",
+      "category": "eleccion_de_ascendencia",
+      "description": "Eliges una ascendencia gigante y obtienes su beneficio sobrenatural. Puedes usarlo un número de veces igual a tu bonificador por competencia y recuperas todos los usos tras un descanso largo.",
+      "mechanics": {
+        "uses": "bonificador por competencia",
+        "recovery": "descanso largo",
+        "choices": [
+          {
+            "name": "Gigante de fuego — Abrasión del fuego",
+            "effect": "Cuando aciertas un ataque e infliges daño, puedes añadir 1d10 de daño de fuego."
+          },
+          {
+            "name": "Gigante de las colinas — Caída de las colinas",
+            "effect": "Cuando aciertas a una criatura Grande o menor con un ataque que le causa daño, puedes derribarla."
+          },
+          {
+            "name": "Gigante de las nubes — Excursión de las nubes",
+            "effect": "Como acción adicional, te teletransportas hasta 9 m a un espacio desocupado que puedas ver."
+          },
+          {
+            "name": "Gigante de escarcha — Frío de la escarcha",
+            "effect": "Cuando aciertas un ataque e infliges daño, puedes añadir 1d6 de daño de frío y reducir la velocidad del objetivo en 3 m hasta el inicio de tu siguiente turno."
+          },
+          {
+            "name": "Gigante de piedra — Resistencia de la piedra",
+            "effect": "Cuando recibes daño, puedes usar tu reacción para tirar 1d12, sumar tu modificador de Constitución y reducir el daño en el total."
+          },
+          {
+            "name": "Gigante de las tormentas — Trueno de la tormenta",
+            "effect": "Cuando una criatura situada a 18 m o menos te causa daño, puedes usar tu reacción para infligirle 1d8 de daño de trueno."
+          }
+        ]
+      }
+    },
+    {
+      "id": "halfling_nimbleness",
+      "name": "Agilidad de mediano",
+      "category": "movimiento",
+      "description": "Puedes moverte por el espacio ocupado por criaturas de tamaño superior al tuyo, pero no puedes terminar tu movimiento allí.",
+      "mechanics": {
+        "move_through_spaces_of": "criaturas de tamaño superior",
+        "cannot_end_in_occupied_space": true
+      }
+    },
+    {
+      "id": "luck",
+      "name": "Fortuna",
+      "category": "suerte",
+      "description": "Cuando obtienes un 1 en una prueba con d20, puedes repetir la tirada y debes usar el nuevo resultado.",
+      "mechanics": {
+        "trigger": "obtener 1 en una prueba con d20",
+        "reroll": true,
+        "must_use_new_result": true
+      }
+    },
+    {
+      "id": "naturally_stealthy",
+      "name": "Sigiloso por naturaleza",
+      "category": "sigilo",
+      "description": "Puedes llevar a cabo la acción de Esconderte incluso tras una criatura cuyo tamaño sea al menos una categoría superior al tuyo.",
+      "mechanics": {
+        "hide_behind": "criatura al menos una categoría de tamaño superior"
+      }
+    },
+    {
+      "id": "brave",
+      "name": "Valiente",
+      "category": "defensa",
+      "description": "Tienes ventaja en las tiradas de salvación para evitar o terminar el estado asustado.",
+      "mechanics": {
+        "saving_throw_advantage": {
+          "against": "estado asustado",
+          "applies_to": [
+            "evitar",
+            "terminar"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skillful",
+      "name": "Diestro",
+      "category": "competencias",
+      "description": "Obtienes competencia en una habilidad de tu elección.",
+      "mechanics": {
+        "proficiency_choice": "una habilidad"
+      }
+    },
+    {
+      "id": "resourceful",
+      "name": "Ingenioso",
+      "category": "suerte",
+      "description": "Obtienes Inspiración heroica al finalizar un descanso largo.",
+      "mechanics": {
+        "gain": "Inspiración heroica",
+        "trigger": "finalizar descanso largo"
+      }
+    },
+    {
+      "id": "versatile",
+      "name": "Versátil",
+      "category": "dotes",
+      "description": "Obtienes una dote de origen de tu elección.",
+      "mechanics": {
+        "feat_category": "origen",
+        "choice": true
+      }
+    },
+    {
+      "id": "relentless_endurance",
+      "name": "Aguante incansable",
+      "category": "supervivencia",
+      "description": "Cuando tus puntos de golpe se reducen a 0 pero no mueres inmediatamente, puedes recuperar 1 punto de golpe. Se recupera tras un descanso largo.",
+      "mechanics": {
+        "trigger": "PG se reducen a 0 sin morir inmediatamente",
+        "hit_points_recovered": 1,
+        "uses": 1,
+        "recovery": "descanso largo"
+      }
+    },
+    {
+      "id": "adrenaline_rush",
+      "name": "Descarga de adrenalina",
+      "category": "movimiento",
+      "description": "Puedes realizar la acción de Correr como acción adicional. Al hacerlo, obtienes puntos de golpe temporales iguales a tu bonificador por competencia. Usos iguales al bonificador por competencia; recuperas todos tras un descanso corto o largo.",
+      "mechanics": {
+        "action": "acción adicional",
+        "granted_action": "Correr",
+        "temporary_hit_points": "bonificador por competencia",
+        "uses": "bonificador por competencia",
+        "recovery": [
+          "descanso corto",
+          "descanso largo"
+        ]
+      }
+    },
+    {
+      "id": "fiendish_legacy",
+      "name": "Legado infernal",
+      "category": "magia",
+      "description": "Eliges un legado y obtienes su beneficio de nivel 1. En niveles 3 y 5 aprendes los conjuros indicados: siempre están preparados y puedes lanzar cada uno una vez sin espacio de conjuro por descanso largo; también puedes lanzarlos con espacios apropiados. Eliges Inteligencia, Sabiduría o Carisma como aptitud mágica.",
+      "mechanics": {
+        "spellcasting_ability_choice": [
+          "Inteligencia",
+          "Sabiduría",
+          "Carisma"
+        ],
+        "spell_rules": "Los conjuros de nivel 3 y 5 siempre están preparados; cada uno puede lanzarse una vez sin espacio de conjuro por descanso largo y también mediante espacios de conjuro apropiados.",
+        "choices": [
+          {
+            "name": "Abisal",
+            "level_1": "Resistencia al daño de veneno y truco Rociada venenosa.",
+            "level_3": "Rayo nauseabundo",
+            "level_5": "Inmovilizar persona",
+            "damage_resistance": "veneno"
+          },
+          {
+            "name": "Ctónico",
+            "level_1": "Resistencia al daño necrótico y truco Toque helado.",
+            "level_3": "Falsa vida",
+            "level_5": "Rayo debilitador",
+            "damage_resistance": "necrótico"
+          },
+          {
+            "name": "Infernal",
+            "level_1": "Resistencia al daño de fuego y truco Descarga de fuego.",
+            "level_3": "Reprensión infernal",
+            "level_5": "Oscuridad",
+            "damage_resistance": "fuego"
+          }
+        ]
+      }
+    },
+    {
+      "id": "otherworldly_presence",
+      "name": "Presencia sobrenatural",
+      "category": "magia",
+      "description": "Conoces el truco Taumaturgia. Utiliza la misma aptitud mágica que elegiste para Legado infernal.",
+      "mechanics": {
+        "spell": "Taumaturgia",
+        "spell_level": 0,
+        "ability_from": "fiendish_legacy"
+      }
+    }
+  ],
+  "species": [
+    {
+      "id": "aasimar",
+      "name": "Aasimar",
+      "creature_type": "Humanoide",
+      "size": [
+        "Mediano",
+        "Pequeño"
+      ],
+      "speed_m": 9,
+      "trait_ids": [
+        "celestial_resistance",
+        "darkvision_18m",
+        "healing_hands",
+        "light_bearer",
+        "celestial_revelation"
+      ]
+    },
+    {
+      "id": "dragonborn",
+      "name": "Dracónido",
+      "creature_type": "Humanoide",
+      "size": [
+        "Mediano"
+      ],
+      "speed_m": 9,
+      "trait_ids": [
+        "draconic_ancestry",
+        "breath_weapon",
+        "damage_resistance",
+        "darkvision_18m",
+        "draconic_flight"
+      ]
+    },
+    {
+      "id": "dwarf",
+      "name": "Enano",
+      "creature_type": "Humanoide",
+      "size": [
+        "Mediano"
+      ],
+      "speed_m": 9,
+      "trait_ids": [
+        "darkvision_36m",
+        "dwarven_resilience",
+        "dwarven_toughness",
+        "stonecunning"
+      ]
+    },
+    {
+      "id": "elf",
+      "name": "Elfo",
+      "creature_type": "Humanoide",
+      "size": [
+        "Mediano"
+      ],
+      "speed_m": 9,
+      "trait_ids": [
+        "darkvision_18m",
+        "elven_lineage",
+        "fey_ancestry",
+        "keen_senses",
+        "trance"
+      ]
+    },
+    {
+      "id": "gnome",
+      "name": "Gnomo",
+      "creature_type": "Humanoide",
+      "size": [
+        "Pequeño"
+      ],
+      "speed_m": 9,
+      "trait_ids": [
+        "darkvision_18m",
+        "gnomish_cunning",
+        "gnomish_lineage"
+      ]
+    },
+    {
+      "id": "goliath",
+      "name": "Goliat",
+      "creature_type": "Humanoide",
+      "size": [
+        "Mediano"
+      ],
+      "speed_m": 10.5,
+      "trait_ids": [
+        "giant_ancestry",
+        "large_form",
+        "powerful_build"
+      ]
+    },
+    {
+      "id": "halfling",
+      "name": "Mediano",
+      "creature_type": "Humanoide",
+      "size": [
+        "Pequeño"
+      ],
+      "speed_m": 9,
+      "trait_ids": [
+        "brave",
+        "halfling_nimbleness",
+        "luck",
+        "naturally_stealthy"
+      ]
+    },
+    {
+      "id": "human",
+      "name": "Humano",
+      "creature_type": "Humanoide",
+      "size": [
+        "Mediano",
+        "Pequeño"
+      ],
+      "speed_m": 9,
+      "trait_ids": [
+        "resourceful",
+        "skillful",
+        "versatile"
+      ]
+    },
+    {
+      "id": "orc",
+      "name": "Orco",
+      "creature_type": "Humanoide",
+      "size": [
+        "Mediano"
+      ],
+      "speed_m": 9,
+      "trait_ids": [
+        "adrenaline_rush",
+        "darkvision_36m",
+        "relentless_endurance"
+      ]
+    },
+    {
+      "id": "tiefling",
+      "name": "Tiefling",
+      "creature_type": "Humanoide",
+      "size": [
+        "Mediano",
+        "Pequeño"
+      ],
+      "speed_m": 9,
+      "trait_ids": [
+        "darkvision_18m",
+        "fiendish_legacy",
+        "otherworldly_presence"
+      ]
+    }
+  ]
+}
