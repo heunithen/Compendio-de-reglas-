@@ -25,7 +25,7 @@ AGUANTE ENANO
 Los puntos de golpe máximos aumentan en 1 y aumentan en 1 adicional cada vez que se obtiene un nivel.
 
 AGUANTE INCANSABLE
-Cuando los puntos de golpe se reducen a 0 pero el personaje no muere inmediatamente, en lugar de ello se reducen a 1 punto de golpe. Se recupera tras un descanso largo.
+Cuando los puntos de golpe se reducen a 0 pero el personaje no muere inmediatamente, puede recuperar 1 punto de golpe. Una vez usado, este rasgo no se puede volver a usar hasta finalizar un descanso largo.
 
 AGILIDAD DE MEDIANO
 El personaje puede moverse a través del espacio ocupado por cualquier criatura de tamaño superior al suyo, pero no puede terminar allí su movimiento.
@@ -148,13 +148,13 @@ RESISTENCIA ENANA
 Se obtiene resistencia al daño de veneno y ventaja en las tiradas de salvación para evitar o poner fin al estado envenenado.
 
 REVELACIÓN CELESTIAL — REGLAS COMUNES
-A partir del nivel 3, se puede activar una de las tres formas siguientes como acción adicional. La transformación dura 1 minuto o hasta que se le ponga fin (no requiere acción). Después de usar una forma, no se puede volver a usar este rasgo hasta finalizar un descanso largo. Una vez en cada uno de los turnos mientras dura la transformación, se puede infligir daño adicional a un objetivo cuando se le cause daño con un ataque o un conjuro. El daño adicional es igual al bonificador por competencia. Cada forma conserva las reglas comunes de activación, duración, recuperación y daño adicional.
+A partir del nivel 3, se puede activar una de las tres formas siguientes como acción adicional. La transformación dura 1 minuto o hasta que se le ponga fin (no requiere acción). Después de usar una forma, no se puede volver a usar este rasgo hasta finalizar un descanso largo. Una vez en cada uno de tus turnos mientras dura la transformación, puedes infligir daño adicional a un objetivo cuando le causes daño con un ataque o un conjuro. El daño adicional es igual al bonificador por competencia. El tipo de daño depende de la forma elegida: radiante para Alas celestiales y Fulgor interior, y necrótico para Mortaja necrótica. Cada forma conserva las reglas comunes de activación, duración, recuperación y daño adicional.
 
 REVELACIÓN CELESTIAL: ALAS CELESTIALES
 Se obtiene una velocidad volando igual a la velocidad.
 
 REVELACIÓN CELESTIAL: FULGOR INTERIOR
-Se emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. Al final de cada turno, cada criatura a 3 m o menos recibe daño radiante igual al bonificador por competencia.
+Se emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. Al final de cada uno de tus turnos, cada criatura a 3 m o menos recibe daño radiante igual al bonificador por competencia.
 
 REVELACIÓN CELESTIAL: MORTAJA NECRÓTICA
 Aparecen alas espectrales que no permiten volar. Las criaturas que no sean aliadas y estén a 3 m o menos deben superar una salvación de Carisma (CD 8 + modificador de Carisma + bonificador por competencia) o quedan asustadas hasta el final del siguiente turno.
@@ -398,16 +398,16 @@ Las sumas siguientes utilizan los rasgos que realmente recibe cada especie. Las 
 
 | Especie | Rasgos puntuados | Suma revisada |
 |---|---:|---:|
-| Aasimar | 5 | **20,33** |
-| Dracónido | 3 | **13–15** (promedio de linajes: 14,6) |
+| Aasimar | 5 | **20–21** (promedio: 20,33) |
+| Dracónido | 3 | **13–15** (promedio: 14,6) |
 | Enano | 4 | **18** |
-| Elfo | 5 | **14,67–15,67** según linaje y alcance de visión |
+| Elfo | 5 | **14–16** (promedio de las tres opciones: 15,00) |
 | Gnomo | 3 | **12** |
-| Goliat | 3 | **11,83** |
+| Goliat | 3 | **10–13** (promedio: 11,83) |
 | Mediano | 4 | **12** |
 | Humano | 3 | **10,7** |
 | Orco | 3 | **16** |
-| Tiefling | 3 | **8–9** (promedio de opciones: 8,67) |
+| Tiefling | 3 | **8–9** (promedio: 8,67) |
 
 ANÁLISIS DEL PUNTAJE DEL TIEFLING SEGÚN EL LEGADO ELEGIDO
 ----------------------------------------------------------
@@ -444,13 +444,25 @@ DESGLOSE DE LAS SUMAS
 - Aasimar: Resistencia celestial 6 + Visión en la oscuridad 2 + Manos curativas 4 + Portador de luz 1 + Revelación celestial 7,33 = 20,33.
 - Dracónido: Linaje dracónico (promedio 5,6) + Visión en la oscuridad 2 + Vuelo dracónico 7 = 14,6. Según el tipo elegido, la suma va de 13 a 15.
 - Enano: Visión en la oscuridad 36 m (3) + Resistencia enana 6 + Aguante enano 7 + Afinidad con la piedra 2 = 18.
-- Elfo: Visión en la oscuridad (2; Drow 3) + Linaje élfico (promedio 5,67) + Ascendencia feérica 4 + Sentidos agudos 2 + Trance 1. Total: 14,67; para Drow, 15,67. El aumento de velocidad del Elfo de los bosques se registra aparte.
+- Elfo: Alto elfo = Visión en la oscuridad 2 + Linaje élfico: alto elfo 6 + Ascendencia feérica 4 + Sentidos agudos 2 + Trance 1 = 15. Drow = Visión en la oscuridad 36 m (3) + Linaje élfico: drow 6 + Ascendencia feérica 4 + Sentidos agudos 2 + Trance 1 = 16. Elfo de los bosques = Visión en la oscuridad 2 + Linaje élfico: elfo de los bosques 5 + Ascendencia feérica 4 + Sentidos agudos 2 + Trance 1 = 14. Promedio de las tres opciones: 15,00; rango: 14–16. El aumento de velocidad del Elfo de los bosques se registra aparte.
 - Gnomo: Visión en la oscuridad 2 + Astucia gnoma 8 + Linaje gnomo (promedio 2) = 12.
 - Goliat: Linaje gigante (promedio 6,83) + Forma grande 3 + Constitución poderosa 2 = 11,83.
 - Mediano: Agilidad de mediano 2 + Fortuna 4 + Valiente 4 + Sigiloso por naturaleza 2 = 12.
 - Humano: Ingenioso 4 + Diestro 2 + Versátil 4,7 = 10,7.
 - Orco: Descarga de adrenalina 7 + Visión en la oscuridad 36 m (3) + Aguante incansable 6 = 16.
 - Tiefling: Visión en la oscuridad 2 + Presencia sobrenatural 1 + Legado elegido (5–6) = **8–9**. Promedio de las tres opciones: 8,67.
+
+AUDITORÍA DE INTEGRIDAD Y CÁLCULO
+---------------------------------
+Se contrastaron las diez especies y sus rasgos con el capítulo 4 del Player's Handbook 2024. El catálogo contiene los rasgos especiales de las diez especies; las características de tipo, tamaño y velocidad base se mantienen fuera de la puntuación, según el criterio acordado. No se detectaron rasgos especiales de especie omitidos ni rasgos especiales añadidos que no pertenezcan al manual.
+
+La revisión detectó una inconsistencia en la suma del Elfo: se había aplicado el promedio de las puntuaciones de los linajes sin promediar junto con él la mejora de Visión en la oscuridad del Drow. Al sumar cada opción completa, los resultados son Alto elfo 15, Drow 16 y Elfo de los bosques 14. Por tanto, el rango correcto es 14–16 y el promedio de las tres opciones es 15,00.
+
+Para mostrar las opciones de forma consistente, las sumas de especies con elecciones excluyentes se expresan como rango mínimo–máximo y promedio de las opciones completas: Aasimar 20–21 (20,33); Dracónido 13–15 (14,6); Elfo 14–16 (15,00); Goliat 10–13 (11,83); Tiefling 8–9 (8,67). Las demás especies tienen una suma fija.
+
+También se ajustó la redacción de Aguante incansable para reflejar que el personaje recupera 1 PG, y se precisó que el daño adicional de Revelación celestial se aplica una vez en cada uno de los turnos del propio personaje y que su tipo depende de la forma elegida. Fulgor interior causa su daño al final de cada uno de los turnos del personaje, no al final de todos los turnos de combate.
+
+No se modificaron las notas individuales por esta corrección: los cambios detectados eran de redacción y de cálculo del promedio de las opciones élficas, no de valoración intrínseca de los rasgos.
 
 CONTROL DE CONTEO
 -----------------
