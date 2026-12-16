@@ -199,7 +199,7 @@ Construir un catálogo de rasgos oficiales de las diez especies del Player's Han
 
 La nota de cada rasgo representa su valor mecánico intrínseco, independientemente de la especie que lo concede o de la clase del personaje. No se crean rasgos genéricos ni se añaden efectos que no figuren en las reglas oficiales.
 
-Las opciones excluyentes de un mismo rasgo se valoran por separado. La puntuación del rasgo se calcula mediante el promedio aritmético de sus opciones, y el conjunto cuenta como una sola unidad al reconstruir la especie. No se escoge la opción más alta ni se cuentan todas las opciones como rasgos independientes.
+Para comparar las especies oficiales, las opciones excluyentes de un mismo rasgo se valoran por separado y se promedian; el conjunto cuenta como una sola unidad al reconstruir la especie. En la creación de especies nuevas, en cambio, cada opción se compra individualmente: se paga la nota de la opción elegida y las demás no se obtienen.
 
 Cuando una opción modifica un rasgo común —por ejemplo, el alcance de Visión en la oscuridad— se registra como una sustitución o mejora del rasgo base. Nunca se suman el rasgo base y su versión mejorada como si fueran dos beneficios distintos.
 
@@ -287,7 +287,7 @@ PROCESO DE TRABAJO
 6. Revisar la coherencia de las notas comparando los rasgos entre las diez especies de 2024.
 7. Reconstruir las diez especies con sus rasgos y promedios para detectar diferencias o duplicaciones.
 
-Las notas siguientes constituyen una primera valoración provisional del catálogo 2024. Se revisarán mediante comparación entre rasgos y podrán cambiar. Los costes de compra todavía no se han definido.
+Las notas siguientes son las valoraciones definitivas del catálogo 2024 para esta versión del sistema. Se utilizan como costes individuales de compra según las reglas del presupuesto de creación.
 
 REFERENCIAS DE CONSULTA
 ----------------------
@@ -305,7 +305,7 @@ Estas fuentes sirven para contrastar criterios y detectar aspectos que conviene 
 VALORACIÓN REVISADA — D&D 2024
 ================================================
 
-Estas puntuaciones sustituyen a la valoración provisional anterior. Se han revisado las reglas contra el Player's Handbook 2024 y se han comparado los efectos según potencia, frecuencia, economía de acciones, duración, escalado y fiabilidad. Las puntuaciones son una escala comparativa del proyecto, no valores oficiales de Wizards of the Coast ni costes de compra.
+Estas puntuaciones constituyen la valoración definitiva de esta revisión. Se han contrastado las reglas con el Player's Handbook 2024 y se han comparado los efectos según potencia, frecuencia, economía de acciones, duración, escalado y fiabilidad. Las puntuaciones son una escala comparativa del proyecto, no valores oficiales de Wizards of the Coast. En el sistema de creación, cada nota individual funciona como coste de compra.
 
 REGLAS PARA CONTAR Y SUMAR
 --------------------------
