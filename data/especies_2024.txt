@@ -25,13 +25,16 @@ AGUANTE ENANO
 Los puntos de golpe máximos aumentan en 1 y aumentan en 1 adicional cada vez que se obtiene un nivel.
 
 AGUANTE INCANSABLE
-Cuando los puntos de golpe se reducen a 0 pero el personaje no muere inmediatamente, recupera 1 punto de golpe. Se recupera tras un descanso largo.
+Cuando los puntos de golpe se reducen a 0 pero el personaje no muere inmediatamente, en lugar de ello se reducen a 1 punto de golpe. Se recupera tras un descanso largo.
 
 AGILIDAD DE MEDIANO
 El personaje puede moverse a través del espacio ocupado por cualquier criatura de tamaño superior al suyo, pero no puede terminar allí su movimiento.
 
 AFINIDAD CON LA PIEDRA
-Como acción adicional, durante 10 minutos se pueden sentir vibraciones a 18 m mientras se está sobre una superficie de piedra o en contacto con ella, natural o labrada. Se pueden localizar criaturas y objetos en movimiento dentro de ese alcance solo si ambos están en contacto con la misma superficie (por ejemplo, suelo, pared o techo) o con el mismo líquido. No se pueden detectar criaturas u objetos en el aire; esta capacidad tampoco cuenta como una forma de visión. Se puede usar un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo.
+Como acción adicional, durante 10 minutos se obtiene sentido de las vibraciones a 18 m mientras se está sobre una superficie de piedra o en contacto con ella, natural o labrada. Se pueden localizar criaturas y objetos en movimiento dentro de ese alcance solo si ambos están en contacto con la misma superficie (por ejemplo, suelo, pared o techo) o con el mismo líquido. No se pueden detectar criaturas u objetos en el aire; esta capacidad tampoco cuenta como una forma de visión. Se puede usar un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo.
+
+ASCENDENCIA FEÉRICA
+Se tiene ventaja en las tiradas de salvación para evitar o terminar el estado hechizado.
 
 ASTUCIA GNOMA
 Ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carisma.
@@ -94,7 +97,7 @@ LINAJE ÉLFICO: ALTO ELFO
 Se conoce el truco Prestidigitación. Tras un descanso largo se puede sustituir por otro truco de la lista de mago. En nivel 3 se aprende Detectar magia. En nivel 5 se aprende Paso brumoso.
 
 LINAJE ÉLFICO: DROW
-La visión en la oscuridad aumenta a 36 m y se conoce el truco Luces danzantes. En nivel 3 se aprende Fuego feérico. En nivel 5 se aprende Oscuridad.
+El alcance de Visión en la oscuridad aumenta a 36 m y se conoce el truco Luces danzantes. En nivel 3 se aprende Fuego feérico. En nivel 5 se aprende Oscuridad. El alcance de 36 m sustituye al alcance base de 18 m; no es una segunda visión en la oscuridad.
 
 LINAJE ÉLFICO: ELFO DE LOS BOSQUES
 La velocidad aumenta a 10,5 m y se conoce el truco Saber druídico. En nivel 3 se aprende Zancada prodigiosa. En nivel 5 se aprende Pasar sin rastro.
@@ -118,7 +121,7 @@ LINAJE GIGANTE: PIEDRA — RESISTENCIA DE LA PIEDRA
 Cuando se recibe daño, se puede usar una reacción para tirar 1d12, sumar el modificador de Constitución y reducir el daño en ese total.
 
 LINAJE GIGANTE: TORMENTAS — TRUENO DE LA TORMENTA
-Cuando una criatura a 18 m o menos causa daño, se puede usar una reacción para infligirle 1d8 de daño de trueno.
+Cuando se recibe daño de una criatura a 18 m o menos, se puede usar una reacción para infligirle 1d8 de daño de trueno.
 
 LINAJE GNOMO — REGLA COMÚN
 Para las opciones que incluyen conjuros, se elige Inteligencia, Sabiduría o Carisma como aptitud mágica.
@@ -192,11 +195,17 @@ METODOLOGÍA DE VALORACIÓN DE RASGOS
 
 OBJETIVO DEL PROYECTO
 ---------------------
-Estamos construyendo un sistema para valorar y, más adelante, comprar rasgos oficiales de especies de D&D. La intención es poder comparar rasgos procedentes de distintas especies y ediciones usando un mismo criterio: el valor de un rasgo depende de lo que hace mecánicamente, no de la especie que lo concede ni de la edición en la que apareció.
+Construir un catálogo de rasgos oficiales de las diez especies del Player's Handbook 2024 para compararlos y, más adelante, utilizarlos en un sistema de creación por puntos. El alcance queda limitado exclusivamente a ese manual. No se incorporarán rasgos del Player's Handbook 2014 ni de otros suplementos.
 
-El catálogo de este archivo sigue limitado a las diez especies del Player's Handbook 2024. La metodología se plantea para poder aplicarse también a los rasgos oficiales del Player's Handbook 2014 cuando se incorpore ese catálogo. No se incorporan aquí especies de 2014 ni de otros libros en esta fase.
+La nota de cada rasgo representa su valor mecánico intrínseco, independientemente de la especie que lo concede o de la clase del personaje. No se crean rasgos genéricos ni se añaden efectos que no figuren en las reglas oficiales.
 
-La valoración no consiste en decidir qué especie es mejor en conjunto. Consiste en identificar y valorar cada unidad mecánica oficial por separado, respetando sus efectos, condiciones y dependencias originales. Cuando un rasgo ofrece varias opciones con efectos mecánicos distintos —como los legados tiefling, los linajes élficos o las opciones de gigante— cada opción tendrá su propia entrada y podrá recibir su propia nota. Las reglas compartidas de activación, duración, usos y recuperación se documentarán como reglas comunes vinculadas a esas entradas, sin contarlas como beneficios independientes adicionales.
+Las opciones excluyentes de un mismo rasgo se valoran por separado. La puntuación del rasgo se calcula mediante el promedio aritmético de sus opciones, y el conjunto cuenta como una sola unidad al reconstruir la especie. No se escoge la opción más alta ni se cuentan todas las opciones como rasgos independientes.
+
+Cuando una opción modifica un rasgo común —por ejemplo, el alcance de Visión en la oscuridad— se registra como una sustitución o mejora del rasgo base. Nunca se suman el rasgo base y su versión mejorada como si fueran dos beneficios distintos.
+
+Los paquetes que agrupan efectos oficiales relacionados se valoran como una unidad cuando así se ha establecido para este catálogo: linaje dracónico (Ataque de aliento y resistencia), linaje tiefling, linaje élfico, linaje gnomo, linaje gigante y Revelación celestial. Sus reglas compartidas se describen una sola vez y no generan puntos adicionales.
+
+Las características básicas de especie —tipo de criatura, tamaño y velocidad base— se registran aparte y no forman parte de la suma de rasgos especiales. Las modificaciones de velocidad integradas en un linaje también se anotan como velocidad, no como puntos de rasgo. Así se evita valorar de manera diferente una misma velocidad adicional según aparezca como velocidad base de una especie o dentro de un linaje.
 
 PRINCIPIO GENERAL
 -----------------
@@ -262,11 +271,11 @@ Estas observaciones complementan la nota principal. No sustituyen ni alteran aut
 
 VALOR INTRÍNSECO E INDEPENDENCIA
 -------------------------------
-La nota pertenece al rasgo y a su efecto mecánico oficial. Debe mantenerse igual aunque el rasgo aparezca en otra especie o se combine con una clase diferente.
+La nota pertenece al efecto mecánico oficial. No cambia por la clase, especie o combinación elegida. Las sinergias pueden anotarse como observaciones, pero no modifican la nota base.
 
-Si una combinación con una clase concreta produce una sinergia especialmente relevante, se podrá dejar anotada como observación. Esa sinergia no cambiará el coste base del rasgo según quién lo elija.
+Las opciones excluyentes se puntúan individualmente y se promedian. El promedio es la nota del rasgo completo y el rasgo cuenta una sola vez en la suma de la especie. Si una opción mejora o sustituye un rasgo base, se utiliza la versión resultante sin sumar ambas versiones.
 
-Cuando un mismo nombre de rasgo tenga versiones con efectos distintos entre ediciones, se comprobará y describirá cada versión oficial. La comparación se hará atendiendo a sus efectos reales; no se supondrá que dos versiones tienen idéntico valor solo por compartir nombre.
+Las características básicas de especie (tipo de criatura, tamaño y velocidad base) quedan fuera de esta escala y se registran por separado. Las velocidades superiores a la base que aparezcan en un linaje también se registran como velocidad, sin añadir puntos al rasgo.
 
 PROCESO DE TRABAJO
 ------------------
@@ -275,8 +284,8 @@ PROCESO DE TRABAJO
 3. Analizar cada rasgo con las dimensiones y factores descritos en esta metodología.
 4. Comparar rasgos entre sí y asignar una nota de 1 a 10 con una justificación breve.
 5. Registrar aparte la utilidad fuera del combate y las condiciones circunstanciales relevantes.
-6. Revisar la coherencia de las notas comparando los rasgos entre especies y ediciones.
-7. Probar el resultado reconstruyendo las especies de referencia mediante la futura compra de rasgos y detectar posibles desequilibrios.
+6. Revisar la coherencia de las notas comparando los rasgos entre las diez especies de 2024.
+7. Reconstruir las diez especies con sus rasgos y promedios para detectar diferencias o duplicaciones.
 
 Las notas siguientes constituyen una primera valoración provisional del catálogo 2024. Se revisarán mediante comparación entre rasgos y podrán cambiar. Los costes de compra todavía no se han definido.
 
@@ -293,74 +302,163 @@ Estas fuentes sirven para contrastar criterios y detectar aspectos que conviene 
 
 
 ================================================
-VALORACIÓN PROVISIONAL — D&D 2024
+VALORACIÓN REVISADA — D&D 2024
 ================================================
 
-Estas notas son una primera estimación según la metodología anterior. Priorizan el impacto en combate, pero no representan una equivalencia matemática ni un coste de compra. Se revisarán al comparar el catálogo completo y al probar la reconstrucción de especies.
+Estas puntuaciones sustituyen a la valoración provisional anterior. Se han revisado las reglas contra el Player's Handbook 2024 y se han comparado los efectos según potencia, frecuencia, economía de acciones, duración, escalado y fiabilidad. Las puntuaciones son una escala comparativa del proyecto, no valores oficiales de Wizards of the Coast ni costes de compra.
 
-Las entradas que dependen de reglas comunes se valoran como el paquete completo que recibe el personaje. En particular:
-- Las opciones de Linaje dracónico incluyen el Ataque de aliento común y la resistencia del tipo elegido. La nota de cada opción es la del paquete completo; no se suma a la nota de referencia del Ataque de aliento.
-- Las opciones de Revelación celestial incluyen el daño adicional común de la transformación.
-- Las opciones de Legado y Linaje élfico incluyen sus conjuros y las reglas comunes de lanzamiento.
-- Las opciones de Linaje gigante incluyen sus usos y recuperación comunes.
+REGLAS PARA CONTAR Y SUMAR
+--------------------------
+- Cada rasgo oficial se cuenta una sola vez.
+- Las opciones excluyentes de un rasgo se puntúan por separado, se promedian y cuentan como una sola unidad.
+- Los paquetes de linaje se valoran completos. No se suma de nuevo una regla compartida.
+- La puntuación de Ataque de aliento es una referencia para explicar el paquete dracónico; no se suma por separado a Linaje dracónico.
+- La forma de Revelación celestial elegida se decide en cada activación. Su promedio es la nota del único rasgo Revelación celestial.
+- En el Drow, la Visión en la oscuridad de 36 m sustituye a la de 18 m. Se cuenta una sola vez.
+- El alcance de 36 m también corresponde al Enano y al Orco. Las demás especies con Visión en la oscuridad tienen 18 m.
+- La velocidad base y el tamaño se registran aparte y no se suman. El aumento de velocidad del Elfo de los bosques tampoco se añade a la nota de su linaje.
+- La puntuación de Versátil se calcula como promedio de las diez dotes de origen del Player's Handbook 2024, valoradas más abajo.
 
-ESCALA Y NOTAS
---------------
+PUNTUACIONES REVISADAS
+----------------------
 
-| Rasgo | Nota provisional | Motivo principal |
+| Rasgo | Nota | Motivo principal |
 |---|---:|---|
-| Aguante enano | 7 | Aumento permanente y acumulativo de puntos de golpe; mejora la supervivencia durante toda la progresión. |
-| Aguante incansable | 4 | Puede evitar quedar fuera de combate, pero solo recupera 1 PG y se usa una vez por descanso largo. |
-| Agilidad de mediano | 2 | Permite atravesar espacios ocupados por criaturas mayores; utilidad táctica situacional. |
-| Afinidad con la piedra | 2 | Detección limitada al contacto con piedra o líquido; principalmente exploratoria y muy dependiente del entorno. |
-| Astucia gnoma | 8 | Ventaja en tres categorías de salvaciones mentales, con gran potencial defensivo frente a efectos mágicos. |
-| Ataque de aliento — base común | 6 | Daño de área que escala con el nivel y puede sustituir un ataque; limitado por usos y salvación para mitad de daño. Es una referencia común, no una puntuación adicional para sumar a las opciones dracónicas. |
-| Constitución poderosa | 3 | Ayuda a escapar de agarres, pero su efecto directo en combate es limitado. |
+| Aguante enano | 7 | Aumenta permanentemente los PG máximos en 1 por nivel; mejora acumulativa y siempre activa. |
+| Aguante incansable | 6 | Evita caer inconsciente al quedar en 0 PG, dejando al personaje en 1 PG; decisivo, pero una vez por descanso largo. |
+| Agilidad de mediano | 2 | Permite atravesar espacios de criaturas mayores; utilidad táctica posicional y circunstancial. |
+| Afinidad con la piedra | 2 | Sentido de vibraciones de alcance limitado y condicionado por el contacto con piedra o líquido; principalmente exploratorio. |
+| Ascendencia feérica | 4 | Ventaja contra el estado hechizado; defensa útil, pero depende de que el efecto aparezca y exija esa salvación. |
+| Astucia gnoma | 8 | Ventaja en salvaciones de Inteligencia, Sabiduría y Carisma; cobertura defensiva amplia contra numerosos efectos mágicos. |
+| Ataque de aliento — regla común | 6 | Daño de área escalable que sustituye uno de los ataques; usos limitados y salvación para mitad de daño. Referencia del paquete dracónico, no se suma aparte. |
+| Constitución poderosa | 2 | Ventaja en pruebas para terminar el estado agarrado y mayor capacidad de carga; impacto directo limitado. |
 | Descarga de adrenalina | 7 | Correr como acción adicional y obtener PG temporales; combina movilidad y supervivencia, con recuperación en descanso corto. |
-| Diestro | 2 | Competencia en una habilidad; su valor es principalmente fuera del combate. |
-| Fortuna | 5 | Permite repetir resultados naturales de 1 en pruebas con d20; beneficio amplio, pero activado por una situación concreta. |
-| Forma grande | 4 | Aumenta velocidad y mejora pruebas de Fuerza durante la transformación; útil para maniobras, aunque no mejora directamente ataques o daño. |
-| Ingenioso | 4 | Inspiración heroica tras un descanso largo; recurso flexible, pero no garantiza por sí mismo una mejora de combate. |
-| Legado abisal | 6 | Resistencia al veneno y acceso progresivo a conjuros ofensivos y de control; parte de su valor depende de los enemigos y de las salvaciones. |
-| Legado ctónico | 5 | Resistencia necrótica y conjuros con utilidad defensiva y ofensiva; impacto moderado y dependiente del contexto. |
-| Legado infernal | 7 | Resistencia al fuego y acceso a Descarga de fuego, Reprensión infernal y Oscuridad; buen conjunto ofensivo y defensivo. |
-| Linaje dracónico: ácido | 6 | Paquete de Ataque de aliento de área y resistencia al ácido; el tipo de daño condiciona su utilidad frente a enemigos concretos. |
-| Linaje dracónico: frío | 6 | Paquete de Ataque de aliento de área y resistencia al frío; valor sólido, condicionado por la frecuencia del tipo de daño. |
-| Linaje dracónico: fuego | 7 | Paquete de Ataque de aliento de área y resistencia al fuego; combinación generalmente útil en combate. |
-| Linaje dracónico: relámpago | 6 | Paquete de Ataque de aliento de área y resistencia al relámpago; efecto ofensivo útil y defensa específica. |
-| Linaje dracónico: veneno | 5 | Paquete de Ataque de aliento de área y resistencia al veneno; la resistencia y el daño pueden ser menos fiables frente a criaturas inmunes o resistentes. |
-| Linaje élfico: alto elfo | 7 | Conjuros que incluyen Detectar magia y Paso brumoso; este último aporta movilidad táctica importante. |
-| Linaje élfico: drow | 6 | Visión en la oscuridad ampliada y acceso a Fuego feérico y Oscuridad; Fuego feérico puede mejorar la eficacia del grupo. |
-| Linaje élfico: elfo de los bosques | 5 | Mayor velocidad y conjuros útiles para movilidad y sigilo; buena utilidad general, con impacto de combate menos directo. |
-| Linaje gigante: fuego — Abrasión del fuego | 8 | Añade 1d10 de daño a un impacto sin consumir una acción; buen daño adicional y escalado en usos por competencia. |
-| Linaje gigante: colinas — Caída de las colinas | 8 | Puede derribar con un impacto sin una salvación indicada; control directo que puede facilitar ataques posteriores. |
-| Linaje gigante: nubes — Excursión de las nubes | 8 | Teletransporte de hasta 9 m como acción adicional; movilidad táctica potente para entrar, salir o reposicionarse. |
-| Linaje gigante: escarcha — Frío de la escarcha | 7 | Daño adicional y reducción de velocidad; combina daño y control de movimiento. |
-| Linaje gigante: piedra — Resistencia de la piedra | 8 | Reacción que reduce daño mediante 1d12 más Constitución; defensa relevante frente a impactos, limitada por usos. |
-| Linaje gigante: tormentas — Trueno de la tormenta | 6 | Reacción que devuelve daño a una criatura que ha causado daño; depende de que se produzca el desencadenante y del alcance. |
-| Linaje gnomo: gnomo de las rocas | 2 | Trucos y dispositivos con efectos utilitarios; poca contribución directa al combate. |
-| Linaje gnomo: gnomo de los bosques | 2 | Ilusión menor y lanzamiento limitado de Hablar con los animales; utilidad principalmente no combativa. |
-| Manos curativas | 4 | Curación de una cantidad variable como acción; puede recuperar a un aliado, pero tiene un uso por descanso largo. |
-| Portador de luz | 1 | Acceso al truco Luz; utilidad principalmente práctica y exploratoria. |
-| Presencia sobrenatural | 1 | Acceso al truco Taumaturgia; utilidad principalmente narrativa y situacional. |
-| Resistencia celestial | 7 | Resistencia a dos tipos de daño; defensa pasiva que puede reducir considerablemente el daño recibido. |
-| Resistencia enana | 7 | Resistencia al veneno y ventaja contra el estado envenenado; defensa doble frente a una amenaza concreta. |
-| Revelación celestial: alas celestiales | 8 | Vuelo durante la transformación y daño adicional común una vez por turno; gran movilidad táctica. |
-| Revelación celestial: fulgor interior | 7 | Daño radiante repetido a criaturas cercanas y daño adicional común; potente a corta distancia, aunque exige proximidad. |
-| Revelación celestial: mortaja necrótica | 7 | Puede asustar a enemigos cercanos y añade daño una vez por turno; combina control y daño. |
-| Sentidos agudos | 2 | Competencia en una habilidad; utilidad amplia, pero principalmente fuera del combate. |
-| Sigiloso por naturaleza | 2 | Facilita esconderse tras criaturas mayores; uso táctico ocasional y dependiente de la posición. |
-| Trance | 1 | Reduce el tiempo necesario para completar un descanso largo y evita el sueño mágico; no aporta una ventaja directa habitual en combate. |
-| Valiente | 5 | Ventaja contra el estado asustado; defensa útil, aunque depende de que se aplique ese estado. |
-| Versátil | 6 | Concede una dote de origen; su valor real depende de la dote elegida, por lo que esta nota es solo una referencia media provisional. |
-| Visión en la oscuridad | 2 | Permite ver en oscuridad en condiciones específicas; útil en ciertos entornos, pero no mejora directamente la eficacia en combate cuando hay iluminación suficiente. |
-| Vuelo dracónico | 8 | Vuelo durante 10 minutos desde nivel 5; gran ventaja de movilidad y posicionamiento, aunque con un uso por descanso largo. |
+| Diestro | 2 | Competencia en una habilidad; utilidad amplia, pero normalmente fuera del combate. |
+| Fortuna | 4 | Permite repetir un 1 en una prueba con d20; beneficio útil, pero de activación poco frecuente. |
+| Forma grande | 3 | Acción adicional, ventaja en pruebas de Fuerza y +3 m de velocidad durante 10 minutos; no mejora ataques ni daño directamente. |
+| Ingenioso | 4 | Inspiración heroica después de un descanso largo; recurso flexible, pero no garantiza una mejora concreta de combate. |
+| Legado abisal | 6 | Resistencia al veneno, un truco y acceso a Rayo nauseabundo e Inmovilizar persona; el control es potente, aunque condicionado por tipo de objetivo y salvaciones. |
+| Legado ctónico | 5 | Resistencia necrótica, Toque helado, Falsa vida y Rayo debilitador; mezcla defensa y utilidad ofensiva, con efectos situacionales. |
+| Legado infernal | 6 | Resistencia al fuego, Descarga de fuego, Reprensión infernal y Oscuridad; buen conjunto, aunque la utilidad de los conjuros depende del encuentro. |
+| Linaje dracónico: ácido | 6 | Paquete completo de aliento de área y resistencia al ácido; sólido, con utilidad de la resistencia dependiente de los enemigos. |
+| Linaje dracónico: frío | 6 | Paquete completo de aliento de área y resistencia al frío; efecto ofensivo aprovechable y defensa específica. |
+| Linaje dracónico: fuego | 6 | Paquete completo de aliento de área y resistencia al fuego; útil, pero no debe recibir una prima excesiva frente a otros tipos. |
+| Linaje dracónico: relámpago | 6 | Paquete completo de aliento de área y resistencia al relámpago; valor similar a ácido y frío. |
+| Linaje dracónico: veneno | 4 | Paquete completo, pero el veneno tiene una limitación importante por la frecuencia de resistencias e inmunidades entre criaturas. |
+| Linaje élfico: alto elfo | 6 | Prestidigitación, Detectar magia y Paso brumoso; este último ofrece movilidad táctica relevante. |
+| Linaje élfico: drow | 6 | Luces danzantes, Fuego feérico y Oscuridad. La visión de 36 m se valora aparte como sustitución de la visión base, para evitar duplicarla. |
+| Linaje élfico: elfo de los bosques | 5 | Saber druídico, Zancada prodigiosa y Pasar sin rastro; buena utilidad, aunque menos impacto directo en combate. El aumento de velocidad se registra aparte. |
+| Linaje gigante: fuego — Abrasión del fuego | 7 | Añade 1d10 de fuego a un impacto, sin acción adicional; daño relevante con usos limitados. |
+| Linaje gigante: colinas — Caída de las colinas | 7 | Puede derribar a una criatura Grande o menor al acertar; control directo, limitado por usos y tamaño del objetivo. |
+| Linaje gigante: nubes — Excursión de las nubes | 8 | Teletransporte de 9 m como acción adicional; movilidad táctica excelente para reposicionarse o escapar. |
+| Linaje gigante: escarcha — Frío de la escarcha | 7 | Añade 1d6 de frío y reduce la velocidad del objetivo; combina daño y control. |
+| Linaje gigante: piedra — Resistencia de la piedra | 7 | Reacción que reduce daño en 1d12 + Constitución; defensa potente, limitada por usos. |
+| Linaje gigante: tormentas — Trueno de la tormenta | 5 | Reacción que inflige 1d8 de trueno a una criatura que te dañó y está a 18 m; depende del desencadenante y del alcance. |
+| Linaje gnomo: gnomo de las rocas | 2 | Trucos y dispositivos mecánicos con efectos utilitarios; poca contribución directa al combate. |
+| Linaje gnomo: gnomo de los bosques | 2 | Ilusión menor y Hablar con los animales; utilidad principalmente exploratoria e interpretativa. |
+| Manos curativas | 4 | Curación de PB d4 como acción de magia, una vez por descanso largo; puede levantar a un aliado, pero compite con otras acciones. |
+| Portador de luz | 1 | Acceso al truco Luz; utilidad práctica y exploratoria, con impacto de combate muy bajo. |
+| Presencia sobrenatural | 1 | Acceso al truco Taumaturgia; utilidad principalmente social y ambiental. |
+| Resistencia celestial | 6 | Resistencia permanente a daño necrótico y radiante; cubre dos tipos de daño, aunque su frecuencia depende de la campaña. |
+| Resistencia enana | 6 | Resistencia al veneno y ventaja contra el estado envenenado; defensa doble, pero concentrada en una amenaza específica. |
+| Revelación celestial: alas celestiales | 8 | Vuelo durante 1 minuto y daño adicional común una vez por turno; movilidad táctica muy potente. |
+| Revelación celestial: fulgor interior | 7 | Daño radiante automático a todas las criaturas cercanas al final de cada turno, además del daño común; potente, pero exige proximidad y también puede afectar a aliados. |
+| Revelación celestial: mortaja necrótica | 7 | Puede asustar a criaturas cercanas que fallen una salvación de Carisma y añade el daño común; control relevante, condicionado por alcance y salvación. |
+| Sentidos agudos | 2 | Competencia en una habilidad a elección; utilidad amplia, principalmente fuera del combate. |
+| Sigiloso por naturaleza | 2 | Permite esconderse tras criaturas mayores; ventaja situacional y dependiente del entorno. |
+| Trance | 1 | Completa el descanso largo en 4 horas y evita el sueño mágico; no aporta una ventaja habitual durante el combate. |
+| Valiente | 4 | Ventaja para evitar o terminar el estado asustado; defensa útil, pero condicionada por el tipo de amenaza. |
+| Versátil | 4,7 | Concede una dote de origen a elección. Nota igual al promedio de las diez dotes de origen, detallado en la sección siguiente. |
+| Visión en la oscuridad — 18 m | 2 | Permite tratar la oscuridad como penumbra dentro del alcance; útil en ciertos entornos, pero no equivale a visión normal ni mejora directamente los ataques. |
+| Visión en la oscuridad — 36 m | 3 | Mismo efecto con el doble de alcance; mejora real, pero sigue dependiendo de las condiciones de iluminación. |
+| Vuelo dracónico | 7 | Vuelo durante 10 minutos desde nivel 5; gran movilidad, pero una vez por descanso largo y requiere acción adicional. |
 
-OBSERVACIONES PARA LA SIGUIENTE REVISIÓN
-----------------------------------------
+DOTE DE ORIGEN — CÁLCULO DE VERSÁTIL
+-----------------------------------
+Versátil permite elegir una dote de origen del Player's Handbook 2024. Para asignarle una nota reproducible se valoran las diez opciones y se calcula su promedio. Las notas de esta tabla son las del presente sistema, no puntuaciones oficiales.
 
-- Versátil no tiene un valor completamente fijo: la dote de origen elegida puede cambiar mucho su rendimiento. Conviene decidir más adelante si se mantiene una nota media o si cada dote se valora por separado.
-- Los rasgos de resistencia dependen de los tipos de daño que aparezcan en la campaña. La nota refleja su valor general, no una garantía de utilidad en todos los encuentros.
-- Las opciones de Linaje dracónico se han puntuado como paquetes completos. No se debe sumar la nota de Ataque de aliento —base común— a la nota de una opción dracónica.
-- Las notas más altas corresponden a efectos que ofrecen daño adicional eficiente, control fiable, reducción de daño o movilidad táctica importante.
-- Ninguna de estas notas constituye todavía un coste de compra.
+| Dote de origen | Nota | Motivo principal |
+|---|---:|---|
+| Alerta | 6 | Mejora la iniciativa con el bonificador por competencia y permite intercambiarla con un aliado. |
+| Artesano | 2 | Tres competencias con herramientas, descuento en compras y fabricación; utilidad económica y exploratoria. |
+| Sanador | 4 | Mejora la curación con un kit y permite repetir unos resultados bajos al curar; depende de recursos y acciones. |
+| Afortunado | 7 | Puntos de suerte iguales al bonificador por competencia para obtener ventaja o imponer desventaja; muy flexible. |
+| Iniciado en la magia | 5 | Dos trucos y un conjuro de nivel 1; versátil, pero el efecto depende de las elecciones y del uso diario. |
+| Músico | 6 | Competencia con tres instrumentos y capacidad de conceder Inspiración heroica a varios aliados tras un descanso. |
+| Atacante salvaje | 3 | Una vez por turno permite repetir los dados de daño de un arma y escoger el resultado; mejora limitada. |
+| Hábil | 2 | Tres competencias en habilidades o herramientas; utilidad general, poco impacto directo en combate. |
+| Peleador de taberna | 4 | Mejora los golpes sin armas, permite empujar y aporta competencia con armas improvisadas; utilidad de combate específica. |
+| Duro | 8 | Aumenta los PG máximos en 2 por nivel; mejora permanente y acumulativa de supervivencia. |
+
+Promedio: (6 + 2 + 4 + 7 + 5 + 6 + 3 + 2 + 4 + 8) / 10 = **4,7**.
+
+RECONSTRUCCIÓN DE LAS DIEZ ESPECIES
+----------------------------------
+Las sumas siguientes utilizan los rasgos que realmente recibe cada especie. Las opciones excluyentes cuentan como un solo rasgo con su promedio. La velocidad base y el tamaño quedan fuera de la suma.
+
+| Especie | Rasgos puntuados | Suma revisada |
+|---|---:|---:|
+| Aasimar | 5 | **20,33** |
+| Dracónido | 3 | **13–15** (promedio de linajes: 14,6) |
+| Enano | 4 | **18** |
+| Elfo | 5 | **14,67–15,67** según linaje y alcance de visión |
+| Gnomo | 3 | **12** |
+| Goliat | 3 | **11,83** |
+| Mediano | 4 | **12** |
+| Humano | 3 | **10,7** |
+| Orco | 3 | **16** |
+| Tiefling | 3 | **8,67** |
+
+DESGLOSE DE LAS SUMAS
+--------------------
+- Aasimar: Resistencia celestial 6 + Visión en la oscuridad 2 + Manos curativas 4 + Portador de luz 1 + Revelación celestial 7,33 = 20,33.
+- Dracónido: Linaje dracónico (promedio 5,6) + Visión en la oscuridad 2 + Vuelo dracónico 7 = 14,6. Según el tipo elegido, la suma va de 13 a 15.
+- Enano: Visión en la oscuridad 36 m (3) + Resistencia enana 6 + Aguante enano 7 + Afinidad con la piedra 2 = 18.
+- Elfo: Visión en la oscuridad (2; Drow 3) + Linaje élfico (promedio 5,67) + Ascendencia feérica 4 + Sentidos agudos 2 + Trance 1. Total: 14,67; para Drow, 15,67. El aumento de velocidad del Elfo de los bosques se registra aparte.
+- Gnomo: Visión en la oscuridad 2 + Astucia gnoma 8 + Linaje gnomo (promedio 2) = 12.
+- Goliat: Linaje gigante (promedio 6,83) + Forma grande 3 + Constitución poderosa 2 = 11,83.
+- Mediano: Agilidad de mediano 2 + Fortuna 4 + Valiente 4 + Sigiloso por naturaleza 2 = 12.
+- Humano: Ingenioso 4 + Diestro 2 + Versátil 4,7 = 10,7.
+- Orco: Descarga de adrenalina 7 + Visión en la oscuridad 36 m (3) + Aguante incansable 6 = 16.
+- Tiefling: Visión en la oscuridad 2 + Legado (promedio 5,67) + Presencia sobrenatural 1 = 8,67.
+
+CONTROL DE CONTEO
+-----------------
+| Especie | Rasgos que recibe |
+|---|---:|
+| Aasimar | 5 |
+| Dracónido | 3 |
+| Enano | 4 |
+| Elfo | 5 |
+| Gnomo | 3 |
+| Goliat | 3 |
+| Mediano | 4 |
+| Humano | 3 |
+| Orco | 3 |
+| Tiefling | 3 |
+
+Los conjuntos de opciones (Revelación celestial, Linaje dracónico, Linaje élfico, Linaje gnomo, Linaje gigante y Legado tiefling) cuentan cada uno como un rasgo, no como tantas unidades como opciones tengan.
+
+CARACTERÍSTICAS DE ESPECIE REGISTRADAS APARTE
+---------------------------------------------
+Las velocidades base no se incluyen en las sumas de rasgos especiales. El Goliat tiene velocidad base de 35 pies, mientras que la mayoría de especies tienen 30 pies. El Elfo de los bosques obtiene un aumento de velocidad mediante su linaje. Estas diferencias deben conservarse en la ficha de especie, pero no se puntúan aquí como rasgos independientes.
+
+CONCLUSIONES DE LA REVISIÓN
+---------------------------
+1. El Aasimar continúa con la suma más alta. No se reduce artificialmente: recibe cinco rasgos y Revelación celestial es un paquete de combate potente que combina daño con una forma elegible. Su suma refleja esa acumulación.
+2. El Enano queda en segundo lugar, gracias a PG permanentes, resistencia al veneno, visión de 36 m y sentido de vibraciones.
+3. El Orco queda por encima de varias especies por combinar movilidad con PG temporales, una salvaguarda contra caer a 0 PG y visión de 36 m.
+4. El Tiefling tiene la suma más baja. No se aumenta artificialmente: sus legados ofrecen conjuros y resistencia, pero varios efectos son situacionales y dependen de salvaciones, objetivos o tipos de daño.
+5. Las sumas no demuestran por sí solas que una especie sea desequilibrada. La frecuencia de los tipos de daño, la composición de encuentros y el uso de exploración afectan al rendimiento real.
+6. Versátil sigue siendo variable en una partida concreta; 4,7 es el promedio de las diez dotes de origen del manual y no sustituye el valor de la dote elegida.
+7. No se han definido costes de compra ni presupuesto de creación. Las puntuaciones son una base de comparación, no el sistema de compra definitivo.
+
+REFERENCIAS DE COMPROBACIÓN
+---------------------------
+- Player's Handbook 2024, capítulo 4, «Especies», páginas impresas 186–197.
+- D&D Beyond, Character Origins (2024): listado y reglas de especies, incluidos los rasgos de Dracónido, Enano, Elfo, Gnomo, Goliat, Mediano, Humano, Orco y Tiefling.
+- D&D Beyond, página de especies del Player's Handbook: listado de rasgos del Aasimar y las otras nueve especies.
+- D&D Beyond, Feats (2024): reglas y opciones de las dotes de origen.
+- D&D Beyond, «The 10 Species in the 2024 Player's Handbook»: aclaraciones sobre las opciones de Revelación celestial y los cambios de especies.
+
+Las referencias externas se utilizan para comprobar las reglas y contrastar criterios. Las notas siguen siendo la evaluación propia del proyecto.
