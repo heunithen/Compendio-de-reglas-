@@ -458,16 +458,6 @@ La última comprobación confirma que el catálogo incluye los rasgos especiales
 
 La puntuación de Revelación celestial mantiene el promedio acordado de sus tres formas (8, 7 y 7 = 7,33). A diferencia de los linajes que se eligen al crear el personaje, el Aasimar puede escoger una forma distinta cada vez que activa el rasgo. El promedio se conserva como criterio comparativo del proyecto; no significa que el personaje esté obligado a usar una forma promedio ni que las tres opciones se acumulen en una activación.
 
-Se contrastaron las diez especies y sus rasgos con el capítulo 4 del Player's Handbook 2024. El catálogo contiene los rasgos especiales de las diez especies; las características de tipo, tamaño y velocidad base se mantienen fuera de la puntuación, según el criterio acordado. No se detectaron rasgos especiales de especie omitidos ni rasgos especiales añadidos que no pertenezcan al manual.
-
-La revisión detectó una inconsistencia en la suma del Elfo: se había aplicado el promedio de las puntuaciones de los linajes sin promediar junto con él la mejora de Visión en la oscuridad del Drow. Al sumar cada opción completa, los resultados son Alto elfo 15, Drow 16 y Elfo de los bosques 14. Por tanto, el rango correcto es 14–16 y el promedio de las tres opciones es 15,00.
-
-Para mostrar las opciones de forma consistente, las sumas de especies con elecciones excluyentes se expresan como rango mínimo–máximo y promedio de las opciones completas: Aasimar 20–21 (20,33); Dracónido 13–15 (14,6); Elfo 14–16 (15,00); Goliat 10–13 (11,83); Tiefling 8–9 (8,67). Las demás especies tienen una suma fija.
-
-También se ajustó la redacción de Aguante incansable para reflejar que el personaje recupera 1 PG, y se precisó que el daño adicional de Revelación celestial se aplica una vez en cada uno de los turnos del propio personaje y que su tipo depende de la forma elegida. Fulgor interior causa su daño al final de cada uno de los turnos del personaje, no al final de todos los turnos de combate.
-
-No se modificaron las notas individuales durante esta comprobación final: las valoraciones se mantienen porque no se encontró una inconsistencia suficientemente clara que justificara alterar su escala relativa. Se corrigieron únicamente precisión de redacción y referencias a reglas oficiales.
-
 CONTROL DE CONTEO
 -----------------
 | Especie | Rasgos que recibe |
