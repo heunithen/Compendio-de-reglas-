@@ -15,7 +15,7 @@ CRITERIO DE NORMALIZACIÓN
 - Se conservan cifras, alcance, duración, acciones, usos, recuperación, salvaciones, escalado y demás condiciones mecánicas.
 - Las opciones que producen efectos mecánicos diferentes se separan en entradas independientes para poder valorarlas por separado. Las reglas comunes de activación, duración, usos y recuperación se indican en cada entrada o en una nota compartida claramente vinculada.
 - Los conjuros se identifican por su nombre; sus reglas son las del conjuro correspondiente.
-- Las puntuaciones incluidas en la sección final son provisionales y podrán ajustarse al comparar todos los rasgos. No se asignan costes de compra todavía.
+- Las puntuaciones de la sección final son las valoraciones definitivas de esta revisión comparativa. No se asignan costes de compra todavía.
 - No se añaden efectos ni se crean rasgos nuevos.
 
 RASGOS
@@ -25,7 +25,7 @@ AGUANTE ENANO
 Los puntos de golpe máximos aumentan en 1 y aumentan en 1 adicional cada vez que se obtiene un nivel.
 
 AGUANTE INCANSABLE
-Cuando los puntos de golpe se reducen a 0 pero el personaje no muere inmediatamente, puede recuperar 1 punto de golpe. Una vez usado, este rasgo no se puede volver a usar hasta finalizar un descanso largo.
+Cuando los puntos de golpe se reducen a 0 pero el personaje no muere inmediatamente, puede quedarse en 1 punto de golpe en lugar de quedar en 0. Una vez usado, este rasgo no se puede volver a usar hasta finalizar un descanso largo.
 
 AGILIDAD DE MEDIANO
 El personaje puede moverse a través del espacio ocupado por cualquier criatura de tamaño superior al suyo, pero no puede terminar allí su movimiento.
@@ -157,7 +157,7 @@ REVELACIÓN CELESTIAL: FULGOR INTERIOR
 Se emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. Al final de cada uno de tus turnos, cada criatura a 3 m o menos recibe daño radiante igual al bonificador por competencia.
 
 REVELACIÓN CELESTIAL: MORTAJA NECRÓTICA
-Aparecen alas espectrales que no permiten volar. Las criaturas que no sean aliadas y estén a 3 m o menos deben superar una salvación de Carisma (CD 8 + modificador de Carisma + bonificador por competencia) o quedan asustadas hasta el final del siguiente turno.
+Aparecen alas espectrales que no permiten volar. Las criaturas que no sean aliadas y estén a 3 m o menos deben superar una salvación de Carisma (CD 8 + modificador de Carisma + bonificador por competencia) o quedan asustadas hasta el final de tu siguiente turno.
 
 SENTIDOS AGUDOS
 Se obtiene competencia en una de estas habilidades, a elección: Percepción, Perspicacia o Supervivencia.
@@ -319,8 +319,8 @@ REGLAS PARA CONTAR Y SUMAR
 - La velocidad base y el tamaño se registran aparte y no se suman. El aumento de velocidad del Elfo de los bosques tampoco se añade a la nota de su linaje.
 - La puntuación de Versátil se calcula como promedio de las diez dotes de origen del Player's Handbook 2024, valoradas más abajo.
 
-PUNTUACIONES REVISADAS
-----------------------
+PUNTUACIONES DEFINITIVAS
+------------------------
 
 | Rasgo | Nota | Motivo principal |
 |---|---:|---|
@@ -392,8 +392,8 @@ Versátil permite elegir una dote de origen del Player's Handbook 2024. Para asi
 
 Promedio: (6 + 2 + 4 + 7 + 5 + 6 + 3 + 2 + 4 + 8) / 10 = **4,7**.
 
-RECONSTRUCCIÓN DE LAS DIEZ ESPECIES
-----------------------------------
+VALORACIÓN DEFINITIVA DE LAS DIEZ ESPECIES
+------------------------------------------
 Las sumas siguientes utilizan los rasgos que realmente recibe cada especie. Las opciones excluyentes cuentan como un solo rasgo con su promedio. La velocidad base y el tamaño quedan fuera de la suma.
 
 | Especie | Rasgos puntuados | Suma revisada |
@@ -452,8 +452,12 @@ DESGLOSE DE LAS SUMAS
 - Orco: Descarga de adrenalina 7 + Visión en la oscuridad 36 m (3) + Aguante incansable 6 = 16.
 - Tiefling: Visión en la oscuridad 2 + Presencia sobrenatural 1 + Legado elegido (5–6) = **8–9**. Promedio de las tres opciones: 8,67.
 
-AUDITORÍA DE INTEGRIDAD Y CÁLCULO
----------------------------------
+COMPROBACIÓN FINAL Y ERRATA OFICIAL
+-----------------------------------
+La última comprobación confirma que el catálogo incluye los rasgos especiales de las diez especies del Player's Handbook 2024. Se contrastó también la errata oficial publicada para el manual: Constitución poderosa del Goliat debe conceder ventaja en pruebas de característica para terminar el estado agarrado, no en tiradas de salvación. El catálogo ya utiliza la redacción corregida, por lo que no fue necesario cambiar su puntuación.
+
+La puntuación de Revelación celestial mantiene el promedio acordado de sus tres formas (8, 7 y 7 = 7,33). A diferencia de los linajes que se eligen al crear el personaje, el Aasimar puede escoger una forma distinta cada vez que activa el rasgo. El promedio se conserva como criterio comparativo del proyecto; no significa que el personaje esté obligado a usar una forma promedio ni que las tres opciones se acumulen en una activación.
+
 Se contrastaron las diez especies y sus rasgos con el capítulo 4 del Player's Handbook 2024. El catálogo contiene los rasgos especiales de las diez especies; las características de tipo, tamaño y velocidad base se mantienen fuera de la puntuación, según el criterio acordado. No se detectaron rasgos especiales de especie omitidos ni rasgos especiales añadidos que no pertenezcan al manual.
 
 La revisión detectó una inconsistencia en la suma del Elfo: se había aplicado el promedio de las puntuaciones de los linajes sin promediar junto con él la mejora de Visión en la oscuridad del Drow. Al sumar cada opción completa, los resultados son Alto elfo 15, Drow 16 y Elfo de los bosques 14. Por tanto, el rango correcto es 14–16 y el promedio de las tres opciones es 15,00.
@@ -462,7 +466,7 @@ Para mostrar las opciones de forma consistente, las sumas de especies con elecci
 
 También se ajustó la redacción de Aguante incansable para reflejar que el personaje recupera 1 PG, y se precisó que el daño adicional de Revelación celestial se aplica una vez en cada uno de los turnos del propio personaje y que su tipo depende de la forma elegida. Fulgor interior causa su daño al final de cada uno de los turnos del personaje, no al final de todos los turnos de combate.
 
-No se modificaron las notas individuales por esta corrección: los cambios detectados eran de redacción y de cálculo del promedio de las opciones élficas, no de valoración intrínseca de los rasgos.
+No se modificaron las notas individuales durante esta comprobación final: las valoraciones se mantienen porque no se encontró una inconsistencia suficientemente clara que justificara alterar su escala relativa. Se corrigieron únicamente precisión de redacción y referencias a reglas oficiales.
 
 CONTROL DE CONTEO
 -----------------
@@ -502,6 +506,7 @@ REFERENCIAS DE COMPROBACIÓN
 - D&D Beyond, página de especies del Player's Handbook: listado de rasgos del Aasimar y las otras nueve especies.
 - D&D Beyond, Feats (2024): reglas y opciones de las dotes de origen.
 - D&D Beyond, «The 10 Species in the 2024 Player's Handbook»: aclaraciones sobre las opciones de Revelación celestial y los cambios de especies.
+- Errata oficial del Player's Handbook 2024, capítulo 4: corrección de Constitución poderosa del Goliat a pruebas de característica.
 
 Las referencias externas se utilizan para comprobar las reglas y contrastar criterios. Las notas siguen siendo la evaluación propia del proyecto.
 
