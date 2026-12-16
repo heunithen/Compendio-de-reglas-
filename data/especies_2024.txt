@@ -407,7 +407,37 @@ Las sumas siguientes utilizan los rasgos que realmente recibe cada especie. Las 
 | Mediano | 4 | **12** |
 | Humano | 3 | **10,7** |
 | Orco | 3 | **16** |
-| Tiefling | 3 | **8,67** |
+| Tiefling | 3 | **8–9** (promedio de opciones: 8,67) |
+
+ANÁLISIS DEL PUNTAJE DEL TIEFLING SEGÚN EL LEGADO ELEGIDO
+----------------------------------------------------------
+El Tiefling no elige libremente un truco de una lista. Elige uno de tres Legados y cada legado concede un truco concreto, junto con una resistencia y dos conjuros. Por tanto, para calcular el puntaje de la especie se compara el paquete completo de cada legado; el truco no se suma como un rasgo independiente.
+
+Comparación de los trucos concedidos:
+- Rociada venenosa (Abisal): 1d12 de daño de veneno, ataque de conjuro a distancia y alcance de 9 m. Su dado de daño es alto y el alcance es funcional, pero el veneno es un tipo de daño con bastantes resistencias e inmunidades entre criaturas. Es la opción menos fiable contra determinados enemigos.
+- Toque helado (Ctónico): 1d10 de daño necrótico con un ataque de conjuro cuerpo a cuerpo a alcance de toque. Impide que el objetivo recupere PG hasta el final del siguiente turno. El bloqueo de curación puede ser útil, pero el alcance de toque es una limitación táctica importante. En una valoración centrada en el combate, es el truco menos versátil.
+- Descarga de fuego (Infernal): 1d10 de daño de fuego con ataque de conjuro a distancia y alcance de 36 m. También puede prender objetos inflamables que no estén siendo llevados o vestidos. Su alcance y utilidad adicional la convierten en el truco más versátil de los tres.
+
+Orden comparativo de los trucos por utilidad general de combate:
+1. Descarga de fuego — mejor opción general por alcance y versatilidad.
+2. Rociada venenosa — daño base mayor, pero tipo de daño menos fiable.
+3. Toque helado — efecto contra la curación, pero alcance de toque muy restrictivo.
+
+Este orden compara los trucos aislados; no determina por sí solo el valor de cada Legado, porque también cuentan la resistencia y los conjuros de nivel 3 y 5.
+
+PUNTAJE DEL TIEFLING SEGÚN EL LEGADO
+-----------------------------------
+| Legado elegido | Nota del paquete de legado | Visión en la oscuridad | Presencia sobrenatural | Total de la especie |
+|---|---:|---:|---:|---:|
+| Abisal — Rociada venenosa | 6 | 2 | 1 | **9** |
+| Ctónico — Toque helado | 5 | 2 | 1 | **8** |
+| Infernal — Descarga de fuego | 6 | 2 | 1 | **9** |
+
+- Peor resultado: **8 puntos**, con el Legado Ctónico.
+- Mejor resultado: **9 puntos**, con el Legado Abisal o Infernal.
+- Promedio de las tres opciones: **8,67 puntos**.
+
+La diferencia entre el peor y el mejor resultado es de un punto. El promedio de 8,67 sigue siendo útil para comparar el conjunto de opciones del Tiefling, pero no representa necesariamente al personaje de una partida concreta: ese personaje recibe solo uno de los tres legados.
 
 DESGLOSE DE LAS SUMAS
 --------------------
@@ -420,7 +450,7 @@ DESGLOSE DE LAS SUMAS
 - Mediano: Agilidad de mediano 2 + Fortuna 4 + Valiente 4 + Sigiloso por naturaleza 2 = 12.
 - Humano: Ingenioso 4 + Diestro 2 + Versátil 4,7 = 10,7.
 - Orco: Descarga de adrenalina 7 + Visión en la oscuridad 36 m (3) + Aguante incansable 6 = 16.
-- Tiefling: Visión en la oscuridad 2 + Legado (promedio 5,67) + Presencia sobrenatural 1 = 8,67.
+- Tiefling: Visión en la oscuridad 2 + Presencia sobrenatural 1 + Legado elegido (5–6) = **8–9**. Promedio de las tres opciones: 8,67.
 
 CONTROL DE CONTEO
 -----------------
@@ -448,7 +478,7 @@ CONCLUSIONES DE LA REVISIÓN
 1. El Aasimar continúa con la suma más alta. No se reduce artificialmente: recibe cinco rasgos y Revelación celestial es un paquete de combate potente que combina daño con una forma elegible. Su suma refleja esa acumulación.
 2. El Enano queda en segundo lugar, gracias a PG permanentes, resistencia al veneno, visión de 36 m y sentido de vibraciones.
 3. El Orco queda por encima de varias especies por combinar movilidad con PG temporales, una salvaguarda contra caer a 0 PG y visión de 36 m.
-4. El Tiefling tiene la suma más baja. No se aumenta artificialmente: sus legados ofrecen conjuros y resistencia, pero varios efectos son situacionales y dependen de salvaciones, objetivos o tipos de daño.
+4. El Tiefling tiene la suma más baja: **8–9 puntos**, según el legado elegido. El Ctónico es el resultado más bajo (8); el Abisal y el Infernal alcanzan 9. El promedio de las tres opciones es 8,67. No se aumenta artificialmente: sus legados ofrecen conjuros y resistencia, pero varios efectos son situacionales y dependen de salvaciones, objetivos o tipos de daño.
 5. Las sumas no demuestran por sí solas que una especie sea desequilibrada. La frecuencia de los tipos de daño, la composición de encuentros y el uso de exploración afectan al rendimiento real.
 6. Versátil sigue siendo variable en una partida concreta; 4,7 es el promedio de las diez dotes de origen del manual y no sustituye el valor de la dote elegida.
 7. No se han definido costes de compra ni presupuesto de creación. Las puntuaciones son una base de comparación, no el sistema de compra definitivo.
@@ -462,3 +492,10 @@ REFERENCIAS DE COMPROBACIÓN
 - D&D Beyond, «The 10 Species in the 2024 Player's Handbook»: aclaraciones sobre las opciones de Revelación celestial y los cambios de especies.
 
 Las referencias externas se utilizan para comprobar las reglas y contrastar criterios. Las notas siguen siendo la evaluación propia del proyecto.
+
+FUENTES ESPECÍFICAS PARA LA COMPARACIÓN DE LOS TRUCOS DEL TIEFLING
+------------------------------------------------------------------
+- D&D Beyond, reglas de Tiefling 2024 y tabla de Legados: https://www.dndbeyond.com/species/1751443-tiefling
+- D&D Beyond, descripciones de conjuros 2024: https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions
+- Player's Handbook 2024, descripciones de Rociada venenosa, Toque helado y Descarga de fuego.
+
