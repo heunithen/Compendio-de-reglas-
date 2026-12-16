@@ -1,0 +1,332 @@
+MANUAL DE CREACIÓN DE ESPECIES — D&D 2024
+Sistema de construcción por puntos basado en el Player's Handbook 2024
+=====================================================================
+
+1. OBJETIVO
+
+Este sistema permite crear especies jugables personalizadas para Dungeons & Dragons utilizando rasgos oficiales del Player's Handbook 2024. Los rasgos conservan sus efectos mecánicos originales. No se crean rasgos nuevos, no se modifican efectos y no se incorporan rasgos del Player's Handbook 2014 ni de otros suplementos.
+
+Las puntuaciones son valoraciones propias del proyecto, no valores oficiales de D&D.
+
+2. PRESUPUESTO DE CREACIÓN
+
+Cada especie dispone de un presupuesto fijo de 16 puntos. Todas las especies utilizan el mismo presupuesto.
+
+No es obligatorio gastar los 16 puntos. Los puntos sobrantes se pierden y no se convierten en puntos de golpe, competencias, características, conjuros ni otros beneficios.
+
+El coste de cada rasgo corresponde a su puntuación individual en el catálogo de este manual.
+
+3. CANTIDAD DE RASGOS
+
+Cada especie debe tener un mínimo de 3 y un máximo de 5 rasgos.
+
+Cada opción elegida de un rasgo con variantes cuenta como un rasgo. Los paquetes que contienen varios efectos inseparables cuentan como una sola unidad.
+
+El tamaño y la velocidad base no cuentan dentro del límite de 3 a 5 rasgos.
+
+4. COMPRA DE RASGOS Y OPCIONES
+
+Cuando un rasgo tiene opciones excluyentes, se elige una opción concreta y se paga su coste individual. No se utiliza el promedio de las opciones para crear especies. Los promedios se utilizan únicamente para comparar especies oficiales.
+
+Los paquetes que agrupan efectos inseparables conservan su coste como una unidad. Por ejemplo, una opción de Linaje dracónico incluye Ataque de aliento y resistencia al tipo de daño correspondiente; no se compran ni cobran por separado.
+
+5. RESTRICCIONES DE COMBINACIÓN
+
+- No se puede comprar dos veces el mismo rasgo.
+- No se pueden combinar dos rasgos cuando uno sustituye directamente al otro. Visión en la oscuridad de 18 m y de 36 m son versiones alternativas; se elige una.
+- No se puede pagar por separado un beneficio que ya esté incluido en otro rasgo comprado.
+- Sí se pueden combinar rasgos diferentes aunque tengan funciones parecidas, siempre que sus efectos no sean duplicados ni se sustituyan entre sí.
+- No se aplican penalizaciones ni prohibiciones por sinergias, categorías funcionales o combinaciones especialmente eficaces.
+- Las restricciones se limitan a duplicaciones reales, sustituciones directas y beneficios ya incluidos en otro rasgo.
+
+6. TAMAÑO Y VELOCIDAD BASE
+
+Tamaño:
+- Pequeño: 0 puntos.
+- Mediano: 0 puntos.
+
+El tamaño no cuenta como rasgo.
+
+Velocidad base:
+- 30 pies: 0 puntos.
+- 35 pies: 2 puntos.
+
+La velocidad de 30 pies es la referencia habitual del Player's Handbook 2024. Los aumentos de velocidad incluidos en un rasgo se pagan dentro del coste de ese rasgo y no se cobran nuevamente como velocidad base. Por ejemplo, Linaje élfico: elfo de los bosques cuesta 5 puntos e incluye velocidad de 35 pies; no se añaden otros 2 puntos.
+
+El tipo de criatura se registra como característica de la especie, pero su coste y sus reglas de selección todavía no están definidos. No se le asignan puntos ni se inventan restricciones.
+
+7. CATÁLOGO DE RASGOS DISPONIBLES
+
+AGUANTE ENANO — 7 puntos
+Los puntos de golpe máximos aumentan en 1 y aumentan en 1 adicional cada vez que se obtiene un nivel.
+
+AGUANTE INCANSABLE — 6 puntos
+Cuando los puntos de golpe se reducen a 0 pero el personaje no muere inmediatamente, puede quedarse en 1 punto de golpe en lugar de quedar en 0. Una vez usado, no se puede volver a usar hasta finalizar un descanso largo.
+
+AGILIDAD DE MEDIANO — 2 puntos
+El personaje puede moverse a través del espacio ocupado por cualquier criatura de tamaño superior al suyo, pero no puede terminar allí su movimiento.
+
+AFINIDAD CON LA PIEDRA — 2 puntos
+Como acción adicional, durante 10 minutos se obtiene sentido de las vibraciones a 18 m mientras se está sobre una superficie de piedra o en contacto con ella, natural o labrada. Se pueden localizar criaturas y objetos en movimiento dentro de ese alcance solo si ambos están en contacto con la misma superficie (por ejemplo, suelo, pared o techo) o con el mismo líquido. No se pueden detectar criaturas u objetos en el aire; esta capacidad tampoco cuenta como una forma de visión. Se puede usar un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo.
+
+ASCENDENCIA FEÉRICA — 4 puntos
+Se tiene ventaja en las tiradas de salvación para evitar o terminar el estado Hechizado.
+
+ASTUCIA GNOMA — 8 puntos
+Ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carisma.
+
+ATAQUE DE ALIENTO — 6 puntos
+Cuando se lleva a cabo la acción de Atacar, se puede sustituir uno de los ataques por una exhalación de energía mágica. Cada vez que se usa, se elige una forma: cono de 4,5 m o línea de 9 m de largo y 1,5 m de ancho. Las criaturas en el área hacen una salvación de Destreza (CD 8 + modificador de Constitución + bonificador por competencia). Si fallan, reciben 1d10 de daño del tipo elegido por el rasgo asociado; si tienen éxito, reciben la mitad. El daño aumenta a 2d10 en nivel 5, 3d10 en nivel 11 y 4d10 en nivel 17. Se puede usar un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo. En las opciones de Linaje dracónico, el ataque y la resistencia correspondiente forman un único paquete.
+
+CONSTITUCIÓN PODEROSA — 2 puntos
+Ventaja en las pruebas de característica para poner fin al estado Agarrado. Al determinar la capacidad de carga, se cuenta como si el tamaño fuera una categoría superior.
+
+DESCARGA DE ADRENALINA — 7 puntos
+Se puede llevar a cabo la acción de Correr como acción adicional. Al hacerlo, se obtienen puntos de golpe temporales iguales al bonificador por competencia. Se puede usar un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso corto o largo.
+
+DIESTRO — 2 puntos
+Se obtiene competencia en una habilidad a elección.
+
+FORTUNA — 4 puntos
+Cuando se obtiene un 1 en una prueba con d20, se puede repetir la tirada y se debe utilizar el nuevo resultado.
+
+FORMA GRANDE — 3 puntos
+A partir del nivel 5, si hay espacio suficiente, se puede cambiar a tamaño Grande como acción adicional. La transformación dura 10 minutos o hasta que se le ponga fin (no requiere acción). Mientras dura, se tiene ventaja en las pruebas de Fuerza y la velocidad aumenta en 3 m. Después de usar este rasgo, no se puede volver a usar hasta finalizar un descanso largo.
+
+INGENIOSO — 4 puntos
+Se obtiene Inspiración heroica tras finalizar un descanso largo.
+
+LEGADO ABISAL — 6 puntos
+Se elige Inteligencia, Sabiduría o Carisma como aptitud mágica. Se obtiene resistencia al daño de veneno y el truco Rociada venenosa. En nivel 3 se aprende Rayo nauseabundo y en nivel 5 Inmovilizar persona. Los conjuros siempre están preparados; cada uno se puede lanzar una vez sin gastar espacio de conjuro y se recupera ese uso tras un descanso largo. También se pueden lanzar usando espacios de conjuro apropiados.
+
+LEGADO CTÓNICO — 5 puntos
+Se elige Inteligencia, Sabiduría o Carisma como aptitud mágica. Se obtiene resistencia al daño necrótico y el truco Toque helado. En nivel 3 se aprende Falsa vida y en nivel 5 Rayo debilitador. Los conjuros siempre están preparados; cada uno se puede lanzar una vez sin gastar espacio de conjuro y se recupera ese uso tras un descanso largo. También se pueden lanzar usando espacios de conjuro apropiados.
+
+LEGADO INFERNAL — 6 puntos
+Se elige Inteligencia, Sabiduría o Carisma como aptitud mágica. Se obtiene resistencia al daño de fuego y el truco Descarga de fuego. En nivel 3 se aprende Reprensión infernal y en nivel 5 Oscuridad. Los conjuros siempre están preparados; cada uno se puede lanzar una vez sin gastar espacio de conjuro y se recupera ese uso tras un descanso largo. También se pueden lanzar usando espacios de conjuro apropiados.
+
+LINAJE DRACÓNICO: ÁCIDO — 6 puntos
+El Ataque de aliento inflige daño de ácido y se obtiene resistencia al ácido. El ataque y la resistencia son inseparables y se compran juntos.
+
+LINAJE DRACÓNICO: FRÍO — 6 puntos
+El Ataque de aliento inflige daño de frío y se obtiene resistencia al frío. El ataque y la resistencia son inseparables y se compran juntos.
+
+LINAJE DRACÓNICO: FUEGO — 6 puntos
+El Ataque de aliento inflige daño de fuego y se obtiene resistencia al fuego. El ataque y la resistencia son inseparables y se compran juntos.
+
+LINAJE DRACÓNICO: RELÁMPAGO — 6 puntos
+El Ataque de aliento inflige daño de relámpago y se obtiene resistencia al relámpago. El ataque y la resistencia son inseparables y se compran juntos.
+
+LINAJE DRACÓNICO: VENENO — 4 puntos
+El Ataque de aliento inflige daño de veneno y se obtiene resistencia al veneno. El ataque y la resistencia son inseparables y se compran juntos.
+
+LINAJE ÉLFICO: ALTO ELFO — 6 puntos
+Se elige Inteligencia, Sabiduría o Carisma como aptitud mágica. Se conoce el truco Prestidigitación, que tras un descanso largo se puede sustituir por otro truco de la lista de mago. En nivel 3 se aprende Detectar magia y en nivel 5 Paso brumoso. Los conjuros siempre están preparados; cada uno se puede lanzar una vez sin gastar espacio de conjuro y se recupera ese uso tras un descanso largo. También se pueden lanzar usando espacios de conjuro apropiados.
+
+LINAJE ÉLFICO: DROW — 6 puntos
+Se elige Inteligencia, Sabiduría o Carisma como aptitud mágica. El alcance de Visión en la oscuridad aumenta a 36 m y se conoce el truco Luces danzantes. En nivel 3 se aprende Fuego feérico y en nivel 5 Oscuridad. Los conjuros siempre están preparados; cada uno se puede lanzar una vez sin gastar espacio de conjuro y se recupera ese uso tras un descanso largo. También se pueden lanzar usando espacios de conjuro apropiados. La visión de 36 m sustituye a la de 18 m.
+
+LINAJE ÉLFICO: ELFO DE LOS BOSQUES — 5 puntos
+Se elige Inteligencia, Sabiduría o Carisma como aptitud mágica. La velocidad aumenta a 10,5 m y se conoce el truco Saber druídico. En nivel 3 se aprende Zancada prodigiosa y en nivel 5 Pasar sin rastro. Los conjuros siempre están preparados; cada uno se puede lanzar una vez sin gastar espacio de conjuro y se recupera ese uso tras un descanso largo. También se pueden lanzar usando espacios de conjuro apropiados. El aumento de velocidad ya está incluido en el coste.
+
+LINAJE GIGANTE: FUEGO — ABRASIÓN DEL FUEGO — 7 puntos
+Cuando se acierta a un objetivo con un ataque y se le causa daño, también se le puede causar 1d10 de daño de fuego.
+
+LINAJE GIGANTE: COLINAS — CAÍDA DE LAS COLINAS — 7 puntos
+Cuando se acierta a una criatura Grande o más pequeña con un ataque y se le causa daño, también se le puede infligir el estado Derribado.
+
+LINAJE GIGANTE: NUBES — EXCURSIÓN DE LAS NUBES — 8 puntos
+Como acción adicional, se puede teletransportar mágicamente hasta 9 m a un espacio desocupado que se pueda ver.
+
+LINAJE GIGANTE: ESCARCHA — FRÍO DE LA ESCARCHA — 7 puntos
+Cuando se acierta a un objetivo con un ataque y se le causa daño, también se le puede causar 1d6 de daño de frío y reducir su velocidad en 3 m hasta el principio del siguiente turno.
+
+LINAJE GIGANTE: PIEDRA — RESISTENCIA DE LA PIEDRA — 7 puntos
+Cuando se recibe daño, se puede usar una reacción para tirar 1d12, sumar el modificador de Constitución y reducir el daño en ese total.
+
+LINAJE GIGANTE: TORMENTAS — TRUENO DE LA TORMENTA — 5 puntos
+Cuando se recibe daño de una criatura a 18 m o menos, se puede usar una reacción para infligirle 1d8 de daño de trueno.
+
+Regla común de Linaje gigante: la opción elegida se puede usar un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo.
+
+LINAJE GNOMO: GNOMO DE LAS ROCAS — 2 puntos
+Se conocen los trucos Prestidigitación y Reparar. Se pueden dedicar 10 minutos a lanzar Prestidigitación para crear un dispositivo mecánico Diminuto (CA 5, 1 PG). Al crearlo, se elige el efecto de Prestidigitación que producirá cada vez que otra criatura o el creador lo active tocándolo como acción adicional. Si el efecto tiene varias opciones, se elige una al crear el dispositivo. Se pueden tener hasta tres dispositivos activos. Cada dispositivo se desarma 8 horas después de crearlo o cuando se desmonta con un toque como acción de Utilizar.
+
+LINAJE GNOMO: GNOMO DE LOS BOSQUES — 2 puntos
+Se conoce el truco Ilusión menor. Siempre se tiene Hablar con los animales preparado. Se puede lanzar sin gastar espacio de conjuro un número de veces igual al bonificador por competencia y se recuperan todos los usos tras un descanso largo. También se puede lanzar usando espacios de conjuro. Se elige Inteligencia, Sabiduría o Carisma como aptitud mágica.
+
+Regla común de Linaje gnomo: para las opciones que incluyen conjuros, se elige Inteligencia, Sabiduría o Carisma como aptitud mágica.
+
+MANOS CURATIVAS — 4 puntos
+Como acción de magia, se toca a una criatura y se tira una cantidad de d4 igual al bonificador por competencia. La criatura recupera puntos de golpe iguales al total obtenido. Se recupera tras un descanso largo.
+
+PORTADOR DE LUZ — 1 punto
+Se conoce el truco Luz. Carisma es la aptitud mágica para lanzarlo mediante este rasgo.
+
+PRESENCIA SOBRENATURAL — 1 punto
+Se conoce el truco Taumaturgia. Al lanzarlo mediante este rasgo, se utiliza la misma aptitud mágica elegida para el rasgo Legado infernal.
+
+RESISTENCIA CELESTIAL — 6 puntos
+Se obtiene resistencia al daño necrótico y radiante.
+
+RESISTENCIA ENANA — 6 puntos
+Se obtiene resistencia al daño de veneno y ventaja en las tiradas de salvación para evitar o poner fin al estado Envenenado.
+
+REVELACIÓN CELESTIAL: ALAS CELESTIALES — 8 puntos
+A partir del nivel 3, se puede activar como acción adicional. Dura 1 minuto o hasta que se le ponga fin (no requiere acción). Se obtiene velocidad volando igual a la velocidad. Una vez en cada uno de tus turnos mientras dura, se puede infligir daño radiante adicional igual al bonificador por competencia a un objetivo cuando se le cause daño con un ataque o conjuro. Después de usar una forma de Revelación celestial, no se puede volver a usar el rasgo hasta finalizar un descanso largo.
+
+REVELACIÓN CELESTIAL: FULGOR INTERIOR — 7 puntos
+A partir del nivel 3, se puede activar como acción adicional. Dura 1 minuto o hasta que se le ponga fin (no requiere acción). Emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. Al final de cada uno de tus turnos, cada criatura a 3 m o menos recibe daño radiante igual al bonificador por competencia. Una vez en cada uno de tus turnos mientras dura, se puede infligir daño radiante adicional igual al bonificador por competencia a un objetivo cuando se le cause daño con un ataque o conjuro. Después de usar una forma de Revelación celestial, no se puede volver a usar el rasgo hasta finalizar un descanso largo.
+
+REVELACIÓN CELESTIAL: MORTAJA NECRÓTICA — 7 puntos
+A partir del nivel 3, se puede activar como acción adicional. Dura 1 minuto o hasta que se le ponga fin (no requiere acción). Aparecen alas espectrales que no permiten volar. Las criaturas que no sean aliadas y estén a 3 m o menos deben superar una salvación de Carisma (CD 8 + modificador de Carisma + bonificador por competencia) o quedan Asustadas hasta el final del siguiente turno. Una vez en cada uno de tus turnos mientras dura, se puede infligir daño necrótico adicional igual al bonificador por competencia a un objetivo cuando se le cause daño con un ataque o conjuro. Después de usar una forma de Revelación celestial, no se puede volver a usar el rasgo hasta finalizar un descanso largo.
+
+Regla común de Revelación celestial: las tres formas se activan a partir del nivel 3 como acción adicional, duran 1 minuto, permiten infligir daño adicional una vez por turno igual al bonificador por competencia y se recuperan tras un descanso largo. El tipo de daño es radiante para Alas celestiales y Fulgor interior, y necrótico para Mortaja necrótica.
+
+SENTIDOS AGUDOS — 2 puntos
+Se obtiene competencia en una de estas habilidades, a elección: Percepción, Perspicacia o Supervivencia.
+
+SIGILOSO POR NATURALEZA — 2 puntos
+Se puede llevar a cabo la acción de Esconderse incluso tras una criatura cuyo tamaño sea al menos una categoría superior.
+
+TRANCE — 1 punto
+No se necesita dormir y la magia no puede provocar el sueño. Se puede completar un descanso largo en 4 horas de meditación similar a un trance, durante las cuales se conserva la consciencia.
+
+VALIENTE — 4 puntos
+Ventaja en las tiradas de salvación para evitar o poner fin al estado Asustado.
+
+VERSÁTIL — 4,7 puntos
+Se obtiene una dote de origen a elección. El coste es el promedio de las diez dotes de origen evaluadas para este proyecto:
+- Alerta: 6.
+- Artesano: 2.
+- Sanador: 4.
+- Afortunado: 7.
+- Iniciado en la magia: 5.
+- Músico: 6.
+- Atacante salvaje: 3.
+- Hábil: 2.
+- Peleador de taberna: 4.
+- Duro: 8.
+Promedio: 4,7 puntos.
+
+VISIÓN EN LA OSCURIDAD — 18 m — 2 puntos
+Se obtiene visión en la oscuridad hasta 18 m. En ese alcance, la oscuridad se trata como penumbra y la penumbra como luz brillante. En la oscuridad solo se distinguen tonos de gris.
+
+VISIÓN EN LA OSCURIDAD — 36 m — 3 puntos
+Funciona igual que la versión de 18 m, pero el alcance aumenta a 36 m. Sustituye a la versión de 18 m; no se acumulan.
+
+VUELO DRACÓNICO — 7 puntos
+A partir del nivel 5, como acción adicional se manifiestan alas espectrales durante 10 minutos y se obtiene una velocidad volando igual a la velocidad. El efecto termina antes si se repliegan las alas (no requiere acción) o si se queda incapacitado. Se recupera tras un descanso largo.
+
+8. EJEMPLOS DE CREACIÓN
+
+EJEMPLO 1: RESISTENCIA Y SUPERVIVENCIA
+Tamaño: Mediano. Velocidad base: 30 pies.
+- Linaje dracónico: ácido: 6 puntos.
+- Aguante incansable: 6 puntos.
+- Agilidad de mediano: 2 puntos.
+Total: 14 puntos. Tres rasgos. Quedan 2 puntos sin gastar, que se pierden.
+La especie obtiene Ataque de aliento de ácido, resistencia al ácido, la posibilidad de quedarse en 1 PG al caer a 0 una vez por descanso largo y la capacidad de atravesar espacios ocupados por criaturas más grandes.
+
+EJEMPLO 2: MOVILIDAD Y RESISTENCIA
+Tamaño: Pequeño. Velocidad base: 35 pies.
+- Aguante incansable: 6 puntos.
+- Resistencia celestial: 6 puntos.
+- Agilidad de mediano: 2 puntos.
+- Velocidad base de 35 pies: 2 puntos.
+Total: 16 puntos. Tres rasgos. El tamaño Pequeño cuesta 0 puntos.
+La especie cumple el presupuesto y obtiene los tres rasgos, además de su velocidad base mejorada.
+
+EJEMPLO 3: MOVILIDAD SOBRENATURAL
+Tamaño: Mediano. Velocidad base: 30 pies.
+Primera combinación:
+- Linaje gigante: nubes: 8 puntos.
+- Aguante enano: 7 puntos.
+- Afinidad con la piedra: 2 puntos.
+Total: 17 puntos. No es válida porque supera el presupuesto.
+Combinación corregida:
+- Linaje gigante: nubes: 8 puntos.
+- Aguante incansable: 6 puntos.
+- Afinidad con la piedra: 2 puntos.
+Total: 16 puntos. Tres rasgos. La combinación corregida es válida.
+
+9. LISTA DE COMPROBACIÓN
+
+Antes de dar por terminada una especie, comprobar:
+1. Tiene entre 3 y 5 rasgos.
+2. Ningún rasgo está comprado más de una vez.
+3. No combina versiones que se sustituyen directamente.
+4. No paga por separado un beneficio incluido en otro rasgo.
+5. Las opciones excluyentes están correctamente seleccionadas.
+6. La suma de costes no supera los 16 puntos.
+7. El tamaño corresponde a una opción permitida.
+8. La velocidad base tiene el coste correcto.
+9. Los aumentos de velocidad incluidos en rasgos no se cobran nuevamente.
+10. No se han añadido beneficios que no figuren en el catálogo.
+
+10. ALCANCE Y CRITERIOS DE VALORACIÓN
+
+El catálogo se basa exclusivamente en los rasgos de las diez especies jugables del Player's Handbook 2024: Aasimar, Dracónido, Enano, Elfo, Gnomo, Goliat, Mediano, Humano, Orco y Tiefling.
+
+La valoración prioriza el impacto en combate: supervivencia, daño, control, movilidad táctica y ventaja táctica. La utilidad fuera del combate se considera, pero se registra aparte para no equipararla automáticamente a una mejora directa de combate.
+
+La nota de cada rasgo representa su valor mecánico intrínseco, independientemente de la especie que lo concede o de la clase del personaje. No se conceden puntos adicionales por sinergias de clase.
+
+La escala de valoración es de 1 a 10:
+- 1–2: impacto mínimo o muy circunstancial.
+- 3–4: beneficio menor, útil en determinadas situaciones.
+- 5–6: beneficio significativo y aprovechable con cierta regularidad.
+- 7–8: beneficio muy potente, con impacto claro en combate.
+- 9: beneficio excepcional.
+- 10: beneficio extraordinario.
+
+Para juzgar cada rasgo se consideran potencia, frecuencia, economía de acciones, duración, escalado y fiabilidad. No son puntos adicionales ni una fórmula automática.
+
+Las puntuaciones individuales son los costes de compra del sistema. No representan una medida oficial de poder de Wizards of the Coast.
+
+Las especies oficiales tienen presupuestos de poder distintos. No se normalizan ni se reducen artificialmente sus notas para hacerlas equivalentes.
+
+11. REFERENCIA DE COMPARACIÓN: ESPECIES OFICIALES
+
+Estas sumas reconstruyen los rasgos de las diez especies del Player's Handbook 2024. Las opciones excluyentes se promedian para esta comparación; en la creación de especies nuevas se paga la opción elegida, no el promedio. Tamaño y velocidad base quedan fuera de estas sumas.
+
+Especie | Rasgos puntuados | Suma revisada
+Aasimar | 5 | 20–21 (promedio 20,33)
+Dracónido | 3 | 13–15 (promedio 14,6)
+Enano | 4 | 18
+Elfo | 5 | 14–16 (promedio 15,00)
+Gnomo | 3 | 12
+Goliat | 3 | 10–13 (promedio 11,83)
+Mediano | 4 | 12
+Humano | 3 | 10,7
+Orco | 3 | 16
+Tiefling | 3 | 8–9 (promedio 8,67)
+
+Desglose:
+- Aasimar: Resistencia celestial 6 + Visión en la oscuridad 2 + Manos curativas 4 + Portador de luz 1 + Revelación celestial 7,33 = 20,33.
+- Dracónido: Linaje dracónico (promedio 5,6) + Visión en la oscuridad 2 + Vuelo dracónico 7 = 14,6. Según el tipo elegido, la suma va de 13 a 15.
+- Enano: Visión en la oscuridad 36 m (3) + Resistencia enana 6 + Aguante enano 7 + Afinidad con la piedra 2 = 18.
+- Elfo: Alto elfo = Visión en la oscuridad 2 + Linaje élfico: alto elfo 6 + Ascendencia feérica 4 + Sentidos agudos 2 + Trance 1 = 15. Drow = visión de 36 m (3) + linaje drow 6 + Ascendencia feérica 4 + Sentidos agudos 2 + Trance 1 = 16. Elfo de los bosques = visión de 18 m (2) + linaje de los bosques 5 + Ascendencia feérica 4 + Sentidos agudos 2 + Trance 1 = 14. Promedio: 15.
+- Gnomo: Visión en la oscuridad 2 + Astucia gnoma 8 + Linaje gnomo (promedio 2) = 12.
+- Goliat: Linaje gigante (promedio 6,83) + Forma grande 3 + Constitución poderosa 2 = 11,83.
+- Mediano: Agilidad de mediano 2 + Fortuna 4 + Valiente 4 + Sigiloso por naturaleza 2 = 12.
+- Humano: Ingenioso 4 + Diestro 2 + Versátil 4,7 = 10,7.
+- Orco: Descarga de adrenalina 7 + Visión en la oscuridad 36 m (3) + Aguante incansable 6 = 16.
+- Tiefling: Visión en la oscuridad 2 + Presencia sobrenatural 1 + Legado elegido (5–6) = 8–9. Promedio de las tres opciones: 8,67.
+
+El Tiefling elige un legado, no un truco libre. Abisal y Infernal alcanzan 9 puntos incluyendo visión y presencia; Ctónico alcanza 8. El promedio es 8,67.
+
+La Revelación celestial se promedia como 8, 7 y 7 = 7,33 para comparar especies. El Aasimar puede elegir una forma distinta cada vez que activa el rasgo; no acumula las tres formas en una activación.
+
+12. COMPROBACIÓN DE ERRATA
+
+La revisión del catálogo confirma la inclusión de los rasgos especiales de las diez especies del Player's Handbook 2024. Constitución poderosa del Goliat se expresa como ventaja en pruebas de característica para terminar el estado Agarrado, no como ventaja en tiradas de salvación. Esta redacción incorpora la corrección de errata considerada por el proyecto.
+
+REFERENCIAS
+
+- Player's Handbook 2024, capítulo 4, «Especies», páginas impresas 186–197.
+- Errata oficial del Player's Handbook 2024, capítulo 4.
+- D&D Beyond, Character Origins (2024), para contrastar las reglas de especies.
+- D&D Beyond, Feats (2024), para contrastar las dotes de origen.
+
+Las fuentes se utilizan para comprobar las reglas. Las puntuaciones y costes son la evaluación propia del proyecto.
