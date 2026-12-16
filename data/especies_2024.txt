@@ -15,7 +15,7 @@ CRITERIO DE NORMALIZACIÓN
 - Se conservan cifras, alcance, duración, acciones, usos, recuperación, salvaciones, escalado y demás condiciones mecánicas.
 - Las opciones que producen efectos mecánicos diferentes se separan en entradas independientes para poder valorarlas por separado. Las reglas comunes de activación, duración, usos y recuperación se indican en cada entrada o en una nota compartida claramente vinculada.
 - Los conjuros se identifican por su nombre; sus reglas son las del conjuro correspondiente.
-- Las puntuaciones de la sección final son las valoraciones definitivas de esta revisión comparativa. No se asignan costes de compra todavía.
+- Las puntuaciones de la sección final son las valoraciones definitivas de esta revisión comparativa. Para la creación de especies se establece un presupuesto fijo de 16 puntos y se utilizan las notas individuales como costes de compra.
 - No se añaden efectos ni se crean rasgos nuevos.
 
 RASGOS
@@ -487,7 +487,7 @@ CONCLUSIONES DE LA REVISIÓN
 4. El Tiefling tiene la suma más baja: **8–9 puntos**, según el legado elegido. El Ctónico es el resultado más bajo (8); el Abisal y el Infernal alcanzan 9. El promedio de las tres opciones es 8,67. No se aumenta artificialmente: sus legados ofrecen conjuros y resistencia, pero varios efectos son situacionales y dependen de salvaciones, objetivos o tipos de daño.
 5. Las sumas no demuestran por sí solas que una especie sea desequilibrada. La frecuencia de los tipos de daño, la composición de encuentros y el uso de exploración afectan al rendimiento real.
 6. Versátil sigue siendo variable en una partida concreta; 4,7 es el promedio de las diez dotes de origen del manual y no sustituye el valor de la dote elegida.
-7. No se han definido costes de compra ni presupuesto de creación. Las puntuaciones son una base de comparación, no el sistema de compra definitivo.
+7. Las puntuaciones individuales se utilizan como costes de compra en el sistema de creación descrito en la sección «REGLAS DEL PRESUPUESTO DE CREACIÓN».
 
 REFERENCIAS DE COMPROBACIÓN
 ---------------------------
@@ -505,4 +505,41 @@ FUENTES ESPECÍFICAS PARA LA COMPARACIÓN DE LOS TRUCOS DEL TIEFLING
 - D&D Beyond, reglas de Tiefling 2024 y tabla de Legados: https://www.dndbeyond.com/species/1751443-tiefling
 - D&D Beyond, descripciones de conjuros 2024: https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions
 - Player's Handbook 2024, descripciones de Rociada venenosa, Toque helado y Descarga de fuego.
+
+================================================
+REGLAS DEL PRESUPUESTO DE CREACIÓN
+================================================
+
+PRESUPUESTO
+-----------
+- Cada especie nueva dispone de un presupuesto fijo de 16 puntos.
+- Todas las especies utilizan el mismo presupuesto.
+- No es obligatorio gastar los 16 puntos. Los puntos que sobren se pierden y no se convierten en otros beneficios.
+- El coste de cada rasgo corresponde a su nota individual en la tabla de puntuaciones definitivas.
+
+CANTIDAD DE RASGOS
+------------------
+- Cada especie debe tener un mínimo de 3 rasgos y un máximo de 5 rasgos.
+- No se pueden crear especies con menos de 3 ni con más de 5 rasgos.
+- Cada opción elegida de un rasgo con variantes cuenta como un rasgo para este límite.
+
+COMPRA DE OPCIONES
+------------------
+- Las opciones mecánicas excluyentes se compran por separado.
+- Al crear la especie se elige la opción concreta y se paga su nota individual; no se utiliza el promedio del conjunto.
+- Solo se compra la opción elegida. Las demás opciones no se obtienen.
+- Los paquetes que incluyen varios efectos inseparables en el catálogo conservan su coste como una unidad. Por ejemplo, una opción de Linaje dracónico incluye Ataque de aliento y su resistencia correspondiente; no se compran ni se cobran por separado.
+
+RESTRICCIONES DE COMBINACIÓN
+----------------------------
+- No se puede comprar dos veces el mismo rasgo.
+- No se pueden combinar dos rasgos cuando uno sustituye directamente al otro. Por ejemplo, Visión en la oscuridad de 18 m y su versión de 36 m no se acumulan; se elige la versión correspondiente.
+- No se puede pagar por separado un beneficio que ya esté incluido en otro rasgo comprado.
+- Sí se pueden combinar rasgos diferentes aunque tengan funciones parecidas. Por ejemplo, distintas resistencias, beneficios de movilidad o herramientas de supervivencia pueden coexistir si sus efectos no son duplicados ni se sustituyen entre sí.
+- No se aplican penalizaciones ni prohibiciones por sinergias, por pertenecer a una misma categoría funcional o por hacer que dos rasgos resulten especialmente eficaces juntos.
+- La restricción se aplica únicamente a duplicaciones reales, sustituciones directas o beneficios ya incluidos en otro rasgo.
+
+CRITERIO DE GASTO
+-----------------
+El presupuesto de 16 puntos es un máximo disponible, no una obligación de gasto. La combinación elegida debe respetar tanto el presupuesto como el límite de 3 a 5 rasgos. Si no existe una combinación adecuada para gastar todos los puntos sin incumplir esas reglas, los puntos restantes se pierden. No se inventan rasgos ni beneficios para completar el presupuesto.
 
