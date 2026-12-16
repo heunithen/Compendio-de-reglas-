@@ -15,7 +15,7 @@ CRITERIO DE NORMALIZACIÓN
 - Se conservan cifras, alcance, duración, acciones, usos, recuperación, salvaciones, escalado y demás condiciones mecánicas.
 - Las opciones que producen efectos mecánicos diferentes se separan en entradas independientes para poder valorarlas por separado. Las reglas comunes de activación, duración, usos y recuperación se indican en cada entrada o en una nota compartida claramente vinculada.
 - Los conjuros se identifican por su nombre; sus reglas son las del conjuro correspondiente.
-- Las puntuaciones de la sección final son las valoraciones definitivas de esta revisión comparativa. Para la creación de especies se establece un presupuesto fijo de 16 puntos y se utilizan las notas individuales como costes de compra.
+- Las puntuaciones de la sección final son las valoraciones definitivas de esta revisión comparativa. Para crear especies nuevas se aplica el presupuesto fijo de 16 puntos y las notas individuales funcionan como costes de compra.
 - No se añaden efectos ni se crean rasgos nuevos.
 
 RASGOS
@@ -187,7 +187,7 @@ Manual cubierto: Player's Handbook 2024.
 Especies de origen revisadas: 10 de 10.
 Los nombres de las especies de origen se omiten en las fichas para que los rasgos puedan compararse sin asociarlos a una especie concreta.
 Las diferencias mecánicas entre variantes se conservan dentro de cada rasgo.
-Las notas tienen una primera valoración provisional; los costes de compra quedan pendientes.
+Las notas y los costes de compra están definidos en la sección «VALORACIÓN DEFINITIVA DE LAS DIEZ ESPECIES» y en «REGLAS DEL PRESUPUESTO DE CREACIÓN».
 
 ================================================
 METODOLOGÍA DE VALORACIÓN DE RASGOS
@@ -195,7 +195,7 @@ METODOLOGÍA DE VALORACIÓN DE RASGOS
 
 OBJETIVO DEL PROYECTO
 ---------------------
-Construir un catálogo de rasgos oficiales de las diez especies del Player's Handbook 2024 para compararlos y, más adelante, utilizarlos en un sistema de creación por puntos. El alcance queda limitado exclusivamente a ese manual. No se incorporarán rasgos del Player's Handbook 2014 ni de otros suplementos.
+Construir un catálogo de rasgos oficiales de las diez especies del Player's Handbook 2024 para compararlos y utilizarlos en el sistema de creación por puntos definido en este documento. El alcance queda limitado exclusivamente a ese manual. No se incorporarán rasgos del Player's Handbook 2014 ni de otros suplementos.
 
 La nota de cada rasgo representa su valor mecánico intrínseco, independientemente de la especie que lo concede o de la clase del personaje. No se crean rasgos genéricos ni se añaden efectos que no figuren en las reglas oficiales.
 
