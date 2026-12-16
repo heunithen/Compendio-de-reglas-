@@ -477,7 +477,15 @@ Los conjuntos de opciones (Revelación celestial, Linaje dracónico, Linaje élf
 
 CARACTERÍSTICAS DE ESPECIE REGISTRADAS APARTE
 ---------------------------------------------
-Las velocidades base no se incluyen en las sumas de rasgos especiales. El Goliat tiene velocidad base de 35 pies, mientras que la mayoría de especies tienen 30 pies. El Elfo de los bosques obtiene un aumento de velocidad mediante su linaje. Estas diferencias deben conservarse en la ficha de especie, pero no se puntúan aquí como rasgos independientes.
+El tamaño y la velocidad base se registran aparte de los rasgos especiales y tienen sus propias reglas de coste para la creación de especies.
+
+- Tamaño Pequeño: 0 puntos. No cuenta como rasgo. Puede elegirse cuando la especie permita ese tamaño.
+- Tamaño Mediano: 0 puntos. Es el tamaño de referencia.
+- Velocidad base de 30 pies: 0 puntos. Es la velocidad de referencia del manual.
+- Velocidad base de 35 pies: 2 puntos. Es una mejora permanente respecto de la velocidad de referencia.
+- Los aumentos de velocidad concedidos por rasgos se pagan dentro del coste de esos rasgos y no se vuelven a cobrar como velocidad base.
+
+En las diez especies del Player's Handbook 2024, la velocidad base habitual es 30 pies; el Goliat tiene 35 pies. El Elfo de los bosques obtiene un aumento mediante su linaje, que se valora dentro de ese rasgo.
 
 CONCLUSIONES DE LA REVISIÓN
 ---------------------------
@@ -538,6 +546,14 @@ RESTRICCIONES DE COMBINACIÓN
 - Sí se pueden combinar rasgos diferentes aunque tengan funciones parecidas. Por ejemplo, distintas resistencias, beneficios de movilidad o herramientas de supervivencia pueden coexistir si sus efectos no son duplicados ni se sustituyen entre sí.
 - No se aplican penalizaciones ni prohibiciones por sinergias, por pertenecer a una misma categoría funcional o por hacer que dos rasgos resulten especialmente eficaces juntos.
 - La restricción se aplica únicamente a duplicaciones reales, sustituciones directas o beneficios ya incluidos en otro rasgo.
+
+COSTE DE TAMAÑO Y VELOCIDAD BASE
+--------------------------------
+- El tamaño Pequeño cuesta 0 puntos y no cuenta dentro del límite de 3 a 5 rasgos. El tamaño Mediano también cuesta 0 puntos y es la referencia.
+- La velocidad base de 30 pies cuesta 0 puntos.
+- La velocidad base de 35 pies cuesta 2 puntos y se suma al presupuesto de 16 puntos.
+- Los aumentos de velocidad que formen parte de un rasgo se incluyen en el coste de ese rasgo; no se cobran de nuevo como velocidad base.
+- Estos costes reflejan las opciones de tamaño y velocidades base observadas en las especies del Player's Handbook 2024.
 
 CRITERIO DE GASTO
 -----------------
