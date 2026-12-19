@@ -456,7 +456,6 @@ function buildReferenceIndex(){
  referenceTargets=new Map([...grouped].filter(([key,entries])=>entries.length===1).map(([key,entries])=>[key,entries[0]]));
  referencePattern=/(["“])([^"”]{2,100})(["”])|((?:consulta(?: +también)?|véase|ver +también|ver +la +regla) +)([A-ZÁÉÍÓÚÜÑ][^“”"'.;,：:]{1,70})/giu;
 }
-function escapeRegex(value){const special=['.','^','$','*','+','?','(',')','[',']','{','}','|','\\'];return String(value).split('').map(ch=>special.includes(ch)?'\\'+ch:ch).join('');}
 function inlineRich(value){
  const raw=String(value??'');
  if(!referencePattern)return esc(raw);
