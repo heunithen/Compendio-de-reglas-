@@ -15,6 +15,12 @@ FALLOS CONFIRMADOS
 - La tabla «Vehículos acuáticos y aéreos» de rules.json ya contiene los valores correctos, pero las fichas individuales de rules.json y items.json repiten los valores discrepantes.
 - Fuente: Manual del Jugador 2024, tabla «Vehículos acuáticos y aéreos», PDF p. 232 (página impresa 230).
 
+2. Tabla de palancas del aparato de Kwalish asignada al objeto equivocado
+- La ficha «Anteojos de vista de águila» contiene por error la tabla completa «Palancas del aparato de Kwalish», incluidas las diez palancas y sus efectos.
+- La ficha «Aparato de Kwalish» explica que sus palancas se usan según esa tabla, pero no la contiene.
+- Fuente: Guía del Dungeon Master 2024, sección «Aparato de Kwalish». La tabla pertenece a ese objeto, no a los anteojos.
+- Ubicación: data/rules.json, entradas «Anteojos de vista de águila» y «Aparato de Kwalish».
+
 COMPROBACIONES REALIZADAS
 - Monstruos: 503/503 perfiles. Los dados, valores medios y tipos de daño de sus ataques y efectos coinciden con el Manual de Monstruos.
 - Conjuros: 390 de 391 entradas cotejadas con su sección del Manual del Jugador. Las diferencias de escalado de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen la errata oficial: 1d8, 1d12 y 1d8, respectivamente. Una entrada no pudo localizarse mediante el título exacto y queda pendiente de comprobación manual.
