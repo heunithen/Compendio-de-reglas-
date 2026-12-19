@@ -403,10 +403,44 @@ footer{border-color:var(--line);color:#877761}
 /* Navegación fija: únicamente la lista de resultados debe desplazarse. */
 .results-toolbar,.results-view>.search,.results-view>.filters{flex:0 0 auto}
 .results-view .entries{flex:1 1 0;min-height:0;overflow-y:auto;overscroll-behavior:contain;scroll-behavior:smooth;-webkit-overflow-scrolling:touch}
+
+.creation-guide{max-width:900px;margin:0 auto;padding:4px 2px 26px;color:#30271f}
+.creation-progress{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#866d4d;font-size:10px;font-weight:800;letter-spacing:.08em}
+.creation-progress span:last-child{text-align:right;font-weight:600;letter-spacing:0}
+.creation-progress-track{height:4px;background:#d7c8ac;border-radius:8px;margin:9px 0 22px;overflow:hidden}
+.creation-progress-track i{display:block;height:100%;background:#9a3028;border-radius:8px}
+.creation-guide h2{font:700 clamp(25px,5vw,34px)/1.1 Georgia,serif;margin:0 0 10px;color:#30271f}
+.creation-intro{font-size:14px;color:#655846;margin:0 0 22px;max-width:720px}
+.creation-content h3{font:700 20px Georgia,serif;margin:23px 0 8px;color:#30271f}
+.creation-content p,.creation-content li{font-size:13px;line-height:1.6;color:#4b4032}
+.creation-content ul{padding-left:20px}
+.guide-table-wrap{overflow-x:auto;margin:12px 0 18px;border:1px solid #c7b797;border-radius:10px;background:#f5eddf}
+.guide-table{border-collapse:collapse;width:100%;font-size:12px;min-width:500px}
+.guide-table th,.guide-table td{padding:9px 10px;text-align:left;border-bottom:1px solid #ded1b9;white-space:nowrap}
+.guide-table th{background:#e9ddc6;color:#594833;font-weight:800}
+.guide-table tr:last-child td{border-bottom:0}
+.guide-stats{min-width:620px;text-align:center}
+.guide-stats th:not(:first-child),.guide-stats td:not(:first-child){text-align:center}
+.guide-stats small{display:block;color:#8a3028;font-size:10px}
+.guide-entry-link{display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;border:0;padding:0;background:none;color:#8a3028;text-decoration:underline;text-align:left;font:inherit;font-weight:700;cursor:pointer}
+.guide-entry-link span{font-size:9px;font-weight:500;color:#866d4d;text-decoration:none}
+.guide-option{background:#f5eddf;border:1px solid #d1c1a3;border-radius:10px;padding:12px;margin-bottom:8px}
+.guide-option h4{margin:0 0 5px;font:700 15px Georgia,serif}
+.guide-option p{margin:0 0 8px;font-size:12px}
+.guide-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.guide-pills{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 16px}
+.guide-pills span{background:#e9ddc6;border:1px solid #c7b797;border-radius:30px;padding:6px 10px;font-size:11px;color:#4b4032}
+.guide-note{background:#eee2cd;border-left:3px solid #9a3028;padding:12px 14px;margin:16px 0;border-radius:0 9px 9px 0;font-size:12px;line-height:1.55;color:#4b4032}
+.guide-muted{font-size:11px!important;color:#88765e!important}
+.creation-navigation{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #c7b797;margin-top:24px;padding-top:16px}
+.creation-navigation button{border:1px solid #a98f6b;border-radius:10px;background:#f5eddf;color:#7d2924;padding:11px 16px;font-weight:700}
+.creation-navigation button:last-child{background:#8f3028;color:#fff8e9;border-color:#8f3028}
+@media(max-width:560px){.guide-options{grid-template-columns:1fr}.creation-progress{font-size:9px}.creation-intro{font-size:13px}.guide-table{font-size:11px}.guide-table th,.guide-table td{padding:8px}.creation-navigation button{padding:10px 12px}}
+
 </style>
 </head>
 <body>
-<header class="minimal-head"><div class="wrap minimal-head-inner"><span>COMPENDIO DE REGLAS</span><span id="cardCounter">01 / 05</span></div></header>
+<header class="minimal-head"><div class="wrap minimal-head-inner"><span>COMPENDIO DE REGLAS</span><span id="cardCounter">01 / 06</span></div></header>
 <main class="wrap app-shell">
 <div class="home-view" id="homeView">
 <section class="categories" id="categories" aria-label="Secciones del compendio">
@@ -415,8 +449,9 @@ footer{border-color:var(--line);color:#877761}
 <button class="category" data-category="spells"><span class="card-number">03</span><span class="cat-name">Conjuros</span></button>
 <button class="category" data-category="items"><span class="card-number">04</span><span class="cat-name">Objetos</span></button>
 <button class="category" data-category="monsters"><span class="card-number">05</span><span class="cat-name">Monstruos</span></button>
+<button class="category" data-category="creation"><span class="card-number">06</span><span class="cat-name">Creación de personaje</span></button>
 </section>
-<div class="carousel-dots" aria-hidden="true"><i class="selected"></i><i></i><i></i><i></i><i></i></div>
+<div class="carousel-dots" aria-hidden="true"><i class="selected"></i><i></i><i></i><i></i><i></i><i></i></div>
 </div>
 
 <section class="results-view" id="resultsView">
@@ -459,9 +494,9 @@ footer{border-color:var(--line);color:#877761}
 </section>
 
 <script>
-const names={all:'Consulta rápida',general:'Reglas generales',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos'};
+const names={all:'Consulta rápida',general:'Reglas generales',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos',creation:'Creación de personaje'};
 const paths={general:'data/rules.json',traits:'data/traits.json',spells:'data/spells.json',items:'data/items.json',monsters:'data/monsters-es.json'};
-let catalogs={},category='all',filtersState={},openFilterMenu='',searchTerm='',monsterLanguage='es';
+let catalogs={},category='all',filtersState={},openFilterMenu='',searchTerm='',monsterLanguage='es',creationStep=0;
 const $=id=>document.getElementById(id);
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 
@@ -788,7 +823,59 @@ function statBlockHTML(value){
  }).join('');
  return html;
 }
+
+const creationSteps=[
+ {title:'Elegir una clase',intro:'Cada aventurero pertenece a una clase. La clase describe su vocación, sus talentos especiales y sus tácticas preferidas.',page:'Manual del Jugador 2024 · capítulo 2, paso 1'},
+ {title:'Definir el origen',intro:'El origen se compone del trasfondo, la especie y dos idiomas. El trasfondo también determina una dote, competencias y parte del equipo inicial.',page:'Manual del Jugador 2024 · capítulo 2, paso 2'},
+ {title:'Determinar las puntuaciones de característica',intro:'Genera seis puntuaciones, asígnalas a las seis características y aplica los aumentos que concede tu trasfondo.',page:'Manual del Jugador 2024 · capítulo 2, paso 3'},
+ {title:'Elegir un alineamiento',intro:'El alineamiento resume la actitud ética del personaje combinando su moralidad y su actitud hacia el orden.',page:'Manual del Jugador 2024 · paso 4'},
+ {title:'Completar los detalles',intro:'Con las elecciones anteriores, completa los números, rasgos y datos restantes de la hoja de personaje.',page:'Manual del Jugador 2024 · capítulo 2, paso 5'}
+];
+const standardByClass=[
+ ['Bárbaro',15,13,14,10,12,8],['Bardo',8,14,12,13,10,15],['Brujo',8,14,13,12,10,15],
+ ['Clérigo',14,8,13,10,15,12],['Druida',8,12,14,13,15,10],['Explorador',12,15,13,8,14,10],
+ ['Guerrero',15,14,13,8,10,12],['Hechicero',10,13,14,8,12,15],['Mago',8,12,13,15,14,10],
+ ['Monje',12,15,13,10,14,8],['Paladín',15,10,13,8,12,14],['Pícaro',12,15,13,14,10,8]
+];
+const abilityNames=['Fuerza','Destreza','Constitución','Inteligencia','Sabiduría','Carisma'];
+const abilityMods={8:'−1',10:'+0',12:'+1',13:'+1',14:'+2',15:'+2};
+const classSummary=[
+ ['Bárbaro','Batalla','Fuerza','Media'],['Bardo','Actuación','Carisma','Alta'],['Brujo','Ocultismo','Carisma','Alta'],
+ ['Clérigo','Dioses','Sabiduría','Media'],['Druida','Naturaleza','Sabiduría','Alta'],['Explorador','Supervivencia','Destreza y Sabiduría','Media'],
+ ['Guerrero','Armas','Fuerza o Destreza','Baja'],['Hechicero','Poderes','Carisma','Alta'],['Mago','Libros de conjuros','Inteligencia','Media'],
+ ['Monje','Combate sin armas','Destreza y Sabiduría','Alta'],['Paladín','Defensa','Fuerza y Carisma','Media'],['Pícaro','Sigilo','Destreza','Baja']
+];
+function guideLink(label,section,query){return '<button type="button" class="guide-entry-link" data-guide-section="'+esc(section)+'" data-guide-query="'+esc(query)+'">'+esc(label)+' <span>Consultar en el Compendio ↗</span></button>';}
+function guideClassContent(){
+ return '<p>Elige una clase y anótala en la ficha. La tabla resume la preferencia, la característica principal y la complejidad indicada por el manual.</p><div class="guide-table-wrap"><table class="guide-table"><thead><tr><th>Clase</th><th>Preferencia</th><th>Característica principal</th><th>Complejidad</th></tr></thead><tbody>'+classSummary.map(c=>'<tr><td>'+guideLink(c[0],'traits',c[0])+'</td><td>'+esc(c[1])+'</td><td>'+esc(c[2])+'</td><td>'+esc(c[3])+'</td></tr>').join('')+'</tbody></table></div><div class="guide-note"><b>Anota también:</b> el nivel inicial (normalmente nivel 1), los puntos de experiencia (0 PX al nivel 1) y el entrenamiento con armaduras que concede tu clase. Los detalles de la clase se consultan en sus rasgos.</div>';
+}
+function guideOriginContent(){
+ const backgrounds=(catalogs.general||[]).filter(x=>x.category==='Trasfondos');
+ const backgroundCards=backgrounds.length?backgrounds.map(x=>'<article class="guide-option"><h4>'+esc(x.name)+'</h4><p>'+esc(String(x.description||'').replace(/\s+/g,' ').slice(0,210))+(String(x.description||'').length>210?'…':'')+'</p>'+guideLink('Ver trasfondo','all',x.name)+'</article>').join(''):'<p>Los trasfondos todavía no están disponibles en el catálogo.</p>';
+ const species=['Aasimar','Dracónido','Elfo','Enano','Gnomo','Goliat','Humano','Mediano','Orco','Tiefling'];
+ return '<h3>Trasfondo</h3><p>Elige uno de los trasfondos disponibles. El trasfondo determina tres características entre las que distribuir aumentos (+2 a una y +1 a otra, o +1 a tres distintas), una dote de origen, competencias en dos habilidades y una herramienta, y parte del equipo inicial.</p><div class="guide-options">'+backgroundCards+'</div><h3>Especie</h3><p>Elige una especie y anótala. Su tamaño, velocidad y atributos se registran en los apartados correspondientes de la ficha.</p><div class="guide-pills">'+species.map(x=>'<span>'+x+'</span>').join('')+'</div><p class="guide-muted">El catálogo actual no contiene fichas individuales de especie; aquí se muestran las opciones del Manual del Jugador 2024.</p><h3>Idiomas</h3><p>Tu personaje conoce al menos tres idiomas: Común y otros dos idiomas estándar que puedes elegir o determinar con la tabla del manual. Algunos rasgos pueden conceder idiomas adicionales.</p><div class="guide-pills">'+['Común','Dracónico','Élfico','Enano','Gigante','Gnomo','Goblin','Lenguaje de signos común','Mediano','Orco'].map(x=>'<span>'+x+'</span>').join('')+'</div><h3>Equipo inicial</h3><p>Elige el equipo que proporcionan tu clase y tu trasfondo. Anota las armas, armadura, herramientas, objetos y monedas que recibas.</p>'+guideLink('Consultar equipo y armas','items','arma armadura equipo herramienta');
+}
+function guideStatsContent(){
+ return '<p>El manual presenta tres métodos para generar las seis puntuaciones. El conjunto estándar utiliza <b>15, 14, 13, 12, 10 y 8</b>. Esta tabla muestra cómo asignarlas según la clase.</p><div class="guide-table-wrap"><table class="guide-table guide-stats"><thead><tr><th>Clase</th><th>Fue</th><th>Des</th><th>Con</th><th>Int</th><th>Sab</th><th>Car</th></tr></thead><tbody>'+standardByClass.map(r=>'<tr><td>'+esc(r[0])+'</td>'+r.slice(1).map(n=>'<td>'+n+' <small>('+abilityMods[n]+')</small></td>').join('')+'</tr>').join('')+'</tbody></table></div><div class="guide-note"><b>Después de asignarlas:</b> aplica los aumentos de característica del trasfondo. Puedes aumentar una característica en 2 y otra distinta en 1, o aumentar tres características distintas en 1. Ningún aumento puede elevar una puntuación por encima de 20.</div><h3>Modificadores por característica</h3><div class="guide-table-wrap"><table class="guide-table"><thead><tr><th>Puntuación</th><th>Modificador</th></tr></thead><tbody>'+[['8–9','−1'],['10–11','+0'],['12–13','+1'],['14–15','+2'],['16–17','+3'],['18–19','+4'],['20','+5']].map(r=>'<tr><td>'+r[0]+'</td><td><b>'+r[1]+'</b></td></tr>').join('')+'</tbody></table></div><p class="guide-muted">Los otros métodos del manual son la generación aleatoria (4d6, sumando los tres resultados más altos, seis veces) y el coste en puntos (27 puntos).</p>';
+}
+function guideAlignmentContent(){
+ const alignments=[['Legal bueno','LB'],['Neutral bueno','NB'],['Caótico bueno','CB'],['Legal neutral','LN'],['Neutral','N'],['Caótico neutral','CN'],['Legal malvado','LM'],['Neutral malvado','NM'],['Caótico malvado','CM']];
+ return '<p>Elige un alineamiento y anótalo en la ficha. Combina la moralidad (bueno, malvado o neutral) con la actitud hacia el orden (legal, caótico o neutral).</p><div class="guide-options">'+alignments.map(a=>'<article class="guide-option"><h4>'+a[0]+' ('+a[1]+')</h4></article>').join('')+'</div><p class="guide-muted">El manual indica que se da por hecho que los personajes jugadores no tienen un alineamiento malvado; habla con el DM antes de crear uno.</p>';
+}
+function guideDetailsContent(){
+ return '<h3>Datos personales y progresión</h3><ul><li>Escribe el nombre del personaje.</li><li>Anota el nivel (normalmente 1) y los PX (0 al nivel 1).</li><li>Registra la especie, el trasfondo, los idiomas y el alineamiento elegidos.</li></ul><h3>Rasgos y competencias</h3><ul><li>Anota los rasgos de clase de nivel 1 y las opciones que exijan.</li><li>Registra las competencias en tiradas de salvación, habilidades, herramientas, armas y armaduras.</li><li>Anota el bonificador por competencia: +2 en nivel 1.</li></ul>'+guideLink('Consultar rasgos de clase','traits','')+'<h3>Números de la ficha</h3><ul><li><b>Tiradas de salvación y habilidades:</b> modificador de característica + bonificador por competencia cuando seas competente.</li><li><b>Percepción pasiva:</b> 10 + modificador de Sabiduría (Percepción), incluidos los demás modificadores aplicables.</li><li><b>Puntos de golpe máximos en nivel 1:</b> Bárbaro 12 + modificador de Constitución; Explorador, Guerrero o Paladín 10 + modificador; Bardo, Brujo, Clérigo, Druida, Monje o Pícaro 8 + modificador; Hechicero o Mago 6 + modificador.</li><li><b>Dado de golpe:</b> anota el tipo que indica tu clase; tienes 1 dado de golpe en nivel 1.</li><li><b>Iniciativa:</b> modificador de Destreza.</li><li><b>Clase de armadura:</b> sin armadura ni escudo, 10 + modificador de Destreza. Si tienes equipo defensivo, aplica las reglas de armadura y escudos.</li><li><b>Ataques:</b> anota las armas iniciales y sus bonificadores. Cuerpo a cuerpo: Fuerza + competencia. A distancia: Destreza + competencia, salvo que una propiedad indique otra cosa.</li><li><b>Conjuros:</b> si tu clase lanza conjuros, anota CD, bonificador de ataque, espacios, trucos y conjuros preparados según sus rasgos.</li></ul>'+guideLink('Consultar armas y equipo','items','arma armadura escudo')+guideLink('Consultar conjuros','spells','')+'<div class="guide-note"><b>Revisión final:</b> comprueba que todos los datos estén anotados en la hoja de personaje. La guía no guarda tus elecciones ni crea una ficha.</div>';
+}
+function renderCreationGuide(){
+ const step=creationSteps[creationStep];
+ const content=[guideClassContent,guideOriginContent,guideStatsContent,guideAlignmentContent,guideDetailsContent][creationStep]();
+ document.querySelector('#resultsView > .search').style.display='none';$('filters').style.display='none';$('count').style.display='none';$('empty').style.display='none';$('catalogError').hidden=true;$('resultTitle').textContent='Creación de personaje';$('entries').style.display='block';
+ $('entries').innerHTML='<section class="creation-guide"><div class="creation-progress"><span>PASO '+(creationStep+1)+' DE '+creationSteps.length+'</span><span>'+esc(step.page)+'</span></div><div class="creation-progress-track"><i style="width:'+((creationStep+1)/creationSteps.length*100)+'%"></i></div><h2>'+esc(step.title)+'</h2><p class="creation-intro">'+esc(step.intro)+'</p><div class="creation-content">'+content+'</div><div class="creation-navigation">'+(creationStep>0?'<button type="button" class="guide-prev">← Anterior</button>':'<span></span>')+(creationStep<creationSteps.length-1?'<button type="button" class="guide-next">Siguiente →</button>':'<button type="button" class="guide-finish">Volver al compendio</button>')+'</div></section>';
+ $('entries').scrollTop=0;
+}
+
 function render(){
+ if(category==='creation'){renderCreationGuide();return;}
+ document.querySelector('#resultsView > .search').style.display='';$('filters').style.display='';$('count').style.display='';$('entries').style.display='';
  let list=categoryRecords(category);buildFilters(list);
  const hasFilter=Object.keys(filtersState).length>0;
  if(!hasFilter&&!searchTerm){$('entries').innerHTML='';$('entries').style.display='none';$('empty').textContent='Busca un rasgo o selecciona un filtro para comenzar.';$('empty').className='empty initial-prompt';$('empty').style.display='block';$('count').textContent='';$('resultTitle').textContent=names[category];return;}
@@ -888,7 +975,7 @@ $('reportForm').addEventListener('submit',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('reportModal').hidden)closeReportModal();});
 
-function openCategory(id,fromReference=false){if(!Object.prototype.hasOwnProperty.call(names,id))return;if(!fromReference)referenceHistory=[];category=id;filtersState={};searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';$('resultTitle').textContent=names[id];$('monsterLanguageControl').style.display=id==='monsters'?'inline-flex':'none';$('count').style.marginLeft=id==='monsters'?'0':'auto';render();}
+function openCategory(id,fromReference=false){if(!Object.prototype.hasOwnProperty.call(names,id))return;if(!fromReference){referenceHistory=[];if(id==='creation')creationStep=0;}category=id;filtersState={};searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';$('resultTitle').textContent=names[id];$('monsterLanguageControl').style.display=id==='monsters'?'inline-flex':'none';$('count').style.marginLeft=id==='monsters'?'0':'auto';render();}
 
 let referenceHistory=[];
 function focusReferenceTarget(id){
@@ -904,6 +991,7 @@ function focusReferenceTarget(id){
 function goBack(){
  if(!referenceHistory.length){goHome();return;}
  const previous=referenceHistory.pop();
+ if(previous.category==='creation')creationStep=previous.creationStep??0;
  openCategory(previous.category,true);
  filtersState=previous.filters;
  searchTerm=previous.search;
@@ -912,6 +1000,17 @@ function goBack(){
  if(previous.recordId)focusReferenceTarget(previous.recordId);
 }
 document.addEventListener('click',event=>{
+ const guideLinkButton=event.target.closest('.guide-entry-link');
+ if(guideLinkButton){
+  referenceHistory.push({category,search:searchTerm,searchText:$('sectionSearch').value,filters:{...filtersState},recordId:null,creationStep});
+  const targetSection=guideLinkButton.dataset.guideSection||'all';
+  openCategory(targetSection,true);
+  searchTerm=normalizeText(guideLinkButton.dataset.guideQuery||'');$('sectionSearch').value=guideLinkButton.dataset.guideQuery||'';
+  render();return;
+ }
+ if(event.target.closest('.guide-next')){creationStep=Math.min(creationSteps.length-1,creationStep+1);renderCreationGuide();return;}
+ if(event.target.closest('.guide-prev')){creationStep=Math.max(0,creationStep-1);renderCreationGuide();return;}
+ if(event.target.closest('.guide-finish')){goHome();return;}
  const link=event.target.closest('.rule-reference-link');
  if(!link)return;
  event.preventDefault();
@@ -934,7 +1033,8 @@ const coverPaths={
  traits:'plantillas/rasgos.webp',
  spells:'plantillas/magia.webp',
  items:'plantillas/objetos.webp',
- monsters:'plantillas/monstruos.webp'
+ monsters:'plantillas/monstruos.webp',
+ creation:'plantillas/reglas-combate.webp'
 };
 function loadCardCovers(){
  Object.entries(coverPaths).forEach(([id,path])=>{
