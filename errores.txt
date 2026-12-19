@@ -14,7 +14,7 @@ Nota: hasta este avance no se ha confirmado ningún dado, valor ni tipo de daño
 1. Inconsistencia de velocidad en dos fichas de vehículos
 - Bote de remos: la ficha individual indica 2,4 km/h; la tabla del manual y la tabla general indican 2,25 km/h.
 - Navío de guerra: la ficha individual indica 4 km/h; la tabla del manual y la tabla general indican 3,75 km/h.
-- La tabla «Vehículos acuáticos y aéreos» de rules.json ya contiene los valores correctos, pero las fichas individuales de rules.json repiten los valores discrepantes. items.json no incluye la velocidad de esos vehículos.
+- La tabla «Vehículos acuáticos y aéreos» de rules.json ya contiene los valores correctos, pero las fichas individuales de rules.json y items.json repiten los valores discrepantes.
 - Fuente: Manual del Jugador 2024, tabla «Vehículos acuáticos y aéreos», PDF p. 232 (página impresa 230).
 
 2. Tabla de palancas del aparato de Kwalish asignada al objeto equivocado
