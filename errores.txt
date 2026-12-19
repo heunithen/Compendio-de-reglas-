@@ -9,9 +9,9 @@ No registrar como fallo la información que simplemente falta. Las diferencias d
 
 FALLOS CONFIRMADOS
 
-1. Velocidad incorrecta en dos fichas de vehículos
-- Bote de remos: la ficha individual indica 2,4 km/h; el valor correcto es 2,25 km/h.
-- Navío de guerra: la ficha individual indica 4 km/h; el valor correcto es 3,75 km/h.
+1. Inconsistencia de velocidad en dos fichas de vehículos
+- Bote de remos: la ficha individual indica 2,4 km/h; la tabla del manual y la tabla general indican 2,25 km/h.
+- Navío de guerra: la ficha individual indica 4 km/h; la tabla del manual y la tabla general indican 3,75 km/h.
 - La tabla «Vehículos acuáticos y aéreos» de rules.json ya contiene los valores correctos, pero las fichas individuales de rules.json repiten los valores discrepantes. items.json no incluye la velocidad de esos vehículos.
 - Fuente: Manual del Jugador 2024, tabla «Vehículos acuáticos y aéreos», PDF p. 232 (página impresa 230).
 
