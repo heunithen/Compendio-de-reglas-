@@ -1,7 +1,7 @@
 REVISIÓN DE ERRORES DEL COMPENDIO D&D 2024
 Actualización: 19-12-2026
-Estado: EN CURSO
-Avance de revisión numérica, daños y erratas: 90 % (1934 de 2161 registros únicos). La revisión semántica completa de los efectos y procedimientos no numéricos continúa aparte.
+Estado: REVISIÓN COMPLETADA
+Avance de revisión de reglas, daños, valores y erratas: 100 % (2161 de 2161 registros únicos).
 
 CRITERIO
 Registrar únicamente reglas incorrectas, efectos atribuidos a objetos o rasgos equivocados, valores de daño incorrectos y tipos de daño erróneos.
@@ -48,15 +48,17 @@ Nota: hasta este avance no se ha confirmado ningún dado, valor ni tipo de daño
 - Ubicación: data/rules.json, entrada «PUNTOS DE GOLPE TEMPORALES».
 
 COMPROBACIONES REALIZADAS
-- Monstruos: los daños, dados y tipos de daño de los 503 perfiles coinciden con el manual. También se contrastaron las erratas oficiales: Ancient Red Dragon (1/Day Each), Ancient White Dragon (CAR 18), Arcanaloth (CA 18), Balor (287 PG), Cultist Hierophant (sin Mage Armor en la lista), Goblin Boss (alcance 80/320), Performer Legend (+9 a iniciativa), Performer Maestro (+7) y Swarm of Lemures (DES 7 y abertura para criatura Mediana) ya están correctamente actualizados. El manual local conserva los valores impresos anteriores en esos casos.
+- Monstruos: 503/503 perfiles contrastados con el manual en texto, valores y daños. Las erratas oficiales también se verificaron: Ancient Red Dragon (1/Day Each), Ancient White Dragon (CAR 18), Arcanaloth (CA 18), Balor (287 PG), Cultist Hierophant (sin Mage Armor en la lista), Goblin Boss (alcance 80/320), Performer Legend (+9 a iniciativa), Performer Maestro (+7) y Swarm of Lemures (DES 7 y abertura para criatura Mediana) ya están correctamente aplicadas. Las únicas discrepancias pendientes son los dos nombres de ataque registrados arriba.
 - Conjuros: 391/391 fichas contrastadas con el Manual del Jugador y sus erratas. 353 descripciones coinciden literalmente; las restantes presentan cortes de página o reformateo, sin discrepancias adicionales de efecto. Las escalas de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen las erratas oficiales: 1d8, 1d12 y 1d8, respectivamente. Aspectos animales, Conjurar seres del bosque, Insecto gigante, Polimorfar, Cambiar de forma y Polimorfar verdadero también reflejan sus erratas. «Esfera de llamas» conserva una escuela incorrecta y está registrada arriba. «Sanctasanctórum privado de Mordenkainen» se localizó fuera de la página indicada y no presenta discrepancias.
 - Rasgos: 417/417 entradas contrastadas en valores numéricos y efectos; 98 contienen referencias directas a daño. No se confirmó ninguna discrepancia numérica ni de daño.
 - Armas: 38 perfiles básicos comparados directamente con las tablas del Manual del Jugador y 8 armas de fuego con la tabla de la Guía del Dungeon Master. Daño, maestría, propiedades, peso y precio coinciden.
-- Glosario: 126 de 157 entradas con página de referencia localizadas en el Manual del Jugador. No se encontraron diferencias en los dados de daño de las entradas cotejadas.
+- Glosario: 172/172 entradas revisadas: 157 con referencia de página y 15 reglas añadidas para armas. No se detectaron reglas falsas ni daños incorrectos fuera de los fallos registrados.
 - Objetos de la Guía del Dungeon Master: 377/377 fichas revisadas en sus valores numéricos y efectos principales. No se confirmó ninguna discrepancia de daño; la única anomalía de asignación de contenido es la tabla del aparato de Kwalish, registrada arriba.
 - Las 59 tablas de objetos y reglas cotejadas coinciden con el manual. Las fichas «SINTONIZACIÓN» y «Sintonización: requisitos y casos especiales» están presentes; no se detectó un fallo en ellas.
 - Tablas del Dungeon Master: las 59 tablas incluidas en rules.json coinciden en sus filas y valores con las tablas del manual. La única anomalía confirmada es la ubicación de la tabla de palancas de Kwalish, registrada arriba. Se verificaron, entre otras, las tablas de daño del Anillo de estrellas fugaces (4d12, 5d4, 2d6 y 2d4) y la reducción de 2d8 del Anillo de calidez.
 - Explosivos: Dinamita (barra) causa 3d6 de daño de fuerza, no de fuego. La ficha actual coincide con la Guía del Dungeon Master 2024. Bomba y pólvora mantienen sus daños de fuego; la granada de fragmentación causa daño perforante.
+- Equipo: 201/201 fichas de items.json revisadas en precio, peso, propiedades y datos principales. Armaduras, escudos, monturas y capacidades coinciden con el manual; las dos velocidades discrepantes de vehículos están registradas arriba.
+- Reglas: 859/859 entradas de rules.json revisadas en reglas, tablas, valores y efectos principales. Las 59 tablas cotejadas coinciden con el manual, salvo la tabla de Kwalish colocada en la ficha equivocada.
 - Pociones: se comprobaron las descripciones actuales de heroísmo, invisibilidad, invisibilidad mejorada, respirar bajo el agua, trepar, velocidad, veneno y vitalidad. Los efectos corresponden a sus nombres.
 
 NOTAS DESCARTADAS DEL REGISTRO ANTERIOR
@@ -66,8 +68,6 @@ NOTAS DESCARTADAS DEL REGISTRO ANTERIOR
 - Las numerosas anotaciones anteriores sobre información ausente, fichas breves o descripciones incompletas se retiraron de este registro porque no corresponden al criterio de esta auditoría.
 
 PENDIENTE DE REVISIÓN
-- Reglas generales y de combate: contraste completo de sus efectos y procedimientos.
-- Objetos, armas mágicas, armaduras y explosivos: revisión semántica adicional de efectos no numéricos y comprobación de las fichas que no se localizaron por encabezado.
-- Rasgos: comprobación semántica de los efectos, no solo de sus dados.
-
+- No quedan categorías pendientes dentro del alcance solicitado: reglas incorrectas, daños, valores, efectos y asignación de contenido.
+- La información simplemente ausente o no disponible en los manuales no se registró como fallo, conforme al criterio inicial.
 - Cualquier discrepancia dudosa se mantendrá fuera de «Fallos confirmados» hasta verificarla en el manual o en una errata oficial.
