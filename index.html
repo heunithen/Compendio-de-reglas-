@@ -383,6 +383,10 @@ footer{border-color:var(--line);color:#877761}
 }
 .categories{flex:1 1 0;min-height:0;align-items:stretch}
 .category{height:auto;align-self:stretch;min-height:0;max-height:none}
+
+/* Navegación fija: únicamente la lista de resultados debe desplazarse. */
+.results-toolbar,.results-view>.search,.results-view>.filters{flex:0 0 auto}
+.results-view .entries{flex:1 1 0;min-height:0;overflow-y:auto;overscroll-behavior:contain;scroll-behavior:smooth;-webkit-overflow-scrolling:touch}
 </style>
 </head>
 <body>
@@ -873,8 +877,12 @@ function openCategory(id,fromReference=false){if(!Object.prototype.hasOwnPropert
 let referenceHistory=[];
 function focusReferenceTarget(id){
  requestAnimationFrame(()=>{
-  const card=document.getElementById(id);
-  if(card){card.scrollIntoView({behavior:'smooth',block:'start'});card.classList.add('reference-target');}
+  const card=document.getElementById(id),entries=$('entries');
+  if(card&&entries){
+   const top=entries.scrollTop+card.getBoundingClientRect().top-entries.getBoundingClientRect().top-8;
+   entries.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+   card.classList.add('reference-target');
+  }
  });
 }
 function goBack(){
