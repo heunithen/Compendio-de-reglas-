@@ -64,6 +64,7 @@ ESTADO GENERAL
 - [ ] Anotar aquí cualquier tarea pendiente o limitación encontrada.
 
 VALIDACIÓN AUTOMÁTICA
+- [x] GitHub Actions: Validar compendio terminó correctamente para c58c89387268e245ecd32ec1661fcd9a160d062e (caché v15). Esto no sustituye pruebas interactivas ni confirma publicación.
 - [x] GitHub Actions ejecutó correctamente la validación de catálogos JSON, sintaxis JavaScript, referencias explícitas y marcadores de tablas en el commit c59554424168fdb47db1f9d786f1d95c6301150c.
 - [x] GitHub Pages publicó correctamente el código de la aplicación del commit 9692744490a787d08530cd6d60ba3c404a864957.
 
