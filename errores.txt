@@ -1,7 +1,7 @@
 REVISIÓN DE ERRORES DEL COMPENDIO D&D 2024
 Actualización: 19-12-2026
 Estado: EN CURSO
-Avance de revisión de daños y cifras: 62 % (1330 de 2161 registros únicos). Este porcentaje mide la pasada de daño; la revisión semántica completa de reglas continúa aparte.
+Avance de revisión numérica, daños y erratas: 79 % (1715 de 2161 registros únicos). La revisión semántica completa de los efectos y procedimientos no numéricos continúa aparte.
 
 CRITERIO
 Registrar únicamente reglas incorrectas, efectos atribuidos a objetos o rasgos equivocados, valores de daño incorrectos y tipos de daño erróneos.
@@ -43,7 +43,7 @@ FALLOS CONFIRMADOS
 COMPROBACIONES REALIZADAS
 - Monstruos: los daños, dados y tipos de daño de los 503 perfiles coinciden con el manual. También se contrastaron las erratas oficiales: Ancient Red Dragon (1/Day Each), Ancient White Dragon (CAR 18), Arcanaloth (CA 18), Balor (287 PG), Cultist Hierophant (sin Mage Armor en la lista), Goblin Boss (alcance 80/320), Performer Legend (+9 a iniciativa), Performer Maestro (+7) y Swarm of Lemures (DES 7 y abertura para criatura Mediana) ya están correctamente actualizados. El manual local conserva los valores impresos anteriores en esos casos.
 - Conjuros: 390 de 391 entradas cotejadas con su sección del Manual del Jugador. Las diferencias de escalado de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen la errata oficial: 1d8, 1d12 y 1d8, respectivamente. Aspectos animales, Conjurar seres del bosque, Insecto gigante, Polimorfar, Cambiar de forma y Polimorfar verdadero también reflejan sus erratas. «Esfera de llamas» conserva una escuela incorrecta y está registrada arriba. Una entrada no pudo localizarse mediante el título exacto y queda pendiente de comprobación manual.
-- Rasgos: 98 entradas con referencias a daño cotejadas con el Manual del Jugador. No se confirmó ninguna discrepancia.
+- Rasgos: 417/417 entradas contrastadas en sus valores numéricos; 98 contienen referencias directas a daño. No se confirmó ninguna discrepancia numérica ni de daño.
 - Armas: 38 perfiles básicos comparados directamente con las tablas del Manual del Jugador y 8 armas de fuego con la tabla de la Guía del Dungeon Master. Daño, maestría, propiedades, peso y precio coinciden.
 - Glosario: 126 de 157 entradas con página de referencia localizadas en el Manual del Jugador. No se encontraron diferencias en los dados de daño de las entradas cotejadas.
 - Objetos mágicos: 167 fichas de la Guía del Dungeon Master con expresiones de daño o dados cotejadas; no se confirmó ninguna discrepancia. Se verificaron, entre otras, las tablas de daño del Anillo de estrellas fugaces (4d12, 5d4, 2d6 y 2d4) y la reducción de 2d8 del Anillo de calidez.
