@@ -8,6 +8,8 @@ Registrar únicamente reglas incorrectas, efectos atribuidos a objetos o rasgos 
 No registrar como fallo la información que simplemente falta. Las diferencias de redacción o formato tampoco cuentan si la regla se aplica correctamente.
 
 FALLOS CONFIRMADOS
+Nota: hasta este avance no se ha confirmado ningún dado, valor ni tipo de daño incorrecto en los bloques cotejados. Los fallos listados son discrepancias de regla, dato o asignación de contenido.
+
 
 1. Inconsistencia de velocidad en dos fichas de vehículos
 - Bote de remos: la ficha individual indica 2,4 km/h; la tabla del manual y la tabla general indican 2,25 km/h.
