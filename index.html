@@ -559,8 +559,8 @@ function buildFilters(list){
  const box=$('filters');box.innerHTML='';
  const groups=[];
  const addGroup=(key,label,options)=>groups.push({key,label,options});
+ addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
  if(category==='general'){
-  addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
   addGroup('ruleType','Tema',uniqueSorted(list.map(x=>x.category)));
  }else if(category==='traits'){
   addGroup('class','Clase',uniqueSorted(list.map(traitClass)));
@@ -583,7 +583,6 @@ function buildFilters(list){
   if(list.some(x=>x._section==='general'))addGroup('itemRules','Contenido',['Reglas de objetos']);
  }else if(category==='monsters'){
   addGroup('cr','CD',uniqueSorted(list.map(monsterCR),true));
-  addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
  }
  groups.forEach(({key,label,options})=>{
   const selected=filtersState[key];
