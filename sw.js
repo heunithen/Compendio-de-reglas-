@@ -1,4 +1,4 @@
-const CACHE_NAME = 'compendio-dnd-2024-v2';
+const CACHE_NAME = 'compendio-dnd-2024-v3';
 const CORE_FILES = [
   './',
   './index.html',
@@ -11,7 +11,6 @@ const CORE_FILES = [
   './data/monsters-es.json',
   './data/monsters.json',
   './plantillas/reglas-generales.webp',
-  './plantillas/reglas-combate.webp',
   './plantillas/rasgos.webp',
   './plantillas/magia.webp',
   './plantillas/objetos.webp',
