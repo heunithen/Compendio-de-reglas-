@@ -19,11 +19,11 @@ const normalize = value => String(value ?? '')
 const catalogs = {};
 for (const [key, path] of Object.entries(files)) {
   const data = JSON.parse(fs.readFileSync(path, 'utf8'));
-  if (!Array.isArray(data)) throw new Error(\`\${path}: el catálogo no es un array\`);
+  if (!Array.isArray(data)) throw new Error(path + ': el catálogo no es un array');
   const missingNames = data.filter(item => !String(item.name ?? item.title ?? '').trim()).length;
-  if (missingNames) throw new Error(\`\${path}: \${missingNames} registros sin nombre\`);
+  if (missingNames) throw new Error(path + ': ' + missingNames + ' registros sin nombre');
   catalogs[key] = data;
-  console.log(\`OK \${path}: \${data.length} registros\`);
+  console.log('OK ' + path + ': ' + data.length + ' registros');
 }
 
 const html = fs.readFileSync('index.html', 'utf8');
@@ -32,9 +32,9 @@ const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)]
   .filter(code => code.trim());
 if (!scripts.length) throw new Error('No se encontró JavaScript inline en index.html');
 for (let i = 0; i < scripts.length; i++) {
-  new vm.Script(scripts[i], { filename: \`index.html:inline-script-\${i + 1}\` });
+  new vm.Script(scripts[i], { filename: 'index.html:inline-script-' + (i + 1) });
 }
-console.log(\`OK sintaxis JavaScript: \${scripts.length} bloque(s)\`);
+console.log('OK sintaxis JavaScript: ' + scripts.length + ' bloque(s)');
 
 const grouped = new Map();
 const addTargets = (key, records) => {
@@ -61,5 +61,5 @@ if (!html.includes('function buildReferenceIndex') ||
 if (!html.includes('Promise.allSettled') || !html.includes('Reintentar carga')) {
   throw new Error('Falta la carga tolerante a fallos parciales o el botón de reintento');
 }
-console.log(\`OK referencias: \${uniqueTargets} destinos únicos; \${ambiguousTargets} nombres ambiguos excluidos para evitar enlaces incorrectos\`);
+console.log('OK referencias: ' + uniqueTargets + ' destinos únicos; ' + ambiguousTargets + ' nombres ambiguos excluidos para evitar enlaces incorrectos');
 console.log('Validación terminada.');
