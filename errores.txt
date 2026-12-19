@@ -1,7 +1,7 @@
 REVISIÓN DE ERRORES DEL COMPENDIO D&D 2024
 Actualización: 19-12-2026
 Estado: EN CURSO
-Avance de revisión por registros únicos: 45 % (973 de 2169). La comprobación actual se centra en valores y tipos de daño; no significa que todas las reglas de cada registro estén ya auditadas.
+Avance de revisión por registros únicos: 52 % (1118 de 2161). La comprobación actual se centra en valores y tipos de daño; no significa que todas las reglas de cada registro estén ya auditadas.
 
 CRITERIO
 Registrar únicamente reglas incorrectas, efectos atribuidos a objetos o rasgos equivocados, valores de daño incorrectos y tipos de daño erróneos.
@@ -14,7 +14,9 @@ COMPROBACIONES REALIZADAS
 - Monstruos: 503/503 perfiles. Los dados, valores medios y tipos de daño de sus ataques y efectos coinciden con el Manual de Monstruos.
 - Conjuros: 390 de 391 entradas cotejadas con su sección del Manual del Jugador. Las diferencias de escalado de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen la errata oficial: 1d8, 1d12 y 1d8, respectivamente. Una entrada no pudo localizarse mediante el título exacto y queda pendiente de comprobación manual.
 - Rasgos: 53 entradas que contienen expresiones de dados revisadas frente al Manual del Jugador. No se confirmó ninguna discrepancia.
-- Armas: 27 perfiles comparados entre rules.json e items.json. Los dados de daño y las maestrías coinciden; las diferencias encontradas son solo de formato.
+- Armas: 38 perfiles básicos comparados directamente con las tablas del Manual del Jugador y 8 armas de fuego con la tabla de la Guía del Dungeon Master. Daño, maestría, propiedades, peso y precio coinciden.
+- Glosario: 126 de 157 entradas con página de referencia localizadas en el Manual del Jugador. No se encontraron diferencias en los dados de daño de las entradas cotejadas.
+- Objetos mágicos: se verificaron las tablas de daño del Anillo de estrellas fugaces (4d12, 5d4, 2d6 y 2d4) y la reducción de 2d8 del Anillo de calidez.
 - Explosivos: Dinamita (barra) causa 3d6 de daño de fuerza, no de fuego. La ficha actual coincide con la Guía del Dungeon Master 2024. Bomba y pólvora mantienen sus daños de fuego; la granada de fragmentación causa daño perforante.
 - Pociones: se comprobaron las descripciones actuales de heroísmo, invisibilidad, invisibilidad mejorada, respirar bajo el agua, trepar, velocidad, veneno y vitalidad. Los efectos corresponden a sus nombres.
 
