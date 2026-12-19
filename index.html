@@ -390,13 +390,15 @@ footer{border-color:var(--line);color:#877761}
 @media(max-width:600px){.report-modal{padding:10px}.report-panel{max-height:calc(100dvh - 20px);padding:16px}}
 
 \n/* Ajustes de búsqueda y filtros */\n.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}\n.filters{align-items:center;flex-wrap:nowrap}\n.chip{font-size:12px;padding:8px 13px;border-color:#c2b294;background:#f4ecd9;color:#514536}\n.chip.active{border-color:#96352d;background:#ead8bd;color:#842d26;box-shadow:inset 0 0 0 1px #96352d22}\n.chip.clear-filters{border-color:#96352d;background:#96352d;color:#fff8e9;font-weight:700}\n.empty.initial-prompt{display:block;margin:auto 0;padding:22px 18px;border:1px dashed #c2b294;border-radius:12px;color:#796b56;background:#f0e6d2;font-size:13px;line-height:1.55;text-align:center}\n.empty.no-results{display:block;margin:auto 0}\n
-/* Altura estable del carrusel: evita que las tarjetas dependan de un 100% porcentual
-   durante los cambios de las barras del navegador móvil. */
+/* Carrusel con altura estable en móviles: las tarjetas ocupan el espacio
+   disponible sin recalcularse cuando aparecen o desaparecen las barras del navegador. */
+.app-shell{height:calc(100vh - 42px);min-height:0;max-height:calc(100vh - 42px)}
 @supports (height: 100svh) {
- .app-shell{height:calc(100svh - 42px)}
+ .app-shell{height:calc(100svh - 42px);max-height:calc(100svh - 42px)}
 }
-.categories{flex:1 1 0;min-height:0;align-items:stretch}
-.category{height:auto;align-self:stretch;min-height:0;max-height:none}
+.home-view{height:100%;min-height:0;flex:1 1 0}
+.categories{height:0;flex:1 1 0;min-height:0;align-items:stretch}
+.category{height:100%;align-self:stretch;flex-shrink:0;min-height:0;max-height:100%}
 
 /* Navegación fija: únicamente la lista de resultados debe desplazarse. */
 .results-toolbar,.results-view>.search,.results-view>.filters{flex:0 0 auto}
