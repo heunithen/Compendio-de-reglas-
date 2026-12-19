@@ -23,7 +23,8 @@ ESTADO GENERAL
 - [ ] Mejorar presentación de encabezados, subtítulos, párrafos, listas y tablas.
   - [x] Corregir reconocimiento del título y cierre de tablas marcadas como INICIO TABLA / FIN TABLA.
 - [ ] Diferenciar definiciones, procedimientos, excepciones y ejemplos cuando el contenido lo permita.
-- [ ] Revisar reglas con tablas y estructuras complejas.
+- [x] Corregir interpretación de tablas que usan INICIO TABLA / COLUMNAS / FILA / FIN TABLA.
+- [ ] Revisar visualmente tablas complejas en móvil y escritorio.
 - [ ] Mantener formatos específicos de monstruos, conjuros, objetos y rasgos.
 - [ ] Verificar que la presentación no oculte ni descarte información.
 
@@ -33,7 +34,8 @@ ESTADO GENERAL
 - [ ] Mejorar mensajes de carga/error y posibilidad de reintento.
 - [ ] Revisar búsqueda global/local, tildes, filtros combinados y navegación.
 - [ ] Revisar consistencia y duplicados de datos antes de corregirlos.
-- [ ] Organizar el código por responsabilidades sin alterar la interfaz.
+  - Hallazgo: 634 registros de equipo/armas/armaduras/objetos en rules.json; 201 coinciden con items.json y 433 no están en ese catálogo. No fusionar sin confirmar alcance y formato.
+- [ ] Organizar el código por responsabilidades sin alterar la interfaz (pendiente; requiere una separación gradual para no romper la aplicación).
 - [x] Añadir comprobación automatizada inicial de integridad JSON, sintaxis JS y presencia del sistema de enlaces.
 - [ ] Ampliar pruebas automatizadas de búsqueda, filtros y navegación.
 - [x] Actualizar versión de caché para forzar renovación de la interfaz.
@@ -42,20 +44,24 @@ ESTADO GENERAL
 3. ENLACES ENTRE CONTENIDOS
 - [ ] Definir identificadores estables para los registros.
 - [x] Construir índice de reglas y contenidos por nombre normalizado (solo destinos únicos).
-- [ ] Detectar referencias explícitas y resolver destinos existentes.
+- [x] Detectar referencias explícitas y resolver destinos existentes.
+  - Inventario inicial: 89 apariciones explícitas con destino único; 21 nombres ambiguos quedan excluidos.
 - [x] Convertir nombres de fichas reconocidos en enlaces pulsables.
 - [x] Permitir navegación entre categorías y acceso directo a la ficha.
 - [x] Añadir forma de volver al contenido de origen.
-- [ ] Registrar referencias ambiguas o sin destino; no crear enlaces falsos.
+- [x] Evitar enlaces automáticos para nombres ambiguos; no se crean enlaces falsos.
 - [ ] Comprobar enlaces rotos y coincidencias erróneas.
 
 4. VALIDACIÓN FINAL Y PUBLICACIÓN
 - [ ] Validar JSON y todos los catálogos.
 - [ ] Probar las cinco categorías en móvil y escritorio.
-- [ ] Probar filtros, búsquedas, enlaces y botón volver.
+- [ ] Probar filtros, búsquedas, enlaces y botón volver en navegador real (la validación CI actual comprueba sintaxis e integridad, no interacción visual).
 - [ ] Probar aplicación instalada/offline y actualización de caché.
-- [ ] Verificar GitHub Pages publicado.
+- [ ] Verificar GitHub Pages publicado para el último commit.
 - [ ] Anotar aquí cualquier tarea pendiente o limitación encontrada.
+
+VALIDACIÓN AUTOMÁTICA
+- [x] GitHub Actions ejecutó correctamente la validación JSON y la sintaxis JavaScript en el commit 9692744490a787d08530cd6d60ba3c404a864957.
 
 REGISTRO DE HALLAZGOS INICIALES
 - index.html concentra interfaz, estilos y buena parte de la lógica.
