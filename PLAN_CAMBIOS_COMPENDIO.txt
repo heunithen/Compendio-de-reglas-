@@ -24,7 +24,8 @@ ESTADO GENERAL
   - [x] Corregir reconocimiento del título y cierre de tablas marcadas como INICIO TABLA / FIN TABLA.
 - [ ] Diferenciar definiciones, procedimientos, excepciones y ejemplos cuando el contenido lo permita.
 - [x] Corregir interpretación de tablas que usan INICIO TABLA / COLUMNAS / FILA / FIN TABLA.
-- [ ] Revisar visualmente tablas complejas en móvil y escritorio.
+- [x] Ajustar lectura de tablas para conservar celdas vacías interiores y numeración inicial de listas ordenadas (pendiente prueba visual).
+  - [ ] Revisar visualmente tablas complejas en móvil y escritorio.
 - [ ] Mantener formatos específicos de monstruos, conjuros, objetos y rasgos.
 - [ ] Verificar que la presentación no oculte ni descarte información.
 
