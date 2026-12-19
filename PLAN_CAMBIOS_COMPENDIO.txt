@@ -16,7 +16,7 @@ ESTADO GENERAL
 - [x] Añadir navegación de retorno a la ficha de origen.
 - [x] Hacer tolerante la carga a fallos parciales y añadir reintento.
 - [x] Añadir validación automática de JSON y sintaxis JavaScript en GitHub Actions.
-- [x] Actualizar caché del service worker (actualmente v15).
+- [x] Actualizar caché del service worker (actualmente v18).
 
 1. FORMATO DE REGLAS Y FICHAS
 - [ ] Revisar los formatos actuales sin cambiar el texto original de las reglas.
@@ -26,7 +26,8 @@ ESTADO GENERAL
 - [x] Corregir interpretación de tablas que usan INICIO TABLA / COLUMNAS / FILA / FIN TABLA.
 - [x] Ajustar lectura de tablas para conservar celdas vacías interiores y numeración inicial de listas ordenadas (pendiente prueba visual).
   - [ ] Revisar visualmente tablas complejas en móvil y escritorio.
-- [x] Ajustar la inicialización y recalibración del carrusel ante cambios de viewport, orientación y tamaño del contenedor; pendiente prueba real en Android.
+- [x] Ajustar la inicialización y recalibración del carrusel ante cambios de viewport, orientación y tamaño del contenedor.
+- [x] Evitar que las tarjetas dependan de una altura porcentual inestable; usar el viewport móvil pequeño (svh) para impedir que se recorten por abajo. Pendiente prueba real en Android.
 - [ ] Mantener formatos específicos de monstruos, conjuros, objetos y rasgos.
   - [x] Aplicar formato de párrafos y referencias a las descripciones de monstruos; pendiente comprobación visual.
 - [ ] Verificar que la presentación no oculte ni descarte información.
