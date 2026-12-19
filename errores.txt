@@ -42,6 +42,11 @@ Nota: hasta este avance no se ha confirmado ningún dado, valor ni tipo de daño
 - Ubicación: data/spells.json, entrada «Esfera de llamas».
 - Fuente: D&D Beyond, Player’s Handbook Errata, «Flaming Sphere» (p. 275): https://www.dndbeyond.com/sources/dnd/sae/players-handbook
 
+6. Encabezado ajeno al final de «Puntos de golpe temporales»
+- La descripción termina con la línea «PUNTUACIÓN DE CARACTERÍSTICA», que no forma parte de la regla de puntos de golpe temporales.
+- Es un encabezado parcial de la entrada siguiente «PUNTUACIÓN DE CARACTERÍSTICA Y MODIFICADOR» que quedó pegado al registro anterior.
+- Ubicación: data/rules.json, entrada «PUNTOS DE GOLPE TEMPORALES».
+
 COMPROBACIONES REALIZADAS
 - Monstruos: los daños, dados y tipos de daño de los 503 perfiles coinciden con el manual. También se contrastaron las erratas oficiales: Ancient Red Dragon (1/Day Each), Ancient White Dragon (CAR 18), Arcanaloth (CA 18), Balor (287 PG), Cultist Hierophant (sin Mage Armor en la lista), Goblin Boss (alcance 80/320), Performer Legend (+9 a iniciativa), Performer Maestro (+7) y Swarm of Lemures (DES 7 y abertura para criatura Mediana) ya están correctamente actualizados. El manual local conserva los valores impresos anteriores en esos casos.
 - Conjuros: 391/391 fichas contrastadas con el Manual del Jugador y sus erratas. 353 descripciones coinciden literalmente; las restantes presentan cortes de página o reformateo, sin discrepancias adicionales de efecto. Las escalas de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen las erratas oficiales: 1d8, 1d12 y 1d8, respectivamente. Aspectos animales, Conjurar seres del bosque, Insecto gigante, Polimorfar, Cambiar de forma y Polimorfar verdadero también reflejan sus erratas. «Esfera de llamas» conserva una escuela incorrecta y está registrada arriba. «Sanctasanctórum privado de Mordenkainen» se localizó fuera de la página indicada y no presenta discrepancias.
