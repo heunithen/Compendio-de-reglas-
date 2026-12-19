@@ -27,6 +27,7 @@ ESTADO GENERAL
 - [x] Ajustar lectura de tablas para conservar celdas vacías interiores y numeración inicial de listas ordenadas (pendiente prueba visual).
   - [ ] Revisar visualmente tablas complejas en móvil y escritorio.
 - [ ] Mantener formatos específicos de monstruos, conjuros, objetos y rasgos.
+  - [x] Aplicar formato de párrafos y referencias a las descripciones de monstruos; pendiente comprobación visual.
 - [ ] Verificar que la presentación no oculte ni descarte información.
 
 2. FUNCIONAMIENTO GENERAL Y CALIDAD DEL CÓDIGO
