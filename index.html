@@ -860,7 +860,7 @@ $('reportForm').addEventListener('submit',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('reportModal').hidden)closeReportModal();});
 
-function openCategory(id){if(!Object.prototype.hasOwnProperty.call(names,id))return;category=id;filtersState={};searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';$('resultTitle').textContent=names[id];$('monsterLanguageControl').style.display=id==='monsters'?'inline-flex':'none';$('count').style.marginLeft=id==='monsters'?'0':'auto';render();}
+function openCategory(id,fromReference=false){if(!Object.prototype.hasOwnProperty.call(names,id))return;if(!fromReference)referenceHistory=[];category=id;filtersState={};searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';$('resultTitle').textContent=names[id];$('monsterLanguageControl').style.display=id==='monsters'?'inline-flex':'none';$('count').style.marginLeft=id==='monsters'?'0':'auto';render();}
 
 let referenceHistory=[];
 function focusReferenceTarget(id){
@@ -872,7 +872,7 @@ function focusReferenceTarget(id){
 function goBack(){
  if(!referenceHistory.length){goHome();return;}
  const previous=referenceHistory.pop();
- openCategory(previous.category);
+ openCategory(previous.category,true);
  filtersState=previous.filters;
  searchTerm=previous.search;
  $('sectionSearch').value=previous.searchText;
@@ -886,13 +886,13 @@ document.addEventListener('click',event=>{
  const target=[...referenceTargets.values()].find(x=>x.id===link.dataset.refId);
  if(!target)return;
  referenceHistory.push({category,search:searchTerm,searchText:$('sectionSearch').value,filters:{...filtersState},recordId:link.closest('.entry')?.id||null});
- openCategory(target.section);
+ openCategory(target.section,true);
  searchTerm=normalizeText(target.name);
  $('sectionSearch').value=target.name;
  render();
  focusReferenceTarget(target.id);
 });
-function goHome(){$('resultsView').classList.remove('visible');$('homeView').classList.remove('hidden');}
+function goHome(){referenceHistory=[];$('resultsView').classList.remove('visible');$('homeView').classList.remove('hidden');}
 const carousel=$('categories');
 const originalCards=[...carousel.querySelectorAll('.category')];
 const cardCount=originalCards.length;
