@@ -677,11 +677,11 @@ function normaliseLines(value){
   const line=raw[i].trim();
   if(!line){if(!table)flush();continue;}
   let m;
-  if((m=line.match(/^TABLA:\s*(.*)$/i))){flush();pushTable();pendingTableTitle=m[1].trim();continue;}
+  if((m=line.match(/^(?:TABLA|INICIO TABLA):\s*(.*)$/i))){flush();pushTable();pendingTableTitle=m[1].trim();continue;}
   if((m=line.match(/^COLUMNAS:\s*(.*)$/i))){flush();pushTable();table={title:pendingTableTitle,rows:[{kind:'header',cells:cells(m[1])},...pendingGroups.map(text=>({kind:'group',text}))]};pendingTableTitle='';pendingGroups=[];continue;}
   if((m=line.match(/^ENCABEZADO DE GRUPO:\s*(.*)$/i))){if(table)table.rows.push({kind:'group',text:m[1].trim()});else pendingGroups.push(m[1].trim());continue;}
   if((m=line.match(/^FILA:\s*(.*)$/i))&&table){table.rows.push({kind:'data',cells:cells(m[1])});continue;}
-  if(/^FIN DE TABLA\s*$/i.test(line)){flush();pushTable();pendingTableTitle='';continue;}
+  if(/^(?:FIN DE TABLA|FIN TABLA)\s*$/i.test(line)){flush();pushTable();pendingTableTitle='';continue;}
   if(table){pushTable();}
   if(isTable(line)){
    flush();const rows=[];
