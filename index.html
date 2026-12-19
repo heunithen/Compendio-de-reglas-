@@ -136,7 +136,7 @@ header.minimal-head{height:42px;border:0;background:var(--bg)}
 .entry summary:after{content:"＋";float:right;color:var(--gold);font-size:18px;margin-left:8px}
 .entry[open] summary:after{content:"−"}
 .entry .full-description{white-space:pre-wrap;color:#d0d5de;font-size:13px;line-height:1.65;margin:14px 0 4px}
-.data-error{padding:18px;border:1px solid #76504a;background:#2a1d1d;border-radius:12px;color:#f0c5bc;font-size:13px}
+.data-error{padding:18px;border:1px solid #76504a;background:#2a1d1d;border-radius:12px;color:#f0c5bc;font-size:13px}.data-error[hidden]{display:none}.data-error button{margin:10px 0 0 8px;padding:6px 10px;border:1px solid #a85b4f;border-radius:8px;background:#f8eadb;color:#782c24;font-weight:700}
 
 /* Portadas: las imágenes se asignan de forma diferida desde JavaScript */
 .category[data-category]{background-size:cover;background-position:center;background-repeat:no-repeat;background-color:#28231d;}
@@ -395,7 +395,7 @@ footer{border-color:var(--line);color:#877761}
 <div class="results-toolbar"><button class="back-button" id="backButton" type="button">← Volver</button><h2 id="resultTitle">Reglas generales</h2><label id="monsterLanguageControl" class="monster-language-control" style="display:none">Idioma <select id="monsterLanguage"><option value="es">Español</option><option value="en">English</option></select></label><span class="count" id="count"></span></div><div id="dataStatus" class="sr-only" role="status" aria-live="polite">Cargando catálogos…</div>
 <div class="search"><span class="glass">⌕</span><input id="sectionSearch" type="search" placeholder="Buscar en esta sección…" autocomplete="off" aria-label="Buscar en esta sección"></div>
 <div class="filters" id="filters"><button class="chip active" data-filter="all">Todos</button><button class="chip" data-filter="basic">Básico</button><button class="chip" data-filter="check">Pruebas</button><button class="chip" data-filter="combat">Combate</button><button class="chip" data-filter="condition">Condiciones</button><button class="chip" data-filter="magic">Magia</button></div>
-<section class="entries" id="entries"></section><div class="empty" id="empty">Busca un rasgo o selecciona un filtro para comenzar.</div>
+<section class="entries" id="entries"></section><div class="empty" id="empty">Busca un rasgo o selecciona un filtro para comenzar.</div><div class="data-error" id="catalogError" role="alert" hidden></div>
 </section>
 </main>
 <nav class="bottom" id="bottomNav" aria-label="Navegación principal"></nav>
@@ -989,17 +989,43 @@ requestAnimationFrame(()=>{
 });
 $('backButton').addEventListener('click',goBack);
 $('sectionSearch').addEventListener('input',e=>{searchTerm=normalizeText(e.target.value.trim());render();});
-$('monsterLanguage').addEventListener('change',async e=>{const lang=e.target.value;if(lang===monsterLanguage)return;monsterLanguage=lang;$('dataStatus').textContent='Cambiando idioma…';try{const path=lang==='en'?'data/monsters.json':'data/monsters-es.json';const response=await fetch(path);if(!response.ok)throw new Error('No se pudo cargar '+path);catalogs.monsters=await response.json();filtersState={};searchTerm='';$('sectionSearch').value='';$('dataStatus').textContent='Catálogo de monstruos cargado';render();}catch(error){$('dataStatus').textContent='Error al cambiar el idioma';console.error(error);}});
-async function loadCatalogs(){
- try{
-  const ids=['general','traits','spells','items','monsters'];
-  const results=await Promise.all(ids.map(async id=>{const response=await fetch(paths[id]);if(!response.ok)throw new Error('No se pudo cargar '+paths[id]);return [id,await response.json()];}));
-  for(const [id,data] of results)catalogs[id]=data;
-  buildReferenceIndex();
-  $('dataStatus').textContent='Catálogos cargados';
-  if($('resultsView').classList.contains('visible'))render();
- }catch(error){$('dataStatus').textContent='Error al cargar datos';$('entries').innerHTML='<div class="data-error">No se pudieron cargar los catálogos. Comprueba la conexión o vuelve a intentarlo.</div>';console.error(error);}
+$('monsterLanguage').addEventListener('change',async e=>{const lang=e.target.value;if(lang===monsterLanguage)return;monsterLanguage=lang;$('dataStatus').textContent='Cambiando idioma…';try{const path=lang==='en'?'data/monsters.json':'data/monsters-es.json';const response=await fetch(path);if(!response.ok)throw new Error('No se pudo cargar '+path);catalogs.monsters=await response.json();buildReferenceIndex();filtersState={};searchTerm='';$('sectionSearch').value='';$('dataStatus').textContent='Catálogo de monstruos cargado';render();}catch(error){$('dataStatus').textContent='Error al cambiar el idioma';console.error(error);}});
+let catalogLoadErrors=[];
+function renderCatalogError(){
+ const box=$('catalogError');
+ if(!box)return;
+ box.innerHTML='';
+ if(!catalogLoadErrors.length){box.hidden=true;return;}
+ box.hidden=false;
+ const message=document.createElement('span');
+ message.textContent='No se pudieron cargar estos catálogos: '+catalogLoadErrors.join(', ')+'. El resto del compendio sigue disponible.';
+ const retry=document.createElement('button');
+ retry.type='button';retry.textContent='Reintentar carga';
+ retry.addEventListener('click',loadCatalogs);
+ box.append(message,retry);
 }
+async function loadCatalogs(){
+ const ids=['general','traits','spells','items','monsters'];
+ $('dataStatus').textContent='Cargando catálogos…';
+ const results=await Promise.allSettled(ids.map(async id=>{
+  const response=await fetch(paths[id]);
+  if(!response.ok)throw new Error('HTTP '+response.status+' al cargar '+paths[id]);
+  const data=await response.json();
+  if(!Array.isArray(data))throw new Error('Formato JSON inesperado en '+paths[id]);
+  return [id,data];
+ }));
+ catalogLoadErrors=[];
+ for(let i=0;i<results.length;i++){
+  const result=results[i];
+  if(result.status==='fulfilled')catalogs[result.value[0]]=result.value[1];
+  else{catalogLoadErrors.push(ids[i]);console.error('Error al cargar '+ids[i],result.reason);}
+ }
+ buildReferenceIndex();
+ $('dataStatus').textContent=catalogLoadErrors.length?'Carga parcial de catálogos':'Catálogos cargados';
+ if($('resultsView').classList.contains('visible'))render();
+ renderCatalogError();
+}
+
 
 function quickSearchText(x){
  return normalizeText([x.name,x.title,x.description,x.statBlock,x.category,x.type,x.group,x.school,(x.classes||[]).join(' '),x.source,x.cr,x.level,x.price,x.weight,x.damage,x.properties,x.mastery,x.weaponGroup,getClassAndLevel(x).className].join(' '));
