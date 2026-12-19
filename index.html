@@ -995,8 +995,12 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('quickSearchModa
 loadCatalogs();
 
 if('serviceWorker' in navigator && location.protocol.startsWith('http')){
+ navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload());
  window.addEventListener('load',()=>{
-  navigator.serviceWorker.register('sw.js').then(()=>console.info('Compendio preparado para uso sin conexión')).catch(error=>console.error('No se pudo activar el modo offline',error));
+  navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(registration=>{
+   registration.update().catch(()=>{});
+   console.info('Compendio preparado para uso sin conexión');
+  }).catch(error=>console.error('No se pudo activar el modo offline',error));
  });
 }
 
