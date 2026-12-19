@@ -440,7 +440,7 @@ function getClassAndLevel(x){const d=x.description||'';const cm=d.match(/Clase:\
 function categoryRecords(id){
  if(id==='all')return Object.entries(catalogs).flatMap(([key,arr])=>arr.map(x=>({...x,_section:key})));
  if(id==='general')return (catalogs.general||[]).filter(x=>x.category!=='Objetos').map(x=>({...x,_section:'general'}));
- if(id==='items')return [...(catalogs.items||[]).map(x=>({...x,_section:'items'})),...(catalogs.general||[]).filter(x=>x.category==='Objetos').map(x=>({...x,_section:'general'}))];
+ if(id==='items')return (catalogs.items||[]).filter(x=>x.source==='Manual del jugador').map(x=>({...x,_section:'items'}));
  return (catalogs[id]||[]).map(x=>({...x,_section:id}));
 }
 function traitClass(x){return getClassAndLevel(x).className;}
@@ -740,7 +740,7 @@ function render(){
    return '<article class="entry spell-entry"><div class="spell-heading"><span class="spell-level">'+esc(spellLevelLabel(x.level))+' · '+esc(x.school||'Conjuro')+'</span><h3>'+esc(name)+'</h3></div><div class="spell-facts">'+facts.map(([k,v])=>'<div class="spell-fact"><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="spell-classes">'+esc((x.classes||[]).join(' · '))+' · '+esc(source)+'</div></article>';
   }
   if(category==='items'){
-   const facts=[['Tipo',x.type],['Precio',x.price],['Peso',x.weight]].filter(v=>v[1]);
+   const facts=[['Tipo',x.type],['Categoría',x.weaponGroup],['Daño',x.damage],['Propiedades',x.properties],['Maestría',x.mastery],['Precio',x.price],['Peso',x.weight]].filter(v=>v[1]);
    return '<article class="entry item-entry"><div class="item-heading"><span class="tag">Objeto</span><h3>'+esc(name)+'</h3></div><div class="item-facts">'+facts.map(([k,v])=>'<div class="item-fact"><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="source" style="padding:8px 16px 12px">'+esc(source)+'</div></article>';
   }
   if(category==='general'){
@@ -923,7 +923,7 @@ async function loadCatalogs(){
 }
 
 function quickSearchText(x){
- return normalizeText([x.name,x.title,x.description,x.statBlock,x.category,x.type,x.group,x.school,(x.classes||[]).join(' '),x.source,x.cr,x.level,x.price,x.weight,getClassAndLevel(x).className].join(' '));
+ return normalizeText([x.name,x.title,x.description,x.statBlock,x.category,x.type,x.group,x.school,(x.classes||[]).join(' '),x.source,x.cr,x.level,x.price,x.weight,x.damage,x.properties,x.mastery,x.weaponGroup,getClassAndLevel(x).className].join(' '));
 }
 function quickSearchSection(key,x){
  if(key==='general'){
