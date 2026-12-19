@@ -16,7 +16,7 @@ ESTADO GENERAL
 - [x] Añadir navegación de retorno a la ficha de origen.
 - [x] Hacer tolerante la carga a fallos parciales y añadir reintento.
 - [x] Añadir validación automática de JSON y sintaxis JavaScript en GitHub Actions.
-- [x] Actualizar caché del service worker (actualmente v18).
+- [x] Actualizar caché del service worker (actualmente v19).
 
 1. FORMATO DE REGLAS Y FICHAS
 - [ ] Revisar los formatos actuales sin cambiar el texto original de las reglas.
@@ -57,6 +57,7 @@ ESTADO GENERAL
 - [x] Añadir forma de volver al contenido de origen.
 - [x] Evitar enlaces automáticos para nombres ambiguos; no se crean enlaces falsos.
 - [ ] Comprobar enlaces rotos y coincidencias erróneas.
+- [x] Mantener fija la barra «Volver» y limitar el desplazamiento a la lista de resultados; ajustar el foco de referencias para desplazar solo esa lista. Pendiente prueba interactiva en Android.
 
 4. VALIDACIÓN FINAL Y PUBLICACIÓN
 - [ ] Validar JSON y todos los catálogos.
