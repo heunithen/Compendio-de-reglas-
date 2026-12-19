@@ -786,7 +786,7 @@ function render(){
   }
   if(category==='items'){
    const facts=[['Tipo',x.type],['Categoría',x.weaponGroup],['Daño',x.damage],['Propiedades',x.properties],['Maestría',x.mastery],['Precio',x.price],['Peso',x.weight]].filter(v=>v[1]);
-   return '<article class="entry item-entry"><div class="item-heading"><span class="tag">Objeto</span><h3>'+esc(name)+'</h3></div><div class="item-facts">'+facts.map(([k,v])=>'<div class="item-fact"><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="source" style="padding:8px 16px 12px">'+esc(source)+'</div></article>';
+   return '<article class="entry item-entry"><div class="item-heading"><span class="tag">Objeto</span><h3>'+esc(name)+'</h3></div><div class="item-facts">'+facts.map(([k,v])=>{const masteryTarget=k==='Maestría'?referenceTargets.get(referenceKey('PROPIEDADES DE MAESTRÍA CON ARMAS')):null;const valueHtml=masteryTarget?'<a class="rule-reference-link" href="#'+esc(masteryTarget.id)+'" data-ref-id="'+esc(masteryTarget.id)+'" aria-label="Ver qué hace la maestría '+esc(v)+'">'+esc(v)+'</a>':esc(v);return '<div class="item-fact"><b>'+esc(k)+'</b><span>'+valueHtml+'</span></div>';}).join('')+'</div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="source" style="padding:8px 16px 12px">'+esc(source)+'</div></article>';
   }
   if(category==='general'){
    const label='Regla general';
