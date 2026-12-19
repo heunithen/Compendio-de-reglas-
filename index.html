@@ -455,12 +455,13 @@ function buildReferenceIndex(){
  add('monsters',catalogs.monsters||[]);
  referenceTargets=new Map([...grouped].filter(([key,entries])=>entries.length===1).map(([key,entries])=>[key,entries[0]]));
 }
+function escapeRegex(value){const special=['.','^','$','*','+','?','(',')','[',']','{','}','|','\\'];return String(value).split('').map(ch=>special.includes(ch)?'\\'+ch:ch).join('');}
 function inlineRich(value){
  const raw=String(value??'');
  if(!referenceTargets.size)return esc(raw);
  const candidates=[...referenceTargets.values()].sort((a,b)=>b.name.length-a.name.length);
- const pattern=new RegExp('(^|[^\\p{L}\\p{N}])('+candidates.map(x=>x.name.replace(/[.*+?^${}()|[\\]\\\\]/g,'\\function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-')).join('|')+')(?=$|[^\\p{L}\\p{N}])','giu');
+ const alternatives=candidates.map(x=>escapeRegex(x.name)).join('|');
+ const pattern=new RegExp('(^|[^\\p{L}\\p{N}])('+alternatives+')(?=$|[^\\p{L}\\p{N}])','giu');
  let html='',last=0,match;
  while((match=pattern.exec(raw))){
   const start=match.index+match[1].length,end=pattern.lastIndex;
