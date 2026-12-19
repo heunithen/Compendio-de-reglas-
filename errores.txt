@@ -42,7 +42,7 @@ FALLOS CONFIRMADOS
 
 COMPROBACIONES REALIZADAS
 - Monstruos: los daños, dados y tipos de daño de los 503 perfiles coinciden con el manual. También se contrastaron las erratas oficiales: Ancient Red Dragon (1/Day Each), Ancient White Dragon (CAR 18), Arcanaloth (CA 18), Balor (287 PG), Cultist Hierophant (sin Mage Armor en la lista), Goblin Boss (alcance 80/320), Performer Legend (+9 a iniciativa), Performer Maestro (+7) y Swarm of Lemures (DES 7 y abertura para criatura Mediana) ya están correctamente actualizados. El manual local conserva los valores impresos anteriores en esos casos.
-- Conjuros: 390 de 391 entradas cotejadas con su sección del Manual del Jugador. Las diferencias de escalado de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen la errata oficial: 1d8, 1d12 y 1d8, respectivamente. Aspectos animales, Conjurar seres del bosque, Insecto gigante, Polimorfar, Cambiar de forma y Polimorfar verdadero también reflejan sus erratas. «Esfera de llamas» conserva una escuela incorrecta y está registrada arriba. Una entrada no pudo localizarse mediante el título exacto y queda pendiente de comprobación manual.
+- Conjuros: 390 de 391 entradas cotejadas con su sección del Manual del Jugador. Las diferencias de escalado de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen la errata oficial: 1d8, 1d12 y 1d8, respectivamente. Aspectos animales, Conjurar seres del bosque, Insecto gigante, Polimorfar, Cambiar de forma y Polimorfar verdadero también reflejan sus erratas. «Esfera de llamas» conserva una escuela incorrecta y está registrada arriba. La entrada «Sanctasanctórum privado de Mordenkainen» se localizó al buscar el título fuera de la página indicada; no se detectó una discrepancia en su contenido.
 - Rasgos: 417/417 entradas contrastadas en sus valores numéricos; 98 contienen referencias directas a daño. No se confirmó ninguna discrepancia numérica ni de daño.
 - Armas: 38 perfiles básicos comparados directamente con las tablas del Manual del Jugador y 8 armas de fuego con la tabla de la Guía del Dungeon Master. Daño, maestría, propiedades, peso y precio coinciden.
 - Glosario: 126 de 157 entradas con página de referencia localizadas en el Manual del Jugador. No se encontraron diferencias en los dados de daño de las entradas cotejadas.
@@ -60,5 +60,5 @@ PENDIENTE DE REVISIÓN
 - Reglas generales y de combate: contraste completo de sus efectos y procedimientos.
 - Objetos, armas mágicas, armaduras y explosivos: revisión individual de efectos y valores de daño contra la Guía del Dungeon Master.
 - Rasgos: comprobación semántica de los efectos, no solo de sus dados.
-- Conjuros: localizar y comprobar manualmente la entrada cuyo título no coincidió en la búsqueda automática.
+- Conjuros: revisión semántica de efectos y componentes de todas las fichas, más allá de los números y erratas.
 - Cualquier discrepancia dudosa se mantendrá fuera de «Fallos confirmados» hasta verificarla en el manual o en una errata oficial.
