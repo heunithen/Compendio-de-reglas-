@@ -1,4 +1,4 @@
-const CACHE_NAME = 'compendio-dnd-2024-v6';
+const CACHE_NAME = 'compendio-dnd-2024-v7';
 const CORE_FILES = [
   './',
   './index.html',
