@@ -454,7 +454,7 @@ function buildReferenceIndex(){
  add('items',(catalogs.items||[]).filter(x=>x.source==='Manual del jugador'));
  add('monsters',catalogs.monsters||[]);
  referenceTargets=new Map([...grouped].filter(([key,entries])=>entries.length===1).map(([key,entries])=>[key,entries[0]]));
- referencePattern=/(["“])([^"”]{2,100})(["”])|((?:consulta(?:\\s+también)?|véase|ver\\s+también|ver\\s+la\\s+regla)\\s+)([A-ZÁÉÍÓÚÜÑ][^“”"'.;,：:\\n]{1,70})/giu;
+ referencePattern=/(["“])([^"”]{2,100})(["”])|((?:consulta(?: +también)?|véase|ver +también|ver +la +regla) +)([A-ZÁÉÍÓÚÜÑ][^“”"'.;,：:]{1,70})/giu;
 }
 function escapeRegex(value){const special=['.','^','$','*','+','?','(',')','[',']','{','}','|','\\'];return String(value).split('').map(ch=>special.includes(ch)?'\\'+ch:ch).join('');}
 function inlineRich(value){
