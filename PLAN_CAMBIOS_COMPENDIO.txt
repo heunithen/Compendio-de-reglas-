@@ -57,11 +57,12 @@ ESTADO GENERAL
 - [ ] Probar las cinco categorías en móvil y escritorio.
 - [ ] Probar filtros, búsquedas, enlaces y botón volver en navegador real (la validación CI actual comprueba sintaxis e integridad, no interacción visual).
 - [ ] Probar aplicación instalada/offline y actualización de caché.
-- [ ] Verificar GitHub Pages publicado para el último commit.
+- [x] Verificar GitHub Pages publicado para el último commit que contiene cambios de aplicación (9692744490a787d08530cd6d60ba3c404a864957). Los commits posteriores modifican únicamente el plan y el validador.
 - [ ] Anotar aquí cualquier tarea pendiente o limitación encontrada.
 
 VALIDACIÓN AUTOMÁTICA
-- [x] GitHub Actions ejecutó correctamente la validación JSON y la sintaxis JavaScript en el commit 9692744490a787d08530cd6d60ba3c404a864957.
+- [x] GitHub Actions ejecutó correctamente la validación de catálogos JSON, sintaxis JavaScript, referencias explícitas y marcadores de tablas en el commit c59554424168fdb47db1f9d786f1d95c6301150c.
+- [x] GitHub Pages publicó correctamente el código de la aplicación del commit 9692744490a787d08530cd6d60ba3c404a864957.
 
 REGISTRO DE HALLAZGOS INICIALES
 - index.html concentra interfaz, estilos y buena parte de la lógica.
