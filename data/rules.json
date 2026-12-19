@@ -380,7 +380,7 @@
   {
     "name": "Anteojos de vista de águila",
     "category": "Equipo",
-    "description": "Estas lentes de cristal cubren los ojos. Mientras las lleves\npuestas, tendrás ventaja en las pruebas de Sabiduría\n(Percepción) que dependan de la vista. En condiciones\nde buena visibilidad, podrás ver detalles de criaturas\ny objetos muy lejanos de incluso 60 cm de diámetro.\nINICIO TABLA: Palancas del aparato de Kwalish\nCOLUMNAS: Palanca | Subida | Bajada\nFILA: 1 | Las patas se extienden, lo que permite que el aparato camine y nade. | Las patas se retraen, lo que reduce la velocidad y la velocidad nadando del aparato a 0 e impide que se beneficie de ningún bonificador a su velocidad.\nFILA: 2 | La persiana de la ventana delantera se abre. | La persiana de la ventana delantera se cierra.\nFILA: 3 | Las persianas de las ventanas laterales se abren (dos por lado). | Las persianas de las ventanas laterales se cierran (dos por lado).\nFILA: 4 | Se extienden dos pinzas desde la parte delantera del aparato. | Las pinzas se retraen.\nFILA: 5 | Cada pinza extendida lleva a cabo el siguiente ataque cuerpo a cuerpo: +8 a acertar, alcance 1,5 m. Acierto: 7 (2d6) de daño contundente. | Cada pinza extendida lleva a cabo el siguiente ataque cuerpo a cuerpo: +8 a acertar, alcance 1,5 m. Acierto: el objetivo tendrá el estado de agarrado (CD 15 para escapar).\nFILA: 6 | Si las patas están extendidas, el aparato camina o nada hacia delante. | Si las patas están extendidas, el aparato camina o nada hacia atrás.\nFILA: 7 | Si las patas están extendidas, el aparato gira 90 grados a la izquierda. | Si las patas están extendidas, el aparato gira 90 grados a la derecha.\nFILA: 8 | Unas linternas con forma de ojo emiten luz brillante en un radio de 9 m y luz tenue 9 m más allá. | La luz se apaga.\nFILA: 9 | El aparato desciende hasta 6 m en un medio líquido. | El aparato asciende hasta 6 m en un medio líquido.\nFILA: 10 | La escotilla trasera se abre. | La escotilla trasera se cierra.\nFIN TABLA\n\nTipo: Objeto maravilloso\nPrecio: —\nPeso: —",
+    "description": "Estas lentes de cristal cubren los ojos. Mientras las lleves\npuestas, tendrás ventaja en las pruebas de Sabiduría\n(Percepción) que dependan de la vista. En condiciones\nde buena visibilidad, podrás ver detalles de criaturas\ny objetos muy lejanos de incluso 60 cm de diámetro.\n\nTipo: Objeto maravilloso\nPrecio: —\nPeso: —",
     "source": "Guía del Dungeon Master 2024"
   },
   {
@@ -398,7 +398,7 @@
   {
     "name": "Aparato de Kwalish",
     "category": "Equipo",
-    "description": "A simple vista, este objeto parece un barril de hierro\nsellado que pesa 250 kg. El barril tiene un pestillo escondido, que se puede encontrar si se supera una prueba\nde Inteligencia (Investigación) con CD 20. Si se abre el\npestillo, se accede a una escotilla en un extremo del barril,\nen el que pueden entrar dos criaturas Medianas o más\npequeñas arrastrándose. Al fondo hay diez palancas dispuestas en fila en posición neutra que pueden levantarse\no bajarse. Si se usan determinadas palancas, el aparato\nse transforma en una especie de langosta gigante.\n\nEl aparato de Kwalish es un objeto Grande con el\nsiguiente perfil: CA de 20, 200 pg, velocidad 9 m,\nnadar 9 m (o 0 m en ambos casos si las patas no están\nextendidas) e inmunidad al daño psíquico y de veneno.\n\nEl aparato puede utilizarse como vehículo, pero\nrequiere un piloto para ello. Mientras la escotilla esté\ncerrada, el compartimento es estanco y hermético.\nContiene aire suficiente para respirar durante 10 horas,\ndivididas entre el número de criaturas que necesiten\nrespirar en su interior.\nEl aparato flota en el agua. También puede sumergirse\na una profundidad de 270 m. Por debajo de esta profundidad, el vehículo sufre 2d6 de daño contundente cada\nminuto debido a la presión.\n\nUna criatura que esté en el compartimento puede\nemplear una acción de utilizar para subir o bajar hasta\ndos de las palancas del aparato. Después de cada uso,\nla palanca regresa a su posición neutra. Cada palanca,\nde izquierda a derecha, funciona como se muestra en\nla tabla “Palancas del aparato de Kwalish”.\n\nTipo: Objeto maravilloso\nPrecio: —\nPeso: —",
+    "description": "A simple vista, este objeto parece un barril de hierro\nsellado que pesa 250 kg. El barril tiene un pestillo escondido, que se puede encontrar si se supera una prueba\nde Inteligencia (Investigación) con CD 20. Si se abre el\npestillo, se accede a una escotilla en un extremo del barril,\nen el que pueden entrar dos criaturas Medianas o más\npequeñas arrastrándose. Al fondo hay diez palancas dispuestas en fila en posición neutra que pueden levantarse\no bajarse. Si se usan determinadas palancas, el aparato\nse transforma en una especie de langosta gigante.\n\nEl aparato de Kwalish es un objeto Grande con el\nsiguiente perfil: CA de 20, 200 pg, velocidad 9 m,\nnadar 9 m (o 0 m en ambos casos si las patas no están\nextendidas) e inmunidad al daño psíquico y de veneno.\n\nEl aparato puede utilizarse como vehículo, pero\nrequiere un piloto para ello. Mientras la escotilla esté\ncerrada, el compartimento es estanco y hermético.\nContiene aire suficiente para respirar durante 10 horas,\ndivididas entre el número de criaturas que necesiten\nrespirar en su interior.\nEl aparato flota en el agua. También puede sumergirse\na una profundidad de 270 m. Por debajo de esta profundidad, el vehículo sufre 2d6 de daño contundente cada\nminuto debido a la presión.\n\nUna criatura que esté en el compartimento puede\nemplear una acción de utilizar para subir o bajar hasta\ndos de las palancas del aparato. Después de cada uso,\nla palanca regresa a su posición neutra. Cada palanca,\nde izquierda a derecha, funciona como se muestra en\nla tabla “Palancas del aparato de Kwalish”.\nINICIO TABLA: Palancas del aparato de Kwalish\nCOLUMNAS: Palanca | Subida | Bajada\nFILA: 1 | Las patas se extienden, lo que permite que el aparato camine y nade. | Las patas se retraen, lo que reduce la velocidad y la velocidad nadando del aparato a 0 e impide que se beneficie de ningún bonificador a su velocidad.\nFILA: 2 | La persiana de la ventana delantera se abre. | La persiana de la ventana delantera se cierra.\nFILA: 3 | Las persianas de las ventanas laterales se abren (dos por lado). | Las persianas de las ventanas laterales se cierran (dos por lado).\nFILA: 4 | Se extienden dos pinzas desde la parte delantera del aparato. | Las pinzas se retraen.\nFILA: 5 | Cada pinza extendida lleva a cabo el siguiente ataque cuerpo a cuerpo: +8 a acertar, alcance 1,5 m. Acierto: 7 (2d6) de daño contundente. | Cada pinza extendida lleva a cabo el siguiente ataque cuerpo a cuerpo: +8 a acertar, alcance 1,5 m. Acierto: el objetivo tendrá el estado de agarrado (CD 15 para escapar).\nFILA: 6 | Si las patas están extendidas, el aparato camina o nada hacia delante. | Si las patas están extendidas, el aparato camina o nada hacia atrás.\nFILA: 7 | Si las patas están extendidas, el aparato gira 90 grados a la izquierda. | Si las patas están extendidas, el aparato gira 90 grados a la derecha.\nFILA: 8 | Unas linternas con forma de ojo emiten luz brillante en un radio de 9 m y luz tenue 9 m más allá. | La luz se apaga.\nFILA: 9 | El aparato desciende hasta 6 m en un medio líquido. | El aparato asciende hasta 6 m en un medio líquido.\nFILA: 10 | La escotilla trasera se abre. | La escotilla trasera se cierra.\nFIN TABLA\n\nTipo: Objeto maravilloso\nPrecio: —\nPeso: —",
     "source": "Guía del Dungeon Master 2024"
   },
   {
@@ -4088,7 +4088,7 @@
   {
     "name": "PUNTOS DE GOLPE TEMPORALES",
     "category": "General",
-    "description": "Algunos efectos otorgan puntos de golpe temporales,\nque evitan la pérdida de puntos de golpe reales.\nConsulta también el capítulo 1 (“Daño y curación”).\nPUNTUACIÓN DE CARACTERÍSTICA",
+    "description": "Algunos efectos otorgan puntos de golpe temporales,\nque evitan la pérdida de puntos de golpe reales.\nConsulta también el capítulo 1 (“Daño y curación”).",
     "pdfPage": 375,
     "printedPage": 373,
     "source": "Manual del Jugador 2024",
@@ -5204,7 +5204,7 @@
   {
     "name": "Bote de remos",
     "category": "Equipo",
-    "description": "Velocidad: 2,4 km/h. Tripulación: 1. Pasajeros: 3. Cargamento: — toneladas. Clase de armadura: 11. Puntos de golpe: 50. Umbral de daño: —. Puede cargarse y pesa 50 kg.\n\nTipo: Vehículo y transporte\nPrecio: 50 po\nPeso: 50 kg",
+    "description": "Velocidad: 2,25 km/h. Tripulación: 1. Pasajeros: 3. Cargamento: — toneladas. Clase de armadura: 11. Puntos de golpe: 50. Umbral de daño: —. Puede cargarse y pesa 50 kg.\n\nTipo: Vehículo y transporte\nPrecio: 50 po\nPeso: 50 kg",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -5222,7 +5222,7 @@
   {
     "name": "Navío de guerra",
     "category": "Equipo",
-    "description": "Velocidad: 4 km/h. Tripulación: 60. Pasajeros: 60. Cargamento: 200 toneladas. Clase de armadura: 15. Puntos de golpe: 500. Umbral de daño: 20.\n\nTipo: Vehículo y transporte\nPrecio: 25 000 po\nPeso: —",
+    "description": "Velocidad: 3,75 km/h. Tripulación: 60. Pasajeros: 60. Cargamento: 200 toneladas. Clase de armadura: 15. Puntos de golpe: 500. Umbral de daño: 20.\n\nTipo: Vehículo y transporte\nPrecio: 25 000 po\nPeso: —",
     "source": "Manual del Jugador 2024"
   },
   {
@@ -5370,7 +5370,7 @@
   {
     "name": "Estabilizar a un personaje",
     "category": "Reglas de combate",
-    "description": "Puedes llevar a cabo la acción de ayudar para tratar de\nestabilizar a una criatura que tenga 0 puntos de golpe.\nPara ello, tendrás que superar una prueba de Sabiduría\n(Medicina) con CD 10.\nUna criatura estable no tendrá que hacer tiradas de\nsalvación contra muerte aunque tenga 0 puntos de golpe,\npero conservará el estado de inconsciente. Si la criatura\nsufre daño, dejará de estar estable y empezará a hacer\ntiradas de salvación contra muerte otra vez. Una criatura\nestable a la que no se cure recuperará 1 punto de golpe tras\n1d4 horas.",
+    "description": "Puedes llevar a cabo la acción de ayudar para tratar de\nestabilizar a una criatura que tenga 0 puntos de golpe y esté a 1,5 m o menos de ti.\nPara ello, tendrás que superar una prueba de Sabiduría\n(Medicina) con CD 10.\nUna criatura estable no tendrá que hacer tiradas de\nsalvación contra muerte aunque tenga 0 puntos de golpe,\npero conservará el estado de inconsciente. Si la criatura\nsufre daño, dejará de estar estable y empezará a hacer\ntiradas de salvación contra muerte otra vez. Una criatura\nestable a la que no se cure recuperará 1 punto de golpe tras\n1d4 horas.",
     "source": "Manual del Jugador 2024"
   },
   {
