@@ -508,7 +508,7 @@ function uniqueSorted(values,numeric=false){
 }
 function normalizeText(value){return String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('es');}
 function firstLetter(x){return normalizeText(String(x.name||x.title||'').trim()).charAt(0).toLocaleUpperCase('es');}
-function searchable(x){return normalizeText([x.name,x.title,x.description,x.category,x.type,x.group,x.school,x.classes?.join(' '),x.source,x.cr,x.level,x.price,x.weight,getClassAndLevel(x).className].join(' '));}
+function searchable(x){return normalizeText([x.name,x.title,x.description,x.statBlock,x.category,x.type,x.group,x.school,Array.isArray(x.classes)?x.classes.join(' '):'',x.source,x.cr,x.level,x.price,x.weight,x.damage,x.properties,x.mastery,x.weaponGroup,x.castingTime,x.range,x.components,x.duration,getClassAndLevel(x).className].join(' '));}
 function closeFilterModal(){
  const modal=$('filterModal');
  if(!modal||modal.hidden)return;
@@ -1032,7 +1032,7 @@ async function loadCatalogs(){
 
 
 function quickSearchText(x){
- return normalizeText([x.name,x.title,x.description,x.statBlock,x.category,x.type,x.group,x.school,(x.classes||[]).join(' '),x.source,x.cr,x.level,x.price,x.weight,x.damage,x.properties,x.mastery,x.weaponGroup,getClassAndLevel(x).className].join(' '));
+ return searchable(x);
 }
 function quickSearchSection(key,x){
  if(key==='general'){
