@@ -1725,7 +1725,7 @@
     "price": "50 po",
     "weight": "50 kg",
     "source": "Manual del jugador",
-    "description": "Velocidad: 2,4 km/h. Tripulación: 1. Pasajeros: 3. Cargamento: — toneladas. Clase de armadura: 11. Puntos de golpe: 50. Umbral de daño: —. Puede cargarse y pesa 50 kg."
+    "description": "Velocidad: 2,25 km/h. Tripulación: 1. Pasajeros: 3. Cargamento: — toneladas. Clase de armadura: 11. Puntos de golpe: 50. Umbral de daño: —. Puede cargarse y pesa 50 kg."
   },
   {
     "name": "Drakkar",
@@ -1749,7 +1749,7 @@
     "price": "25 000 po",
     "weight": "—",
     "source": "Manual del jugador",
-    "description": "Velocidad: 4 km/h. Tripulación: 60. Pasajeros: 60. Cargamento: 200 toneladas. Clase de armadura: 15. Puntos de golpe: 500. Umbral de daño: 20."
+    "description": "Velocidad: 3,75 km/h. Tripulación: 60. Pasajeros: 60. Cargamento: 200 toneladas. Clase de armadura: 15. Puntos de golpe: 500. Umbral de daño: 20."
   },
   {
     "name": "Velero",
