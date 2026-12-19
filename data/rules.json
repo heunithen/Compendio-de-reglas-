@@ -5428,10 +5428,11 @@
     "source": "Manual del Jugador 2024"
   },
   {
-    "name": "Propiedades de maestría con armas",
-    "category": "Reglas de combate",
+    "name": "PROPIEDADES DE MAESTRÍA CON ARMAS",
+    "category": "General",
     "description": "Si aciertas a una criatura con esta arma, tendrá desventaja\nen su próxima tirada de ataque antes del principio de tu\nsiguiente turno.\nDERRIBAR\nSi aciertas a una criatura con esta arma, puedes obligarla\na hacer una tirada de salvación de Constitución (CD 8\nmás el modificador por característica usado en la tirada\nde ataque y tu bonificador por competencia). Si la falla,\ntendrá el estado de derribada.\nEMPUJAR\nSi aciertas a una criatura con esta arma, puedes empujarla\nhasta 3 m respecto a ti en línea recta si es Grande o más\npequeña.\nHENDER\nSi aciertas a una criatura con una tirada de ataque cuerpo\na cuerpo con esta arma, puedes hacer una tirada de ataque\ncuerpo a cuerpo con el arma contra una segunda criatura\nque se encuentre a 1,5 m o menos de la primera y que\ntambién esté a tu alcance. Si aciertas, la segunda criatura\nsufrirá el daño del arma, pero no sumarás tu modificador\npor característica a ese daño salvo que el modificador sea\nnegativo. Solo puedes hacer este ataque extra una vez por\nturno.\nMELLAR\nCuando hagas el ataque extra de la propiedad “ligera”,\npuedes hacerlo como parte de la acción de atacar en vez\nde como acción adicional. Solo puedes hacer este ataque\nextra una vez por turno.\nMOLESTAR\nSi aciertas a una criatura con esta arma y le causas daño,\ntendrás ventaja en tu siguiente tirada de ataque contra\nesa criatura antes del final de tu siguiente turno.\nRALENTIZAR\nSi aciertas a una criatura con esta arma y le causas daño,\npuedes reducir su velocidad en 3 m hasta el principio de\ntu siguiente turno. Si la criatura sufre más de un ataque\ncon armas que tengan esta propiedad, la reducción de su\nvelocidad no superará los 3 m.\nROZAR\nSi tu tirada de ataque con esta arma no acierta a una\ncriatura, puedes causarle una cantidad de daño igual\nal modificador por característica que hayas usado para\nhacer la tirada de ataque. Este daño es del mismo tipo que\ninflija el arma y solo se puede incrementar si aumentas el\nmodificador por característica.",
-    "source": "Manual del Jugador 2024"
+    "source": "Manual del Jugador 2024",
+    "glossary": true
   },
   {
     "name": "Sacar 1 natural en una tirada de ataque",
@@ -5692,5 +5693,82 @@
     "source": "Guía del Dungeon Master 2024, capítulo 7; contraste con Roll20 Compendium, «Relics Tables»",
     "pdfPage": 329,
     "printedPage": 328
+  },
+  {
+    "name": "ARMAS SENCILLAS Y MARCIALES",
+    "category": "General",
+    "description": "Todas las armas se clasifican como sencillas o marciales. Esta categoría determina a qué tipo de armas se aplica una competencia. Las armas también se clasifican como cuerpo a cuerpo o a distancia.\n\nARMAS CUERPO A CUERPO SENCILLAS Y A DISTANCIA SENCILLAS, Y ARMAS CUERPO A CUERPO MARCIALES Y A DISTANCIA MARCIALES:\nARMAS A DISTANCIA MARCIALES: Arco largo, Ballesta de mano, Ballesta pesada, Cerbatana, Mosquete, Pistola.\n\nARMAS A DISTANCIA SENCILLAS: Arco corto, Ballesta ligera, Dardo, Honda.\n\nARMAS CUERPO A CUERPO MARCIALES: Alabarda, Cimitarra, Espada corta, Espada larga, Espadón, Estoque, Guja, Hacha a dos manos, Hacha de guerra, Lanza de caballería, Látigo, Lucero del alba, Mangual, Martillo de guerra, Maza a dos manos, Pica, Pico de guerra, Tridente.\n\nARMAS CUERPO A CUERPO SENCILLAS: Bastón, Daga, Garrote, Garrote grande, Hacha de mano, Hoz, Jabalina, Lanza, Martillo ligero, Maza.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "COMPETENCIA CON ARMAS",
+    "category": "General",
+    "description": "Cualquier criatura puede empuñar un arma, pero solo suma su bonificador por competencia a las tiradas de ataque si es competente con ella. La competencia puede otorgarse con armas concretas o con una categoría, como armas sencillas o marciales.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "PROPIEDADES DE LAS ARMAS",
+    "category": "General",
+    "description": "Las propiedades describen condiciones y formas especiales de utilizar un arma. Cada arma muestra sus propiedades en su ficha. Consulta también las entradas individuales de cada propiedad.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "SUTIL",
+    "category": "General",
+    "description": "Puedes elegir Fuerza o Destreza para las tiradas de ataque y daño con esta arma. Debes utilizar el mismo modificador en ambas tiradas.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "PESADA",
+    "category": "General",
+    "description": "Tienes desventaja en las tiradas de ataque con esta arma si es cuerpo a cuerpo y tu Fuerza es inferior a 13, o si es a distancia y tu Destreza es inferior a 13.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "LIGERA",
+    "category": "General",
+    "description": "Cuando realizas la acción de Atacar y atacas con un arma ligera, puedes hacer un ataque adicional como acción adicional más adelante en el mismo turno. Ese ataque debe hacerse con otra arma ligera y no suma el modificador por característica al daño, salvo que sea negativo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "RECARGA",
+    "category": "General",
+    "description": "Cuando utilizas una acción, acción adicional o reacción para atacar con esta arma, solo puedes disparar una unidad de munición, aunque normalmente pudieras realizar más ataques.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "GRAN ALCANCE",
+    "category": "General",
+    "description": "Aumenta 1,5 m tu alcance al atacar con esta arma y al determinar el alcance de tus ataques de oportunidad con ella.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "ARROJADIZA",
+    "category": "General",
+    "description": "Puedes lanzar esta arma para realizar un ataque a distancia y desenvainarla como parte del ataque. Si es un arma cuerpo a cuerpo, utilizas el mismo modificador por característica que empleas para atacar cuerpo a cuerpo con ella.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "A DOS MANOS",
+    "category": "General",
+    "description": "Necesitas utilizar las dos manos para atacar con esta arma.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "VERSÁTIL",
+    "category": "General",
+    "description": "Puedes utilizar esta arma con una o dos manos. El daño indicado entre paréntesis se aplica cuando la utilizas con las dos manos para realizar un ataque cuerpo a cuerpo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
   }
 ]
