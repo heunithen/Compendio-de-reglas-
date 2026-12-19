@@ -5770,5 +5770,19 @@
     "description": "Puedes utilizar esta arma con una o dos manos. El daño indicado entre paréntesis se aplica cuando la utilizas con las dos manos para realizar un ataque cuerpo a cuerpo.",
     "source": "Manual del Jugador 2024",
     "glossary": true
+  },
+  {
+    "name": "MUNICIÓN (PROPIEDAD DE ARMA)",
+    "category": "General",
+    "description": "Solo puedes realizar ataques a distancia con esta arma si dispones de la munición indicada. Cada ataque consume una unidad. Cargar un arma de una mano forma parte del ataque y requiere una mano libre. Tras un combate, puedes dedicar 1 minuto a recuperar la mitad de la munición gastada, redondeando hacia abajo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "ALCANCE DE ARMA",
+    "category": "General",
+    "description": "El alcance de un arma a distancia indica dos distancias: alcance normal y alcance largo. Si atacas más allá del alcance normal, tienes desventaja en la tirada de ataque. No puedes atacar a un objetivo más allá del alcance largo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
   }
 ]
