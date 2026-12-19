@@ -16,7 +16,7 @@ ESTADO GENERAL
 - [x] Añadir navegación de retorno a la ficha de origen.
 - [x] Hacer tolerante la carga a fallos parciales y añadir reintento.
 - [x] Añadir validación automática de JSON y sintaxis JavaScript en GitHub Actions.
-- [x] Actualizar caché del service worker a v12.
+- [x] Actualizar caché del service worker (actualmente v15).
 
 1. FORMATO DE REGLAS Y FICHAS
 - [ ] Revisar los formatos actuales sin cambiar el texto original de las reglas.
@@ -35,6 +35,7 @@ ESTADO GENERAL
 - [x] Cargar catálogos de forma independiente y mostrar reintento si alguno falla.
 - [ ] Mejorar mensajes de carga/error y posibilidad de reintento.
 - [ ] Revisar búsqueda global/local, tildes, filtros combinados y navegación.
+  - [x] Unificar campos consultados por búsqueda local y global; incluir bloque de estadísticas, propiedades, maestría y datos de conjuros. Pendiente prueba interactiva.
 - [ ] Revisar consistencia y duplicados de datos antes de corregirlos.
   - Hallazgo: 634 registros de equipo/armas/armaduras/objetos en rules.json; 201 coinciden con items.json y 433 no están en ese catálogo. No fusionar sin confirmar alcance y formato.
 - [ ] Organizar el código por responsabilidades sin alterar la interfaz (pendiente; requiere una separación gradual para no romper la aplicación).
