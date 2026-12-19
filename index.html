@@ -378,18 +378,17 @@ footer{border-color:var(--line);color:#877761}
 </style>
 </head>
 <body>
-<header class="minimal-head"><div class="wrap minimal-head-inner"><span>COMPENDIO DE REGLAS</span><span id="cardCounter">01 / 06</span></div></header>
+<header class="minimal-head"><div class="wrap minimal-head-inner"><span>COMPENDIO DE REGLAS</span><span id="cardCounter">01 / 05</span></div></header>
 <main class="wrap app-shell">
 <div class="home-view" id="homeView">
 <section class="categories" id="categories" aria-label="Secciones del compendio">
 <button class="category" data-category="general"><span class="card-number">01</span><span class="cat-name">Reglas generales</span></button>
-<button class="category" data-category="combat"><span class="card-number">02</span><span class="cat-name">Reglas de combate</span></button>
-<button class="category" data-category="traits"><span class="card-number">03</span><span class="cat-name">Rasgos</span></button>
-<button class="category" data-category="spells"><span class="card-number">04</span><span class="cat-name">Conjuros</span></button>
-<button class="category" data-category="items"><span class="card-number">05</span><span class="cat-name">Objetos</span></button>
-<button class="category" data-category="monsters"><span class="card-number">06</span><span class="cat-name">Monstruos</span></button>
+<button class="category" data-category="traits"><span class="card-number">02</span><span class="cat-name">Rasgos</span></button>
+<button class="category" data-category="spells"><span class="card-number">03</span><span class="cat-name">Conjuros</span></button>
+<button class="category" data-category="items"><span class="card-number">04</span><span class="cat-name">Objetos</span></button>
+<button class="category" data-category="monsters"><span class="card-number">05</span><span class="cat-name">Monstruos</span></button>
 </section>
-<div class="carousel-dots" aria-hidden="true"><i class="selected"></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="carousel-dots" aria-hidden="true"><i class="selected"></i><i></i><i></i><i></i><i></i></div>
 </div>
 
 <section class="results-view" id="resultsView">
@@ -402,7 +401,7 @@ footer{border-color:var(--line);color:#877761}
 <nav class="bottom" id="bottomNav" aria-label="Navegación principal"></nav>
 <footer style="display:none"></footer>
 <nav class="bottom" id="bottomNav" aria-label="Navegación principal">
-<button class="active" data-category="all"><span>⌂</span>Todo</button><button data-category="general"><span>⚖</span>Reglas</button><button data-category="combat"><span>⚔</span>Combate</button><button data-category="traits"><span>✧</span>Rasgos</button>
+<button class="active" data-category="all"><span>⌂</span>Todo</button><button data-category="general"><span>⚖</span>Reglas</button><button data-category="traits"><span>✧</span>Rasgos</button>
 </nav>
 <footer><div class="wrap">COMPENDIO D&D 2024 · Prototipo de interfaz · Los registros visibles son ejemplos de diseño, no una base de datos definitiva.</div></footer>
 <button class="quick-search-fab" id="quickSearchFab" type="button" aria-label="Abrir consulta rápida" title="Consulta rápida">
@@ -432,17 +431,15 @@ footer{border-color:var(--line);color:#877761}
 </section>
 
 <script>
-const names={all:'Consulta rápida',general:'Reglas generales',combat:'Reglas de combate',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos'};
-const paths={general:'data/rules.json',combat:'data/rules.json',traits:'data/traits.json',spells:'data/spells.json',items:'data/items.json',monsters:'data/monsters-es.json'};
+const names={all:'Consulta rápida',general:'Reglas generales',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos'};
+const paths={general:'data/rules.json',traits:'data/traits.json',spells:'data/spells.json',items:'data/items.json',monsters:'data/monsters-es.json'};
 let catalogs={},category='all',filtersState={},openFilterMenu='',searchTerm='',monsterLanguage='es';
-const combatRuleCategories=new Set(['Estado','Acción','Peligro']);
 const $=id=>document.getElementById(id);
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function getClassAndLevel(x){const d=x.description||'';const cm=d.match(/Clase:\s*([^\n]+)/i),lm=d.match(/Nivel:\s*(\d+)/i);return {className:cm?.[1]?.trim()||'',level:lm?Number(lm[1]):null};}
 function categoryRecords(id){
  if(id==='all')return Object.entries(catalogs).flatMap(([key,arr])=>arr.map(x=>({...x,_section:key})));
- if(id==='general')return (catalogs.general||[]).filter(x=>x.category==='General'||x.category==='Reglas generales').map(x=>({...x,_section:'general'}));
- if(id==='combat')return (catalogs.general||[]).filter(x=>x.category==='Reglas de combate'||combatRuleCategories.has(x.category)).map(x=>({...x,_section:'general'}));
+ if(id==='general')return (catalogs.general||[]).filter(x=>x.category!=='Objetos').map(x=>({...x,_section:'general'}));
  if(id==='items')return [...(catalogs.items||[]).map(x=>({...x,_section:'items'})),...(catalogs.general||[]).filter(x=>x.category==='Objetos').map(x=>({...x,_section:'general'}))];
  return (catalogs[id]||[]).map(x=>({...x,_section:id}));
 }
@@ -564,10 +561,7 @@ function buildFilters(list){
  const addGroup=(key,label,options)=>groups.push({key,label,options});
  if(category==='general'){
   addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
-  addGroup('ruleType','Tema',['General','Reglas generales']);
- }else if(category==='combat'){
-  addGroup('letter','Letra',uniqueSorted(list.map(firstLetter)));
-  addGroup('ruleType','Tema',['Reglas de combate','Estados','Acciones','Peligros']);
+  addGroup('ruleType','Tema',uniqueSorted(list.map(x=>x.category)));
  }else if(category==='traits'){
   addGroup('class','Clase',uniqueSorted(list.map(traitClass)));
   let traitsForSelection=list;
@@ -749,8 +743,8 @@ function render(){
    const facts=[['Tipo',x.type],['Precio',x.price],['Peso',x.weight]].filter(v=>v[1]);
    return '<article class="entry item-entry"><div class="item-heading"><span class="tag">Objeto</span><h3>'+esc(name)+'</h3></div><div class="item-facts">'+facts.map(([k,v])=>'<div class="item-fact"><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="source" style="padding:8px 16px 12px">'+esc(source)+'</div></article>';
   }
-  if(category==='general'||category==='combat'){
-   const label=category==='combat'?'Regla de combate':'Regla general';
+  if(category==='general'){
+   const label='Regla general';
    return '<article class="entry rule-entry"><div class="rule-heading"><span class="tag">'+label+(x.category?' · '+esc(x.category):'')+'</span><h3>'+esc(name)+'</h3></div><div class="detail-body">'+paragraphs(x.description)+'</div><div class="source" style="padding:0 16px 12px">'+esc(source)+'</div></article>';
   }
   const cl=getClassAndLevel(x),sub=(x.description||'').match(/Subclase:\s*([^\n]+)/i)?.[1]?.trim();
@@ -823,7 +817,6 @@ const cardCount=originalCards.length;
 const carouselDots=[...document.querySelectorAll('.carousel-dots i')];
 const coverPaths={
  general:'plantillas/reglas-generales.webp',
- combat:'plantillas/reglas-combate.webp',
  traits:'plantillas/rasgos.webp',
  spells:'plantillas/magia.webp',
  items:'plantillas/objetos.webp',
@@ -935,7 +928,6 @@ function quickSearchText(x){
 function quickSearchSection(key,x){
  if(key==='general'){
   if(x.category==='Objetos')return 'items';
-  if(x.category==='Reglas de combate'||combatRuleCategories.has(x.category))return 'combat';
   return 'general';
  }
  return key;
