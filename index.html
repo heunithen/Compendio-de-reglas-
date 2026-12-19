@@ -438,7 +438,7 @@ const $=id=>document.getElementById(id);
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function getClassAndLevel(x){const d=x.description||'';const cm=d.match(/Clase:\s*([^\n]+)/i),lm=d.match(/Nivel:\s*(\d+)/i);return {className:cm?.[1]?.trim()||'',level:lm?Number(lm[1]):null};}
 function categoryRecords(id){
- if(id==='all')return Object.entries(catalogs).flatMap(([key,arr])=>arr.map(x=>({...x,_section:key})));
+ if(id==='all')return Object.entries(catalogs).flatMap(([key,arr])=>(arr||[]).filter(x=>key!=='general'||(x.glossary===true&&x.category!=='Objetos')).map(x=>({...x,_section:key})));
  if(id==='general')return (catalogs.general||[]).filter(x=>x.glossary===true&&x.category!=='Objetos').map(x=>({...x,_section:'general'}));
  if(id==='items')return (catalogs.items||[]).filter(x=>x.source==='Manual del jugador').map(x=>({...x,_section:'items'}));
  return (catalogs[id]||[]).map(x=>({...x,_section:id}));
@@ -943,7 +943,7 @@ function runQuickSearch(query){
  const ignored=new Set(['que','como','hace','para','del','las','los','una','uno','con','por','necesito','tiene','es','el','la','de','un','cuanto','cuanta','cual','cuales','funciona','alcance','tirada']);
  const terms=normalizeText(query).split(/[^a-z0-9]+/).filter(t=>t.length>1&&!ignored.has(t));
  if(!terms.length)return [];
- const records=Object.entries(catalogs).flatMap(([key,arr])=>(arr||[]).filter(x=>key!=='general'||x.category!=='Objetos').map(x=>({...x,_quickKey:key,_quickSection:quickSearchSection(key,x)})));
+ const records=Object.entries(catalogs).flatMap(([key,arr])=>(arr||[]).filter(x=>key!=='general'||(x.glossary===true&&x.category!=='Objetos')).map(x=>({...x,_quickKey:key,_quickSection:quickSearchSection(key,x)})));
  const phrase=normalizeText(query).replace(/[¿?¡!.,;:]/g,' ').trim();
  return records.map(x=>{
   const hay=quickSearchText(x),name=normalizeText(x.name||x.title||'');
