@@ -28,9 +28,21 @@ FALLOS CONFIRMADOS
 - Ubicación: data/monsters.json, perfiles «Cyclops Sentry» y «Fomorian».
 - Fuente: D&D Beyond, Changelog / Monster Manual Errata: https://www.dndbeyond.com/sources/dnd/sae/monster-manual
 
+4. Acción «Estabilizar a un personaje» sin límite de distancia
+- La regla actual permite estabilizar a cualquier criatura con 0 PG, sin indicar distancia.
+- La errata oficial del Manual del Jugador exige que la criatura con 0 PG esté a 5 pies o menos (1,5 m).
+- Ubicación: data/rules.json, entrada «Estabilizar a un personaje».
+- Fuente: D&D Beyond, Player’s Handbook Errata, «Stabilizing a Character» (p. 29): https://www.dndbeyond.com/sources/dnd/sae/players-handbook
+
+5. Escuela incorrecta en «Esfera de llamas»
+- La ficha indica escuela «Conjuración».
+- La errata oficial cambia la escuela de Flaming Sphere a Evocation; en el compendio debe figurar «Evocación».
+- Ubicación: data/spells.json, entrada «Esfera de llamas».
+- Fuente: D&D Beyond, Player’s Handbook Errata, «Flaming Sphere» (p. 275): https://www.dndbeyond.com/sources/dnd/sae/players-handbook
+
 COMPROBACIONES REALIZADAS
 - Monstruos: los daños, dados y tipos de daño de los 503 perfiles coinciden con el manual. También se contrastaron las erratas oficiales: Ancient Red Dragon (1/Day Each), Ancient White Dragon (CAR 18), Arcanaloth (CA 18), Balor (287 PG), Cultist Hierophant (sin Mage Armor en la lista), Goblin Boss (alcance 80/320), Performer Legend (+9 a iniciativa), Performer Maestro (+7) y Swarm of Lemures (DES 7 y abertura para criatura Mediana) ya están correctamente actualizados. El manual local conserva los valores impresos anteriores en esos casos.
-- Conjuros: 390 de 391 entradas cotejadas con su sección del Manual del Jugador. Las diferencias de escalado de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen la errata oficial: 1d8, 1d12 y 1d8, respectivamente. Una entrada no pudo localizarse mediante el título exacto y queda pendiente de comprobación manual.
+- Conjuros: 390 de 391 entradas cotejadas con su sección del Manual del Jugador. Las diferencias de escalado de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen la errata oficial: 1d8, 1d12 y 1d8, respectivamente. Aspectos animales, Conjurar seres del bosque, Insecto gigante, Polimorfar, Cambiar de forma y Polimorfar verdadero también reflejan sus erratas. «Esfera de llamas» conserva una escuela incorrecta y está registrada arriba. Una entrada no pudo localizarse mediante el título exacto y queda pendiente de comprobación manual.
 - Rasgos: 98 entradas con referencias a daño cotejadas con el Manual del Jugador. No se confirmó ninguna discrepancia.
 - Armas: 38 perfiles básicos comparados directamente con las tablas del Manual del Jugador y 8 armas de fuego con la tabla de la Guía del Dungeon Master. Daño, maestría, propiedades, peso y precio coinciden.
 - Glosario: 126 de 157 entradas con página de referencia localizadas en el Manual del Jugador. No se encontraron diferencias en los dados de daño de las entradas cotejadas.
