@@ -1,4 +1,4 @@
-const CACHE_NAME = 'compendio-dnd-2024-v3';
+const CACHE_NAME = 'compendio-dnd-2024-v4';
 const CORE_FILES = [
   './',
   './index.html',
@@ -47,8 +47,8 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     try {
-      const response = await fetch(request);
-      if (response && response.ok) cache.put(request, response.clone());
+      const response = await fetch(request, { cache: 'no-cache' });
+      if (response && response.ok) await cache.put(request, response.clone());
       return response;
     } catch (_) {
       const cached = await cache.match(request);
