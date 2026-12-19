@@ -1,0 +1,56 @@
+PLAN DE ACTUALIZACION INTEGRAL — COMPENDIO D&D 2024
+Fecha de inicio: 2026-12-19
+Repositorio: heunithen/Compendio-de-reglas-
+Rama de trabajo: main
+Respaldo previo: backup/antes-auditoria-integral-2026-12-19
+
+Este archivo es la lista de control del trabajo. Actualizar las casillas a medida que se completen tareas verificadas.
+No marcar una tarea como lista si solo se ha escrito código: debe haberse comprobado.
+
+ESTADO GENERAL
+- [x] Crear respaldo del estado completo del proyecto antes de modificarlo (rama Git).
+- [x] Crear este archivo de seguimiento.
+- [ ] Completar implementación y pruebas.
+
+1. FORMATO DE REGLAS Y FICHAS
+- [ ] Revisar los formatos actuales sin cambiar el texto original de las reglas.
+- [ ] Mejorar presentación de encabezados, subtítulos, párrafos, listas y tablas.
+- [ ] Diferenciar definiciones, procedimientos, excepciones y ejemplos cuando el contenido lo permita.
+- [ ] Revisar reglas con tablas y estructuras complejas.
+- [ ] Mantener formatos específicos de monstruos, conjuros, objetos y rasgos.
+- [ ] Verificar que la presentación no oculte ni descarte información.
+
+2. FUNCIONAMIENTO GENERAL Y CALIDAD DEL CÓDIGO
+- [ ] Revisar la carga de catálogos y los errores parciales.
+- [ ] Mejorar mensajes de carga/error y posibilidad de reintento.
+- [ ] Revisar búsqueda global/local, tildes, filtros combinados y navegación.
+- [ ] Revisar consistencia y duplicados de datos antes de corregirlos.
+- [ ] Organizar el código por responsabilidades sin alterar la interfaz.
+- [ ] Añadir comprobaciones automatizadas para datos, búsqueda, filtros y navegación.
+- [ ] Comprobar funcionamiento offline y caché.
+
+3. ENLACES ENTRE CONTENIDOS
+- [ ] Definir identificadores estables para los registros.
+- [ ] Construir índice de reglas y contenidos por nombre normalizado.
+- [ ] Detectar referencias explícitas y resolver destinos existentes.
+- [ ] Convertir referencias verificadas en enlaces pulsables.
+- [ ] Permitir navegación entre categorías y acceso directo a la ficha.
+- [ ] Añadir forma de volver al contenido de origen.
+- [ ] Registrar referencias ambiguas o sin destino; no crear enlaces falsos.
+- [ ] Comprobar enlaces rotos y coincidencias erróneas.
+
+4. VALIDACIÓN FINAL Y PUBLICACIÓN
+- [ ] Validar JSON y todos los catálogos.
+- [ ] Probar las cinco categorías en móvil y escritorio.
+- [ ] Probar filtros, búsquedas, enlaces y botón volver.
+- [ ] Probar aplicación instalada/offline y actualización de caché.
+- [ ] Verificar GitHub Pages publicado.
+- [ ] Anotar aquí cualquier tarea pendiente o limitación encontrada.
+
+REGISTRO DE HALLAZGOS INICIALES
+- index.html concentra interfaz, estilos y buena parte de la lógica.
+- La carga conjunta de catálogos usa Promise.all; revisar tolerancia a fallos parciales.
+- El renderizado de texto se basa en patrones y expresiones regulares.
+- Las referencias en las descripciones no están convertidas sistemáticamente en enlaces.
+- Recuento observado en la auditoría: reglas 859, rasgos 417, conjuros 391, objetos 201, monstruos en español 503. Verificar estos recuentos durante la implementación.
+- Hay registros con nombres repetidos y campos ausentes que requieren revisión individual; no borrar ni fusionar automáticamente.
