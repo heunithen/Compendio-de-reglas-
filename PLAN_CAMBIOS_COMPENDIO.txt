@@ -36,7 +36,7 @@ ESTADO GENERAL
 - [ ] Revisar consistencia y duplicados de datos antes de corregirlos.
   - Hallazgo: 634 registros de equipo/armas/armaduras/objetos en rules.json; 201 coinciden con items.json y 433 no están en ese catálogo. No fusionar sin confirmar alcance y formato.
 - [ ] Organizar el código por responsabilidades sin alterar la interfaz (pendiente; requiere una separación gradual para no romper la aplicación).
-- [x] Añadir comprobación automatizada inicial de integridad JSON, sintaxis JS y presencia del sistema de enlaces.
+- [x] Añadir comprobación automatizada de integridad JSON, sintaxis JS, referencias explícitas y marcadores de tablas.
 - [ ] Ampliar pruebas automatizadas de búsqueda, filtros y navegación.
 - [x] Actualizar versión de caché para forzar renovación de la interfaz.
 - [ ] Comprobar funcionamiento offline real en navegador.
