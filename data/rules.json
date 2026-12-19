@@ -5784,5 +5784,642 @@
     "description": "El alcance de un arma a distancia indica dos distancias: alcance normal y alcance largo. Si atacas más allá del alcance normal, tienes desventaja en la tirada de ataque. No puedes atacar a un objetivo más allá del alcance largo.",
     "source": "Manual del Jugador 2024",
     "glossary": true
+  },
+  {
+    "name": "Acólito",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Inteligencia, Sabiduría, Carisma\nDote: Iniciado en la magia (clérigo) (consulta el capítulo 5)\nCompetencias en habilidades: Perspicacia y Religión\nCompetencia con herramientas: suministros de calígrafo\nEquipo: elige A o B: (A) suministros de calígrafo, libro\n(de oraciones), pergamino (10 hojas), símbolo sagrado,\ntúnica y 8 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Animador",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Fuerza, Destreza, Carisma\nDote: Músico (consulta el capítulo 5)\nCompetencias en habilidades: Acrobacias e Interpretación\nCompetencia con herramientas: elige un tipo de instrumento\nmusical (consulta el capítulo 6)\nEquipo: elige A o B: (A) instrumento musical (el mismo que\narriba), 2 disfraces, espejo, perfume, ropas de viaje y 11 po,\no (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Artesano",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Fuerza, Destreza, Inteligencia\nDote: Fabricante (consulta el capítulo 5)\nCompetencias en habilidades: Investigación y Persuasión\nCompetencia con herramientas: elige un tipo de herramientas\nde artesano (consulta el capítulo 6)\nEquipo: elige A o B: (A) herramientas de artesano (las mismas\nque arriba), 2 bolsas, ropas de viaje\ny 32 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Campesino",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Fuerza, Constitución, Sabiduría\nDote: Duro (consulta el capítulo 5)\nCompetencias en habilidades: Naturaleza y Trato con animales\nCompetencia con herramientas: herramientas de carpintero\nEquipo: elige\nA o B: (A) hoz, herramientas de carpintero, útiles\nde sanador, olla de hierro, pala, ropas de viaje y 30 po, o (B)\n50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Charlatán",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Destreza, Constitución, Carisma\nDote: Habilidoso (consulta el capítulo 5)\nCompetencias en habilidades: Engaño y Juego de manos\nCompetencia con herramientas: útiles para falsificar\nEquipo: elige A o B: (A) útiles para falsificar, disfraz, ropas\nde calidad y 15 po, o (b) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Comerciante",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Constitución, Inteligencia,\nCarisma\nDote: Afortunado (consulta el capítulo 5)\nCompetencias en habilidades: Persuasión y Trato con animales\nCompetencia con herramientas: herramientas de navegante\nEquipo: elige A o B: (A) herramientas de navegante, 2 bolsas,\nropas de viaje y 22 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Criminal",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Destreza, Constitución,\nInteligencia\nDote: Alerta (consulta el capítulo 5)\nCompetencias en habilidades: Juego de manos y Sigilo\nCompetencia con herramientas: herramientas de ladrón\nEquipo: elige A o B: (A) 2 dagas, herramientas de ladrón,\n2 bolsas, palanqueta, ropas de viaje\ny 16 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Ermitaño",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Constitución, Sabiduría, Carisma\nDote: Sanador (consulta el capítulo 5)\nCompetencias en habilidades: Medicina y Religión\nCompetencia con herramientas: útiles de herborista\nEquipo: elige A o B: (A) bastón, útiles de herborista, aceite\n(3 frascos), lámpara, libro (de filosofía), petate, ropas de viaje\ny 16 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Erudito",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Constitución, Inteligencia, Sabiduría\nDote: Iniciado en la magia (mago) (consulta el capítulo 5)\nCompetencias en habilidades: Conocimiento arcano e Historia\nCompetencia con herramientas: suministros de calígrafo\nEquipo: elige A o B: (A) bastón, suministros de calígrafo, libro (de historia), pergamino (8 hojas), túnica y 8 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Escriba",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Destreza, Inteligencia, Sabiduría\nDote: Habilidoso (consulta el capítulo 5)\nCompetencias en habilidades: Investigación y Percepción\nCompetencia con herramientas: suministros de calígrafo\nEquipo: elige A o B: (A) suministros de calígrafo, aceite (3 frascos), lámpara, pergamino (12 hojas), ropas de calidad y 23 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Guardia",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Fuerza, Inteligencia, Sabiduría\nDote: Alerta (consulta el capítulo 5)\nCompetencias en habilidades: Atletismo y Percepción\nCompetencia con herramientas: elige un tipo de juego\n(consulta el capítulo 6)\nEquipo: elige A o B: (A) lanza, ballesta ligera, 20 virotes,\njuego (el mismo que arriba), aljaba, esposas, linterna sorda,\nropas de viaje y 12 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Guía",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Destreza, Constitución,\nSabiduría\nDote: Iniciado en la magia (druida) (consulta el capítulo 5)\nCompetencias en habilidades: Sigilo y Supervivencia\nCompetencia con herramientas: herramientas de cartógrafo\nEquipo: elige A o B: (A) arco corto, 20 flechas, herramientas\nde cartógrafo, aljaba, petate, tienda, ropas de viaje y 3 po,\no (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Marinero",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Fuerza, Destreza, Sabiduría\nDote: Matón de taberna (consulta el capítulo 5)\nCompetencias en habilidades: Acrobacias y Percepción\nCompetencia con herramientas: herramientas de navegante\nEquipo: elige A o B: (A) daga, herramientas de navegante,\ncuerda, ropas de viaje y 20 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Noble",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Fuerza, Inteligencia, Carisma\nDote: Habilidoso (consulta el capítulo 5)\nCompetencias en habilidades: Historia y Persuasión\nCompetencia con herramientas: elige un tipo de juego\n(consulta el capítulo 6)\nEquipo: elige A o B: (A) juego (el mismo que arriba), perfume,\nropas de calidad y 29 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Soldado",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Fuerza, Destreza, Constitución\nDote: Atacante salvaje (consulta el capítulo 5)\nCompetencias en habilidades: Atletismo e Intimidación\nCompetencia con herramientas: elige un tipo de juego\n(consulta el capítulo 6)\nEquipo: elige A o B: (A) lanza, arco corto, 20 flechas, aljaba,\njuego (el mismo que arriba), útiles de sanador, ropas de viaje\ny 14 po, o (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Vagabundo",
+    "category": "Trasfondos",
+    "description": "Puntuaciones de característica: Destreza, Sabiduría, Carisma\nDote: Afortunado (consulta el capítulo 5)\nCompetencias en habilidades: Perspicacia y Sigilo\nCompetencia con herramientas: herramientas de ladrón\nEquipo: elige A o B: (A) 2 dagas, herramientas de ladrón,\njuego (cualquiera), 2 bolsas, petate, ropas de viaje y 16 po,\no (B) 50 po",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Afortunado",
+    "category": "Dotes",
+    "description": "Categoría: Origen\n\nDote de origen\nObtienes los siguientes beneficios:\nPuntos de suerte. Tienes una cantidad de puntos de\nsuerte igual a tu bonificador por competencia y puedes\ngastarlos en los siguientes beneficios. Recuperas los\npuntos de suerte gastados tras finalizar un descanso largo.\nVentaja. Cuando tires 1d20 para realizar una prueba\ncon d20, puedes gastar 1 punto de suerte para otorgarte\nventaja en la tirada.\nDesventaja. Cuando una criatura tire 1d20 en una tirada\nde ataque contra ti, puedes gastar 1 punto de suerte para\nimponerle desventaja en esa tirada.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Alerta",
+    "category": "Dotes",
+    "description": "Categoría: Origen\n\nDote de origen\nObtienes los siguientes beneficios:\nCompetencia en iniciativa. Cuando tires iniciativa,\npuedes sumar tu bonificador por competencia a la tirada.\nIntercambio de iniciativa. Justo después de tirar iniciativa,\npuedes cambiar tu iniciativa con la de un aliado que esté\ndispuesto a hacerlo en el mismo combate. No puedes\nhacer este intercambio si el aliado o tú tenéis el estado\nde incapacitado.\n\nFIN PÁGINA PDF: 202\n\nINICIO PÁGINA PDF: 203\nPÁGINA IMPRESA: 201",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Atacante salvaje",
+    "category": "Dotes",
+    "description": "Categoría: Origen\n\nDote de origen\nTe has preparado para asestar golpes especialmente\ndañinos. Una vez por turno, cuando aciertes a un\nobjetivo con un arma, podrás tirar dos veces los\ndados de daño del arma y usar el resultado que\nprefieras contra el objetivo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Duro",
+    "category": "Dotes",
+    "description": "Categoría: Origen\n\nDote de origen\nTus puntos de golpe máximos aumentan en una\ncantidad igual al doble del nivel de tu personaje\ncuando adquieres esta dote. A partir de entonces,\ncada vez que subas un nivel de personaje, tus puntos\nde golpe máximos aumentan en 2 puntos de golpe\nadicionales.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Fabricante",
+    "category": "Dotes",
+    "description": "Categoría: Origen\n\nDote de origen\nObtienes los siguientes beneficios:\nCompetencia con herramientas. Ganas competencia\ncon tres herramientas de artesano que elijas de la tabla\n“Fabricación rápida”.\nDescuento. Cuando compres un objeto no mágico,\nconseguirás un 20 % de descuento.\nFabricación rápida. Tras finalizar un descanso largo,\npuedes fabricar un objeto de la tabla “Fabricación rápida”\nsi posees las herramientas de artesano asociadas a ese\nobjeto y tienes competencia con ellas. El objeto durará\nhasta que acabes otro descanso largo; en ese momento,\nse deshará.\nTABLA: FABRICACIÓN RÁPIDA\nCOLUMNAS: Herramientas de artesano | Equipo fabricado\nFILA: Herramientas de albañil | Polipasto\nFILA: Herramientas de alfarero | Jarro, lámpara\nFILA: Herramientas de carpintero | Antorcha, escalera\nFILA: Herramientas de curtidor | Bolsa, estuche\nFILA: Herramientas de ebanista | Bastón, garrote, garrote grande\nFILA: Herramientas de herrero | Abrojos, bolas de metal, cubo, garfio de escalada, olla de hierro\nFILA: Herramientas de manitas | Campana, pala, yesca\nFILA: Herramientas de tejedor | Cesta, cuerda, red, tienda\nFIN DE TABLA",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Habilidoso",
+    "category": "Dotes",
+    "description": "Categoría: Origen\n\nDote de origen\nGanas competencia en cualquier combinación de tres\nhabilidades o herramientas que elijas.\nRepetible. Puedes elegir esta dote más de una vez.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Iniciado en la magia",
+    "category": "Dotes",
+    "description": "Categoría: Origen\n\nDote de origen\nObtienes los siguientes beneficios:\nDos trucos. Aprendes dos trucos de tu elección\nescogidos de entre los de la lista de conjuros de clérigo,\ndruida o mago. Tu aptitud mágica para los conjuros de\nesta dote es la Inteligencia, la Sabiduría o el Carisma\n(elígela cuando selecciones esta dote).\nConjuro de nivel 1. Elige un conjuro de nivel 1 de la\nmisma lista que seleccionaste para los trucos de esta dote.\nSiempre tienes ese conjuro preparado. Puedes lanzarlo\nuna vez sin gastar un espacio de conjuro y recuperas\nla capacidad de hacerlo de esta forma tras finalizar un\ndescanso largo. También puedes lanzar el conjuro usando\ncualquier espacio de conjuro que tengas.\nCambiar conjuro. Cada vez que subas un nivel, puedes\nreemplazar uno de los conjuros que elijas con esta dote\npor un conjuro distinto del mismo nivel de la lista de\nconjuros seleccionada.\nRepetible. Puedes elegir esta dote más de una vez,\npero debes elegir una lista de conjuros distinta cada vez.\n\nFIN PÁGINA PDF: 203\n\nINICIO PÁGINA PDF: 204\nPÁGINA IMPRESA: 202",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Matón de taberna",
+    "category": "Dotes",
+    "description": "Categoría: Origen\n\nDote de origen\nObtienes los siguientes beneficios:\nAtaque sin armas mejorado. Cuando aciertes con\ntu ataque sin armas y causes daño, puedes infligir\nuna cantidad de daño contundente igual a 1d4 más tu\nmodificador por Fuerza en lugar del daño habitual de\nun ataque sin armas.\nRepetir tiradas de daño. Siempre que tires un dado de\ndaño para un ataque sin armas, podrás volver a tirarlo\nsi sacas un 1 y deberás utilizar el nuevo resultado.\nArmas improvisadas. Tienes competencia con las armas\nimprovisadas.\nEmpujar. Cuando aciertes a una criatura con un ataque\nsin armas como parte de la acción de atacar en tu turno,\ncausarás daño al objetivo y también podrás empujarlo\n1,5 m respecto a ti. Solo puedes usar este beneficio una\nvez por turno.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Músico",
+    "category": "Dotes",
+    "description": "Categoría: Origen\n\nDote de origen\nObtienes los siguientes beneficios:\nFormación instrumental. Ganas competencia con tres\ninstrumentos musicales de tu elección.\nCanción alentadora. Cuando termines un descanso corto\no largo, puedes tocar una canción con un instrumento\nmusical con el que seas competente y darles inspiración\nheroica a los aliados que te escuchen. La cantidad de\naliados a los que puedas influir de esta forma es igual\na tu bonificador por competencia.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Sanador",
+    "category": "Dotes",
+    "description": "Categoría: Origen\n\nDote de origen\nObtienes los siguientes beneficios:\nMédico de batalla. Si tienes útiles de sanador, puedes\ngastar un uso y tratar a una criatura que esté a 1,5 m\no menos de ti como acción de utilizar. La criatura puede\ngastar uno de sus dados de puntos de golpe y luego\ntirarás ese dado. La criatura recupera una cantidad de\npuntos de golpe igual al resultado más tu bonificador\npor competencia.\nRepetir tiradas de curación. Siempre que tires un dado\npara determinar cuántos puntos de golpe restableces con\nun conjuro o con el beneficio de médico de batalla de esta\ndote, podrás volver a tirarlo si sacas un 1 y deberás utilizar\nel nuevo resultado.\nDOTES GENERALES\nEstas dotes pertenecen a la categoría general.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Acechador",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Destreza 13 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Destreza en 1, hasta un máximo de 20.\nVisión ciega. Tienes visión ciega hasta 3 m.\nNiebla de guerra. Aprovechas las distracciones de la\nbatalla, lo que te da ventaja en las pruebas de Destreza\n(Sigilo) que hagas como parte de la acción de esconderse\ndurante el combate.\nEn la sombra. Si haces una tirada de ataque mientras\nestás escondido y no acierta, la tirada no revelará tu\nubicación.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Actor",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Carisma 13 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Carisma en 1, hasta un máximo de 20.\nSuplantación. Mientras te disfraces de alguien real\no ficticio, tendrás ventaja en las pruebas de Carisma\n(Engaño o Interpretación) para convencer a los demás\nde que eres esa persona.\nImitación. Puedes imitar el sonido de otras criaturas,\nincluida el habla. Una criatura que escuche la imitación\ndeberá superar una prueba de Sabiduría (Perspicacia) para\ndarse cuenta de que es una farsa (CD 8 más tu modificador\npor Carisma y tu bonificador por competencia).",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Apresador",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Fuerza o Destreza 13\no más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nGolpear\ny agarrar. Cuando aciertes a una criatura con\nun ataque sin armas como parte de la acción de atacar en\ntu turno, puedes utilizar las opciones de daño y agarre.\nSolo puedes usar este beneficio una vez por turno.\nVentaja al atacar. Tienes ventaja en las tiradas de ataque\ncontra una criatura a la que estés agarrando.\nLuchador rápido. No tienes que invertir movimiento\nadicional para mover a una criatura a la que estés agarrando\nsi la criatura es de tu tamaño o más pequeña.\n\nFIN PÁGINA PDF: 204\n\nINICIO PÁGINA PDF: 205\nPÁGINA IMPRESA: 203",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Atacante a la carga",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Fuerza o Destreza 13\no más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nCarrera mejorada. Cuando realizas la acción de correr,\ntu velocidad aumenta 3 m para esa acción.\nAtaque con carga. Si te mueves al menos 3 m en línea\nrecta hacia un objetivo justo antes de acertarle con una\ntirada de ataque cuerpo a cuerpo como parte de la acción\nde atacar, elige uno de los siguientes efectos: consigues\nun 1d8 adicional en la tirada de daño del ataque o empujas\nal objetivo hasta 3 m si su tamaño está, como mucho,\nuna categoría por encima de la tuya. Puedes usar este\nbeneficio solo una vez en cada uno de tus turnos.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Atleta",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Fuerza o Destreza 13\no más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nVelocidad trepando. Obtienes una velocidad trepando\nigual a tu velocidad.\nLevantarse de un salto. Si tienes el estado de derribado,\npuedes ponerte de pie con solo 1,5 m de movimiento.\nSaltar. Puedes hacer un salto de longitud o de altura\ncon carrerilla tras moverte solo 1,5 m.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Azote de magos",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nAnticoncentración. Cuando dañes a una criatura que\nse esté concentrando, tendrá desventaja en la tirada de\nsalvación que haga para mantener la concentración.\nMente robusta. Si fallas una tirada de salvación de\nInteligencia, Sabiduría o Carisma, puedes hacer que la\nsuperes. Cuando uses este beneficio, no podrás volver\na hacerlo hasta que finalices un descanso corto o largo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Centinela",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Fuerza o Destreza 13\no más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nGuardián. Inmediatamente después de que una\ncriatura que esté a 1,5 m o menos de ti realice la acción de\ndestrabarse o acierte a un objetivo que no seas tú con un\nataque, podrás hacer un ataque de oportunidad contra\na esa criatura.\nDetener. Cuando aciertes a una criatura con un ataque\nde oportunidad, su velocidad pasará a ser 0 para el resto\ndel turno actual.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Chef",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nConstitución o Sabiduría en 1, hasta un máximo de 20.\nÚtiles de cocinero. También obtienes competencia con\nútiles de cocinero si aún no la tienes.\nComida reconstituyente. Como parte de un descanso\ncorto, puedes preparar una comida especial, siempre\nque tengas a mano los ingredientes y útiles de cocinero.\nPuedes preparar suficiente de esta comida como para\nuna cantidad de criaturas igual a 4 más tu bonificador\npor competencia. Al final del descanso corto, cualquier\ncriatura que coma la comida y gaste uno o más dados\nde golpe para recuperar puntos de golpe recuperará 1d8\npuntos de golpe adicionales.\nTentempiés tonificantes. Con 1 hora de trabajo o tras\nfinalizar un descanso largo, puedes preparar una cantidad\nde tentempiés igual a tu bonificador por competencia si\ntienes ingredientes y útiles de cocinero a mano. Estos\naperitivos especiales duran 8 horas una vez preparados.\nUna criatura puede usar una acción adicional para\ncomerse uno de estos refrigerios y obtener una cantidad\nde puntos de golpe temporales igual a tu bonificador por\ncompetencia.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Combatiente con dos armas",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Fuerza o Destreza 13\no más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nFuerza o Destreza en 1, hasta un máximo de 20.\nManejo doble mejorado. Cuando lleves a cabo la acción\nde atacar en tu turno y ataques con un arma que tenga la\npropiedad “ligera”, podrás realizar un ataque extra como\nacción adicional más adelante en el mismo turno con un\narma distinta, que deberá ser un arma cuerpo a cuerpo sin\nla propiedad “a dos manos”. No sumarás tu modificador\npor característica al daño del ataque extra salvo que el\nmodificador sea negativo.\nDesenvainar rápido. Desenvainas o envainas dos armas\nsin la propiedad “a dos manos” cuando normalmente solo\npodrías desenvainar o envainar una.\n\nFIN PÁGINA PDF: 205\n\nINICIO PÁGINA PDF: 206\nPÁGINA IMPRESA: 204",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Combatiente montado",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nFuerza, Destreza o Sabiduría en 1, hasta un máximo de 20.\nGolpe montado. Mientras estés montando, tienes ventaja\nen las tiradas de ataque contra las criaturas que no estén\nmontando situadas a 1,5 m o menos de tu montura si\nsu tamaño es, al menos, una categoría inferior al de la\nmontura.\nEsquivar de un salto. Si tu montura sufre un efecto que\nle permita hacer una tirada de salvación de Destreza para\nsufrir solo la mitad de daño, no recibe ningún daño si la\nsupera y solo sufre la mitad si la falla. Para que la montura\nconsiga este beneficio, debes estar montándola y ninguno\nde los dos puede tener el estado de incapacitado.\nGirar bruscamente. Mientras estés montando, puedes\nhacer que un ataque que acierte a tu montura te acierte\na ti en su lugar si no tienes el estado de incapacitado.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Duelista defensivo",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Destreza 13 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Destreza en 1, hasta un máximo de 20.\nParada. Si empuñas un arma sutil y otra criatura te\nacierta con un ataque cuerpo a cuerpo, puedes llevar\na cabo una reacción para sumar tu bonificador por\ncompetencia a tu clase de armadura, lo que podría hacer\nque el ataque falle. Ganas este bonificador a tu CA contra\nlos ataques cuerpo a cuerpo hasta el principio de tu\nsiguiente turno.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Entrenamiento con armas marciales",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nCompetencia con armas. Obtienes competencia con\narmas marciales.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Envenenador",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Destreza o Inteligencia en 1, hasta un máximo de 20.\nVeneno potente. Cuando hagas una tirada de daño que\ncause daño de veneno, esta ignorará la resistencia a ese\ndaño.\nPreparar veneno. Ganas competencia con los útiles\nde envenenador. Con 1 hora de trabajo usando los útiles\ny gastando materiales por un valor de 50 po, puedes crear\nuna cantidad de dosis de veneno igual a tu bonificador\npor competencia. Como acción adicional, puedes aplicar\nuna dosis de veneno en un arma o unidad de munición.\nUna vez aplicado el veneno, este conserva su potencia\ndurante 1 minuto o hasta que inflijas daño con el objeto\nenvenenado, lo que suceda antes. Cuando una criatura\nreciba daño del objeto envenenado, deberá superar\nuna tirada de salvación de Constitución (CD 8 más el\nmodificador de la característica aumentada por esta dote\ny tu bonificador por competencia) o recibirá 2d8 de daño\nde veneno y tendrá el estado de envenenada hasta el final\nde tu siguiente turno.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Experto en ballestas",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Destreza 13 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Destreza en 1, hasta un máximo de 20.\nIgnorar la recarga. Ignoras la propiedad de recarga de\nlas ballestas de mano, ballestas ligeras y ballestas pesadas\n(englobadas como “ballestas” en esta dote). Si empuñas\nuna de ellas, puedes cargar una unidad de munición\naunque no tengas ninguna mano libre.\nDisparar cuerpo a cuerpo. Estar a 1,5 m o menos de un\nenemigo no impone desventaja en tus tiradas de ataque\ncon ballestas.\nManejo doble. Cuando hagas el ataque extra de la\npropiedad “ligera”, puedes sumar tu modificador por\ncaracterística al daño del ataque extra si lo realizas\ncon una ballesta con la propiedad “ligera” y no lo estás\nsumando ya al daño.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Experto en habilidades",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 20.\nCompetencia en una habilidad. Ganas competencia en\nuna habilidad de tu elección.\nPericia. Elige una habilidad en la que tengas competencia\npero te falte pericia. Ganas pericia en dicha habilidad.\n\nFIN PÁGINA PDF: 206\n\nINICIO PÁGINA PDF: 207\nPÁGINA IMPRESA: 205",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Influencia feérica",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nTu exposición a la magia de los Parajes Feéricos te otorga\nlos siguientes beneficios.\nMejora de característica. Aumenta tu puntuación de\nInteligencia, Sabiduría o Carisma en 1, hasta un máximo\nde 20.\nMagia feérica. Elige un conjuro de nivel 1 de las escuelas\nmágicas de adivinación o encantamiento. Siempre tendrás\nese conjuro y el conjuro paso brumoso preparados. Puedes\nlanzar cada uno de estos conjuros sin gastar un espacio\nde conjuro. Cuando lances cualquiera de esos conjuros\nde esta forma, no podrás volver a lanzar ese conjuro de\neste modo hasta que finalices un descanso largo. También\npuedes lanzar estos conjuros usando espacios de conjuro\nque tengas del nivel apropiado. La aptitud mágica de los\nconjuros es la característica aumentada por esta dote.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Influencia sombría",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nTu exposición a la magia del Páramo Sombrío te otorga\nlos siguientes beneficios.\nMejora de característica. Aumenta tu puntuación de\nInteligencia, Sabiduría o Carisma en 1, hasta un máximo\nde 20.\nMagia de las sombras. Elige un conjuro de nivel 1 de las\nescuelas mágicas de ilusionismo o nigromancia. Siempre\ntendrás ese conjuro y el conjuro invisibilidad preparados.\nPuedes lanzar cada uno de estos conjuros sin gastar un\nespacio de conjuro. Cuando lances cualquiera de esos\nconjuros de esta forma, no podrás volver a lanzar ese\nconjuro de este modo hasta que finalices un descanso\nlargo. También puedes lanzar estos conjuros usando\nespacios de conjuro que tengas del nivel apropiado.\nLa aptitud mágica de los conjuros es la característica\naumentada por esta dote.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Lanzador en combate",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, rasgo Lanzamiento\nde conjuros o Magia del pacto)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nInteligencia, Sabiduría o Carisma en 1, hasta un máximo\nde 20.\nConcentración. Tienes ventaja en las tiradas de\nsalvación de Constitución que realices para mantener\nla concentración.\nConjuro reactivo. Cuando una criatura provoque un\nataque de oportunidad al salir de tu alcance, puedes\nllevar a cabo una reacción para lanzar un conjuro sobre\nla criatura en lugar de hacer un ataque de oportunidad.\nEl conjuro debe tener un tiempo de lanzamiento de una\nacción y solo puede hacer objetivo a esa criatura.\nComponentes somáticos. Puedes ejecutar los\ncomponentes somáticos de los conjuros incluso aunque\ntengas armas o un escudo en una o ambas manos.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Lanzador preciso",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, rasgo Lanzamiento\nde conjuros o Magia del pacto)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nInteligencia, Sabiduría o Carisma en 1, hasta un máximo\nde 20.\nSortear la cobertura. Tus tiradas de ataque con conjuros\nignoran las coberturas media y tres cuartos.\nLanzar conjuros cuerpo a cuerpo. Estar a 1,5 m o menos\nde un enemigo no impone desventaja en tus tiradas de\nataque con conjuros.\nAlcance aumentado. Cuando lances un conjuro que\ntenga un alcance de al menos 3 m y requiera una tirada de\nataque, puedes aumentar el alcance del conjuro en 18 m.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Lanzador ritual",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más; Inteligencia,\nSabiduría o Carisma 13 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nInteligencia, Sabiduría o Carisma en 1, hasta un máximo\nde 20.\nConjuros rituales. Elige una cantidad de conjuros igual\na tu bonificador por competencia; deben ser de nivel 1\ny estar marcados como “ritual”. Siempre tendrás esos\nconjuros preparados y podrás lanzarlos con cualquier\nespacio de conjuro que tengas. La aptitud mágica de los\nconjuros es la característica aumentada por esta dote.\nSiempre que tu bonificador por competencia aumente,\npuedes añadir otro conjuro de nivel 1 marcado como\n“ritual” a los conjuros que siempre tienes preparados\ncon este rasgo.\nRitual rápido. Con este beneficio, puedes lanzar un\nconjuro ritual que tengas preparado usando su tiempo\nde lanzamiento habitual en lugar del plazo más largo para\nun ritual. Hacer esto no requiere un espacio de conjuro.\nCuando lances el conjuro de esta forma, no podrás volver\na utilizar este beneficio hasta que finalices un descanso\nlargo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Líder inspirador",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Sabiduría o Carisma 13\no más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Sabiduría o Carisma en 1, hasta un máximo de 20.\nInterpretación fortalecedora. Tras finalizar un\ndescanso corto o largo, puedes hacer una interpretación\ninspiradora: un discurso, una canción o un baile. Cuando\nlo hagas, elige hasta seis aliados (entre los que puedes\nestar tú) que estén a 9 m o menos de ti y que hayan\npresenciado la interpretación. Las criaturas elegidas\nganan una cantidad de puntos de golpe temporales\nigual a tu nivel de personaje más el modificador de la\ncaracterística que has aumentado con esta dote.\n\nFIN PÁGINA PDF: 207\n\nINICIO PÁGINA PDF: 208\nPÁGINA IMPRESA: 206",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Ligeramente acorazado",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nEntrenamiento con armaduras. Obtienes entrenamiento\ncon armaduras ligeras y escudos.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Maestro de armas",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nPropiedad de maestría. Tu entrenamiento con armas\nte permite utilizar la propiedad de maestría con un tipo\nde arma sencilla o marcial de tu elección, siempre que\ntengas competencia con ella. Tras finalizar un descanso\nlargo, puedes cambiar el tipo de arma elegida por otra\nque cumpla el requisito.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Maestro en armaduras medias",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, entrenamiento\ncon armaduras medias)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nPortador diestro. Mientras lleves puesta una armadura\nmedia, puedes sumar 3 en lugar de 2 a tu CA si tu\npuntuación de Destreza es de 16 o más.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Maestro en armaduras pesadas",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, entrenamiento\ncon armaduras pesadas)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Constitución o Fuerza en 1, hasta un máximo de 20.\nReducción de daño. Cuando te acierte un ataque\nmientras lleves puesta una armadura pesada, cualquier\ndaño contundente, cortante y perforante que recibas\nse reducirá en una cantidad igual a tu bonificador por\ncompetencia.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Maestro en armas de asta",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Fuerza o Destreza 13\no más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Destreza o Fuerza en 1, hasta un máximo de 20.\nGolpe con asta. Inmediatamente después de que realices\nla acción de atacar con un bastón, una lanza o un arma\nque tenga las propiedades “gran alcance” y “pesada”,\npuedes usar una acción adicional para hacer un ataque\ncuerpo a cuerpo con el otro extremo del arma. El arma\ncausa daño contundente y su dado de daño para este\nataque es un d4.\nGolpe reactivo. Mientras empuñes un bastón, una lanza\no un arma que tenga las propiedades “gran alcance”\ny “pesada”, podrás llevar a cabo una reacción para hacer\nun ataque cuerpo a cuerpo contra una criatura que entre\ndentro del alcance que tengas con esa arma.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Maestro en armas pesadas",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Fuerza 13 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza en 1, hasta un máximo de 20.\nMaestría con armas pesadas. Cuando golpeas a una\ncriatura con un arma que tenga la propiedad “pesada”\ncomo parte de la acción de atacar en tu turno, puedes\nhacer que el arma cause daño adicional al objetivo. Este\ndaño adicional es igual a tu bonificador por competencia.\nAvasallar. Inmediatamente después de causar un crítico\ncon un arma cuerpo a cuerpo o de reducir a una criatura\na 0 puntos de golpe con una, puedes hacer un ataque con\nel mismo arma como acción adicional.\n\nFIN PÁGINA PDF: 208\n\nINICIO PÁGINA PDF: 209\nPÁGINA IMPRESA: 207",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Maestro en escudos",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, entrenamiento\ncon escudos)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza en 1, hasta un máximo de 20.\nGolpe con escudo. Si atacas a una criatura que\nesté a 1,5 m o menos de ti como parte de la acción\nde atacar y le aciertas con un arma cuerpo a cuerpo,\ninmediatamente podrás golpearla con tu escudo si lo\nllevas equipado y obligarla a realizar una tirada de\nsalvación de Fuerza (CD 8 más tu modificador por Fuerza\ny tu bonificador por competencia). Si la falla, podrás\nempujar al objetivo 1,5 m respecto a ti o hacer que tenga\nel estado de derribado (a tu elección). Puedes usar este\nbeneficio solo una vez en cada uno de tus turnos.\nInterponer escudo. Si sufres un efecto que te permita\nhacer una tirada de salvación de Destreza para sufrir solo\nla mitad de daño, podrás llevar a cabo una reacción para\nno recibir daño alguno si la superas y estás embrazando\nun escudo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Mejora de característica",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nAumenta en 2 una puntuación de característica que elijas\no aumenta dos en 1 cada una. Esta dote no puede aumentar\nuna puntuación de característica por encima de 20.\nRepetible. Puedes elegir esta dote más de una vez.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Mente aguda",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Inteligencia 13 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Inteligencia en 1, hasta un máximo de 20.\nSabiduría popular. Elige una de las siguientes\nhabilidades: Conocimiento arcano, Historia, Investigación,\nNaturaleza o Religión. Si no tienes competencia en la\nhabilidad elegida, la consigues, y si ya la tienes, ganas\npericia en ella.\nEstudio rápido. Puedes llevar a cabo la acción de\nestudiar como acción adicional.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Moderadamente acorazado",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, entrenamiento\ncon armaduras ligeras)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nEntrenamiento con armaduras. Obtienes entrenamiento\ncon armaduras medias.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Muy acorazado",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, entrenamiento\ncon armaduras medias)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Constitución o Fuerza en 1, hasta un máximo de 20.\nEntrenamiento con armaduras. Obtienes entrenamiento\ncon armaduras pesadas.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Observador",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Inteligencia\no Sabiduría 13 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nInteligencia o Sabiduría en 1, hasta un máximo de 20.\nObservador perspicaz. Elige una de las siguientes\nhabilidades: Investigación, Percepción o Perspicacia.\nSi no tienes competencia en la habilidad elegida,\nla consigues, y si ya la tienes, ganas pericia en ella.\nBúsqueda rápida. Puedes llevar a cabo la acción\nde buscar como acción adicional.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Perforador",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel\n4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nHoradar. Una vez por turno, cuando aciertes a una\ncriatura con un ataque que cause daño perforante,\npodrás volver a tirar uno de los dados de daño del ataque\ny deberás utilizar el nuevo resultado.\nCrítico potenciado. Cuando causes un crítico que inflija\ndaño perforante a una criatura, podrás tirar un dado de\ndaño más al determinar el daño perforante adicional que\nrecibe el objetivo.\n\nFIN PÁGINA PDF: 209\n\nINICIO PÁGINA PDF: 210\nPÁGINA IMPRESA: 208",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Rebanador",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 20.\nLacerar. Una vez por turno, cuando aciertes a una\ncriatura con un ataque que cause daño cortante, podrás\nreducir la velocidad del objetivo en 3 m hasta el principio\nde tu siguiente turno.\nCrítico potenciado. Cuando causes un crítico que haga\ndaño cortante a una criatura, esta tendrá desventaja en las\ntiradas de ataque hasta el principio de tu siguiente turno.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Resiliente",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Elige una característica\nen la que no tengas competencia en tiradas de salvación.\nAumenta la puntuación de característica en 1, hasta un\nmáximo de 20.\nCompetencia en tiradas de salvación. Ganas competencia\nen las tiradas de salvación de la característica elegida.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Resistente",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Constitución en 1, hasta un máximo de 20.\nDesafiar a la muerte. Tienes ventaja en las tiradas\nde salvación contra muerte.\nRecuperación rápida. Como acción adicional, puedes\ngastar uno de tus dados de puntos de golpe, tirarlo\ny recuperar una cantidad de puntos de golpe igual\nal resultado.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Telepático",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nInteligencia, Sabiduría o Carisma en 1, hasta un máximo\nde 20.\nHabla telepática. Puedes hablarle telepáticamente\na cualquier criatura que puedas ver a 18 m o menos de\nti. Hablas telepáticamente en un idioma que conoces y la\ncriatura solo te entiende si también conoce dicho idioma.\nTu comunicación no concede a la criatura la capacidad\nde responder telepáticamente.\nDetectar pensamientos. Siempre tienes el conjuro detectar\npensamientos preparado. Puedes lanzarlo sin gastar un\nespacio de conjuro ni componentes y debes finalizar\nun descanso largo antes de poder volver a lanzarlo de\neste modo. También puedes lanzarlo usando espacios de\nconjuro que tengas del nivel apropiado. La aptitud mágica\ndel conjuro es la característica aumentada por esta dote.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Telequinético",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nInteligencia, Sabiduría o Carisma en 1, hasta un máximo\nde 20.\nTelequinesis menor. Aprendes el conjuro mano de mago.\nPuedes lanzarlo sin componentes verbales o somáticos,\npuedes hacer que la mano espectral sea invisible y su\nalcance y la distancia a la que puede estar de ti aumentan\nen 9 m cuando lo lances. La aptitud mágica del conjuro\nes la característica aumentada por esta dote.\nEmpellón telequinético. Como acción adicional,\npuedes empujar telepáticamente a una criatura que\npuedas ver a 9 m o menos de ti. Si lo haces, el objetivo\ndeberá superar una tirada de salvación de Fuerza\n(CD 8 más tu modificador por característica de la\npuntuación aumentada por esta dota y tu bonificador\npor competencia) o se moverá 1,5 m hacia ti o lejos de ti.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Tirador de primera",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Destreza 13 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nDestreza en 1, hasta un máximo de 20.\nSortear la cobertura. Tus ataques a distancia con armas\nignoran las coberturas media y tres cuartos.\nDisparar cuerpo a cuerpo. Estar a 1,5 m o menos de un\nenemigo no impone desventaja en tus tiradas de ataque\ncon armas a distancia.\nTiros lejanos. Al atacar con alcance largo, tus tiradas\nde ataque no tendrán desventaja con las armas a distancia.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Triturador",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nFuerza o Constitución en 1, hasta un máximo de 20.\n\nFIN PÁGINA PDF: 210\n\nINICIO PÁGINA PDF: 211\nPÁGINA IMPRESA: 209\n\nEmpujar. Una vez por turno, cuando aciertes a una\ncriatura con un ataque que cause daño contundente,\npodrás moverla 1,5 m a un espacio sin ocupar, siempre que\nel tamaño del objetivo esté, como mucho, una categoría\npor encima de la tuya.\nCrítico potenciado. Cuando causes un crítico que inflija\ndaño contundente a una criatura, las tiradas de ataque\ncontra esa criatura tendrán ventaja hasta el principio\nde tu siguiente turno.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Veloz",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, Destreza o Constitución 13\no más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nDestreza o Constitución en 1, hasta un máximo de 20.\nAumento de velocidad. Tu velocidad aumenta en 3 m.\nCorrer por terreno difícil. Cuando realizas la acción\nde correr en tu turno, el terreno difícil no te cuesta\nmovimiento adicional durante el resto de ese turno.\nMovimiento ágil. Los ataques de oportunidad tienen\ndesventaja contra ti.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Versado en un elemento",
+    "category": "Dotes",
+    "description": "Categoría: General\n\nDote general (requisitos: nivel 4 o más, rasgo Lanzamiento\nde conjuros o Magia del pacto)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nInteligencia, Sabiduría o Carisma en 1, hasta un máximo\nde 20.\nDominio de la energía. Elige uno de los siguientes tipos de\ndaño: ácido, frío, fuego, relámpago o trueno. Los conjuros\nque lances ignoran la resistencia al daño del tipo que elijas.\nAdemás, cuando tires el daño de un conjuro que hayas\nlanzado y cause daño de ese tipo, podrás tratar cualquier 1\nen los dados de daño como un 2.\nRepetible. Puedes elegir esta dote más de una vez, pero\ndebes elegir un tipo de daño distinto cada vez para el\ndominio de la energía.\nDOTES DE ESTILO DE COMBATE\nEstas dotes pertenecen a la categoría de estilo de combate.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Combate con armas a dos manos",
+    "category": "Dotes",
+    "description": "Categoría: Estilo de combate\n\nDote de estilo de combate (requisitos: rasgo Estilo de combate)\nCuando tires el daño para un ataque hecho con un\narma cuerpo a cuerpo que empuñas con ambas manos,\npuedes tratar cualquier 1 o 2 en los dados de daño como\nun 3. Para obtener este beneficio, el arma debe poseer\nla propiedad “a dos manos” o “versátil”.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Combate con armas arrojadizas",
+    "category": "Dotes",
+    "description": "Categoría: Estilo de combate\n\nDote de estilo de combate (requisitos: rasgo Estilo de combate)\nCuando aciertas con una tirada de ataque a distancia con\nun arma que tenga la propiedad “arrojadiza”, obtienes un\nbonificador de +2 a la tirada de daño.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Combate con dos armas",
+    "category": "Dotes",
+    "description": "Categoría: Estilo de combate\n\nDote de estilo de combate (requisitos: rasgo Estilo de combate)\nCuando haces un ataque extra como resultado de utilizar\nun arma con la propiedad “ligera”, puedes sumar tu\nmodificador por característica al daño de ese ataque\nsi no lo estás sumando ya al daño.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Combate sin armas",
+    "category": "Dotes",
+    "description": "Categoría: Estilo de combate\n\nDote de estilo de combate (requisitos: rasgo Estilo de combate)\nCuando aciertes con tu ataque sin armas y causes daño,\npuedes infligir una cantidad de daño contundente igual\na 1d6 más tu modificador por Fuerza en lugar del daño\nhabitual de un ataque sin armas. Si no estás empuñando\narmas ni embrazando un escudo al hacer la tirada de\nataque, el d6 se convierte en un d8.\nAl principio de cada uno de tus turnos, puedes infligir\n1d4 de daño contundente a una criatura a la que tengas\nagarrada.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Defensa",
+    "category": "Dotes",
+    "description": "Categoría: Estilo de combate\n\nDote de estilo de combate (requisitos: rasgo Estilo de combate)\nMientras lleves puesta una armadura ligera, media o pesada,\nrecibes un bonificador de +1 a la clase de armadura.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Duelo",
+    "category": "Dotes",
+    "description": "Categoría: Estilo de combate\n\nDote de estilo de combate (requisitos: rasgo Estilo de combate)\nCuando empuñes un arma cuerpo a cuerpo con una mano\ny ninguna en la otra, recibes un bonificador de +2 a tus\ntiradas de daño con esa arma.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Intercepción",
+    "category": "Dotes",
+    "description": "Categoría: Estilo de combate\n\nDote de estilo de combate (requisitos: rasgo Estilo de combate)\nCuando una criatura que puedas ver acierte a otra\ncriatura que esté a 1,5 m o menos de ti con una tirada de\nataque, puedes llevar a cabo una reacción para reducir\nel daño causado al objetivo en 1d10 más tu bonificador\npor competencia. Para usar esta reacción, debes estar\nembrazando un escudo o empuñando un arma sencilla\no marcial.\n\nFIN PÁGINA PDF: 211\n\nINICIO PÁGINA PDF: 212\nPÁGINA IMPRESA: 210",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Lucha a ciegas",
+    "category": "Dotes",
+    "description": "Categoría: Estilo de combate\n\nDote de estilo de combate (requisitos: rasgo Estilo de combate)\nTienes visión ciega hasta 3 m.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Protección",
+    "category": "Dotes",
+    "description": "Categoría: Estilo de combate\n\nDote de estilo de combate (requisitos: rasgo Estilo de combate)\nCuando una criatura que puedas ver ataque a un objetivo\nque no seas tú y esté a 1,5 m o menos de ti, puedes llevar\na cabo una reacción para interponer tu escudo si estás\nembrazando uno. Impones desventaja a la tirada de ataque\na la que reaccionas y al resto de tiradas de ataque contra\nel objetivo hasta el principio de tu siguiente turno si\npermaneces a 1,5 m o menos del objetivo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Tiro con arco",
+    "category": "Dotes",
+    "description": "Categoría: Estilo de combate\n\nDote de estilo de combate (requisitos: rasgo Estilo de combate)\nRecibes un bonificador de +2 a las tiradas de ataque con\narmas a distancia.\nDOTES DE DON ÉPICO\nEstas dotes pertenecen a la categoría de don épico.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don de la fortaleza",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nSalud fortalecida. Tus puntos de golpe máximos\naumentan en 40. Además, cada vez que recuperes puntos\nde golpe, podrás recuperar una cantidad de puntos de\ngolpe adicionales igual a tu modificador por Constitución.\nCuando hayas recuperado esos puntos de golpe adicionales,\nno podrás volver a hacerlo hasta el principio de tu siguiente\nturno.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don de la habilidad",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nExperto polifacético. Ganas competencia en todas las\nhabilidades.\nPericia. Elige una habilidad en la que no tengas pericia.\nGanas pericia en esa habilidad.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don de la pericia en combate",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nPrecisión sin igual. Cuando falles con una tirada de\nataque, puedes acertarla. Cuando uses este beneficio, no\npodrás volver a hacerlo hasta el principio de tu siguiente\nturno.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don de la recuperación",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nÚltima defensa. Cuando tus puntos de golpe fueran\na reducirse a 0, puedes quedarte con 1 punto de golpe\ny recuperar una cantidad de puntos de golpe igual a la\nmitad de tus puntos de golpe máximos. Cuando uses este\nbeneficio, no podrás volver a hacerlo hasta que finalices\nun descanso largo.\nRecuperar vitalidad. Tienes una reserva de 10d10.\nComo acción adicional, puedes gastar dados de la reserva,\ntirarlos y recuperar una cantidad de puntos de golpe igual\nal resultado total de la tirada. Recuperas todos los dados\ngastados tras finalizar un descanso largo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don de la resistencia a energías",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nResistencias a energías. Ganas resistencia a dos de los\nsiguientes tipos de daño, a tu elección: ácido, frío, fuego,\nnecrótico, psíquico, radiante, relámpago, trueno o veneno.\nTras finalizar un descanso largo, puedes cambiar de\nopciones.\nRedirigir la energía. Cuando recibas daño de uno de los\ntipos elegidos con el beneficio de resistencias a energías,\npuedes llevar a cabo una reacción para dirigir un daño\ndel mismo tipo hacia otra criatura que puedas ver a 18 m\no menos de ti que no esté tras cobertura completa. Si lo\nhaces, esa criatura deberá superar una tirada de salvación\nde Destreza (CD 8 más tu modificador por Constitución\ny tu bonificador por competencia) o recibirá una cantidad\nde daño igual a 2d12 más tu modificador por Constitución.\n\nFIN PÁGINA PDF: 212\n\nINICIO PÁGINA PDF: 213\nPÁGINA IMPRESA: 211",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don de la velocidad",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nArtista escapista. Como acción adicional, puedes llevar\na cabo la acción de destrabarse, lo que también pone fin\nal estado de agarrado sobre ti.\nCeleridad. Tu velocidad aumenta en 9 m.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don de la visión verdadera",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nVisión verdadera. Tienes visión verdadera hasta 18 m.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don del ataque imparable",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación\nde Fuerza o Destreza en 1, hasta un máximo de 30.\nSuperar las defensas. El daño contundente, cortante\ny perforante que causas siempre ignora la resistencia.\nGolpe arrollador. Cuando saques un 20 en el d20\nen una tirada de ataque, puedes infligir una cantidad\nde daño adicional al objetivo igual a la puntuación de\ncaracterística aumentada con esta dote. El daño adicional\nes del mismo tipo que el del ataque.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don del destino",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nMejorar el destino. Cuando tú u otra criatura que esté\na 18 m o menos de ti superéis o falléis una prueba con\nd20, puedes tirar 2d4 y aplicar el resultado total como\nbonificador o penalizador a la tirada del d20. Cuando uses\neste beneficio, no podrás volver a hacerlo hasta que tires\niniciativa o finalices un descanso corto o largo.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don del espíritu de la noche",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nFusionarse con las sombras. Cuando estés en una zona\nde luz tenue u oscuridad, puedes otorgarte el estado\nde invisible como acción adicional. El estado finaliza\ninmediatamente después de que realices una acción, una\nacción adicional o una reacción.\nForma sombría. Cuando estés en una zona de luz tenue\nu oscuridad, tienes resistencia a todo el daño excepto al\npsíquico y al radiante.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don del recuerdo de conjuros",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más, rasgo Lanzamiento\nde conjuros)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta tu puntuación de\nInteligencia, Sabiduría o Carisma en 1, hasta un máximo\nde 30.\nLanzamiento gratuito. Cada vez que lances un conjuro\ncon un espacio de conjuro de nivel 1 a 4, tira 1d4. Si el\nnúmero que sacas es el mismo que el nivel del espacio,\neste no se gasta.",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
+  },
+  {
+    "name": "Don del viaje dimensional",
+    "category": "Dotes",
+    "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nPasos desplazadores. Inmediatamente después de\nque realices la acción de atacar o la de magia, puedes\nteletransportarte hasta 9 m a un espacio sin ocupar que\npuedas ver.\n\nFIN PÁGINA PDF: 213\n\nINICIO PÁGINA PDF: 215\nPÁGINA IMPRESA: 213",
+    "source": "Manual del Jugador 2024",
+    "glossary": true
   }
 ]
