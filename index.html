@@ -196,7 +196,7 @@ footer{border-color:var(--line);color:#877761}
 @media(max-width:650px){.bottom{background:#e9dfcbed}}
 
 
-/* Presentaciones específicas por tipo de contenido */
+.rule-reference-link{color:#8a3028;text-decoration:underline;text-decoration-color:#b98a72;text-decoration-thickness:1px;text-underline-offset:2px;font-weight:650;cursor:pointer}.rule-reference-link:focus-visible{outline:2px solid #8a3028;outline-offset:2px;border-radius:3px}.entry.reference-target{outline:2px solid #96352d;outline-offset:3px}.reference-backlink{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;padding:6px 10px;border:1px solid #b9a889;border-radius:8px;background:#f3ead8;color:#7d2924;font-size:11px}\n/* Presentaciones específicas por tipo de contenido */
 .entry{padding:0;overflow:hidden;border-radius:10px}
 .entry summary{padding:14px 16px}
 .entry .detail-body{padding:0 16px 16px}
@@ -436,6 +436,42 @@ const paths={general:'data/rules.json',traits:'data/traits.json',spells:'data/sp
 let catalogs={},category='all',filtersState={},openFilterMenu='',searchTerm='',monsterLanguage='es';
 const $=id=>document.getElementById(id);
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+function referenceKey(value){return normalizeText(String(value||'').trim()).replace(/[^a-z0-9]+/g,' ').trim();}
+let referenceTargets=new Map();
+function buildReferenceIndex(){
+ const grouped=new Map();
+ const add=(section,records)=>records.forEach(record=>{
+  const name=String(record.name||record.title||'').trim(),key=referenceKey(name);
+  if(!key||key.length<4)return;
+  const entry={section,name,key,id:'ref-'+section+'-'+key.replace(/\s+/g,'-'),record};
+  if(!grouped.has(key))grouped.set(key,[]);
+  grouped.get(key).push(entry);
+ });
+ add('general',(catalogs.general||[]).filter(x=>x.glossary===true&&x.category!=='Objetos'));
+ add('traits',catalogs.traits||[]);
+ add('spells',catalogs.spells||[]);
+ add('items',(catalogs.items||[]).filter(x=>x.source==='Manual del jugador'));
+ add('monsters',catalogs.monsters||[]);
+ referenceTargets=new Map([...grouped].filter(([key,entries])=>entries.length===1).map(([key,entries])=>[key,entries[0]]));
+}
+function inlineRich(value){
+ const raw=String(value??'');
+ if(!referenceTargets.size)return esc(raw);
+ const candidates=[...referenceTargets.values()].sort((a,b)=>b.name.length-a.name.length);
+ const pattern=new RegExp('(^|[^\\p{L}\\p{N}])('+candidates.map(x=>x.name.replace(/[.*+?^${}()|[\\]\\\\]/g,'\\function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+')).join('|')+')(?=$|[^\\p{L}\\p{N}])','giu');
+ let html='',last=0,match;
+ while((match=pattern.exec(raw))){
+  const start=match.index+match[1].length,end=pattern.lastIndex;
+  html+=esc(raw.slice(last,start));
+  const target=referenceTargets.get(referenceKey(match[2]));
+  if(target)html+='<a class="rule-reference-link" href="#'+esc(target.id)+'" data-ref-id="'+esc(target.id)+'">'+esc(raw.slice(start,end))+'</a>';
+  else html+=esc(raw.slice(start,end));
+  last=end;
+ }
+ return html+esc(raw.slice(last));
+}
 function getClassAndLevel(x){const d=x.description||'';const cm=d.match(/Clase:\s*([^\n]+)/i),lm=d.match(/Nivel:\s*(\d+)/i);return {className:cm?.[1]?.trim()||'',level:lm?Number(lm[1]):null};}
 function categoryRecords(id){
  if(id==='all')return Object.entries(catalogs).flatMap(([key,arr])=>(arr||[]).filter(x=>key!=='general'||(x.glossary===true&&x.category!=='Objetos')).map(x=>({...x,_section:key})));
@@ -674,7 +710,6 @@ function normaliseLines(value){
  }
  return blocks;
 }
-function inlineRich(value){return esc(value);}
 function paragraphs(value){
  const blocks=normaliseLines(value);let html='',listType=null;
  const close=()=>{if(listType){html+=listType==='ol'?'</ol>':'</ul>';listType=null;}};
@@ -759,6 +794,9 @@ function render(){
  [...$('entries').children].forEach((entry,index)=>{
   const record=list[index];
   if(!record)return;
+  const refKey=referenceKey(record.name||record.title||'');
+  const refTarget=referenceTargets.get(refKey);
+  if(refTarget&&refTarget.section===category)entry.id=refTarget.id;
   const button=document.createElement('button');
   button.type='button';
   button.className='report-entry-button';
@@ -818,6 +856,24 @@ $('reportForm').addEventListener('submit',e=>{
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('reportModal').hidden)closeReportModal();});
 
 function openCategory(id){if(!Object.prototype.hasOwnProperty.call(names,id))return;category=id;filtersState={};searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';$('resultTitle').textContent=names[id];$('monsterLanguageControl').style.display=id==='monsters'?'inline-flex':'none';$('count').style.marginLeft=id==='monsters'?'0':'auto';render();}
+
+let referenceOrigin=null;
+document.addEventListener('click',event=>{
+ const link=event.target.closest('.rule-reference-link');
+ if(!link)return;
+ event.preventDefault();
+ const target=[...referenceTargets.values()].find(x=>x.id===link.dataset.refId);
+ if(!target)return;
+ referenceOrigin={category,search:$('sectionSearch').value};
+ openCategory(target.section);
+ searchTerm=normalizeText(target.name);
+ $('sectionSearch').value=target.name;
+ render();
+ requestAnimationFrame(()=>{
+  const card=document.getElementById(target.id);
+  if(card){card.scrollIntoView({behavior:'smooth',block:'start'});card.classList.add('reference-target');}
+ });
+});
 function goHome(){$('resultsView').classList.remove('visible');$('homeView').classList.remove('hidden');}
 const carousel=$('categories');
 const originalCards=[...carousel.querySelectorAll('.category')];
@@ -925,6 +981,7 @@ async function loadCatalogs(){
   const ids=['general','traits','spells','items','monsters'];
   const results=await Promise.all(ids.map(async id=>{const response=await fetch(paths[id]);if(!response.ok)throw new Error('No se pudo cargar '+paths[id]);return [id,await response.json()];}));
   for(const [id,data] of results)catalogs[id]=data;
+  buildReferenceIndex();
   $('dataStatus').textContent='Catálogos cargados';
   if($('resultsView').classList.contains('visible'))render();
  }catch(error){$('dataStatus').textContent='Error al cargar datos';$('entries').innerHTML='<div class="data-error">No se pudieron cargar los catálogos. Comprueba la conexión o vuelve a intentarlo.</div>';console.error(error);}
