@@ -723,7 +723,7 @@ function statBlockHTML(value){
 function render(){
  let list=categoryRecords(category);buildFilters(list);
  const hasFilter=Object.keys(filtersState).length>0;
- if(!hasFilter&&!searchTerm){$('entries').innerHTML='';$('entries').style.display='none';$('empty').textContent='Busca un rasgo o selecciona un filtro para comenzar.';$('empty').className='empty initial-prompt';$('count').textContent='';$('resultTitle').textContent=names[category];return;}
+ if(!hasFilter&&!searchTerm){$('entries').innerHTML='';$('entries').style.display='none';$('empty').textContent='Busca un rasgo o selecciona un filtro para comenzar.';$('empty').className='empty initial-prompt';$('empty').style.display='block';$('count').textContent='';$('resultTitle').textContent=names[category];return;}
  list=list.filter(x=>passesFilters(x)&&(!searchTerm||searchable(x).includes(searchTerm)));
  if(category==='traits'){
   list.sort((a,b)=>{
