@@ -778,7 +778,7 @@ function render(){
   const source=[x.source,x.printedPage?'p. '+x.printedPage:null,x.pdfPage?'PDF p. '+x.pdfPage:null].filter(Boolean).join(' · ');
   const meta=metaFor(x).map(v=>'<span>'+esc(v)+'</span>').join('');
   if(category==='monsters'){
-   return '<article class="entry monster-entry"><div class="monster-banner"><span class="tag">Bestiario · '+esc(x.group||'Monstruo')+'</span><h3>'+esc(name)+'</h3><div class="monster-sub">'+(x.cr?'<span class="monster-cr">Desafío '+esc(x.cr)+'</span>':'')+'</div>'+(x.description?'<p class="monster-description">'+esc(x.description)+'</p>':'')+'</div><div class="monster-stats">'+statBlockHTML(x.statBlock)+'</div><div class="source" style="padding:0 20px 14px">'+esc(source)+'</div></article>';
+   return '<article class="entry monster-entry"><div class="monster-banner"><span class="tag">Bestiario · '+esc(x.group||'Monstruo')+'</span><h3>'+esc(name)+'</h3><div class="monster-sub">'+(x.cr?'<span class="monster-cr">Desafío '+esc(x.cr)+'</span>':'')+'</div>'+(x.description?'<div class="monster-description">'+paragraphs(x.description)+'</div>':'')+'</div><div class="monster-stats">'+statBlockHTML(x.statBlock)+'</div><div class="source" style="padding:0 20px 14px">'+esc(source)+'</div></article>';
   }
   if(category==='spells'){
    const facts=[['Lanzamiento',x.castingTime],['Alcance',x.range],['Componentes',x.components],['Duración',x.duration]].filter(v=>v[1]);
