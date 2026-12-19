@@ -454,8 +454,7 @@ function buildReferenceIndex(){
  add('items',(catalogs.items||[]).filter(x=>x.source==='Manual del jugador'));
  add('monsters',catalogs.monsters||[]);
  referenceTargets=new Map([...grouped].filter(([key,entries])=>entries.length===1).map(([key,entries])=>[key,entries[0]]));
- const candidates=[...referenceTargets.values()].sort((a,b)=>b.name.length-a.name.length);
- referencePattern=candidates.length?new RegExp('(^|[^\\p{L}\\p{N}])('+candidates.map(x=>escapeRegex(x.name)).join('|')+')(?=$|[^\\p{L}\\p{N}])','giu'):null;
+ referencePattern=/(["“])([^"”]{2,100})(["”])|((?:consulta(?:\\s+también)?|véase|ver\\s+también|ver\\s+la\\s+regla)\\s+)([A-ZÁÉÍÓÚÜÑ][^“”"'.;,：:\\n]{1,70})/giu;
 }
 function escapeRegex(value){const special=['.','^','$','*','+','?','(',')','[',']','{','}','|','\\'];return String(value).split('').map(ch=>special.includes(ch)?'\\'+ch:ch).join('');}
 function inlineRich(value){
@@ -464,11 +463,17 @@ function inlineRich(value){
  referencePattern.lastIndex=0;
  let html='',last=0,match;
  while((match=referencePattern.exec(raw))){
-  const start=match.index+match[1].length,end=referencePattern.lastIndex;
+  const targetText=match[2]!==undefined?match[2]:match[5];
+  const target=referenceTargets.get(referenceKey(targetText));
+  if(!target)continue;
+  const start=match.index,end=referencePattern.lastIndex;
   html+=esc(raw.slice(last,start));
-  const target=referenceTargets.get(referenceKey(match[2]));
-  if(target)html+='<a class="rule-reference-link" href="#'+esc(target.id)+'" data-ref-id="'+esc(target.id)+'">'+esc(raw.slice(start,end))+'</a>';
-  else html+=esc(raw.slice(start,end));
+  if(match[2]!==undefined){
+   html+=esc(match[1])+'<a class="rule-reference-link" href="#'+esc(target.id)+'" data-ref-id="'+esc(target.id)+'">'+esc(match[2])+'</a>'+esc(match[3]);
+  }else{
+   const bare=String(match[5]||''),name=bare.trim(),trailing=bare.slice(name.length);
+   html+=esc(match[4])+'<a class="rule-reference-link" href="#'+esc(target.id)+'" data-ref-id="'+esc(target.id)+'">'+esc(name)+'</a>'+esc(trailing);
+  }
   last=end;
  }
  return html+esc(raw.slice(last));
