@@ -6421,5 +6421,85 @@
     "description": "Categoría: Don épico\n\nDote de don épico (requisito: nivel 19 o más)\nObtienes los siguientes beneficios:\nMejora de característica. Aumenta una puntuación de\ncaracterística de tu elección en 1, hasta un máximo de 30.\nPasos desplazadores. Inmediatamente después de\nque realices la acción de atacar o la de magia, puedes\nteletransportarte hasta 9 m a un espacio sin ocupar que\npuedas ver.\n\nFIN PÁGINA PDF: 213\n\nINICIO PÁGINA PDF: 215\nPÁGINA IMPRESA: 213",
     "source": "Manual del Jugador 2024",
     "glossary": true
+  },
+  {
+    "name": "Aasimar",
+    "description": "Tipo de criatura: Humanoide.\nTamaño: Pequeño o Mediano, a elección.\nVelocidad: 9 m.\n\nLos aasimar son mortales con una chispa de los Planos Superiores. Su herencia celestial puede manifestarse mediante luz, curación y poder radiante o necrótico.\n\nRasgos: Resistencia celestial (resistencia al daño necrótico y radiante), Visión en la oscuridad (18 m), Manos curativas, Portador de luz y Revelación celestial. Desde el nivel 3, Revelación celestial permite elegir entre Alas celestiales, Fulgor interior o Mortaja necrótica al activarla.\n\nLongevidad: pueden vivir hasta 160 años.",
+    "category": "Especies",
+    "source": "Manual del Jugador 2024 · capítulo 4, pp. 186–197",
+    "glossary": true,
+    "printedPage": null
+  },
+  {
+    "name": "Dracónido",
+    "description": "Tipo de criatura: Humanoide.\nTamaño: Mediano.\nVelocidad: 9 m.\n\nLos dracónidos descienden de dragones y presentan rasgos físicos relacionados con su ascendencia dracónica.\n\nRasgos: Ascendencia dracónica, Ataque de aliento, Resistencia al daño, Visión en la oscuridad (18 m) y Vuelo dracónico.\n\nAl crear el personaje, elige un antepasado dracónico. Esta elección determina el tipo de daño del Ataque de aliento y de la resistencia. El aliento puede sustituir uno de los ataques de la acción Atacar. Desde el nivel 5, puede manifestar alas espectrales y volar durante un máximo de 10 minutos, una vez por descanso largo.",
+    "category": "Especies",
+    "source": "Manual del Jugador 2024 · capítulo 4, pp. 186–197",
+    "glossary": true,
+    "printedPage": null
+  },
+  {
+    "name": "Enano",
+    "description": "Tipo de criatura: Humanoide.\nTamaño: Mediano.\nVelocidad: 9 m.\n\nLos enanos son pueblos resistentes, tradicionalmente vinculados a comunidades subterráneas, montañas y trabajos de forja.\n\nRasgos: Visión en la oscuridad (36 m), Resistencia enana (resistencia al daño de veneno y ventaja para evitar o terminar el estado envenenado), Aguante enano (los PG máximos aumentan en 1 y vuelven a aumentar en 1 por nivel) y Afinidad con la piedra (sentido de las vibraciones a 18 m durante 10 minutos sobre piedra, con usos iguales al bonificador por competencia por descanso largo).",
+    "category": "Especies",
+    "source": "Manual del Jugador 2024 · capítulo 4, pp. 186–197",
+    "glossary": true,
+    "printedPage": null
+  },
+  {
+    "name": "Elfo",
+    "description": "Tipo de criatura: Humanoide.\nTamaño: Mediano.\nVelocidad: 9 m.\n\nLos elfos son seres longevos vinculados a la magia y al mundo feérico.\n\nRasgos: Visión en la oscuridad (18 m), Linaje élfico, Ascendencia feérica (ventaja para evitar o terminar el estado hechizado), Sentidos agudos (competencia en Percepción, Perspicacia o Supervivencia) y Trance (no necesita dormir y completa un descanso largo en 4 horas de trance).\n\nElige un linaje: Alto elfo, Drow o Elfo de los bosques. Cada uno concede opciones mágicas diferentes; el Drow amplía la visión en la oscuridad a 36 m y el Elfo de los bosques aumenta la velocidad a 10,5 m.",
+    "category": "Especies",
+    "source": "Manual del Jugador 2024 · capítulo 4, pp. 186–197",
+    "glossary": true,
+    "printedPage": null
+  },
+  {
+    "name": "Gnomo",
+    "description": "Tipo de criatura: Humanoide.\nTamaño: Pequeño.\nVelocidad: 9 m.\n\nLos gnomos son seres pequeños y mágicos, conocidos por su ingenio y su afinidad con la ilusión o la invención.\n\nRasgos: Visión en la oscuridad (18 m), Astucia gnoma (ventaja en salvaciones de Inteligencia, Sabiduría y Carisma) y Linaje gnomo.\n\nElige un linaje: Gnomo de las rocas o Gnomo de los bosques. El de las rocas conoce Prestidigitación y Reparar y puede crear pequeños dispositivos mágicos; el de los bosques conoce Ilusión menor y puede lanzar Hablar con los animales sin gastar espacios de conjuro un número de veces igual al bonificador por competencia por descanso largo.",
+    "category": "Especies",
+    "source": "Manual del Jugador 2024 · capítulo 4, pp. 186–197",
+    "glossary": true,
+    "printedPage": null
+  },
+  {
+    "name": "Goliat",
+    "description": "Tipo de criatura: Humanoide.\nTamaño: Mediano.\nVelocidad: 10,5 m.\n\nLos goliats descienden de gigantes y poseen una constitución extraordinaria.\n\nRasgos: Linaje gigante, Forma grande y Constitución poderosa.\n\nElige una ascendencia entre seis linajes gigantes: colinas, fuego, nubes, escarcha, piedra o tormentas. La opción elegida concede un beneficio que puede usarse un número de veces igual al bonificador por competencia por descanso largo. Desde el nivel 5, Forma grande permite adoptar tamaño Grande durante 10 minutos. Constitución poderosa mejora la capacidad de carga y concede ventaja en pruebas para terminar el estado agarrado.",
+    "category": "Especies",
+    "source": "Manual del Jugador 2024 · capítulo 4, pp. 186–197",
+    "glossary": true,
+    "printedPage": null
+  },
+  {
+    "name": "Mediano",
+    "description": "Tipo de criatura: Humanoide.\nTamaño: Pequeño.\nVelocidad: 9 m.\n\nLos medianos son un pueblo pequeño y ágil, conocido por su suerte, valentía y facilidad para pasar desapercibido.\n\nRasgos: Agilidad de mediano (puede atravesar el espacio de criaturas de tamaño superior), Fortuna (puede repetir un 1 en una prueba con d20), Valiente (ventaja para evitar o terminar el estado asustado) y Sigiloso por naturaleza (puede Esconderse tras una criatura al menos una categoría de tamaño superior).",
+    "category": "Especies",
+    "source": "Manual del Jugador 2024 · capítulo 4, pp. 186–197",
+    "glossary": true,
+    "printedPage": null
+  },
+  {
+    "name": "Humano",
+    "description": "Tipo de criatura: Humanoide.\nTamaño: Pequeño o Mediano, a elección.\nVelocidad: 9 m.\n\nLos humanos son adaptables y diversos; sus comunidades pueden encontrarse en casi cualquier entorno.\n\nRasgos: Ingenioso (obtiene Inspiración heroica al terminar un descanso largo), Diestro (competencia en una habilidad a elección) y Versátil (una dote de origen a elección). La dote Versátil se suma a la dote de origen que ya concede el trasfondo.",
+    "category": "Especies",
+    "source": "Manual del Jugador 2024 · capítulo 4, pp. 186–197",
+    "glossary": true,
+    "printedPage": null
+  },
+  {
+    "name": "Orco",
+    "description": "Tipo de criatura: Humanoide.\nTamaño: Mediano.\nVelocidad: 9 m.\n\nLos orcos son resistentes y vigorosos, capaces de mantener el avance incluso en situaciones extremas.\n\nRasgos: Visión en la oscuridad (36 m), Descarga de adrenalina (puede Correr como acción adicional y obtiene PG temporales iguales al bonificador por competencia; usos iguales al bonificador por competencia por descanso corto o largo) y Aguante incansable (cuando queda a 0 PG sin morir inmediatamente, puede quedarse en 1 PG; se recupera tras un descanso largo).",
+    "category": "Especies",
+    "source": "Manual del Jugador 2024 · capítulo 4, pp. 186–197",
+    "glossary": true,
+    "printedPage": null
+  },
+  {
+    "name": "Tiefling",
+    "description": "Tipo de criatura: Humanoide.\nTamaño: Pequeño o Mediano, a elección.\nVelocidad: 9 m.\n\nLos tieflings llevan una herencia vinculada a los Planos Inferiores, que se manifiesta de distintas formas.\n\nRasgos: Visión en la oscuridad (18 m), Presencia sobrenatural (conoce el truco Taumaturgia) y Legado infernal.\n\nElige un legado: Abisal (resistencia al veneno, Rociada venenosa, Rayo nauseabundo e Inmovilizar persona), Ctónico (resistencia necrótica, Toque helado, Falsa vida y Rayo debilitador) o Infernal (resistencia al fuego, Descarga de fuego, Reprensión infernal y Oscuridad). Elige Inteligencia, Sabiduría o Carisma como aptitud mágica para los conjuros del legado.",
+    "category": "Especies",
+    "source": "Manual del Jugador 2024 · capítulo 4, pp. 186–197",
+    "glossary": true,
+    "printedPage": null
   }
 ]
