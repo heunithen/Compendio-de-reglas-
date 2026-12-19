@@ -858,22 +858,35 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('reportModal').h
 
 function openCategory(id){if(!Object.prototype.hasOwnProperty.call(names,id))return;category=id;filtersState={};searchTerm='';$('homeView').classList.add('hidden');$('resultsView').classList.add('visible');$('sectionSearch').value='';$('resultTitle').textContent=names[id];$('monsterLanguageControl').style.display=id==='monsters'?'inline-flex':'none';$('count').style.marginLeft=id==='monsters'?'0':'auto';render();}
 
-let referenceOrigin=null;
+let referenceHistory=[];
+function focusReferenceTarget(id){
+ requestAnimationFrame(()=>{
+  const card=document.getElementById(id);
+  if(card){card.scrollIntoView({behavior:'smooth',block:'start'});card.classList.add('reference-target');}
+ });
+}
+function goBack(){
+ if(!referenceHistory.length){goHome();return;}
+ const previous=referenceHistory.pop();
+ openCategory(previous.category);
+ filtersState=previous.filters;
+ searchTerm=previous.search;
+ $('sectionSearch').value=previous.searchText;
+ render();
+ if(previous.recordId)focusReferenceTarget(previous.recordId);
+}
 document.addEventListener('click',event=>{
  const link=event.target.closest('.rule-reference-link');
  if(!link)return;
  event.preventDefault();
  const target=[...referenceTargets.values()].find(x=>x.id===link.dataset.refId);
  if(!target)return;
- referenceOrigin={category,search:$('sectionSearch').value};
+ referenceHistory.push({category,search:searchTerm,searchText:$('sectionSearch').value,filters:{...filtersState},recordId:link.closest('.entry')?.id||null});
  openCategory(target.section);
  searchTerm=normalizeText(target.name);
  $('sectionSearch').value=target.name;
  render();
- requestAnimationFrame(()=>{
-  const card=document.getElementById(target.id);
-  if(card){card.scrollIntoView({behavior:'smooth',block:'start'});card.classList.add('reference-target');}
- });
+ focusReferenceTarget(target.id);
 });
 function goHome(){$('resultsView').classList.remove('visible');$('homeView').classList.remove('hidden');}
 const carousel=$('categories');
@@ -974,7 +987,7 @@ requestAnimationFrame(()=>{
  scheduleCarouselUpdate();
  loadCardCovers();
 });
-$('backButton').addEventListener('click',goHome);
+$('backButton').addEventListener('click',goBack);
 $('sectionSearch').addEventListener('input',e=>{searchTerm=normalizeText(e.target.value.trim());render();});
 $('monsterLanguage').addEventListener('change',async e=>{const lang=e.target.value;if(lang===monsterLanguage)return;monsterLanguage=lang;$('dataStatus').textContent='Cambiando idioma…';try{const path=lang==='en'?'data/monsters.json':'data/monsters-es.json';const response=await fetch(path);if(!response.ok)throw new Error('No se pudo cargar '+path);catalogs.monsters=await response.json();filtersState={};searchTerm='';$('sectionSearch').value='';$('dataStatus').textContent='Catálogo de monstruos cargado';render();}catch(error){$('dataStatus').textContent='Error al cambiar el idioma';console.error(error);}});
 async function loadCatalogs(){
