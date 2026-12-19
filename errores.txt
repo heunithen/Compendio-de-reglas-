@@ -1,7 +1,7 @@
 REVISIÓN DE ERRORES DEL COMPENDIO D&D 2024
 Actualización: 19-12-2026
 Estado: EN CURSO
-Avance de revisión numérica, daños y erratas: 79 % (1715 de 2161 registros únicos). La revisión semántica completa de los efectos y procedimientos no numéricos continúa aparte.
+Avance de revisión numérica, daños y erratas: 88 % (1906 de 2161 registros únicos). La revisión semántica completa de los efectos y procedimientos no numéricos continúa aparte.
 
 CRITERIO
 Registrar únicamente reglas incorrectas, efectos atribuidos a objetos o rasgos equivocados, valores de daño incorrectos y tipos de daño erróneos.
@@ -48,7 +48,8 @@ COMPROBACIONES REALIZADAS
 - Rasgos: 417/417 entradas contrastadas en sus valores numéricos; 98 contienen referencias directas a daño. No se confirmó ninguna discrepancia numérica ni de daño.
 - Armas: 38 perfiles básicos comparados directamente con las tablas del Manual del Jugador y 8 armas de fuego con la tabla de la Guía del Dungeon Master. Daño, maestría, propiedades, peso y precio coinciden.
 - Glosario: 126 de 157 entradas con página de referencia localizadas en el Manual del Jugador. No se encontraron diferencias en los dados de daño de las entradas cotejadas.
-- Objetos mágicos: 167 fichas de la Guía del Dungeon Master con expresiones de daño o dados cotejadas; no se confirmó ninguna discrepancia.
+- Objetos de la Guía del Dungeon Master: 350 de 377 fichas localizadas y contrastadas en sus valores numéricos; no se confirmó ninguna discrepancia numérica. Quedan 27 fichas sin correspondencia automática exacta para revisión manual de texto.
+- De esas fichas, las 167 que contienen expresiones de daño o dados fueron cotejadas específicamente; no se confirmó ninguna discrepancia.
 - Tablas del Dungeon Master: las 59 tablas incluidas en rules.json coinciden en sus filas y valores con las tablas del manual. La única anomalía confirmada es la ubicación de la tabla de palancas de Kwalish, registrada arriba. Se verificaron, entre otras, las tablas de daño del Anillo de estrellas fugaces (4d12, 5d4, 2d6 y 2d4) y la reducción de 2d8 del Anillo de calidez.
 - Explosivos: Dinamita (barra) causa 3d6 de daño de fuerza, no de fuego. La ficha actual coincide con la Guía del Dungeon Master 2024. Bomba y pólvora mantienen sus daños de fuego; la granada de fragmentación causa daño perforante.
 - Pociones: se comprobaron las descripciones actuales de heroísmo, invisibilidad, invisibilidad mejorada, respirar bajo el agua, trepar, velocidad, veneno y vitalidad. Los efectos corresponden a sus nombres.
@@ -61,7 +62,7 @@ NOTAS DESCARTADAS DEL REGISTRO ANTERIOR
 
 PENDIENTE DE REVISIÓN
 - Reglas generales y de combate: contraste completo de sus efectos y procedimientos.
-- Objetos, armas mágicas, armaduras y explosivos: revisión individual de efectos y valores de daño contra la Guía del Dungeon Master.
+- Objetos, armas mágicas, armaduras y explosivos: revisión semántica de efectos no numéricos y comprobación manual de las 27 fichas que no se localizaron por encabezado.
 - Rasgos: comprobación semántica de los efectos, no solo de sus dados.
 - Conjuros: revisión semántica de efectos y componentes de todas las fichas, más allá de los números y erratas.
 - Cualquier discrepancia dudosa se mantendrá fuera de «Fallos confirmados» hasta verificarla en el manual o en una errata oficial.
