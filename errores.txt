@@ -21,8 +21,15 @@ FALLOS CONFIRMADOS
 - Fuente: Guía del Dungeon Master 2024, sección «Aparato de Kwalish». La tabla pertenece a ese objeto, no a los anteojos.
 - Ubicación: data/rules.json, entradas «Anteojos de vista de águila» y «Aparato de Kwalish».
 
+3. Nombres de ataque desactualizados en dos monstruos
+- Cyclops Sentry: «Multiattack» usa «Stone Club», pero la acción todavía se llama «Greatclub».
+- Fomorian: «Multiattack» usa «Stone Club», pero la acción todavía se llama «Greatclub».
+- La errata oficial del Monster Manual 2024 cambió ambas apariciones de «Greatclub» a «Stone Club». Hay que corregir el nombre de la acción en ambos perfiles.
+- Ubicación: data/monsters.json, perfiles «Cyclops Sentry» y «Fomorian».
+- Fuente: D&D Beyond, Changelog / Monster Manual Errata: https://www.dndbeyond.com/sources/dnd/sae/monster-manual
+
 COMPROBACIONES REALIZADAS
-- Monstruos: 503/503 perfiles. Los dados, valores medios y tipos de daño de sus ataques y efectos coinciden con el Manual de Monstruos.
+- Monstruos: los daños, dados y tipos de daño de los 503 perfiles coinciden con el manual. También se contrastaron las erratas oficiales: Arcanaloth (CA 18), Balor (287 PG), Goblin Boss (alcance 80/320), Performer Legend (+9 a iniciativa), Performer Maestro (+7) y Swarm of Lemures (DES 7 y abertura para criatura Mediana) ya están correctamente actualizados. El manual local conserva los valores impresos anteriores en esos casos.
 - Conjuros: 390 de 391 entradas cotejadas con su sección del Manual del Jugador. Las diferencias de escalado de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen la errata oficial: 1d8, 1d12 y 1d8, respectivamente. Una entrada no pudo localizarse mediante el título exacto y queda pendiente de comprobación manual.
 - Rasgos: 98 entradas con referencias a daño cotejadas con el Manual del Jugador. No se confirmó ninguna discrepancia.
 - Armas: 38 perfiles básicos comparados directamente con las tablas del Manual del Jugador y 8 armas de fuego con la tabla de la Guía del Dungeon Master. Daño, maestría, propiedades, peso y precio coinciden.
