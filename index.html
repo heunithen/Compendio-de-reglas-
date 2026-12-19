@@ -438,7 +438,7 @@ const $=id=>document.getElementById(id);
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 
 function referenceKey(value){return normalizeText(String(value||'').trim()).replace(/[^a-z0-9]+/g,' ').trim();}
-let referenceTargets=new Map();
+let referenceTargets=new Map(),referencePattern=null;
 function buildReferenceIndex(){
  const grouped=new Map();
  const add=(section,records)=>records.forEach(record=>{
@@ -454,17 +454,17 @@ function buildReferenceIndex(){
  add('items',(catalogs.items||[]).filter(x=>x.source==='Manual del jugador'));
  add('monsters',catalogs.monsters||[]);
  referenceTargets=new Map([...grouped].filter(([key,entries])=>entries.length===1).map(([key,entries])=>[key,entries[0]]));
+ const candidates=[...referenceTargets.values()].sort((a,b)=>b.name.length-a.name.length);
+ referencePattern=candidates.length?new RegExp('(^|[^\\p{L}\\p{N}])('+candidates.map(x=>escapeRegex(x.name)).join('|')+')(?=$|[^\\p{L}\\p{N}])','giu'):null;
 }
 function escapeRegex(value){const special=['.','^','$','*','+','?','(',')','[',']','{','}','|','\\'];return String(value).split('').map(ch=>special.includes(ch)?'\\'+ch:ch).join('');}
 function inlineRich(value){
  const raw=String(value??'');
- if(!referenceTargets.size)return esc(raw);
- const candidates=[...referenceTargets.values()].sort((a,b)=>b.name.length-a.name.length);
- const alternatives=candidates.map(x=>escapeRegex(x.name)).join('|');
- const pattern=new RegExp('(^|[^\\p{L}\\p{N}])('+alternatives+')(?=$|[^\\p{L}\\p{N}])','giu');
+ if(!referencePattern)return esc(raw);
+ referencePattern.lastIndex=0;
  let html='',last=0,match;
- while((match=pattern.exec(raw))){
-  const start=match.index+match[1].length,end=pattern.lastIndex;
+ while((match=referencePattern.exec(raw))){
+  const start=match.index+match[1].length,end=referencePattern.lastIndex;
   html+=esc(raw.slice(last,start));
   const target=referenceTargets.get(referenceKey(match[2]));
   if(target)html+='<a class="rule-reference-link" href="#'+esc(target.id)+'" data-ref-id="'+esc(target.id)+'">'+esc(raw.slice(start,end))+'</a>';
