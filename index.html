@@ -981,16 +981,36 @@ carousel.addEventListener('scrollend',()=>{
  settleCarouselLoop();
  scheduleCarouselUpdate();
 });
-window.addEventListener('resize',()=>{
+function refreshCarouselLayout(){
+ const currentIndex=activeCarouselIndex<0?0:activeCarouselIndex;
  measureCarousel();
+ const originalCenter=carouselCenters[cardCount+currentIndex];
+ if(Number.isFinite(originalCenter))carousel.scrollLeft=originalCenter-carousel.clientWidth/2;
  scheduleCarouselUpdate();
-},{passive:true});
-requestAnimationFrame(()=>{
- measureCarousel();
- carousel.scrollLeft=carouselCenters[cardCount]-carousel.clientWidth/2;
- scheduleCarouselUpdate();
- loadCardCovers();
-});
+}
+let carouselResizeFrame=0;
+function queueCarouselLayoutRefresh(){
+ if(carouselResizeFrame)return;
+ carouselResizeFrame=requestAnimationFrame(()=>{
+  carouselResizeFrame=0;
+  refreshCarouselLayout();
+ });
+}
+window.addEventListener('resize',queueCarouselLayoutRefresh,{passive:true});
+window.addEventListener('orientationchange',queueCarouselLayoutRefresh,{passive:true});
+if(window.visualViewport)window.visualViewport.addEventListener('resize',queueCarouselLayoutRefresh,{passive:true});
+if('ResizeObserver' in window){
+ const carouselResizeObserver=new ResizeObserver(queueCarouselLayoutRefresh);
+ carouselResizeObserver.observe(carousel);
+}
+function initializeCarousel(){
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  refreshCarouselLayout();
+  loadCardCovers();
+ }));
+}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(initializeCarousel);
+else initializeCarousel();
 $('backButton').addEventListener('click',goBack);
 $('sectionSearch').addEventListener('input',e=>{searchTerm=normalizeText(e.target.value.trim());render();});
 $('monsterLanguage').addEventListener('change',async e=>{const lang=e.target.value;if(lang===monsterLanguage)return;monsterLanguage=lang;$('dataStatus').textContent='Cambiando idioma…';try{const path=lang==='en'?'data/monsters.json':'data/monsters-es.json';const response=await fetch(path);if(!response.ok)throw new Error('No se pudo cargar '+path);catalogs.monsters=await response.json();buildReferenceIndex();filtersState={};searchTerm='';$('sectionSearch').value='';$('dataStatus').textContent='Catálogo de monstruos cargado';render();}catch(error){$('dataStatus').textContent='Error al cambiar el idioma';console.error(error);}});
