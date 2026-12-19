@@ -1,13 +1,13 @@
 REVISIÓN DE ERRORES DEL COMPENDIO D&D 2024
 Actualización: 19-12-2026
-Estado: REVISIÓN COMPLETADA
+Estado: REVISIÓN Y CORRECCIONES APLICADAS
 Avance de revisión de reglas, daños, valores y erratas: 100 % (2161 de 2161 registros únicos).
 
 CRITERIO
 Registrar únicamente reglas incorrectas, efectos atribuidos a objetos o rasgos equivocados, valores de daño incorrectos y tipos de daño erróneos.
 No registrar como fallo la información que simplemente falta. Las diferencias de redacción o formato tampoco cuentan si la regla se aplica correctamente.
 
-FALLOS CONFIRMADOS
+FALLOS CONFIRMADOS Y CORREGIDOS
 Nota: hasta este avance no se ha confirmado ningún dado, valor ni tipo de daño incorrecto en los bloques cotejados. Los fallos listados son discrepancias de regla, dato o asignación de contenido.
 
 
@@ -48,7 +48,7 @@ Nota: hasta este avance no se ha confirmado ningún dado, valor ni tipo de daño
 - Ubicación: data/rules.json, entrada «PUNTOS DE GOLPE TEMPORALES».
 
 COMPROBACIONES REALIZADAS
-- Monstruos: 503/503 perfiles contrastados con el manual en texto, valores y daños. Las erratas oficiales también se verificaron: Ancient Red Dragon (1/Day Each), Ancient White Dragon (CAR 18), Arcanaloth (CA 18), Balor (287 PG), Cultist Hierophant (sin Mage Armor en la lista), Goblin Boss (alcance 80/320), Performer Legend (+9 a iniciativa), Performer Maestro (+7) y Swarm of Lemures (DES 7 y abertura para criatura Mediana) ya están correctamente aplicadas. Las únicas discrepancias pendientes son los dos nombres de ataque registrados arriba.
+- Monstruos: 503/503 perfiles contrastados con el manual en texto, valores y daños. Las erratas oficiales también se verificaron: Ancient Red Dragon (1/Day Each), Ancient White Dragon (CAR 18), Arcanaloth (CA 18), Balor (287 PG), Cultist Hierophant (sin Mage Armor en la lista), Goblin Boss (alcance 80/320), Performer Legend (+9 a iniciativa), Performer Maestro (+7) y Swarm of Lemures (DES 7 y abertura para criatura Mediana) ya están correctamente aplicadas. Los dos nombres de ataque registrados arriba fueron corregidos.
 - Conjuros: 391/391 fichas contrastadas con el Manual del Jugador y sus erratas. 353 descripciones coinciden literalmente; las restantes presentan cortes de página o reformateo, sin discrepancias adicionales de efecto. Las escalas de Conjurar elemental, Conjurar feérico y Conjurar elementales menores siguen las erratas oficiales: 1d8, 1d12 y 1d8, respectivamente. Aspectos animales, Conjurar seres del bosque, Insecto gigante, Polimorfar, Cambiar de forma y Polimorfar verdadero también reflejan sus erratas. «Esfera de llamas» conserva una escuela incorrecta y está registrada arriba. «Sanctasanctórum privado de Mordenkainen» se localizó fuera de la página indicada y no presenta discrepancias.
 - Rasgos: 417/417 entradas contrastadas en valores numéricos y efectos; 98 contienen referencias directas a daño. No se confirmó ninguna discrepancia numérica ni de daño.
 - Armas: 38 perfiles básicos comparados directamente con las tablas del Manual del Jugador y 8 armas de fuego con la tabla de la Guía del Dungeon Master. Daño, maestría, propiedades, peso y precio coinciden.
@@ -66,6 +66,10 @@ NOTAS DESCARTADAS DEL REGISTRO ANTERIOR
 - Las antiguas alertas sobre pociones con descripciones intercambiadas ya no se reproducen en rules.json; las fichas actuales comprobadas tienen sus efectos correctos.
 - Las alertas sobre nombres de maestría antiguos no se reproducen en los perfiles actuales revisados.
 - Las numerosas anotaciones anteriores sobre información ausente, fichas breves o descripciones incompletas se retiraron de este registro porque no corresponden al criterio de esta auditoría.
+
+ESTADO DE CORRECCIÓN
+- Se aplicaron los seis grupos de correcciones en data/rules.json, data/items.json, data/monsters.json y data/spells.json.
+- Pendiente de comprobar la publicación en GitHub Pages.
 
 PENDIENTE DE REVISIÓN
 - No quedan categorías pendientes dentro del alcance solicitado: reglas incorrectas, daños, valores, efectos y asignación de contenido.
