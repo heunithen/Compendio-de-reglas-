@@ -50,6 +50,7 @@ ESTADO GENERAL
 - [x] Detectar referencias explícitas y resolver destinos existentes.
   - Inventario inicial: 89 apariciones explícitas con destino único; 21 nombres ambiguos quedan excluidos.
 - [x] Convertir nombres de fichas reconocidos en enlaces pulsables.
+- [x] Enlazar el valor de Maestría en las fichas de armas con la regla general que explica todas las propiedades de maestría (destino único); pendiente prueba interactiva en navegador.
 - [x] Permitir navegación entre categorías y acceso directo a la ficha.
 - [x] Añadir forma de volver al contenido de origen.
 - [x] Evitar enlaces automáticos para nombres ambiguos; no se crean enlaces falsos.
