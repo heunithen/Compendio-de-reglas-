@@ -11,31 +11,41 @@ ESTADO GENERAL
 - [x] Crear respaldo del estado completo del proyecto antes de modificarlo (rama Git).
 - [x] Crear este archivo de seguimiento.
 - [ ] Completar implementación y pruebas.
+- [x] Corregir reconocimiento de tablas con marcadores INICIO TABLA / FIN TABLA.
+- [x] Implementar índice de referencias internas para destinos únicos y enlaces pulsables entre categorías.
+- [x] Añadir navegación de retorno a la ficha de origen.
+- [x] Hacer tolerante la carga a fallos parciales y añadir reintento.
+- [x] Añadir validación automática de JSON y sintaxis JavaScript en GitHub Actions.
+- [x] Actualizar caché del service worker a v12.
 
 1. FORMATO DE REGLAS Y FICHAS
 - [ ] Revisar los formatos actuales sin cambiar el texto original de las reglas.
 - [ ] Mejorar presentación de encabezados, subtítulos, párrafos, listas y tablas.
+  - [x] Corregir reconocimiento del título y cierre de tablas marcadas como INICIO TABLA / FIN TABLA.
 - [ ] Diferenciar definiciones, procedimientos, excepciones y ejemplos cuando el contenido lo permita.
 - [ ] Revisar reglas con tablas y estructuras complejas.
 - [ ] Mantener formatos específicos de monstruos, conjuros, objetos y rasgos.
 - [ ] Verificar que la presentación no oculte ni descarte información.
 
 2. FUNCIONAMIENTO GENERAL Y CALIDAD DEL CÓDIGO
-- [ ] Revisar la carga de catálogos y los errores parciales.
+- [x] Revisar la carga de catálogos y los errores parciales.
+- [x] Cargar catálogos de forma independiente y mostrar reintento si alguno falla.
 - [ ] Mejorar mensajes de carga/error y posibilidad de reintento.
 - [ ] Revisar búsqueda global/local, tildes, filtros combinados y navegación.
 - [ ] Revisar consistencia y duplicados de datos antes de corregirlos.
 - [ ] Organizar el código por responsabilidades sin alterar la interfaz.
-- [ ] Añadir comprobaciones automatizadas para datos, búsqueda, filtros y navegación.
-- [ ] Comprobar funcionamiento offline y caché.
+- [x] Añadir comprobación automatizada inicial de integridad JSON, sintaxis JS y presencia del sistema de enlaces.
+- [ ] Ampliar pruebas automatizadas de búsqueda, filtros y navegación.
+- [x] Actualizar versión de caché para forzar renovación de la interfaz.
+- [ ] Comprobar funcionamiento offline real en navegador.
 
 3. ENLACES ENTRE CONTENIDOS
 - [ ] Definir identificadores estables para los registros.
-- [ ] Construir índice de reglas y contenidos por nombre normalizado.
+- [x] Construir índice de reglas y contenidos por nombre normalizado (solo destinos únicos).
 - [ ] Detectar referencias explícitas y resolver destinos existentes.
-- [ ] Convertir referencias verificadas en enlaces pulsables.
-- [ ] Permitir navegación entre categorías y acceso directo a la ficha.
-- [ ] Añadir forma de volver al contenido de origen.
+- [x] Convertir nombres de fichas reconocidos en enlaces pulsables.
+- [x] Permitir navegación entre categorías y acceso directo a la ficha.
+- [x] Añadir forma de volver al contenido de origen.
 - [ ] Registrar referencias ambiguas o sin destino; no crear enlaces falsos.
 - [ ] Comprobar enlaces rotos y coincidencias erróneas.
 
