@@ -901,7 +901,8 @@ function backgroundHTML(x){
  }
  const clean=v=>String(v||'').replace(/\s+/g,' ').trim();
  const rows=[['Puntuaciones de característica','Puntuaciones de característica'],['Dote de origen','Dote'],['Competencias en habilidades','Competencias en habilidades'],['Competencia con herramientas','Competencia con herramientas']];
- let html='<div class="background-fields">'+rows.filter(v=>fields[v[1]]).map(([label,key])=>'<div class="background-field"><b>'+esc(label)+'</b><span>'+esc(clean(fields[key]))+'</span></div>').join('')+'</div>';
+ const intro=d.split(/^(?:Puntuaciones de característica|Dote|Competencias en habilidades|Competencia con herramientas|Equipo):/m)[0].trim();
+ let html=(intro?paragraphs(intro):'')+'<div class="background-fields">'+rows.filter(v=>fields[v[1]]).map(([label,key])=>'<div class="background-field"><b>'+esc(label)+'</b><span>'+esc(clean(fields[key]))+'</span></div>').join('')+'</div>';
  const eq=clean(fields.Equipo), a=eq.match(/\(a\)\s*(.*?)(?=,?\s*o\s*\(b\)|$)/i), b=eq.match(/\(b\)\s*(.*)$/i);
  if(eq){html+='<div class="background-equipment"><b>Equipo inicial</b>'+(a&&b?'<div><strong>Opción A</strong><p>'+esc(a[1].replace(/,\s*$/,''))+'</p></div><div><strong>Opción B</strong><p>'+esc(b[1])+'</p></div>':'<p>'+esc(eq)+'</p>')+'</div>';}
  if(!Object.keys(fields).length)return paragraphs(d);
@@ -909,7 +910,7 @@ function backgroundHTML(x){
 }
 function guideOriginContent(){
  const backgrounds=(catalogs.general||[]).filter(x=>x.category==='Trasfondos');
- const backgroundCards=backgrounds.length?backgrounds.map(x=>'<details class="guide-option background-card"><summary>'+esc(x.name)+'</summary>'+backgroundHTML(x)+guideLink('Ver trasfondo','general',x.name)+'</details>').join(''):'<p>Los trasfondos todavía no están disponibles en el catálogo.</p>';
+ const backgroundCards=backgrounds.length?backgrounds.map(x=>'<details class="guide-option background-card"><summary>'+esc(x.name)+'</summary>'+backgroundHTML(x)+guideLink('Consultar dote de origen','general',((x.description||'').match(/^Dote:\s*([^\n]+)/m)?.[1]||'').replace(/\s*\(consulta el capítulo \d+\)/i,'').trim())+guideLink('Ver trasfondo','general',x.name)+'</details>').join(''):'<p>Los trasfondos todavía no están disponibles en el catálogo.</p>';
  return '<h3>Trasfondo</h3><p>Elige uno de los trasfondos disponibles. El trasfondo determina tres características entre las que distribuir aumentos (+2 a una y +1 a otra, o +1 a tres distintas), una dote de origen, competencias en dos habilidades y una herramienta, y parte del equipo inicial.</p><div class="guide-options">'+backgroundCards+'</div><h3>Idiomas</h3><p>Tu personaje conoce al menos tres idiomas: Común y otros dos idiomas estándar que puedes elegir o determinar con la tabla del manual. Algunos rasgos pueden conceder idiomas adicionales.</p><div class="guide-pills">'+['Común','Dracónico','Élfico','Enano','Gigante','Gnomo','Goblin','Lenguaje de signos común','Mediano','Orco'].map(x=>'<span>'+x+'</span>').join('')+'</div><h3>Equipo inicial</h3><p>Elige el equipo que proporcionan tu clase y tu trasfondo. Anota las armas, armadura, herramientas, objetos y monedas que recibas.</p>'+guideLink('Consultar equipo y armas','items','');
 }
 function guideSpeciesContent(){
