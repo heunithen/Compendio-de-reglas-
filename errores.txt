@@ -126,7 +126,7 @@ NOTAS DESCARTADAS DEL REGISTRO ANTERIOR
 
 ESTADO DE CORRECCIÓN
 - Se aplicaron los seis grupos de correcciones en data/rules.json, data/items.json, data/monsters.json y data/spells.json.
-- Pendiente de comprobar la publicación en GitHub Pages.
+- Correcciones verificadas en los archivos del repositorio. El flujo «Validar compendio» del commit 9540ef4d058525ed3e157dd4111fb41964988769 terminó correctamente. No se pudo verificar la publicación en el sitio de GitHub Pages desde esta comprobación.
 
 PENDIENTE DE REVISIÓN
 - No quedan categorías pendientes dentro del alcance solicitado: reglas incorrectas, daños, valores, efectos y asignación de contenido.
