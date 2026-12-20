@@ -132,3 +132,10 @@ PENDIENTE DE REVISIÓN
 - No quedan categorías pendientes dentro del alcance solicitado: reglas incorrectas, daños, valores, efectos y asignación de contenido.
 - La información simplemente ausente o no disponible en los manuales no se registró como fallo, conforme al criterio inicial.
 - Cualquier discrepancia dudosa se mantendrá fuera de «Fallos confirmados» hasta verificarla en el manual o en una errata oficial.
+
+
+CORRECCIONES ADICIONALES — 20-12-2026
+- CORREGIDO: index.html: el cambio de idioma de monstruos confirma el idioma solo tras cargar los datos; restaura el selector ante error e ignora respuestas antiguas.
+- CORREGIDO: data/monsters-es.json: eliminadas cinco entradas duplicadas sin página impresa, conservando las fichas con página. Quedan 498 perfiles.
+- POR VERIFICAR: pruebas de navegador, funcionamiento sin conexión y publicación de estos cambios.
+- PENDIENTE: cotejo de los demás hallazgos de la auditoría estructural; los campos vacíos y las ambigüedades no son necesariamente errores.
