@@ -811,7 +811,7 @@ function paragraphs(value){
   else if(b.type==='heading')html+='<h4>'+esc(b.text)+'</h4>';
   else if(b.type==='subheading')html+='<h5>'+esc(b.text)+'</h5>';
   else if(b.type==='field')html+='<p class="text-field"><strong>'+esc(b.label)+'</strong><span>'+inlineRich(b.text)+'</span></p>';
-  else html+='<p>'+inlineRich(b.text)+'</p>';
+  else {const lead=b.text.match(/^([A-ZÁÉÍÓÚÑ][\p{L}\p{N} ’'()-]{1,55}\.)\s+(.+)$/u);html+=lead?'<p><strong>'+esc(lead[1])+'</strong> '+inlineRich(lead[2])+'</p>':'<p>'+inlineRich(b.text)+'</p>';}
  }
  close();return html;
 }
