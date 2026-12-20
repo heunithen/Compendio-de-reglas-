@@ -1,3 +1,47 @@
+AUDITORÍA DEL COMPENDIO — 20-12-2026
+Estado: EN CURSO. Registro de hallazgos; no se han aplicado correcciones en esta auditoría.
+Alcance: datos, contenido, presentación y código de la aplicación.
+Avance de inspección estructural de datos: 100 % (2472/2472 registros: 960 reglas, 201 objetos, 391 conjuros, 417 rasgos y 503 monstruos en español).
+Avance de auditoría exhaustiva: pendiente de determinar; el escaneo estructural NO equivale a cotejo completo con los manuales ni a pruebas de navegador.
+Los 503 perfiles ingleses se inspeccionaron como catálogo auxiliar; no se incluyen en el denominador anterior.
+Estados: PENDIENTE / CONFIRMADO / POR VERIFICAR / CORREGIDO. No corregir sin verificar la fuente cuando corresponda.
+
+1. INFORMACIÓN INCORRECTA
+- POR VERIFICAR: guía de creación: la explicación de equipo de trasfondo no distingue claramente sus alternativas de equipo y dinero. Revisar las opciones de cada trasfondo contra el manual antes de corregir.
+- POR VERIFICAR: las descripciones de clases de la guía están escritas directamente en index.html; cotejar las 12 clases, sus competencias, opciones de equipo y rasgos de nivel 1 con el manual y sus erratas.
+
+2. INFORMACIÓN FALTANTE
+- CONFIRMADO: data/monsters-es.json contiene 500 perfiles con description vacío de 503. Los bloques de estadísticas están presentes; falta texto descriptivo, no necesariamente una regla. Verificar si existe descripción en la fuente antes de añadirla.
+- CONFIRMADO: 164 perfiles de monsters-es.json carecen de group; comprobar si corresponde asignar familia o si son criaturas independientes.
+- CONFIRMADO: 14 perfiles de monsters-es.json no tienen printedPage; comprobar disponibilidad de referencia.
+- PENDIENTE: verificar exhaustivamente las opciones de clase, dotes de origen, idiomas, equipo de trasfondo y elecciones de especie de la guía. La guía es informativa, no guarda elecciones.
+- PENDIENTE: cotejo de cobertura de manuales y erratas oficiales por categoría, incluyendo contenido ausente.
+
+3. FORMATO Y PRESENTACIÓN
+- POR VERIFICAR: index.html, guideClassContent: las opciones de equipo de clase se muestran como un párrafo largo; revisar legibilidad y separación de opciones en móvil.
+- POR VERIFICAR: index.html, guideOriginContent: las dotes se enlazan desde la tarjeta de trasfondo; comprobar que el enlace encuentra la dote y que la ficha muestra sus beneficios.
+- PENDIENTE: revisar visualmente todas las categorías, tablas, tarjetas, orientación horizontal, tamaños de pantalla y navegación de la guía.
+- PENDIENTE: revisar cortes de línea y encabezados pegados de las fuentes de texto. La búsqueda de caracteres de sustitución no encontró coincidencias en reglas, conjuros, rasgos ni monstruos en español.
+
+4. CÓDIGO Y FUNCIONAMIENTO
+- CONFIRMADO: data/monsters-es.json contiene cinco nombres duplicados: ARMADURA ANIMADA, ESCOBA ANIMADA, ESPADA VOLADORA ANIMADA, ALFOMBRA ASFIXIANTE ANIMADA y ANKHEG. Una entrada de cada par tiene página impresa y otra no. Revisar si son duplicados o variantes antes de eliminar.
+- CONFIRMADO: index.html buildReferenceIndex excluye todas las claves repetidas. Los nombres ambiguos no generan enlaces automáticos; el nombre Cubo aparece en reglas de área y en equipo, por ejemplo. Es una ambigüedad, no necesariamente un fallo.
+- POR VERIFICAR: index.html guideClassContent depende de coincidencia exacta de clase y nivel para mostrar rasgos; comprobar las 12 clases y enlaces de consulta.
+- POR VERIFICAR: navegación desde guía a catálogo y regreso, conservación del paso, filtros y posición; verificar en navegador real.
+- POR VERIFICAR: caché del service worker, actualización de instalación existente y funcionamiento sin conexión; requiere prueba en dispositivo o navegador.
+- PENDIENTE: pruebas de filtros, búsquedas con acentos, referencias, categorías, carga de datos, errores de red y navegación de monstruos en ambos idiomas.
+- PENDIENTE: validar sintaxis y consistencia de todos los JSON, enlaces y recursos de la aplicación; los cinco catálogos principales se pudieron interpretar como JSON en el escaneo.
+
+CONTROL DE AVANCE
+[100 %] Inventario y lectura estructural de los cinco catálogos principales.
+[100 %] Conteo de campos vacíos y nombres duplicados por catálogo.
+[PARCIAL] Revisión estática de navegación, guía, referencias y filtros.
+[PENDIENTE] Comparación exhaustiva con manuales y erratas.
+[PENDIENTE] Pruebas funcionales y visuales en navegador.
+No se declara 100 % de auditoría integral mientras falten estas comprobaciones.
+
+REGISTRO ANTERIOR (19-12-2026)
+--------------------------------------------------
 REVISIÓN DE ERRORES DEL COMPENDIO D&D 2024
 Actualización: 19-12-2026
 Estado: REVISIÓN Y CORRECCIONES APLICADAS
