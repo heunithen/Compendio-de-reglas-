@@ -1241,7 +1241,27 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(initializeCaro
 else initializeCarousel();
 $('backButton').addEventListener('click',goBack);
 $('sectionSearch').addEventListener('input',e=>{searchTerm=normalizeText(e.target.value.trim());render();});
-$('monsterLanguage').addEventListener('change',async e=>{const lang=e.target.value;if(lang===monsterLanguage)return;monsterLanguage=lang;$('dataStatus').textContent='Cambiando idioma…';try{const path=lang==='en'?'data/monsters.json':'data/monsters-es.json';const response=await fetch(path);if(!response.ok)throw new Error('No se pudo cargar '+path);catalogs.monsters=await response.json();buildReferenceIndex();filtersState={};searchTerm='';$('sectionSearch').value='';$('dataStatus').textContent='Catálogo de monstruos cargado';render();}catch(error){$('dataStatus').textContent='Error al cambiar el idioma';console.error(error);}});
+let monsterLanguageRequest=0;
+$('monsterLanguage').addEventListener('change',async e=>{
+ const lang=e.target.value, request=++monsterLanguageRequest;
+ if(lang===monsterLanguage){$('dataStatus').textContent='Catálogo de monstruos cargado';return;}
+ $('dataStatus').textContent='Cambiando idioma…';
+ try{
+  const path=lang==='en'?'data/monsters.json':'data/monsters-es.json';
+  const response=await fetch(path);
+  if(!response.ok)throw new Error('No se pudo cargar '+path);
+  const data=await response.json();
+  if(request!==monsterLanguageRequest)return;
+  catalogs.monsters=data;monsterLanguage=lang;buildReferenceIndex();
+  filtersState={};searchTerm='';$('sectionSearch').value='';
+  $('dataStatus').textContent='Catálogo de monstruos cargado';render();
+ }catch(error){
+  if(request!==monsterLanguageRequest)return;
+  $('monsterLanguage').value=monsterLanguage;
+  $('dataStatus').textContent='Error al cambiar el idioma. Puedes volver a intentarlo.';
+  console.error(error);
+ }
+});
 let catalogLoadErrors=[];
 function renderCatalogError(){
  const box=$('catalogError');
