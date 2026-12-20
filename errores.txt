@@ -32,6 +32,19 @@ Estados: PENDIENTE / CONFIRMADO / POR VERIFICAR / CORREGIDO. No corregir sin ver
 - PENDIENTE: pruebas de filtros, búsquedas con acentos, referencias, categorías, carga de datos, errores de red y navegación de monstruos en ambos idiomas.
 - PENDIENTE: validar sintaxis y consistencia de todos los JSON, enlaces y recursos de la aplicación; los cinco catálogos principales se pudieron interpretar como JSON en el escaneo.
 
+HALLAZGOS ADICIONALES DE CÓDIGO (20-12-2026)
+4. CÓDIGO Y FUNCIONAMIENTO
+- CONFIRMADO: index.html, evento monsterLanguage: se actualiza monsterLanguage antes de terminar fetch. Si falla la descarga, el selector y la variable quedan en el idioma nuevo pero el catálogo conserva el anterior; seleccionar el mismo idioma no reintenta. El error solo se comunica al estado accesible y a consola.
+- POR VERIFICAR: cambios rápidos de idioma pueden resolver las solicitudes fuera de orden y mostrar un catálogo distinto del selector. Probar con latencia.
+- CONFIRMADO: la auditoría anterior contabilizaba 859 reglas; el archivo actual contiene 960. No utilizar los totales anteriores como cobertura actual.
+- POR VERIFICAR: referencias automáticas excluyen nombres repetidos para evitar enlaces ambiguos; comprobar cómo se presentan al usuario los casos sin enlace.
+- POR VERIFICAR: la guía mantiene resúmenes de clase y equipo duplicados en código, independientes del catálogo; pueden desincronizarse.
+
+AVANCE ADICIONAL
+- 100 % de lectura estructural de los cinco catálogos principales (2472 registros).
+- Revisión estática parcial de index.html: carga, navegación, filtros, guía y selector de idioma.
+- Auditoría integral: sin porcentaje global fiable todavía; falta definir y ejecutar el cotejo de contenido y las pruebas funcionales.
+
 CONTROL DE AVANCE
 [100 %] Inventario y lectura estructural de los cinco catálogos principales.
 [100 %] Conteo de campos vacíos y nombres duplicados por catálogo.
