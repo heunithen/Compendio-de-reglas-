@@ -48,7 +48,7 @@ function renderSheet(restoreY=null,restoreTabs=null){
  if(sheetPart===1){
   html+=sheetSectionIntro('Características','Anota las seis puntuaciones. Los modificadores se calculan automáticamente.')+'<div class="sheet-ability-grid">';
   sheetAttrs.forEach((a,i)=>{html+='<article class="sheet-ability"><label>'+a+'<input data-sheet-field="attr'+i+'" type="number" value="'+esc(f['attr'+i]??'10')+'"></label><div class="sheet-modifier"><small>Modificador</small><strong>'+sheetSign(sheetMod(i))+'</strong></div><label class="sheet-check"><input type="checkbox" data-sheet-save="'+i+'" '+(sheetData.saves[i]?'checked':'')+'> Competencia en salvación</label><div class="sheet-save-total">Salvación <b>'+sheetSign(sheetMod(i)+(sheetData.saves[i]?sheetProf():0))+'</b></div></article>';});
-  html+='</div><div class="sheet-subsection">'+'<div class="sheet-combat-card"><small>Bonificador por competencia</small><strong>'+sheetSign(sheetProf())+'</strong><p>Calculado automáticamente según el nivel.</p></div>'+'</div>';
+  html+='</div><div class="sheet-subsection">'+'<div class="sheet-combat-card"><small>Bonificador por competencia</small><strong>'+sheetSign(sheetProf())+'</strong><p>Calculado automáticamente según el nivel.</p></div>'+'</div>';  html+='<div class="sheet-subsection"><article class="sheet-combat-card"><small>Percepción pasiva</small><strong>'+ (10+sheetCalc('skill11',sheetMod(4)+Math.max(Number(sheetData.skills[11]||0),sheetBackgroundSkills().includes(normalizeText('Percepción'))?1:0)*sheetProf())) +'</strong><p>10 + bonificador de Percepción.</p></article></div>';
  }
  if(sheetPart===2){
   html+=sheetSectionIntro('Combate y estado','Valores defensivos, puntos de golpe y condiciones.')+'<div class="sheet-combat-grid">';
@@ -59,7 +59,7 @@ function renderSheet(restoreY=null,restoreTabs=null){
  if(sheetPart===3){
   html+=sheetSectionIntro('Habilidades','Selecciona tu grado de competencia. Los bonificadores se calculan con la característica correspondiente.')+'<div class="sheet-skill-list">';
   sheetSkills.forEach(([a,i],j)=>{const manualRank=Number(sheetData.skills[j]||0),backgroundRank=sheetBackgroundSkills().includes(normalizeText(a))?1:0,rank=Math.max(manualRank,backgroundRank),base=sheetMod(i)+rank*sheetProf(),bonus=sheetCalc('skill'+j,base);html+='<article class="sheet-skill"><div class="sheet-skill-top"><strong>'+esc(a)+'</strong><b>'+sheetSign(bonus)+'</b></div><label class="sheet-field"><span>Competencia</span><select data-sheet-skill="'+j+'">'+['Sin competencia','Competente','Pericia'].map((v,k)=>'<option value="'+k+'" '+(rank===k?'selected':'')+' '+(backgroundRank&&k===1?'disabled':'')+'>'+v+(backgroundRank&&k===1?' · trasfondo':'')+'</option>').join('')+'</select></label>'+sheetManual('skill'+j,'Bonificador total',base)+'</article>';});
-  html+='</div><div class="sheet-subsection"><article class="sheet-combat-card"><small>Percepción pasiva</small><strong>'+ (10+sheetCalc('skill11',sheetMod(4)+Math.max(Number(sheetData.skills[11]||0),sheetBackgroundSkills().includes(normalizeText('Percepción'))?1:0)*sheetProf())) +'</strong><p>10 + bonificador de Percepción.</p></article></div>';
+  html+='</div>';
  }
  if([4,5,6].includes(sheetPart)){
   if(sheetPart===5){
