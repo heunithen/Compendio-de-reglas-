@@ -574,7 +574,7 @@ footer{border-color:var(--line);color:#877761}
 <button class="category" data-category="spells"><span class="card-number">03</span><span class="cat-name">Conjuros</span></button>
 <button class="category" data-category="items"><span class="card-number">04</span><span class="cat-name">Objetos</span></button>
 <button class="category" data-category="monsters"><span class="card-number">05</span><span class="cat-name">Monstruos</span></button>
-<button class="category" data-category="creation"><span class="card-number">06</span><span class="cat-name">Creación de personaje</span></button>
+<button class="category" data-category="creation"><span class="card-number">06</span><span class="cat-name">¿Cómo crear un personaje?</span></button>
 <button class="category" data-category="sheet"><span class="card-number">07</span><span class="cat-name">Mi personaje</span></button>
 </section>
 <div class="carousel-dots" aria-hidden="true"><i class="selected"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -620,7 +620,7 @@ footer{border-color:var(--line);color:#877761}
 </section>
 
 <script>
-const names={all:'Consulta rápida',general:'Reglas generales',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos',creation:'Creación de personaje',sheet:'Mi personaje'};
+const names={all:'Consulta rápida',general:'Reglas generales',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos',creation:'¿Cómo crear un personaje?',sheet:'Mi personaje'};
 const paths={general:'data/rules.json',traits:'data/traits.json',spells:'data/spells.json',items:'data/items.json',monsters:'data/monsters-es.json'};
 let catalogs={},category='all',filtersState={},openFilterMenu='',searchTerm='',monsterLanguage='es',creationStep=0;
 const $=id=>document.getElementById(id);
@@ -1062,7 +1062,7 @@ function guideDetailsContent(){
 function renderCreationGuide(){
  const step=creationSteps[creationStep];
  const content=([guideNameContent,guideClassContent,guideOriginContent,guideSpeciesContent,guideStatsContent,guideAlignmentContent,guideEquipmentContent][creationStep]||guideDetailsContent)();
- document.querySelector('#resultsView > .search').style.display='none';$('filters').style.display='none';$('count').style.display='none';$('empty').style.display='none';$('catalogError').hidden=true;$('resultTitle').textContent='Creación de personaje';$('entries').style.display='block';
+ document.querySelector('#resultsView > .search').style.display='none';$('filters').style.display='none';$('count').style.display='none';$('empty').style.display='none';$('catalogError').hidden=true;$('resultTitle').textContent='¿Cómo crear un personaje?';$('entries').style.display='block';
  $('entries').innerHTML='<section class="creation-guide"><div class="creation-progress"><span>PASO '+(creationStep+1)+' DE '+creationSteps.length+'</span><span>'+esc(step.page)+'</span></div><div class="creation-progress-track"><i style="width:'+((creationStep+1)/creationSteps.length*100)+'%"></i></div><h2>'+esc(step.title)+'</h2><p class="creation-intro">'+esc(step.intro)+'</p><div class="creation-content">'+content+'</div><div class="creation-navigation">'+(creationStep>0?'<button type="button" class="guide-prev">← Anterior</button>':'<span></span>')+(creationStep<creationSteps.length-1?'<button type="button" class="guide-next">Siguiente →</button>':'<button type="button" class="guide-finish">Volver al compendio</button>')+'</div></section>';
  $('entries').scrollTop=0;
 }
