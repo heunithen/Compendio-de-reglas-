@@ -541,8 +541,28 @@ footer{border-color:var(--line);color:#877761}
 .sheet-combat-card .sheet-field{gap:7px}
 .sheet-combat-card .sheet-field input{min-height:43px;text-align:center;font-size:17px;font-weight:650}
 .sheet-tabs{scroll-behavior:auto;scroll-padding-inline:12px}
+
+/* Campos de identidad, rasgos automáticos y armas calculadas */
+.sheet-identity .sheet-field select{appearance:auto}
+.sheet-auto-traits{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.sheet-auto-traits h4,.sheet-list-heading{margin:0 0 10px;color:#79513a;font:700 16px Georgia,serif}
+.sheet-trait-list{display:grid;gap:8px}
+.sheet-trait-card{padding:12px;border:1px solid var(--line);border-radius:11px;background:var(--panel)}
+.sheet-trait-card strong{display:block;margin-bottom:6px;color:var(--text);font-size:13px}
+.sheet-trait-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.5;white-space:pre-line}
+.sheet-weapon-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.sheet-weapon-title strong{font-size:14px}
+.sheet .sheet-weapon-title button,.sheet-entry button[data-sheet-weapon-remove]{padding:5px 8px;border:1px solid var(--line);border-radius:7px;background:#f1e6d2;color:#87342c;font-size:11px}
+.sheet-weapon-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:9px}
+.sheet-weapon-stats>div{display:flex;flex-direction:column;gap:3px;padding:7px;border-radius:8px;background:#e8ddc8;min-width:0}
+.sheet-weapon-stats small{color:var(--muted);font-size:10px}
+.sheet-weapon-stats b{color:#45382b;font-size:14px;overflow-wrap:anywhere}
+.sheet-weapon-card>small{display:block;margin:4px 0 9px;color:var(--muted);font-size:10px;line-height:1.4}
+.sheet-weapon-card .sheet-field{margin-top:8px}
+.sheet-weapon-card .sheet-field select{min-height:36px;padding:7px 9px;font-size:12px}
+@media(max-width:600px){.sheet-trait-card{padding:10px}.sheet-weapon-stats b{font-size:12px}}
 </style>
-<script defer src="scripts/mi-personaje.js?v=2"></script>
+<script defer src="scripts/mi-personaje.js?v=3"></script>
 </head>
 <body>
 <header class="minimal-head"><div class="wrap minimal-head-inner"><span>COMPENDIO DE REGLAS</span><span id="cardCounter">01 / 06</span></div></header>
