@@ -460,6 +460,10 @@ footer{border-color:var(--line);color:#877761}
 @media(max-width:560px){.guide-options{grid-template-columns:1fr}.creation-progress{font-size:9px}.creation-intro{font-size:13px}.guide-table{font-size:11px}.guide-table th,.guide-table td{padding:8px}.creation-navigation button{padding:10px 12px}}
 
 .background-card summary{cursor:pointer;font-weight:700;font-size:1.1rem}.background-fields{display:grid;gap:8px;margin:12px 0}.background-field,.background-equipment>div{padding:9px 12px;border:1px solid var(--border,#555);border-radius:8px}.background-field b,.background-field span{display:block}.background-equipment>div{margin-top:6px}.background-equipment p{margin:4px 0}.background-equipment{margin:12px 0}.detail-body .text-field{display:flex;flex-wrap:wrap;gap:.35em .5em;margin:.45em 0;padding:.35em .55em;border-left:2px solid var(--border,#777)}.detail-body .text-field strong{font-weight:700}.detail-body h4,.detail-body h5{margin:1em 0 .4em}.detail-body p{line-height:1.55}.detail-body .rule-list,.detail-body .compact-list{margin:.5em 0;padding-left:1.5em}.detail-body .rule-list li,.detail-body .compact-list li{margin:.3em 0}</style>
+<style>
+.sheet{padding:14px 0;color:var(--text)}.sheet>p{color:var(--muted)}.sheet-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 22px}.sheet button{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 12px;margin:3px;color:var(--text)}.sheet button[aria-pressed=true]{border-color:var(--gold);color:var(--gold-soft)}.sheet-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;align-items:start}.sheet-field{display:flex;flex-direction:column;gap:5px;color:var(--muted);font-size:13px}.sheet-field input,.sheet-field textarea,.sheet-field select{width:100%;padding:9px;background:var(--panel);border:1px solid var(--line);border-radius:8px;color:var(--text);font:inherit}.sheet-field textarea{min-height:90px;resize:vertical}.sheet-entry{border:1px solid var(--line);padding:12px;border-radius:12px}.sheet-entry .sheet-field{margin-bottom:8px}#sheetPicker{margin:12px 0}#sheetMatches{max-height:240px;overflow:auto}
+</style>
+<script defer src="scripts/mi-personaje.js"></script>
 </head>
 <body>
 <header class="minimal-head"><div class="wrap minimal-head-inner"><span>COMPENDIO DE REGLAS</span><span id="cardCounter">01 / 06</span></div></header>
@@ -472,8 +476,9 @@ footer{border-color:var(--line);color:#877761}
 <button class="category" data-category="items"><span class="card-number">04</span><span class="cat-name">Objetos</span></button>
 <button class="category" data-category="monsters"><span class="card-number">05</span><span class="cat-name">Monstruos</span></button>
 <button class="category" data-category="creation"><span class="card-number">06</span><span class="cat-name">Creación de personaje</span></button>
+<button class="category" data-category="sheet"><span class="card-number">07</span><span class="cat-name">Mi personaje</span></button>
 </section>
-<div class="carousel-dots" aria-hidden="true"><i class="selected"></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="carousel-dots" aria-hidden="true"><i class="selected"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </div>
 
 <section class="results-view" id="resultsView">
@@ -516,7 +521,7 @@ footer{border-color:var(--line);color:#877761}
 </section>
 
 <script>
-const names={all:'Consulta rápida',general:'Reglas generales',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos',creation:'Creación de personaje'};
+const names={all:'Consulta rápida',general:'Reglas generales',traits:'Rasgos',spells:'Conjuros',items:'Objetos',monsters:'Monstruos',creation:'Creación de personaje',sheet:'Mi personaje'};
 const paths={general:'data/rules.json',traits:'data/traits.json',spells:'data/spells.json',items:'data/items.json',monsters:'data/monsters-es.json'};
 let catalogs={},category='all',filtersState={},openFilterMenu='',searchTerm='',monsterLanguage='es',creationStep=0;
 const $=id=>document.getElementById(id);
@@ -964,6 +969,8 @@ function renderCreationGuide(){
 }
 
 function render(){
+ if(category==='sheet'){renderSheet();return;}
+ $('empty').style.display='';
  if(category==='creation'){renderCreationGuide();return;}
  document.querySelector('#resultsView > .search').style.display='';$('filters').style.display='';$('count').style.display='';$('entries').style.display='';
  let list=categoryRecords(category);buildFilters(list);
@@ -1124,7 +1131,8 @@ const coverPaths={
  spells:'plantillas/magia.webp',
  items:'plantillas/objetos.webp',
  monsters:'plantillas/monstruos.webp',
- creation:'plantillas/reglas-combate.webp'
+ creation:'plantillas/reglas-combate.webp',
+ sheet:'plantillas/reglas-combate.webp'
 };
 function loadCardCovers(){
  Object.entries(coverPaths).forEach(([id,path])=>{
