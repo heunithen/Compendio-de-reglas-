@@ -1,4 +1,4 @@
-const CACHE_NAME = 'compendio-dnd-2024-v44';
+const CACHE_NAME = 'compendio-dnd-2024-v45';
 const CORE_FILES = [
   './',
   './index.html',
@@ -18,7 +18,8 @@ const CORE_FILES = [
   './plantillas/magia.webp',
   './plantillas/objetos.webp',
   './plantillas/monstruos.webp',
-  './plantillas/reglas-combate.webp'
+  './plantillas/reglas-combate.webp',
+  './plantillas/mi-personaje.svg'
 ];
 
 self.addEventListener('install', event => {
