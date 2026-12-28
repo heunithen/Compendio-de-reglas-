@@ -534,6 +534,13 @@ footer{border-color:var(--line);color:#877761}
  .sheet .sheet-actions button{min-height:43px}
 }
 
+
+/* Tarjetas de combate y conservación de la posición de navegación */
+.sheet-combat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sheet-combat-card{min-width:0;padding:11px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.sheet-combat-card .sheet-field{gap:7px}
+.sheet-combat-card .sheet-field input{min-height:43px;text-align:center;font-size:17px;font-weight:650}
+.sheet-tabs{scroll-behavior:auto;scroll-padding-inline:12px}
 </style>
 <script defer src="scripts/mi-personaje.js?v=2"></script>
 </head>
