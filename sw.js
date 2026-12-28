@@ -1,7 +1,8 @@
-const CACHE_NAME = 'compendio-dnd-2024-v33';
+const CACHE_NAME = 'compendio-dnd-2024-v34';
 const CORE_FILES = [
   './',
   './index.html',
+  './scripts/mi-personaje.js',
   './manifest.webmanifest',
   './icon.svg',
   './banner.svg',
