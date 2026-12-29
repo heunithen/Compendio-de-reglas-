@@ -28,12 +28,12 @@ function sheetClassTraits(){const cls=sheetData.fields['Clase'],sub=sheetData.fi
 function sheetBackgroundEquipment(){
  const bg=(catalogs.general||[]).find(x=>x.category==='Trasfondos'&&x.name===sheetData.fields['Trasfondo']);
  const raw=(bg?.description||'').match(/Equipo:\s*([\s\S]*)/i)?.[1]||'';
- const m=raw.match(/\(A\)\s*([\s\S]*?),?\s*o\s*\(B\)\s*([\s\S]*)/i);
+ const m=raw.match(/\(A\)\s*([\s\S]*?)\s*,?\s*o\s*\(B\)\s*([\s\S]*)/i);
  if(!m)return {bg,raw,options:[],choice:'',items:[]};
  const options=[m[1],m[2]].map(v=>v.replace(/\s+/g,' ').trim());
  const choice=sheetData.fields['EquipoTrasfondo']||'';
  const text=options[choice==='B'?1:0];
- const parts=text.replace(/\s+y\s+(?=\d+\s+po\b)/gi,', ').split(/,\s*/).filter(Boolean);
+ const parts=text.replace(/\s+y\s+(?=\d+\s+po\b)/gi,', ').replace(/\s*\n\s*/g,' ').split(/,\s*/).map(v=>v.trim()).filter(Boolean);
  const items=parts.map(part=>{
   const q=part.match(/^(\d+)\s+(.+)$/),qty=q?Number(q[1]):1,name=q?q[2]:part;
   const norm=v=>normalizeText(v).replace(/[^a-z0-9 ]/g,'').trim();
@@ -75,7 +75,7 @@ function renderSheet(restoreY=null,restoreTabs=null){
   const lineages=sheetLineages(f['Especie']);html+=lineages.length?sheetSelect('Linaje','Linaje / ascendencia',lineages):sheetField('Linaje','Linaje / ascendencia');
   html+=sheetSelect('Clase','Clase',sheetClasses());
   const subs=sheetSubclasses(f['Clase']);html+=subs.length?sheetSelect('Subclase','Subclase',subs):sheetField('Subclase','Subclase');
-  html+=sheetSelect('Trasfondo','Trasfondo',(catalogs.general||[]).filter(x=>x.category==='Trasfondos').map(x=>x.name))+sheetSelect('Nivel','Nivel',Array.from({length:20},(_,i)=>String(i+1)))+sheetSelect('Alineamiento','Alineamiento',['Legal bueno','Neutral bueno','Caótico bueno','Legal neutral','Neutral','Caótico neutral','Legal malvado','Neutral malvado','Caótico malvado'])+sheetField('Experiencia','Experiencia','number');
+  html+=sheetSelect('Trasfondo','Trasfondo',(catalogs.general||[]).filter(x=>x.category==='Trasfondos').map(x=>x.name))+sheetBackgroundChoice()+sheetSelect('Nivel','Nivel',Array.from({length:20},(_,i)=>String(i+1)))+sheetSelect('Alineamiento','Alineamiento',['Legal bueno','Neutral bueno','Caótico bueno','Legal neutral','Neutral','Caótico neutral','Legal malvado','Neutral malvado','Caótico malvado'])+sheetField('Experiencia','Experiencia','number');
   html+='</div>';
   html+='<details class="sheet-advanced"><summary>Detalles adicionales</summary><div class="sheet-grid">'+sheetField('Imagen','URL de imagen')+'</div></details>';
  }
@@ -105,7 +105,7 @@ function renderSheet(restoreY=null,restoreTabs=null){
   const key=sheetPart===4?'items':sheetPart===5?'traits':'spells';
   html+=sheetSectionIntro(esc(part),descriptions[sheetPart])+'<div class="sheet-actions"><button type="button" class="sheet-primary" data-sheet-catalog>＋ Añadir desde el compendio</button><button type="button" data-sheet-add="custom">＋ Añadir manualmente</button></div><div id="sheetPicker"></div><div class="sheet-entry-list">';
   const arr=sheetData.entries[part]||[];
-  if(sheetPart===4){html+=sheetBackgroundChoice();const auto=sheetBackgroundItems();if(auto.length)html+='<section class="sheet-auto-traits"><h4>Equipo del trasfondo · automático</h4><div class="sheet-combat-grid">'+auto.map(e=>sheetBackgroundItemCard(e)).join('')+'</div></section>';}
+  if(sheetPart===4){const auto=sheetBackgroundItems();if(auto.length)html+='<section class="sheet-auto-traits"><h4>Equipo del trasfondo · automático</h4><div class="sheet-combat-grid">'+auto.map(e=>sheetBackgroundItemCard(e)).join('')+'</div></section>';}
   if(sheetPart===4&&sheetCombatCatalogItems().length)html+='<h4>Objetos de combate</h4><div class="sheet-combat-grid">'+sheetCombatCatalogItems().map(x=>'<article class="sheet-entry"><strong>'+esc(x.name)+'</strong><p>'+esc(x.description||'')+'</p><button type="button" data-sheet-combat-remove="'+x.index+'">Quitar</button></article>').join('')+'</div>';
   if(sheetPart===4&&(sheetData.weapons||[]).length)html+='<h4 class="sheet-list-heading">Armas añadidas · también aparecen en Combate</h4><div class="sheet-combat-grid">'+sheetData.weapons.map((w,i)=>'<article class="sheet-entry"><strong>'+esc(w.name)+'</strong><p>'+esc(w.damage)+' · '+esc(w.properties)+'</p><button type="button" data-sheet-weapon-remove="'+i+'">Quitar arma</button></article>').join('')+'</div>';
   if(!arr.length&&!((sheetPart===4)&&(sheetData.weapons||[]).length))html+='<p class="sheet-empty">Todavía no has añadido elementos a esta sección.</p>';
