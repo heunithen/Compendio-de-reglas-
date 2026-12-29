@@ -37,7 +37,7 @@ function sheetCatalogMatch(name){
   'paquete de sacerdote':'Paquete de sacerdote','paquete de erudito':'Paquete de erudito','paquete de ladron':'Paquete de ladrón',
   'herramientas de ladron':'Herramientas de ladrón','kit de herborista':'Kit de herborista','simbolo sagrado':'Símbolo sagrado',
   'tunica':'Túnica','libro':'Libro','libro de conjuros':'Libro','herramientas de carpintero':'Herramientas de carpintero',
-  'laud':'Laúd','instrumento musical':'Laúd','baston':'Bastón'
+  'laud':'Laúd','instrumento musical':'Laúd','baston':'Bastón','baston foco arcano':'Bastón','cristal foco arcano':'Cristal','orbe foco arcano':'Orbe'
  };
  const wanted=norm(aliases[norm(name)]||name);
  return (catalogs.items||[]).find(x=>norm(x.name)===wanted||norm(x.name).replace(/s$/,'')===wanted.replace(/s$/,''));
@@ -89,7 +89,7 @@ function sheetBackgroundCombat(){
 }
 function sheetBackgroundItemCard(e,combat=false){
  const x=e.catalog,weapon=x?.type==='Arma';
- return '<article class="sheet-entry"><strong>'+esc(e.qty+' × '+e.name)+'</strong><small>Trasfondo · '+esc(e.source||('Trasfondo · '+sheetData.fields['Trasfondo']))+'</small>'+(combat&&weapon?sheetWeaponCard({...x,proficient:sheetWeaponProficientByClass(x)},-1).replace(/<button type="button" data-sheet-weapon-remove="-1">[\s\S]*?<\/button>/,'').replace(/<label class="sheet-check">[\s\S]*?<\/label>/,'').replace(/<label class="sheet-field">[\s\S]*?<\/label>/,''): '<p>'+esc(x?.description||'')+'</p>')+'</article>';
+ return '<article class="sheet-entry"><strong>'+esc(e.currency?'Monedas: '+e.name:e.qty+' × '+e.name)+'</strong><small>'+esc(e.source||('Trasfondo · '+sheetData.fields['Trasfondo']))+'</small>'+(combat&&weapon?sheetWeaponCard({...x,proficient:sheetWeaponProficientByClass(x)},-1).replace(/<button type="button" data-sheet-weapon-remove="-1">[\s\S]*?<\/button>/,'').replace(/<label class="sheet-check">[\s\S]*?<\/label>/,'').replace(/<label class="sheet-field">[\s\S]*?<\/label>/,''): '<p>'+esc(x?.description||'')+'</p>')+'</article>';
 }
 function sheetWeaponProficientByClass(w){const cls=sheetData.fields['Clase']||'',name=(w.name||'').toLowerCase(),group=(w.weaponGroup||'').toLowerCase();const simple=group.includes('sencillas'),martial=group.includes('marciales');if(['Bárbaro','Guerrero','Paladín','Explorador'].includes(cls))return simple||martial;if(['Clérigo','Druida','Brujo'].includes(cls))return simple;if(cls==='Monje')return simple||name==='espada corta';if(cls==='Bardo'||cls==='Pícaro')return simple||['ballesta de mano','espada larga','estoque','espada corta'].includes(name);if(['Hechicero','Mago'].includes(cls))return ['daga','dardo','honda','bastón','ballesta ligera'].includes(name);return false;}
 function sheetWeaponAdd(x){const a=sheetData.weapons||(sheetData.weapons=[]);if(a.some(w=>w.name===x.name))return;a.push({name:x.name,damage:x.damage||'—',properties:x.properties||'',weaponGroup:x.weaponGroup||'',mastery:x.mastery||'',description:x.description||'',proficient:sheetWeaponProficientByClass(x)});sheetSave();renderSheet();}
